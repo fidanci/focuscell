@@ -7,9 +7,10 @@ namespace FocusCell
     {
         private const string KeyPath = @"Software\FocusCell";
 
-        // Provisional default; to be matched to Excel's own Focus Cell color.
-        public const int DefaultColor = 0x4EA72E;
-        public const byte DefaultAlpha = 64;
+        // Matches Excel 365's own Focus Cell highlight, measured on screen over white and black
+        // cells: #00B24D at 56/255 opacity renders as #C7EED8 on white.
+        public const int DefaultColor = 0x00B24D;
+        public const byte DefaultAlpha = 56;
 
         public static bool Enabled { get; private set; } = true;
         public static int Color { get; private set; } = DefaultColor;
