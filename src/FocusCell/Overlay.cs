@@ -36,6 +36,35 @@ namespace FocusCell
             _bands[1].Place(right);
             _bands[2].Place(top);
             _bands[3].Place(bottom);
+            KeepAboveOwner();
+        }
+
+        /// <summary>
+        /// Keeps the visible bands directly above the Excel window. Windows normally lifts owned
+        /// windows with their owner, but Excel's startup brings its window forward without them,
+        /// which left the bands hidden behind the grid until something re-stacked them.
+        /// </summary>
+        private void KeepAboveOwner()
+        {
+            int visible = 0, stacked = 0;
+            foreach (var band in _bands) if (band.Visible) visible++;
+            for (IntPtr h = GetWindow(_owner, GW_HWNDPREV); h != IntPtr.Zero && IsBand(h); h = GetWindow(h, GW_HWNDPREV))
+                stacked++;
+            if (stacked >= visible) return;
+            foreach (var band in _bands)
+            {
+                if (!band.Visible) continue;
+                IntPtr above = GetWindow(_owner, GW_HWNDPREV);
+                if (above == band.Handle) continue;
+                // Inserting after the window above the owner puts the band right on top of the owner.
+                SetWindowPos(band.Handle, above, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE | SWP_NOOWNERZORDER);
+            }
+        }
+
+        private bool IsBand(IntPtr h)
+        {
+            foreach (var band in _bands) if (band.Handle == h) return true;
+            return false;
         }
 
         public void Hide()
@@ -55,6 +84,8 @@ namespace FocusCell
             private int _pixel; // premultiplied 0xAARRGGBB
             private IntPtr _dc, _bitmap, _oldBitmap, _bits;
             private int _bitmapWidth, _bitmapHeight;
+
+            public bool Visible => _visible;
 
             public Band()
             {

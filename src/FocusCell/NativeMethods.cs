@@ -73,6 +73,10 @@ namespace FocusCell
         public const uint SWP_NOMOVE = 0x0002;
         public const uint SWP_NOSIZE = 0x0001;
         public const uint SWP_HIDEWINDOW = 0x0080;
+        public const uint GW_HWNDPREV = 3;
+
+        [DllImport("user32.dll")]
+        public static extern IntPtr GetWindow(IntPtr hWnd, uint cmd);
 
         public const int WM_ACTIVATEAPP = 0x001C;
         public const uint RDW_INVALIDATE = 0x0001;

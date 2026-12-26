@@ -117,7 +117,8 @@ namespace FocusCell
             SetTimer(Handle, BurstTimerId, BurstIntervalMs, IntPtr.Zero);
         }
 
-        private void Signal()
+        /// <summary>Queues a refresh to run once Excel has finished what it is doing.</summary>
+        public void Signal()
         {
             if (_pending) return;
             _pending = true;

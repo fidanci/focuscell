@@ -22,11 +22,16 @@ namespace FocusCell
             _app.SheetActivate += OnSheetEvent;
             _app.WindowActivate += OnWindowEvent;
             _app.WindowResize += OnWindowEvent;
+            // At startup the add-in loads before any workbook window exists; draw once one appears.
+            _app.WorkbookOpen += OnWorkbookEvent;
+            ((Excel.AppEvents_Event)_app).NewWorkbook += OnWorkbookEvent;
+            _app.WorkbookActivate += OnWorkbookEvent;
         }
 
         public static void Start(Excel.Application app)
         {
             if (Instance != null) return;
+            Log.Write("Controller.Start");
             Instance = new Controller(app);
             Instance.ApplyShortcut();
             Instance.Refresh();
@@ -101,11 +106,12 @@ namespace FocusCell
                 else
                     _overlay.Hide();
 #if DEBUG
-                Log.Write($"refresh geo={tGeo:F3}ms total={sw.Elapsed.TotalMilliseconds:F3}ms");
+                Log.Write($"refresh ok={ok} geo={tGeo:F3}ms total={sw.Elapsed.TotalMilliseconds:F3}ms");
 #endif
             }
-            catch (COMException)
+            catch (COMException e)
             {
+                Log.Write("refresh COMException " + e.Message);
                 // Excel is busy (cell edit mode, a dialog): keep out of the way.
                 _overlay.Hide();
             }
@@ -114,6 +120,7 @@ namespace FocusCell
         private void OnSelectionChange(object sheet, Excel.Range target) => Refresh();
         private void OnSheetEvent(object sheet) => Refresh();
         private void OnWindowEvent(Excel.Workbook book, Excel.Window window) => Refresh();
+        private void OnWorkbookEvent(Excel.Workbook book) => _watcher.Signal();
 
         public void Dispose()
         {
@@ -125,6 +132,9 @@ namespace FocusCell
             _app.SheetActivate -= OnSheetEvent;
             _app.WindowActivate -= OnWindowEvent;
             _app.WindowResize -= OnWindowEvent;
+            _app.WorkbookOpen -= OnWorkbookEvent;
+            ((Excel.AppEvents_Event)_app).NewWorkbook -= OnWorkbookEvent;
+            _app.WorkbookActivate -= OnWorkbookEvent;
             _watcher.Dispose();
             _overlay.Dispose();
         }
