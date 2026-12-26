@@ -22,9 +22,11 @@ namespace FocusCell
   </ribbon>
 </customUI>";
 
-        private IRibbonUI _ui;
+        private static IRibbonUI _ui;
 
         public void OnLoad(IRibbonUI ui) => _ui = ui;
+
+        public static void Invalidate() => _ui?.Invalidate();
 
         public string GetLabel(IRibbonControl control) =>
             control.Id == "HighlightGroup" ? Strings.GroupHighlight : Strings.ToggleLabel;
@@ -36,7 +38,7 @@ namespace FocusCell
         public void OnToggle(IRibbonControl control, bool pressed)
         {
             Settings.SetEnabled(pressed);
-            _ui?.InvalidateControl(control.Id);
+            Controller.Instance?.Refresh();
         }
     }
 }

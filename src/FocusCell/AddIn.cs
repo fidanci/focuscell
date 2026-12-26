@@ -1,4 +1,5 @@
 using ExcelDna.Integration;
+using Excel = Microsoft.Office.Interop.Excel;
 
 namespace FocusCell
 {
@@ -8,10 +9,22 @@ namespace FocusCell
         public void AutoOpen()
         {
             Settings.Load();
+            // Wait until Excel is ready for object-model calls before hooking events.
+            ExcelAsyncUtil.QueueAsMacro(() => Controller.Start((Excel.Application)ExcelDnaUtil.Application));
         }
 
         public void AutoClose()
         {
+            Controller.Stop();
+        }
+
+        /// <summary>Turns the highlight on or off. Also the target for a keyboard shortcut.</summary>
+        [ExcelCommand(Name = "FocusCell.Toggle")]
+        public static void Toggle()
+        {
+            Settings.SetEnabled(!Settings.Enabled);
+            Controller.Instance?.Refresh();
+            Ribbon.Invalidate();
         }
     }
 }

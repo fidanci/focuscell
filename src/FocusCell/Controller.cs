@@ -1,0 +1,80 @@
+using System;
+using System.Runtime.InteropServices;
+using Excel = Microsoft.Office.Interop.Excel;
+
+namespace FocusCell
+{
+    /// <summary>Listens to Excel and keeps the overlay on the active cell. All calls run on Excel's main thread.</summary>
+    internal sealed class Controller : IDisposable
+    {
+        public static Controller Instance { get; private set; }
+
+        private readonly Excel.Application _app;
+        private readonly Overlay _overlay = new Overlay();
+
+        private Controller(Excel.Application app)
+        {
+            _app = app;
+            _overlay.SetColor(Settings.Color, Settings.Alpha);
+            _app.SheetSelectionChange += OnSelectionChange;
+            _app.SheetActivate += OnSheetEvent;
+            _app.WindowActivate += OnWindowEvent;
+            _app.WindowResize += OnWindowEvent;
+            _app.WindowDeactivate += OnWindowDeactivate;
+        }
+
+        public static void Start(Excel.Application app)
+        {
+            if (Instance != null) return;
+            Instance = new Controller(app);
+            Instance.Refresh();
+        }
+
+        public static void Stop()
+        {
+            Instance?.Dispose();
+            Instance = null;
+        }
+
+        public void ApplyColor()
+        {
+            _overlay.SetColor(Settings.Color, Settings.Alpha);
+        }
+
+        public void Refresh()
+        {
+            if (!Settings.Enabled)
+            {
+                _overlay.Hide();
+                return;
+            }
+            try
+            {
+                if (Geometry.TryCompute(_app.ActiveWindow, out Crosshair c))
+                    _overlay.Show(c.Owner, c.Left, c.Right, c.Top, c.Bottom);
+                else
+                    _overlay.Hide();
+            }
+            catch (COMException)
+            {
+                // Excel is busy (cell edit mode, a dialog): keep out of the way.
+                _overlay.Hide();
+            }
+        }
+
+        private void OnSelectionChange(object sheet, Excel.Range target) => Refresh();
+        private void OnSheetEvent(object sheet) => Refresh();
+        private void OnWindowEvent(Excel.Workbook book, Excel.Window window) => Refresh();
+        private void OnWindowDeactivate(Excel.Workbook book, Excel.Window window) => _overlay.Hide();
+
+        public void Dispose()
+        {
+            _app.SheetSelectionChange -= OnSelectionChange;
+            _app.SheetActivate -= OnSheetEvent;
+            _app.WindowActivate -= OnWindowEvent;
+            _app.WindowResize -= OnWindowEvent;
+            _app.WindowDeactivate -= OnWindowDeactivate;
+            _overlay.Dispose();
+        }
+    }
+}
