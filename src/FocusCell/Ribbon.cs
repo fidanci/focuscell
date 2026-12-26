@@ -35,6 +35,8 @@ namespace FocusCell
           <dropDown id='ModeDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
                     getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
                     getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <checkBox id='ShortcutCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
           <button id='ResetLook' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                   imageMso='Undo' onAction='OnReset' />
         </group>
@@ -64,6 +66,7 @@ namespace FocusCell
                 case "OpacityDropDown": return Strings.OpacityLabel;
                 case "ModeDropDown": return Strings.ModeLabel;
                 case "ResetLook": return Strings.ResetLabel;
+                case "ShortcutCheck": return Strings.ShortcutLabel;
                 default: return string.Empty;
             }
         }
@@ -75,6 +78,7 @@ namespace FocusCell
                 case "ToggleHighlight": return Strings.ToggleTip;
                 case "ColorGallery": return Strings.ColorTip;
                 case "ResetLook": return Strings.ResetTip;
+                case "ShortcutCheck": return Strings.ShortcutTip;
                 default: return string.Empty;
             }
         }
@@ -82,7 +86,8 @@ namespace FocusCell
         public object GetImage(IRibbonControl control) =>
             control.Id == "ColorGallery" ? Icons.Swatch(Settings.Color, 32) : Icons.Crosshair(Settings.Color, Settings.Alpha);
 
-        public bool GetPressed(IRibbonControl control) => Settings.Enabled;
+        public bool GetPressed(IRibbonControl control) =>
+            control.Id == "ShortcutCheck" ? Settings.Shortcut : Settings.Enabled;
 
         public int GetItemCount(IRibbonControl control)
         {
@@ -120,7 +125,8 @@ namespace FocusCell
 
         public void OnToggle(IRibbonControl control, bool pressed)
         {
-            Settings.SetEnabled(pressed);
+            if (control.Id == "ShortcutCheck") Settings.SetShortcut(pressed);
+            else Settings.SetEnabled(pressed);
             Changed();
         }
 

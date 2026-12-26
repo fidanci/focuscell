@@ -29,6 +29,7 @@ namespace FocusCell
         {
             if (Instance != null) return;
             Instance = new Controller(app);
+            Instance.ApplyShortcut();
             Instance.Refresh();
         }
 
@@ -38,10 +39,30 @@ namespace FocusCell
             Instance = null;
         }
 
+        private const string ShortcutKey = "^+q"; // Ctrl+Shift+Q
+        private bool _shortcutAssigned;
+
+        /// <summary>Assigns or releases Ctrl+Shift+Q to match the setting.</summary>
+        public void ApplyShortcut()
+        {
+            if (Settings.Shortcut == _shortcutAssigned) return;
+            try
+            {
+                if (Settings.Shortcut) _app.OnKey(ShortcutKey, "FocusCell.Toggle");
+                else _app.OnKey(ShortcutKey); // back to Excel's own behavior
+                _shortcutAssigned = Settings.Shortcut;
+            }
+            catch (COMException)
+            {
+                // Excel refuses OnKey while busy (e.g. editing a cell); the next settings change retries.
+            }
+        }
+
         /// <summary>Applies changed settings (color, opacity, mode, on/off) to the overlay.</summary>
         public void ApplySettings()
         {
             _overlay.SetColor(Settings.Color, Settings.Alpha);
+            ApplyShortcut();
             Refresh();
         }
 
@@ -80,6 +101,10 @@ namespace FocusCell
 
         public void Dispose()
         {
+            if (_shortcutAssigned)
+            {
+                try { _app.OnKey(ShortcutKey); } catch (COMException) { }
+            }
             _app.SheetSelectionChange -= OnSelectionChange;
             _app.SheetActivate -= OnSheetEvent;
             _app.WindowActivate -= OnWindowEvent;

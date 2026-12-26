@@ -41,6 +41,9 @@ namespace FocusCell
         public static string MoreColors => T("Diğer Renkler...", "More Colors...");
         public static string OpacityLabel => T("Opaklık", "Opacity");
         public static string ModeLabel => T("Göster", "Show");
+        public static string ShortcutLabel => T("Kısayol (Ctrl+Shift+Q)", "Shortcut (Ctrl+Shift+Q)");
+        public static string ShortcutTip => T("Açıkken Ctrl+Shift+Q vurguyu açıp kapatır. Bu tuşları kullanan başka bir komut varsa kapalı bırakın.",
+                                              "When on, Ctrl+Shift+Q turns the highlight on or off. Leave it off if another command uses these keys.");
         public static string ResetLabel => T("Varsayılana Dön", "Reset");
         public static string ResetTip => T("Rengi, opaklığı ve gösterimi varsayılana döndürür.",
                                            "Restores the default color, opacity and display.");

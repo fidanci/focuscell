@@ -18,6 +18,8 @@ namespace FocusCell
         public static int Color { get; private set; } = DefaultColor;
         public static byte Alpha { get; private set; } = DefaultAlpha;
         public static HighlightMode Mode { get; private set; } = HighlightMode.Both;
+        /// <summary>Ctrl+Shift+Q toggles the highlight. Off by default so no Excel key is taken unasked.</summary>
+        public static bool Shortcut { get; private set; }
 
         public static void Load()
         {
@@ -29,6 +31,7 @@ namespace FocusCell
                 Alpha = (byte)(Read(key, nameof(Alpha), DefaultAlpha) & 0xFF);
                 int mode = Read(key, nameof(Mode), 0);
                 Mode = mode >= 0 && mode <= 2 ? (HighlightMode)mode : HighlightMode.Both;
+                Shortcut = Read(key, nameof(Shortcut), 0) != 0;
             }
         }
 
@@ -36,6 +39,7 @@ namespace FocusCell
         public static void SetColor(int rgb) { Color = rgb & 0xFFFFFF; Write(nameof(Color), Color); }
         public static void SetAlpha(byte value) { Alpha = value; Write(nameof(Alpha), value); }
         public static void SetMode(HighlightMode value) { Mode = value; Write(nameof(Mode), (int)value); }
+        public static void SetShortcut(bool value) { Shortcut = value; Write(nameof(Shortcut), value ? 1 : 0); }
 
         /// <summary>Back to the defaults; the on/off state is kept.</summary>
         public static void ResetLook()
