@@ -72,6 +72,7 @@ namespace FocusCell
             {
                 case WM_WINDOWPOSCHANGED:
                 case WM_SIZE:
+                case WM_ACTIVATEAPP:
                     Signal();
                     break;
                 case WM_MOUSEWHEEL:

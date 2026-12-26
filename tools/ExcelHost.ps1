@@ -33,7 +33,7 @@ public static class XlHost {
 
 function Start-RealExcel([string]$csv) {
     $exe = (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\excel.exe').'(default)'
-    $p = Start-Process $exe -ArgumentList "`"$csv`"" -PassThru -WindowStyle Maximized
+    $p = Start-Process $exe -ArgumentList "/x","`"$csv`"" -PassThru -WindowStyle Maximized
     for ($i = 0; $i -lt 60; $i++) {
         Start-Sleep -Milliseconds 500
         $p.Refresh()

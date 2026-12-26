@@ -51,6 +51,23 @@ namespace FocusCell
 
         public static void Invalidate() => _ui?.Invalidate();
 
+        /// <summary>
+        /// Excel is closing. It does not call the add-in's AutoClose on exit, so release the event
+        /// connections, hooks and windows here; held open, they keep the Excel process alive.
+        /// </summary>
+        public override void OnBeginShutdown(ref Array custom)
+        {
+            Log.Write("OnBeginShutdown");
+            Controller.Stop();
+            base.OnBeginShutdown(ref custom);
+        }
+
+        public override void OnDisconnection(ExcelDna.Integration.Extensibility.ext_DisconnectMode removeMode, ref Array custom)
+        {
+            Controller.Stop();
+            base.OnDisconnection(removeMode, ref custom);
+        }
+
 #if DEBUG
         public static void ActivateTab() => _ui?.ActivateTab("FocusCellTab");
 #endif

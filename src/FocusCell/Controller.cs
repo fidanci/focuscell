@@ -22,7 +22,6 @@ namespace FocusCell
             _app.SheetActivate += OnSheetEvent;
             _app.WindowActivate += OnWindowEvent;
             _app.WindowResize += OnWindowEvent;
-            _app.WindowDeactivate += OnWindowDeactivate;
         }
 
         public static void Start(Excel.Application app)
@@ -35,8 +34,16 @@ namespace FocusCell
 
         public static void Stop()
         {
-            Instance?.Dispose();
+            Log.Write("Controller.Stop instance=" + (Instance != null));
+            if (Instance == null) return;
+            Instance.Dispose();
             Instance = null;
+            // Release every COM reference still waiting for the finalizer (ranges, panes, windows);
+            // Excel does not exit while any remain.
+            GC.Collect();
+            GC.WaitForPendingFinalizers();
+            GC.Collect();
+            GC.WaitForPendingFinalizers();
         }
 
         private const string ShortcutKey = "^+q"; // Ctrl+Shift+Q
@@ -73,9 +80,16 @@ namespace FocusCell
                 _overlay.Hide();
                 return;
             }
+#if DEBUG
+            var sw = System.Diagnostics.Stopwatch.StartNew();
+#endif
             try
             {
-                if (Geometry.TryCompute(_app.ActiveWindow, out Crosshair c))
+                bool ok = Geometry.TryCompute(_app.ActiveWindow, out Crosshair c);
+#if DEBUG
+                double tGeo = sw.Elapsed.TotalMilliseconds;
+#endif
+                if (ok)
                 {
                     _watcher.Watch(c.Owner, c.Grid);
                     bool row = Settings.Mode != HighlightMode.Column;
@@ -86,6 +100,9 @@ namespace FocusCell
                 }
                 else
                     _overlay.Hide();
+#if DEBUG
+                Log.Write($"refresh geo={tGeo:F3}ms total={sw.Elapsed.TotalMilliseconds:F3}ms");
+#endif
             }
             catch (COMException)
             {
@@ -97,7 +114,6 @@ namespace FocusCell
         private void OnSelectionChange(object sheet, Excel.Range target) => Refresh();
         private void OnSheetEvent(object sheet) => Refresh();
         private void OnWindowEvent(Excel.Workbook book, Excel.Window window) => Refresh();
-        private void OnWindowDeactivate(Excel.Workbook book, Excel.Window window) => _overlay.Hide();
 
         public void Dispose()
         {
@@ -109,7 +125,6 @@ namespace FocusCell
             _app.SheetActivate -= OnSheetEvent;
             _app.WindowActivate -= OnWindowEvent;
             _app.WindowResize -= OnWindowEvent;
-            _app.WindowDeactivate -= OnWindowDeactivate;
             _watcher.Dispose();
             _overlay.Dispose();
         }

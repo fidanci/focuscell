@@ -1,13 +1,18 @@
 using System;
+using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using static FocusCell.NativeMethods;
 
 namespace FocusCell
 {
     /// <summary>
-    /// The crosshair: four solid, semi-transparent, click-through windows around the active cell
-    /// (left and right of it on its row, above and below it in its column). Moving them is a
-    /// SetWindowPos call each; nothing is redrawn per pixel and nothing touches the workbook.
+    /// The crosshair: four semi-transparent, click-through windows around the active cell (left and
+    /// right of it on its row, above and below it in its column). Nothing touches the workbook.
+    ///
+    /// Each band is a per-pixel-alpha layered window updated with UpdateLayeredWindow: position,
+    /// size and content change in one call that the desktop composes as a whole, with no
+    /// WM_PAINT or erase round trip. The content is a block of one premultiplied color, prepared
+    /// once and reused for any size up to the largest seen.
     /// </summary>
     internal sealed class Overlay : IDisposable
     {
@@ -45,9 +50,11 @@ namespace FocusCell
 
         private sealed class Band : NativeWindow, IDisposable
         {
-            private IntPtr _brush;
             private RECT _rect;
             private bool _visible;
+            private int _pixel; // premultiplied 0xAARRGGBB
+            private IntPtr _dc, _bitmap, _oldBitmap, _bits;
+            private int _bitmapWidth, _bitmapHeight;
 
             public Band()
             {
@@ -56,16 +63,17 @@ namespace FocusCell
                     Style = WS_POPUP | WS_DISABLED,
                     ExStyle = WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW,
                 });
+                _dc = CreateCompatibleDC(IntPtr.Zero);
             }
 
             public void SetColor(int rgb, byte alpha)
             {
-                // rgb is 0xRRGGBB; GDI wants 0x00BBGGRR.
-                int colorRef = ((rgb & 0xFF) << 16) | (rgb & 0xFF00) | ((rgb >> 16) & 0xFF);
-                if (_brush != IntPtr.Zero) DeleteObject(_brush);
-                _brush = CreateSolidBrush(colorRef);
-                SetLayeredWindowAttributes(Handle, 0, alpha, LWA_ALPHA);
-                InvalidateRect(Handle, IntPtr.Zero, true);
+                int r = (((rgb >> 16) & 0xFF) * alpha + 127) / 255;
+                int g = (((rgb >> 8) & 0xFF) * alpha + 127) / 255;
+                int b = ((rgb & 0xFF) * alpha + 127) / 255;
+                _pixel = (alpha << 24) | (r << 16) | (g << 8) | b;
+                if (_bitmap != IntPtr.Zero) Fill();
+                if (_visible) Update(_rect, resize: true);
             }
 
             public void Place(RECT r)
@@ -75,30 +83,68 @@ namespace FocusCell
                     if (_visible) { ShowWindow(Handle, SW_HIDE); _visible = false; }
                     return;
                 }
-                if (_visible && r.Left == _rect.Left && r.Top == _rect.Top && r.Right == _rect.Right && r.Bottom == _rect.Bottom)
-                    return;
+                bool sameSize = r.Width == _rect.Width && r.Height == _rect.Height;
+                if (_visible && sameSize && r.Left == _rect.Left && r.Top == _rect.Top) return;
+                Update(r, resize: !_visible || !sameSize);
                 _rect = r;
-                _visible = true;
-                SetWindowPos(Handle, IntPtr.Zero, r.Left, r.Top, r.Width, r.Height,
-                    SWP_NOZORDER | SWP_NOACTIVATE | SWP_NOOWNERZORDER | SWP_SHOWWINDOW);
+                if (!_visible) { ShowWindow(Handle, SW_SHOWNOACTIVATE); _visible = true; }
+            }
+
+            private void Update(RECT r, bool resize)
+            {
+                var position = new POINT { X = r.Left, Y = r.Top };
+                if (!resize)
+                {
+                    MoveLayeredWindow(Handle, IntPtr.Zero, ref position, IntPtr.Zero, IntPtr.Zero, IntPtr.Zero, 0, IntPtr.Zero, 0);
+                    return;
+                }
+                EnsureBitmap(r.Width, r.Height);
+                var size = new SIZE { cx = r.Width, cy = r.Height };
+                var source = new POINT();
+                var blend = new BLENDFUNCTION { BlendOp = 0, SourceConstantAlpha = 255, AlphaFormat = 1 }; // AC_SRC_OVER, AC_SRC_ALPHA
+                UpdateLayeredWindow(Handle, IntPtr.Zero, ref position, ref size, _dc, ref source, 0, ref blend, ULW_ALPHA);
+            }
+
+            /// <summary>Grows the color block to at least this size; it never shrinks.</summary>
+            private void EnsureBitmap(int width, int height)
+            {
+                if (width <= _bitmapWidth && height <= _bitmapHeight) return;
+                width = Math.Max(width, _bitmapWidth);
+                height = Math.Max(height, _bitmapHeight);
+                var header = new BITMAPINFOHEADER
+                {
+                    biSize = Marshal.SizeOf(typeof(BITMAPINFOHEADER)),
+                    biWidth = width,
+                    biHeight = -height, // top-down
+                    biPlanes = 1,
+                    biBitCount = 32,
+                };
+                IntPtr bitmap = CreateDIBSection(_dc, ref header, 0, out IntPtr bits, IntPtr.Zero, 0);
+                if (bitmap == IntPtr.Zero) return;
+                IntPtr previous = SelectObject(_dc, bitmap);
+                if (_bitmap == IntPtr.Zero) _oldBitmap = previous;
+                else DeleteObject(_bitmap);
+                _bitmap = bitmap;
+                _bits = bits;
+                _bitmapWidth = width;
+                _bitmapHeight = height;
+                Fill();
+            }
+
+            private void Fill()
+            {
+                var row = new int[_bitmapWidth];
+                for (int i = 0; i < row.Length; i++) row[i] = _pixel;
+                for (int y = 0; y < _bitmapHeight; y++)
+                    Marshal.Copy(row, 0, _bits + y * _bitmapWidth * 4, row.Length);
             }
 
             protected override void WndProc(ref Message m)
             {
-                switch (m.Msg)
+                if (m.Msg == WM_NCHITTEST)
                 {
-                    case WM_NCHITTEST:
-                        m.Result = (IntPtr)HTTRANSPARENT;
-                        return;
-                    case WM_ERASEBKGND:
-                        GetClientRect(Handle, out RECT rc);
-                        FillRect(m.WParam, ref rc, _brush);
-                        m.Result = (IntPtr)1;
-                        return;
-                    case WM_PAINT:
-                        BeginPaint(Handle, out PAINTSTRUCT ps);
-                        EndPaint(Handle, ref ps);
-                        return;
+                    m.Result = (IntPtr)HTTRANSPARENT;
+                    return;
                 }
                 base.WndProc(ref m);
             }
@@ -106,7 +152,12 @@ namespace FocusCell
             public void Dispose()
             {
                 DestroyHandle();
-                if (_brush != IntPtr.Zero) { DeleteObject(_brush); _brush = IntPtr.Zero; }
+                if (_dc != IntPtr.Zero)
+                {
+                    if (_bitmap != IntPtr.Zero) { SelectObject(_dc, _oldBitmap); DeleteObject(_bitmap); }
+                    DeleteDC(_dc);
+                    _dc = _bitmap = IntPtr.Zero;
+                }
             }
         }
     }

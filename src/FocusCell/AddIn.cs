@@ -15,6 +15,7 @@ namespace FocusCell
 
         public void AutoClose()
         {
+            Log.Write("AutoClose");
             Controller.Stop();
         }
 
