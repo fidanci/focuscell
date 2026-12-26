@@ -1,4 +1,7 @@
+using System;
 using System.Runtime.InteropServices;
+using System.Windows.Forms;
+using ExcelDna.Integration;
 using ExcelDna.Integration.CustomUI;
 
 namespace FocusCell
@@ -7,15 +10,33 @@ namespace FocusCell
     [ComVisible(true)]
     public sealed class Ribbon : ExcelRibbon
     {
+        private static readonly int[] Colors = { Settings.DefaultColor, 0x0078D4, 0x00B7C3, 0x8764B8, 0xE3008C, 0xE81123, 0xFF8C00, 0xFFC000 };
+        private static readonly byte[] Opacities = { 38, Settings.DefaultAlpha, 80, 110 };
+        private static readonly HighlightMode[] Modes = { HighlightMode.Both, HighlightMode.Row, HighlightMode.Column };
+
         public override string GetCustomUI(string ribbonId) => @"
 <customUI xmlns='http://schemas.microsoft.com/office/2006/01/customui' onLoad='OnLoad'>
   <ribbon>
     <tabs>
       <tab id='FocusCellTab' label='FocusCell'>
         <group id='HighlightGroup' getLabel='GetLabel'>
-          <toggleButton id='ToggleHighlight' size='large' imageMso='TableSelectCell'
-                        getLabel='GetLabel' getScreentip='GetScreentip'
+          <toggleButton id='ToggleHighlight' size='large' getImage='GetImage'
+                        getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                         getPressed='GetPressed' onAction='OnToggle' />
+          <gallery id='ColorGallery' size='large' columns='4' itemWidth='16' itemHeight='16'
+                   getImage='GetImage' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                   getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
+                   getItemImage='GetItemImage' getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect'>
+            <button id='MoreColors' getLabel='GetLabel' imageMso='FontColorMoreColorsDialog' onAction='OnMoreColors' />
+          </gallery>
+          <dropDown id='OpacityDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
+                    getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
+                    getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <dropDown id='ModeDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
+                    getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
+                    getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <button id='ResetLook' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                  imageMso='Undo' onAction='OnReset' />
         </group>
       </tab>
     </tabs>
@@ -28,17 +49,120 @@ namespace FocusCell
 
         public static void Invalidate() => _ui?.Invalidate();
 
-        public string GetLabel(IRibbonControl control) =>
-            control.Id == "HighlightGroup" ? Strings.GroupHighlight : Strings.ToggleLabel;
+#if DEBUG
+        public static void ActivateTab() => _ui?.ActivateTab("FocusCellTab");
+#endif
 
-        public string GetScreentip(IRibbonControl control) => Strings.ToggleTip;
+        public string GetLabel(IRibbonControl control)
+        {
+            switch (control.Id)
+            {
+                case "HighlightGroup": return Strings.GroupHighlight;
+                case "ToggleHighlight": return Strings.ToggleLabel;
+                case "ColorGallery": return Strings.ColorLabel;
+                case "MoreColors": return Strings.MoreColors;
+                case "OpacityDropDown": return Strings.OpacityLabel;
+                case "ModeDropDown": return Strings.ModeLabel;
+                case "ResetLook": return Strings.ResetLabel;
+                default: return string.Empty;
+            }
+        }
+
+        public string GetSupertip(IRibbonControl control)
+        {
+            switch (control.Id)
+            {
+                case "ToggleHighlight": return Strings.ToggleTip;
+                case "ColorGallery": return Strings.ColorTip;
+                case "ResetLook": return Strings.ResetTip;
+                default: return string.Empty;
+            }
+        }
+
+        public object GetImage(IRibbonControl control) =>
+            control.Id == "ColorGallery" ? Icons.Swatch(Settings.Color, 32) : Icons.Crosshair(Settings.Color, Settings.Alpha);
 
         public bool GetPressed(IRibbonControl control) => Settings.Enabled;
+
+        public int GetItemCount(IRibbonControl control)
+        {
+            switch (control.Id)
+            {
+                case "ColorGallery": return Colors.Length;
+                case "OpacityDropDown": return Opacities.Length;
+                default: return Modes.Length;
+            }
+        }
+
+        public string GetItemId(IRibbonControl control, int index) => control.Id + index;
+
+        public string GetItemLabel(IRibbonControl control, int index)
+        {
+            switch (control.Id)
+            {
+                case "ColorGallery": return Strings.Color(index);
+                case "OpacityDropDown": return Strings.Opacity(index);
+                default: return Strings.Mode(Modes[index]);
+            }
+        }
+
+        public object GetItemImage(IRibbonControl control, int index) => Icons.Swatch(Colors[index]);
+
+        public int GetSelectedIndex(IRibbonControl control)
+        {
+            switch (control.Id)
+            {
+                case "ColorGallery": return Array.IndexOf(Colors, Settings.Color);
+                case "OpacityDropDown": return Math.Max(0, Array.IndexOf(Opacities, Settings.Alpha));
+                default: return Math.Max(0, Array.IndexOf(Modes, Settings.Mode));
+            }
+        }
 
         public void OnToggle(IRibbonControl control, bool pressed)
         {
             Settings.SetEnabled(pressed);
-            Controller.Instance?.Refresh();
+            Changed();
+        }
+
+        public void OnSelect(IRibbonControl control, string selectedId, int index)
+        {
+            switch (control.Id)
+            {
+                case "ColorGallery": Settings.SetColor(Colors[index]); break;
+                case "OpacityDropDown": Settings.SetAlpha(Opacities[index]); break;
+                default: Settings.SetMode(Modes[index]); break;
+            }
+            Changed();
+        }
+
+        public void OnMoreColors(IRibbonControl control)
+        {
+            int c = Settings.Color;
+            using (var dialog = new ColorDialog { FullOpen = true, AnyColor = true })
+            {
+                dialog.Color = System.Drawing.Color.FromArgb((c >> 16) & 0xFF, (c >> 8) & 0xFF, c & 0xFF);
+                if (dialog.ShowDialog(new ExcelWindow()) != DialogResult.OK) return;
+                Settings.SetColor((dialog.Color.R << 16) | (dialog.Color.G << 8) | dialog.Color.B);
+            }
+            Changed();
+        }
+
+        public void OnReset(IRibbonControl control)
+        {
+            Settings.ResetLook();
+            Changed();
+        }
+
+        private static void Changed()
+        {
+            Controller.Instance?.ApplySettings();
+            Invalidate();
+        }
+
+        /// <summary>Makes Excel's main window the owner of dialogs.</summary>
+        private sealed class ExcelWindow : IWin32Window
+        {
+            public IntPtr Handle => ExcelDnaUtil.WindowHandle;
         }
     }
 }

@@ -2,6 +2,8 @@ using Microsoft.Win32;
 
 namespace FocusCell
 {
+    internal enum HighlightMode { Both = 0, Row = 1, Column = 2 }
+
     /// <summary>User preferences, stored per user in HKCU so nothing is written into workbooks.</summary>
     internal static class Settings
     {
@@ -15,29 +17,36 @@ namespace FocusCell
         public static bool Enabled { get; private set; } = true;
         public static int Color { get; private set; } = DefaultColor;
         public static byte Alpha { get; private set; } = DefaultAlpha;
+        public static HighlightMode Mode { get; private set; } = HighlightMode.Both;
 
         public static void Load()
         {
             using (var key = Registry.CurrentUser.OpenSubKey(KeyPath))
             {
                 if (key == null) return;
-                Enabled = (int)key.GetValue(nameof(Enabled), 1) != 0;
-                Color = (int)key.GetValue(nameof(Color), DefaultColor) & 0xFFFFFF;
-                Alpha = (byte)((int)key.GetValue(nameof(Alpha), (int)DefaultAlpha) & 0xFF);
+                Enabled = Read(key, nameof(Enabled), 1) != 0;
+                Color = Read(key, nameof(Color), DefaultColor) & 0xFFFFFF;
+                Alpha = (byte)(Read(key, nameof(Alpha), DefaultAlpha) & 0xFF);
+                int mode = Read(key, nameof(Mode), 0);
+                Mode = mode >= 0 && mode <= 2 ? (HighlightMode)mode : HighlightMode.Both;
             }
         }
 
-        public static void SetEnabled(bool value)
+        public static void SetEnabled(bool value) { Enabled = value; Write(nameof(Enabled), value ? 1 : 0); }
+        public static void SetColor(int rgb) { Color = rgb & 0xFFFFFF; Write(nameof(Color), Color); }
+        public static void SetAlpha(byte value) { Alpha = value; Write(nameof(Alpha), value); }
+        public static void SetMode(HighlightMode value) { Mode = value; Write(nameof(Mode), (int)value); }
+
+        /// <summary>Back to the defaults; the on/off state is kept.</summary>
+        public static void ResetLook()
         {
-            Enabled = value;
-            Write(nameof(Enabled), value ? 1 : 0);
+            SetColor(DefaultColor);
+            SetAlpha(DefaultAlpha);
+            SetMode(HighlightMode.Both);
         }
 
-        public static void SetColor(int rgb)
-        {
-            Color = rgb & 0xFFFFFF;
-            Write(nameof(Color), Color);
-        }
+        private static int Read(RegistryKey key, string name, int fallback) =>
+            key.GetValue(name) is int value ? value : fallback;
 
         private static void Write(string name, int value)
         {

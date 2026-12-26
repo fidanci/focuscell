@@ -23,8 +23,14 @@ namespace FocusCell
         public static void Toggle()
         {
             Settings.SetEnabled(!Settings.Enabled);
-            Controller.Instance?.Refresh();
+            Controller.Instance?.ApplySettings();
             Ribbon.Invalidate();
         }
+
+#if DEBUG
+        /// <summary>Dev builds only: brings the FocusCell tab to the front for UI checks.</summary>
+        [ExcelCommand(Name = "FocusCell.Dev.ShowTab")]
+        public static void ShowTab() => Ribbon.ActivateTab();
+#endif
     }
 }

@@ -38,9 +38,11 @@ namespace FocusCell
             Instance = null;
         }
 
-        public void ApplyColor()
+        /// <summary>Applies changed settings (color, opacity, mode, on/off) to the overlay.</summary>
+        public void ApplySettings()
         {
             _overlay.SetColor(Settings.Color, Settings.Alpha);
+            Refresh();
         }
 
         public void Refresh()
@@ -55,7 +57,11 @@ namespace FocusCell
                 if (Geometry.TryCompute(_app.ActiveWindow, out Crosshair c))
                 {
                     _watcher.Watch(c.Owner, c.Grid);
-                    _overlay.Show(c.Owner, c.Left, c.Right, c.Top, c.Bottom);
+                    bool row = Settings.Mode != HighlightMode.Column;
+                    bool column = Settings.Mode != HighlightMode.Row;
+                    _overlay.Show(c.Owner,
+                        row ? c.Left : default, row ? c.Right : default,
+                        column ? c.Top : default, column ? c.Bottom : default);
                 }
                 else
                     _overlay.Hide();
