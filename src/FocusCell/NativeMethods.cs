@@ -42,6 +42,14 @@ namespace FocusCell
             public int Width => Right - Left;
             public int Height => Bottom - Top;
             public bool IsEmpty => Right <= Left || Bottom <= Top;
+
+            /// <summary>The overlap of two rectangles; empty (default) when they do not overlap.</summary>
+            public RECT Intersect(RECT other)
+            {
+                var r = new RECT(Math.Max(Left, other.Left), Math.Max(Top, other.Top),
+                    Math.Min(Right, other.Right), Math.Min(Bottom, other.Bottom));
+                return r.IsEmpty ? default : r;
+            }
         }
 
         [StructLayout(LayoutKind.Sequential)]
@@ -74,6 +82,37 @@ namespace FocusCell
         public const uint SWP_NOSIZE = 0x0001;
         public const uint SWP_HIDEWINDOW = 0x0080;
         public const uint GW_HWNDPREV = 3;
+
+        [DllImport("user32.dll")]
+        public static extern IntPtr GetForegroundWindow();
+
+        public const int LOGPIXELSX = 88;
+
+        [DllImport("user32.dll")]
+        public static extern IntPtr GetDC(IntPtr hWnd);
+
+        [DllImport("user32.dll")]
+        public static extern int ReleaseDC(IntPtr hWnd, IntPtr hdc);
+
+        [DllImport("gdi32.dll")]
+        public static extern int GetDeviceCaps(IntPtr hdc, int index);
+
+        [DllImport("user32.dll")]
+        public static extern int GetWindowThreadProcessId(IntPtr hWnd, out int processId);
+
+        public delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
+
+        [DllImport("user32.dll")]
+        public static extern bool EnumChildWindows(IntPtr parent, EnumWindowsProc callback, IntPtr lParam);
+
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+        public static extern int GetClassName(IntPtr hWnd, System.Text.StringBuilder name, int maxCount);
+
+        [DllImport("user32.dll")]
+        public static extern bool IsWindowVisible(IntPtr hWnd);
+
+        [DllImport("user32.dll")]
+        public static extern bool GetWindowRect(IntPtr hWnd, out RECT rect);
 
         [DllImport("user32.dll")]
         public static extern IntPtr GetWindow(IntPtr hWnd, uint cmd);

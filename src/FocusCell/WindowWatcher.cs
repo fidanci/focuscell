@@ -16,6 +16,8 @@ namespace FocusCell
     /// drags and key presses start a short burst of checks, which covers scroll bars, the wheel,
     /// the zoom slider and keyboard scrolling. Between inputs nothing runs.</item>
     /// </list>
+    /// A slow timer also lets the controller check for changes that come with no message or input at
+    /// all: a macro or another program scrolling or zooming the window.
     /// No object-model call is made inside a window or hook procedure: signals are coalesced into
     /// one posted message and the refresh runs from the message loop.
     /// </summary>
@@ -23,6 +25,8 @@ namespace FocusCell
     {
         private static readonly IntPtr SubclassId = (IntPtr)0x46434C4C; // "FCLL"
         private static readonly IntPtr BurstTimerId = (IntPtr)1;
+        private static readonly IntPtr PollTimerId = (IntPtr)2;
+        private const uint PollIntervalMs = 250;
         private const int WM_REFRESH = WM_APP + 1;
         private const uint BurstIntervalMs = 15;
         private const int BurstLengthMs = 400;
@@ -32,14 +36,15 @@ namespace FocusCell
         private readonly SubclassProc _subclassProc;
         private readonly HookProc _mouseProc, _keyboardProc;
         private readonly IntPtr _mouseHook, _keyboardHook;
-        private readonly Action _onChange;
+        private readonly Action _onChange, _onPoll;
         private IntPtr _main, _grid;
         private bool _pending, _bursting;
         private int _burstEnd;
 
-        public WindowWatcher(Action onChange)
+        public WindowWatcher(Action onChange, Action onPoll)
         {
             _onChange = onChange;
+            _onPoll = onPoll;
             _subclassProc = SubclassCallback;
             _mouseProc = MouseCallback;
             _keyboardProc = KeyboardCallback;
@@ -47,6 +52,7 @@ namespace FocusCell
             int thread = GetCurrentThreadId();
             _mouseHook = SetWindowsHookEx(WH_MOUSE, _mouseProc, IntPtr.Zero, thread);
             _keyboardHook = SetWindowsHookEx(WH_KEYBOARD, _keyboardProc, IntPtr.Zero, thread);
+            SetTimer(Handle, PollTimerId, PollIntervalMs, IntPtr.Zero);
         }
 
         /// <summary>Watches this main window and grid; detaches from the previous pair.</summary>
@@ -133,6 +139,9 @@ namespace FocusCell
                     _pending = false;
                     _onChange();
                     return;
+                case WM_TIMER when m.WParam == PollTimerId:
+                    _onPoll();
+                    return;
                 case WM_TIMER:
                     if (Environment.TickCount - _burstEnd > 0)
                     {
@@ -148,6 +157,7 @@ namespace FocusCell
         public void Dispose()
         {
             if (_bursting) KillTimer(Handle, BurstTimerId);
+            KillTimer(Handle, PollTimerId);
             if (_mouseHook != IntPtr.Zero) UnhookWindowsHookEx(_mouseHook);
             if (_keyboardHook != IntPtr.Zero) UnhookWindowsHookEx(_keyboardHook);
             Detach();

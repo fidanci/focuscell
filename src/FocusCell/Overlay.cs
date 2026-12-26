@@ -27,7 +27,9 @@ namespace FocusCell
         /// <summary>Shows up to four rectangles in screen pixels; empty ones are hidden.</summary>
         public void Show(IntPtr owner, RECT left, RECT right, RECT top, RECT bottom)
         {
-            if (owner != _owner)
+            bool rebuilt = false;
+            foreach (var band in _bands) rebuilt |= band.EnsureHandle();
+            if (owner != _owner || rebuilt)
             {
                 foreach (var band in _bands) SetOwner(band.Handle, owner);
                 _owner = owner;
@@ -89,12 +91,27 @@ namespace FocusCell
 
             public Band()
             {
-                CreateHandle(new CreateParams
-                {
-                    Style = WS_POPUP | WS_DISABLED,
-                    ExStyle = WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW,
-                });
+                Create();
                 _dc = CreateCompatibleDC(IntPtr.Zero);
+            }
+
+            private void Create() => CreateHandle(new CreateParams
+            {
+                Style = WS_POPUP | WS_DISABLED,
+                ExStyle = WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW,
+            });
+
+            /// <summary>
+            /// Windows destroys owned windows with their owner, so closing the Excel window that owned
+            /// the band (a second window of a workbook, another workbook) takes the band with it.
+            /// Recreates it in that case; returns true if it did.
+            /// </summary>
+            public bool EnsureHandle()
+            {
+                if (Handle != IntPtr.Zero) return false;
+                Create();
+                _visible = false;
+                return true;
             }
 
             public void SetColor(int rgb, byte alpha)

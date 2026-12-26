@@ -1,6 +1,7 @@
 using System;
 using System.Runtime.InteropServices;
 using Excel = Microsoft.Office.Interop.Excel;
+using static FocusCell.NativeMethods;
 
 namespace FocusCell
 {
@@ -16,7 +17,7 @@ namespace FocusCell
         private Controller(Excel.Application app)
         {
             _app = app;
-            _watcher = new WindowWatcher(Refresh);
+            _watcher = new WindowWatcher(Refresh, Poll);
             _overlay.SetColor(Settings.Color, Settings.Alpha);
             _app.SheetSelectionChange += OnSelectionChange;
             _app.SheetActivate += OnSheetEvent;
@@ -112,10 +113,42 @@ namespace FocusCell
             catch (COMException e)
             {
                 Log.Write("refresh COMException " + e.Message);
-                // Excel is busy (cell edit mode, a dialog): keep out of the way.
-                _overlay.Hide();
+                // Excel is busy (a dialog, a macro): the cell has not moved, so leave the crosshair as it is.
             }
         }
+
+        private int _scrollRow, _scrollColumn;
+        private double _zoom;
+
+        /// <summary>
+        /// Four times a second, while Excel is the foreground app: redraws if the window scrolled or
+        /// zoomed with no input to show for it (a macro, another program). Three property reads; the
+        /// full refresh runs only on a change.
+        /// </summary>
+        private void Poll()
+        {
+            if (!Settings.Enabled) return;
+            GetWindowThreadProcessId(GetForegroundWindow(), out int process);
+            if (process != _processId) return;
+            try
+            {
+                Excel.Window window = _app.ActiveWindow;
+                if (window == null) return;
+                int row = window.ScrollRow, column = window.ScrollColumn;
+                double zoom = Convert.ToDouble(window.Zoom);
+                if (row == _scrollRow && column == _scrollColumn && zoom == _zoom) return;
+                _scrollRow = row;
+                _scrollColumn = column;
+                _zoom = zoom;
+                Refresh();
+            }
+            catch (COMException)
+            {
+                // Busy (a dialog, cell editing): try again on the next tick.
+            }
+        }
+
+        private static readonly int _processId = System.Diagnostics.Process.GetCurrentProcess().Id;
 
         private void OnSelectionChange(object sheet, Excel.Range target) => Refresh();
         private void OnSheetEvent(object sheet) => Refresh();

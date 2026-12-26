@@ -21,7 +21,8 @@ namespace FocusCell
         {
             result = default;
             if (window == null || (int)window.View != XlNormalView) return false;
-            if (!(window.ActiveSheet is Excel.Worksheet)) return false;
+            if (!(window.ActiveSheet is Excel.Worksheet sheet)) return false;
+            bool rightToLeft = sheet.DisplayRightToLeft;
 
             IntPtr owner = (IntPtr)window.Hwnd;
             IntPtr grid = FindGridWindow(owner, window.Caption as string);
@@ -34,6 +35,8 @@ namespace FocusCell
             double left = (double)cell.Left, top = (double)cell.Top;
             double right = left + (double)cell.Width, bottom = top + (double)cell.Height;
 
+            // Everything below is worked out left to right, as PointsToScreenPixelsX reports it even
+            // for a right-to-left sheet; such a sheet is mirrored across the grid at the end.
             // The cells area: from the first visible cell of the top-left pane to the window's edge.
             Excel.Panes panes = window.Panes;
             Excel.Pane first = panes[1];
@@ -64,32 +67,41 @@ namespace FocusCell
                 x1 = Math.Min(area.Right, colPane.PointsToScreenPixelsX(PointsInt(right)));
             }
 
-            result.Owner = owner;
-            result.Grid = grid;
+            RECT west = default, east = default, north = default, south = default;
             if (rowPane != null && y1 > y0)
             {
                 if (colPane != null && x1 > x0)
                 {
-                    result.Left = new RECT(area.Left, y0, x0, y1);
-                    result.Right = new RECT(x1, y0, area.Right, y1);
+                    west = new RECT(area.Left, y0, x0, y1);
+                    east = new RECT(x1, y0, area.Right, y1);
                 }
                 else
                 {
-                    result.Left = new RECT(area.Left, y0, area.Right, y1);
+                    west = new RECT(area.Left, y0, area.Right, y1);
                 }
             }
             if (colPane != null && x1 > x0)
             {
                 if (rowPane != null && y1 > y0)
                 {
-                    result.Top = new RECT(x0, area.Top, x1, y0);
-                    result.Bottom = new RECT(x0, y1, x1, area.Bottom);
+                    north = new RECT(x0, area.Top, x1, y0);
+                    south = new RECT(x0, y1, x1, area.Bottom);
                 }
                 else
                 {
-                    result.Top = new RECT(x0, area.Top, x1, area.Bottom);
+                    north = new RECT(x0, area.Top, x1, area.Bottom);
                 }
             }
+            int axis = client.Left + client.Right;
+            RECT cells = ClipToScrollBars(owner, client, rightToLeft ? Mirror(area, axis) : area);
+            RECT Place(RECT r) => r.IsEmpty ? default : (rightToLeft ? Mirror(r, axis) : r).Intersect(cells);
+
+            result.Owner = owner;
+            result.Grid = grid;
+            result.Left = Place(west);
+            result.Right = Place(east);
+            result.Top = Place(north);
+            result.Bottom = Place(south);
             return true;
         }
 
@@ -97,6 +109,55 @@ namespace FocusCell
             start < visibleStart + visibleCount && visibleStart < start + count;
 
         private static int PointsInt(double points) => (int)Math.Round(points);
+
+        /// <summary>
+        /// Excel draws a frame between the cells and the scroll bars, 3 pixels at 100% scaling
+        /// (measured in Excel 365); the crosshair stops before it.
+        /// </summary>
+        private static readonly int FrameWidth = ScaleForScreen(3);
+
+        private static int ScaleForScreen(int pixels)
+        {
+            IntPtr dc = GetDC(IntPtr.Zero);
+            int dpi = dc == IntPtr.Zero ? 96 : GetDeviceCaps(dc, LOGPIXELSX);
+            if (dc != IntPtr.Zero) ReleaseDC(IntPtr.Zero, dc);
+            return (pixels * dpi + 48) / 96;
+        }
+
+        private static RECT Mirror(RECT r, int axis) => new RECT(axis - r.Right, r.Top, axis - r.Left, r.Bottom);
+
+        /// <summary>
+        /// Takes the scroll bars off the cells area. They are separate windows lying over the grid
+        /// window's edges (Excel 2013+: NUIScrollbar; older: ScrollBar), on the right, or on the left
+        /// of a right-to-left sheet, and along the bottom next to the sheet tabs.
+        /// </summary>
+        private static RECT ClipToScrollBars(IntPtr main, RECT client, RECT cells)
+        {
+            int gap = FrameWidth;
+            var name = new System.Text.StringBuilder(32);
+            EnumChildWindows(main, (h, _) =>
+            {
+                if (!IsWindowVisible(h)) return true;
+                name.Length = 0;
+                GetClassName(h, name, name.Capacity);
+                string cls = name.ToString();
+                if (cls != "NUIScrollbar" && cls != "ScrollBar") return true;
+                if (!GetWindowRect(h, out RECT bar) || bar.Intersect(client).IsEmpty) return true;
+                if (bar.Height > bar.Width)
+                {
+                    // Vertical: on whichever side it sits; the cells also end where it ends.
+                    if (bar.Left - client.Left > client.Right - bar.Right) cells.Right = Math.Min(cells.Right, bar.Left - gap);
+                    else cells.Left = Math.Max(cells.Left, bar.Right + gap);
+                    cells.Bottom = Math.Min(cells.Bottom, bar.Bottom - gap);
+                }
+                else
+                {
+                    cells.Bottom = Math.Min(cells.Bottom, bar.Top - gap);
+                }
+                return true;
+            }, IntPtr.Zero);
+            return cells;
+        }
 
         /// <summary>
         /// The EXCEL7 grid window. Excel 2013+ gives each workbook window its own XLMAIN;
