@@ -40,21 +40,46 @@ Böylece büyük tablolarda hangi satırda ve hangi sütunda olduğunuzu kolayca
 
 ### Kurulum
 
-1. [Releases](https://github.com/fidanci/focuscell/releases/latest) sayfasından Office sürümünüze uygun dosyayı indirin:
-   - `FocusCell64.xll`: 64 bit Office için (kurulumların çoğu böyledir)
-   - `FocusCell32.xll`: 32 bit Office için
+Kurulum yaklaşık iki dakika sürer. Yönetici izni gerekmez.
 
-   Hangisine ihtiyacınız olduğunu bilmiyorsanız Excel'de **Dosya → Hesap → Excel Hakkında** penceresini açın.
-   İlk satırın sonunda "64 bit" ya da "32 bit" yazar.
-2. Dosyayı silinmeyecek bir klasöre koyun, örneğin `C:\Users\<kullanıcı adınız>\FocusCell`.
-   Excel eklentiyi her açılışta bu klasörden yükler.
-3. Dosyaya sağ tıklayıp **Özellikler**'i seçin. Pencerenin altındaki **Engellemeyi kaldır** kutusunu işaretleyip **Tamam**'a basın.
-   Bu adımı atlarsanız Excel, internetten indirilen eklentiyi yüklemez.
-4. Excel'de **Dosya → Seçenekler → Eklentiler** bölümüne gidin.
-   Alttaki **Yönet** listesinden **Excel Eklentileri**'ni seçip **Git** düğmesine basın.
-5. **Gözat**'a basın, indirdiğiniz dosyayı seçin ve **Tamam**'a basın.
+**1. Doğru dosyayı indirin**
 
-Kurulum bitince üstte **FocusCell** sekmesi görünür. Vurgu hemen çalışmaya başlar ve Excel'i her açtığınızda kendiliğinden devreye girer.
+[Son sürüm sayfasını](https://github.com/fidanci/focuscell/releases/latest) açın ve Office'inize uygun dosyayı indirin:
+
+- Office'iniz **64 bit** ise `FocusCell64.xll` (bilgisayarların çoğu böyledir)
+- Office'iniz **32 bit** ise `FocusCell32.xll`
+
+Hangisi olduğunu bilmiyorsanız Excel'de **Dosya → Hesap → Excel Hakkında**'ya tıklayın.
+Açılan pencerenin en üst satırında "64 bit" ya da "32 bit" yazar.
+
+**2. Dosyayı kalıcı bir klasöre taşıyın**
+
+İndirdiğiniz dosyayı, sonradan silmeyeceğiniz bir klasöre taşıyın. Örneğin `C:\Users\Adınız\FocusCell` adında bir klasör açıp dosyayı oraya koyabilirsiniz.
+Excel eklentiyi her açılışta bu klasörden yükler. Dosyayı ileride taşır ya da silerseniz eklenti çalışmaz.
+
+**3. Dosyanın engelini kaldırın**
+
+Windows, internetten indirilen dosyaları engeller. Excel de engelli bir eklentiyi yüklemez.
+
+1. Dosyaya sağ tıklayıp **Özellikler**'i seçin.
+2. **Genel** sekmesinin en altındaki **Engellemeyi kaldır** kutusunu işaretleyin.
+3. **Tamam**'a basın.
+
+Bu kutu yoksa dosya zaten engelli değildir; bir sonraki adıma geçin.
+
+<p align="center"><img src="docs/install-unblock-tr.png" alt="Dosya Özellikleri penceresinde Engellemeyi kaldır kutusu" width="420"></p>
+
+**4. Eklentiyi Excel'e ekleyin**
+
+1. Excel'de **Dosya → Seçenekler**'e tıklayın. Açılan pencerenin solundan **Eklentiler**'i seçin.
+2. Pencerenin en altındaki **Yönet** listesinde **Excel Eklentileri** seçili olsun ve yanındaki **Git** düğmesine basın.
+3. Açılan küçük pencerede **Gözat**'a basın. 2. adımda dosyayı koyduğunuz klasöre gidin, dosyayı seçip **Tamam**'a basın.
+4. Listede **Focuscell64** (32 bit dosyada **Focuscell32**) adlı satırın yanındaki kutunun işaretli olduğunu kontrol edip **Tamam**'a basın.
+
+<p align="center"><img src="docs/install-addins-tr.png" alt="Eklentiler penceresinde Gözat düğmesi ve işaretli Focuscell64 satırı" width="420"></p>
+
+**Kurulum tamam.** Excel'in üst kısmında **FocusCell** sekmesi görünür ve vurgu hemen çalışmaya başlar.
+Bundan sonra Excel'i her açtığınızda FocusCell kendiliğinden yüklenir; bir şey yapmanıza gerek kalmaz.
 
 ### Kullanım
 
@@ -173,18 +198,42 @@ so you never lose your place in large sheets.
 
 ### Installation
 
-1. Download the file for your Office from the [Releases](https://github.com/fidanci/focuscell/releases/latest) page:
-   - `FocusCell64.xll`: 64-bit Office (most installs)
-   - `FocusCell32.xll`: 32-bit Office
+Installing takes about two minutes. No administrator rights are needed.
 
-   Not sure which one? In Excel, go to **File → Account → About Excel**. The first line ends with "64-bit" or "32-bit".
-2. Put the file in a permanent folder, for example `C:\Users\<you>\FocusCell`. Excel loads it from there every time it starts.
-3. Right-click the file → **Properties** → check **Unblock** at the bottom → **OK**.
-   Excel does not load add-ins downloaded from the internet until you do this.
-4. In Excel, go to **File → Options → Add-ins**. In the **Manage** list at the bottom, choose **Excel Add-ins** and click **Go**.
-5. Click **Browse**, select the file and click **OK**.
+**1. Download the right file**
 
-The **FocusCell** tab appears. The highlight is on right away and starts with Excel from then on.
+Open the [latest release page](https://github.com/fidanci/focuscell/releases/latest) and download the file that matches your Office:
+
+- `FocusCell64.xll` if your Office is **64-bit** (most computers)
+- `FocusCell32.xll` if your Office is **32-bit**
+
+Not sure which one you have? In Excel, click **File → Account → About Excel**.
+The top line of the window that opens ends with "64-bit" or "32-bit".
+
+**2. Move the file to a permanent folder**
+
+Move the downloaded file to a folder you will keep. For example, create a folder named `C:\Users\YourName\FocusCell` and put the file there.
+Excel loads the add-in from this folder every time it starts. If you later move or delete the file, the add-in stops working.
+
+**3. Unblock the file**
+
+Windows blocks files downloaded from the internet, and Excel does not load a blocked add-in.
+
+1. Right-click the file and choose **Properties**.
+2. At the bottom of the **General** tab, check **Unblock**.
+3. Click **OK**.
+
+If there is no **Unblock** check box, the file is not blocked; go on to the next step.
+
+**4. Add the add-in to Excel**
+
+1. In Excel, click **File → Options**. On the left of the window that opens, choose **Add-ins**.
+2. At the bottom of the window, make sure **Excel Add-ins** is selected in the **Manage** list, then click **Go**.
+3. In the small window that opens, click **Browse**. Go to the folder from step 2, select the file and click **OK**.
+4. In the list, make sure the box next to **Focuscell64** (or **Focuscell32** for the 32-bit file) is checked, then click **OK**.
+
+**That's it.** The **FocusCell** tab appears at the top of Excel and the highlight starts working right away.
+From now on FocusCell loads by itself every time you open Excel; there is nothing else to do.
 
 ### Usage
 
