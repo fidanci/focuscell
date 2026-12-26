@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>FocusCell</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>FocusCell</Product>
+    <Copyright>Copyright (c) 2026 Yakup Furkan Fidancı</Copyright>
+
+    <ExcelAddInName>FocusCell</ExcelAddInName>
+    <ExcelAddInFileName>FocusCell</ExcelAddInFileName>
+    <RunExcelDnaSetDebuggerOptions>false</RunExcelDnaSetDebuggerOptions>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ExcelDna.AddIn" Version="1.9.0" />
+    <PackageReference Include="ExcelDna.Interop" Version="15.0.1" />
+  </ItemGroup>
+
+</Project>
