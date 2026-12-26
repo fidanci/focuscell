@@ -1,0 +1,71 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Version
+        id: version
+        shell: pwsh
+        run: |
+          $version = if ('${{ github.ref_type }}' -eq 'tag') { '${{ github.ref_name }}'.TrimStart('v') } else { '' }
+          "value=$version" >> $env:GITHUB_OUTPUT
+
+      - name: Build and test
+        shell: pwsh
+        run: |
+          $props = @()
+          if ('${{ steps.version.outputs.value }}') { $props += '-p:Version=${{ steps.version.outputs.value }}' }
+          dotnet test -c Release @props
+
+      - name: Collect add-ins
+        shell: pwsh
+        run: |
+          $publish = 'src/FocusCell/bin/Release/net48/publish'
+          New-Item -ItemType Directory out | Out-Null
+          Copy-Item "$publish/FocusCell64-packed.xll" out/FocusCell64.xll
+          Copy-Item "$publish/FocusCell-packed.xll" out/FocusCell32.xll
+          Get-ChildItem out -Filter *.xll | ForEach-Object {
+            '{0}  {1}' -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name
+          } | Set-Content out/SHA256SUMS.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FocusCell
+          path: out/
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: FocusCell
+          path: out
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ github.ref_name }}" out/* \
+            --title "FocusCell ${{ github.ref_name }}" \
+            --notes-file .github/release-notes.md \
+            --verify-tag
