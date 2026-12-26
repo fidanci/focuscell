@@ -38,9 +38,11 @@ jobs:
           New-Item -ItemType Directory out | Out-Null
           Copy-Item "$publish/FocusCell64-packed.xll" out/FocusCell64.xll
           Copy-Item "$publish/FocusCell-packed.xll" out/FocusCell32.xll
-          Get-ChildItem out -Filter *.xll | ForEach-Object {
+          # LF line endings, so that `sha256sum -c` works on any system.
+          $lines = Get-ChildItem out -Filter *.xll | ForEach-Object {
             '{0}  {1}' -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name
-          } | Set-Content out/SHA256SUMS.txt
+          }
+          [IO.File]::WriteAllText("$PWD/out/SHA256SUMS.txt", ($lines -join "`n") + "`n")
 
       - uses: actions/upload-artifact@v4
         with:
