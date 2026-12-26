@@ -58,50 +58,26 @@ namespace FocusCell
             int y0 = 0, y1 = 0, x0 = 0, x1 = 0;
             if (rowPane != null)
             {
-                y0 = Math.Max(area.Top, rowPane.PointsToScreenPixelsY(PointsInt(top)));
-                y1 = Math.Min(area.Bottom, rowPane.PointsToScreenPixelsY(PointsInt(bottom)));
+                y0 = rowPane.PointsToScreenPixelsY(PointsInt(top));
+                y1 = rowPane.PointsToScreenPixelsY(PointsInt(bottom));
             }
             if (colPane != null)
             {
-                x0 = Math.Max(area.Left, colPane.PointsToScreenPixelsX(PointsInt(left)));
-                x1 = Math.Min(area.Right, colPane.PointsToScreenPixelsX(PointsInt(right)));
+                x0 = colPane.PointsToScreenPixelsX(PointsInt(left));
+                x1 = colPane.PointsToScreenPixelsX(PointsInt(right));
             }
 
-            RECT west = default, east = default, north = default, south = default;
-            if (rowPane != null && y1 > y0)
-            {
-                if (colPane != null && x1 > x0)
-                {
-                    west = new RECT(area.Left, y0, x0, y1);
-                    east = new RECT(x1, y0, area.Right, y1);
-                }
-                else
-                {
-                    west = new RECT(area.Left, y0, area.Right, y1);
-                }
-            }
-            if (colPane != null && x1 > x0)
-            {
-                if (rowPane != null && y1 > y0)
-                {
-                    north = new RECT(x0, area.Top, x1, y0);
-                    south = new RECT(x0, y1, x1, area.Bottom);
-                }
-                else
-                {
-                    north = new RECT(x0, area.Top, x1, area.Bottom);
-                }
-            }
+            Bands bands = Layout.Split(area, x0, x1, colPane != null, y0, y1, rowPane != null);
             int axis = client.Left + client.Right;
-            RECT cells = ClipToScrollBars(owner, client, rightToLeft ? Mirror(area, axis) : area);
-            RECT Place(RECT r) => r.IsEmpty ? default : (rightToLeft ? Mirror(r, axis) : r).Intersect(cells);
+            RECT cells = ClipToScrollBars(owner, client, rightToLeft ? Layout.Mirror(area, axis) : area);
+            bands = Layout.Place(bands, rightToLeft, axis, cells);
 
             result.Owner = owner;
             result.Grid = grid;
-            result.Left = Place(west);
-            result.Right = Place(east);
-            result.Top = Place(north);
-            result.Bottom = Place(south);
+            result.Left = bands.Left;
+            result.Right = bands.Right;
+            result.Top = bands.Top;
+            result.Bottom = bands.Bottom;
             return true;
         }
 
@@ -124,8 +100,6 @@ namespace FocusCell
             return (pixels * dpi + 48) / 96;
         }
 
-        private static RECT Mirror(RECT r, int axis) => new RECT(axis - r.Right, r.Top, axis - r.Left, r.Bottom);
-
         /// <summary>
         /// Takes the scroll bars off the cells area. They are separate windows lying over the grid
         /// window's edges (Excel 2013+: NUIScrollbar; older: ScrollBar), on the right, or on the left
@@ -142,18 +116,7 @@ namespace FocusCell
                 GetClassName(h, name, name.Capacity);
                 string cls = name.ToString();
                 if (cls != "NUIScrollbar" && cls != "ScrollBar") return true;
-                if (!GetWindowRect(h, out RECT bar) || bar.Intersect(client).IsEmpty) return true;
-                if (bar.Height > bar.Width)
-                {
-                    // Vertical: on whichever side it sits; the cells also end where it ends.
-                    if (bar.Left - client.Left > client.Right - bar.Right) cells.Right = Math.Min(cells.Right, bar.Left - gap);
-                    else cells.Left = Math.Max(cells.Left, bar.Right + gap);
-                    cells.Bottom = Math.Min(cells.Bottom, bar.Bottom - gap);
-                }
-                else
-                {
-                    cells.Bottom = Math.Min(cells.Bottom, bar.Top - gap);
-                }
+                if (GetWindowRect(h, out RECT bar)) cells = Layout.ClipToScrollBar(cells, client, bar, gap);
                 return true;
             }, IntPtr.Zero);
             return cells;
