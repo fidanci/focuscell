@@ -22,121 +22,131 @@
 
 ## Türkçe
 
-FocusCell, Excel'de aktif hücrenin satırını ve sütununu vurgulayan hafif bir eklentidir.
-Büyük tablolarda hangi satırda ve sütunda olduğunuzu kaybetmezsiniz.
+FocusCell, Excel'de seçili hücrenin bulunduğu satırı ve sütunu renklendiren hafif bir eklentidir.
+Böylece büyük tablolarda hangi satırda ve hangi sütunda olduğunuzu kolayca takip edersiniz.
 
 ### Neden FocusCell?
 
-- **Hızlı:** Hücre seçimi ekrana ortalama 12 ms'de yansır. Excel'in kendi Odak Hücresi
-  özelliği için bu süre 35 ms'dir (ayrıntılar aşağıda). Boştayken işlemciyi neredeyse hiç kullanmaz.
-- **Dosyanıza dokunmaz:** Vurgu, hücrelerin üstünde ayrı bir katmanda çizilir.
-  Biçimlendirme, ad veya kural eklenmez; Geri Al (Ctrl+Z) geçmişiniz korunur.
-- **Kendiliğinden çalışır:** Excel açılınca açılır, kapanınca kapanır.
-- **Kendi sekmesi:** Üstteki "FocusCell" sekmesinden açıp kapatabilir, rengini değiştirebilirsiniz.
-- **Kendini günceller:** Yeni sürümler imzaları doğrulanarak kendiliğinden kurulur.
-- **Excel'in rengiyle aynı:** Varsayılan renk, Excel 365'in Odak Hücresi rengiyle birebir aynıdır.
-- **Açık kaynak:** Kodun tamamı burada, şifresiz.
+- **Hızlıdır:** Başka bir hücreyi seçtiğinizde vurgu ortalama 12 ms içinde yeni yerine geçer.
+  Excel'in kendi Odak Hücresi özelliğinde bu süre 35 ms'dir (ayrıntılar aşağıda).
+  Excel boşta beklerken işlemciyi neredeyse hiç kullanmaz.
+- **Dosyanızı değiştirmez:** Vurgu, hücrelerin üzerinde ayrı bir katman olarak çizilir.
+  Dosyaya biçimlendirme, ad ya da kural eklenmez ve Geri Al (Ctrl+Z) geçmişiniz bozulmaz.
+- **Kendiliğinden çalışır:** Excel'i açtığınızda başlar, kapattığınızda kapanır.
+- **Kendi sekmesi vardır:** Üstteki "FocusCell" sekmesinden vurguyu açıp kapatabilir ve rengini değiştirebilirsiniz.
+- **Kendini günceller:** Yeni sürümler, imzaları doğrulandıktan sonra kendiliğinden kurulur.
+- **Rengi Excel'le aynıdır:** Varsayılan renk, Excel 365'in Odak Hücresi rengiyle birebir aynıdır.
+- **Açık kaynaklıdır:** Kodun tamamı bu sayfada, herkesin incelemesine açıktır.
 
 ### Kurulum
 
-1. [Releases](https://github.com/fidanci/focuscell/releases/latest) sayfasından Office'inize uygun dosyayı indirin:
-   - `FocusCell64.xll`: 64 bit Office (çoğu kurulum)
-   - `FocusCell32.xll`: 32 bit Office
+1. [Releases](https://github.com/fidanci/focuscell/releases/latest) sayfasından Office sürümünüze uygun dosyayı indirin:
+   - `FocusCell64.xll`: 64 bit Office için (kurulumların çoğu böyledir)
+   - `FocusCell32.xll`: 32 bit Office için
 
-   Hangisi olduğunu bilmiyorsanız: Excel → **Dosya → Hesap → Excel Hakkında**. İlk satırın sonunda "64 bit" veya "32 bit" yazar.
-2. Dosyayı kalıcı bir klasöre koyun, örneğin `C:\Users\<adınız>\FocusCell`. Excel her açılışta dosyayı oradan yükler.
-3. Dosyaya sağ tıklayın → **Özellikler** → alttaki **Engellemeyi kaldır** kutusunu işaretleyin → **Tamam**.
-   Excel, internetten inen eklentileri bu adım yapılmadan yüklemez.
-4. Excel'de **Dosya → Seçenekler → Eklentiler**'e gidin. Alttaki **Yönet** listesinden **Excel Eklentileri**'ni seçip **Git**'e basın.
-5. **Gözat**'a basın, dosyayı seçin ve **Tamam** deyin.
+   Hangisine ihtiyacınız olduğunu bilmiyorsanız Excel'de **Dosya → Hesap → Excel Hakkında** penceresini açın.
+   İlk satırın sonunda "64 bit" ya da "32 bit" yazar.
+2. Dosyayı silinmeyecek bir klasöre koyun, örneğin `C:\Users\<kullanıcı adınız>\FocusCell`.
+   Excel eklentiyi her açılışta bu klasörden yükler.
+3. Dosyaya sağ tıklayıp **Özellikler**'i seçin. Pencerenin altındaki **Engellemeyi kaldır** kutusunu işaretleyip **Tamam**'a basın.
+   Bu adımı atlarsanız Excel, internetten indirilen eklentiyi yüklemez.
+4. Excel'de **Dosya → Seçenekler → Eklentiler** bölümüne gidin.
+   Alttaki **Yönet** listesinden **Excel Eklentileri**'ni seçip **Git** düğmesine basın.
+5. **Gözat**'a basın, indirdiğiniz dosyayı seçin ve **Tamam**'a basın.
 
-Üstte **FocusCell** sekmesi belirir. Vurgu hemen açılır ve sonraki açılışlarda kendiliğinden çalışır.
+Kurulum bitince üstte **FocusCell** sekmesi görünür. Vurgu hemen çalışmaya başlar ve Excel'i her açtığınızda kendiliğinden devreye girer.
 
 ### Kullanım
 
 <p align="center">
-  <img src="docs/customize.gif" alt="Renk, opaklık ve gösterim değiştiriliyor, vurgu kapatılıp açılıyor" width="880">
+  <img src="docs/customize.gif" alt="Vurgunun rengi, opaklığı ve gösterimi değiştiriliyor; ardından vurgu kapatılıp yeniden açılıyor" width="880">
 </p>
 
-**FocusCell** sekmesinde:
+**FocusCell** sekmesindeki düğmeler:
 
-| Düğme | Ne yapar |
+| Düğme | Ne işe yarar |
 |---|---|
-| **Vurgula** | Vurguyu açar veya kapatır. |
-| **Renk** | Vurgu rengi. **Diğer Renkler...** ile istediğiniz rengi seçebilirsiniz. |
-| **Opaklık** | Hafif, Normal (Excel), Belirgin, Çok belirgin. |
-| **Göster** | Satır ve sütun, yalnızca satır veya yalnızca sütun. |
-| **Kısayol (Ctrl+Shift+Q)** | Açıkken Ctrl+Shift+Q vurguyu açıp kapatır. Varsayılan olarak kapalıdır. |
-| **Varsayılana Dön** | Rengi, opaklığı ve gösterimi ilk hallerine döndürür. |
-| **Otomatik güncelle** | Yeni sürümleri kendiliğinden kurar (aşağıya bakın). Varsayılan olarak açıktır. |
+| **Vurgula** | Vurguyu açar ya da kapatır. |
+| **Renk** | Vurgunun rengini seçer. Listede olmayan bir renk için **Diğer Renkler...**'i kullanın. |
+| **Opaklık** | Vurgunun ne kadar koyu görüneceğini seçer: Hafif, Normal (Excel), Belirgin ya da Çok belirgin. |
+| **Göster** | Satırın ve sütunun ikisini birden, yalnızca satırı ya da yalnızca sütunu vurgular. |
+| **Kısayol (Ctrl+Shift+Q)** | İşaretlenirse Ctrl+Shift+Q tuşlarıyla vurguyu açıp kapatabilirsiniz. Başlangıçta işaretli değildir. |
+| **Varsayılana Dön** | Rengi, opaklığı ve gösterimi ilk ayarlarına döndürür. |
+| **Otomatik güncelle** | Yeni sürümlerin kendiliğinden kurulmasını sağlar (ayrıntılar aşağıda). Başlangıçta işaretlidir. |
 
-Ayarlar `HKEY_CURRENT_USER\Software\FocusCell` altında saklanır.
+Ayarlarınız Windows kayıt defterinde, `HKEY_CURRENT_USER\Software\FocusCell` anahtarında saklanır.
 
 ### Güncellemeler
 
-**Otomatik güncelle** açıkken FocusCell, Excel açıldığında günde en fazla bir kez GitHub'daki son sürüme bakar.
-Yeni sürüm varsa indirir ve kurulu dosyanın yerine koyar. Değişiklik, Excel'i bir sonraki açışınızda geçerli olur.
-Kurdeledeki onay kutusunun üzerine gelince kurulu sürümü ve bekleyen güncellemeyi görebilirsiniz.
+**Otomatik güncelle** işaretliyse FocusCell, Excel açılırken GitHub'da yeni bir sürüm olup olmadığına bakar.
+Bu kontrolü günde en fazla bir kez yapar. Yeni sürüm bulursa onu indirir ve kurulu dosyanın yerine koyar.
+Yeni sürüm, Excel'i bir sonraki açışınızda devreye girer.
+Kurulu sürümü ve bekleyen bir güncelleme olup olmadığını görmek için fareyi sekmedeki **Otomatik güncelle** kutusunun üzerine getirin.
 
-- Her sürüm, yalnızca proje sahibinin bilgisayarında duran bir anahtarla imzalanır. İmzası tutmayan dosya kurulmaz.
-  Bu yüzden GitHub hesabı ele geçirilse bile sahte bir güncelleme kurulamaz.
-- Eski bir sürüme geri dönülmez; dosya yalnızca daha yeni bir sürümle değiştirilir.
-- GitHub'a yalnızca son sürümün numarası sorulur. Sizinle ilgili bir bilgi gönderilmez.
-- İnternet yoksa, bir proxy engelliyorsa ya da dosyanın bulunduğu klasöre yazılamıyorsa hiçbir şey değişmez. Ertesi gün yeniden denenir.
+- Her sürüm, yalnızca proje sahibinin bilgisayarında bulunan gizli bir anahtarla imzalanır. İmzası doğrulanamayan dosya kurulmaz.
+  Bu sayede biri GitHub hesabını ele geçirse bile sahte bir güncelleme yükleyemez.
+- Eklenti hiçbir zaman eski bir sürüme dönmez; kurulu dosya yalnızca daha yeni bir sürümle değiştirilir.
+- GitHub'dan yalnızca en son sürümün numarası istenir. Size ait hiçbir bilgi gönderilmez.
+- İnternet bağlantısı yoksa, bağlantıyı bir proxy engelliyorsa ya da eklentinin bulunduğu klasöre yazılamıyorsa hiçbir şey değişmez.
+  Eklenti ertesi gün yeniden dener.
 
-İsterseniz güncellemeleri kapatıp yeni sürümleri [Releases](https://github.com/fidanci/focuscell/releases) sayfasından elle indirebilirsiniz.
+Güncellemeleri kapatıp yeni sürümleri [Releases](https://github.com/fidanci/focuscell/releases) sayfasından kendiniz de indirebilirsiniz.
 
 ### Kaldırma
 
-**Dosya → Seçenekler → Eklentiler → Excel Eklentileri → Git** penceresinde FocusCell'in işaretini kaldırın, sonra dosyayı silin.
-Ayarları da silmek isterseniz `HKEY_CURRENT_USER\Software\FocusCell` anahtarını silin.
+1. Excel'de **Dosya → Seçenekler → Eklentiler** bölümünde **Yönet** listesinden **Excel Eklentileri**'ni seçip **Git**'e basın.
+2. Açılan pencerede FocusCell'in işaretini kaldırıp **Tamam**'a basın.
+3. Eklenti dosyasını silin.
+
+Ayarlarınızı da silmek isterseniz kayıt defterindeki `HKEY_CURRENT_USER\Software\FocusCell` anahtarını silin.
 
 ### Uyumluluk
 
-Windows için Microsoft Excel 2007 ve sonrası, 32 ve 64 bit. Mac, Excel Web ve WPS Office desteklenmez.
+FocusCell, Windows'taki Microsoft Excel 2007 ve sonraki sürümlerde, 32 ve 64 bit Office'te çalışmak üzere yazıldı.
+Mac için Excel, Excel'in web sürümü ve WPS Office desteklenmez.
 
 | Sürüm | Durum |
 |---|---|
 | Microsoft 365, 64 bit | Test edildi |
-| Microsoft 365, 32 bit | Derleniyor, henüz test edilmedi |
-| Excel 2007–2021, 2024 | Desteklenecek şekilde yazıldı, henüz test edilmedi |
+| Microsoft 365, 32 bit | Dosyası hazır, henüz test edilmedi |
+| Excel 2007–2021 ve 2024 | Bu sürümler için yazıldı, henüz test edilmedi |
 
-Farklı bir sürümde denediyseniz, sonucu [Issues](https://github.com/fidanci/focuscell/issues) sayfasında paylaşırsanız tabloya eklenir.
+FocusCell'i başka bir sürümde denediyseniz sonucu [Issues](https://github.com/fidanci/focuscell/issues) sayfasında paylaşın; tabloya eklenecektir.
 
-Test edilen durumlar: dondurulmuş ve bölünmüş bölmeler, birleştirilmiş hücreler, yakınlaştırma,
-gizli satır ve sütunlar, korumalı sayfalar, sağdan sola sayfalar, aynı kitabın birden fazla penceresi,
-hücre düzenleme, makroyla kaydırma ve yakınlaştırma.
+Şu durumlarda test edildi: dondurulmuş ve bölünmüş bölmeler, birleştirilmiş hücreler, yakınlaştırma,
+gizli satırlar ve sütunlar, korumalı sayfalar, sağdan sola yazılan sayfalar, aynı kitabın birden fazla penceresi,
+hücre düzenleme, makroyla yapılan kaydırma ve yakınlaştırma.
 
-**Bilinen sınırlar:** Sayfa Düzeni ve Sayfa Sonu Önizleme görünümlerinde ve grafik sayfalarında vurgu gösterilmez.
-Birden fazla monitörde farklı ölçeklendirme henüz test edilmedi.
+**Bilinen sınırlar:** Sayfa Düzeni ve Sayfa Sonu Önizleme görünümlerinde ve grafik sayfalarında vurgu görünmez.
+Farklı ölçeklendirme ayarlarına sahip birden fazla monitörle henüz test edilmedi.
 
 ### Performans
 
-Excel 365 (64 bit) üzerinde ölçülmüştür. Ölçüm, hücre seçildiği andan vurgunun ekranda görüldüğü ana kadar geçen süredir:
+Ölçümler Excel 365 (64 bit) üzerinde yapıldı. Ölçülen süre, bir hücre seçildiği andan vurgunun ekranda göründüğü ana kadar geçen süredir:
 
 <p align="center">
-  <img src="docs/speed.svg" alt="Ortanca süre: FocusCell 12 ms, Excel'in Odak Hücresi 35 ms" width="880">
+  <img src="docs/speed.svg" alt="Medyan süre: FocusCell 12 ms, Excel'in Odak Hücresi 35 ms" width="880">
 </p>
 
 | | FocusCell | Excel'in Odak Hücresi |
 |---|---|---|
-| Ortanca | 12 ms | 35 ms |
-| En yavaş %10 | 19 ms | 48 ms |
+| Medyan | 12 ms | 35 ms |
+| En yavaş %10'luk dilim | 19 ms | 48 ms |
 
-- Boşta işlemci kullanımı: 10 saniyede yaklaşık 16 ms.
-- Bellek: Excel'e .NET çalışma zamanının yüklenmesi nedeniyle yaklaşık 65 MB ek kullanım.
+- Excel boşta beklerken FocusCell 10 saniyede toplam yaklaşık 16 ms işlemci zamanı kullanır.
+- FocusCell, Excel'in bellek kullanımını yaklaşık 65 MB artırır. Bunun nedeni, eklentinin çalışması için .NET'in Excel'e yüklenmesidir.
 
-### Kaynaktan derleme
+### Kaynak koddan derleme
 
-Gereken: [.NET SDK 8](https://dotnet.microsoft.com/download) veya üstü.
+Derlemek için [.NET SDK 8](https://dotnet.microsoft.com/download) ya da daha yeni bir sürüm gerekir.
 
 ```powershell
 dotnet build -c Release
 dotnet test
 ```
 
-Çıktılar `src\FocusCell\bin\Release\net48\publish\` klasörüne yazılır:
-`FocusCell64-packed.xll` (64 bit Office) ve `FocusCell-packed.xll` (32 bit Office).
+Derlenen dosyalar `src\FocusCell\bin\Release\net48\publish\` klasörüne yazılır:
+64 bit Office için `FocusCell64-packed.xll`, 32 bit Office için `FocusCell-packed.xll`.
 
 ### Lisans
 

@@ -34,7 +34,7 @@ namespace FocusCell
 
         public static string GroupHighlight => T("Vurgu", "Highlight");
         public static string ToggleLabel => T("Vurgula", "Highlight");
-        public static string ToggleTip => T("Aktif hücrenin satırını ve sütununu vurgular.",
+        public static string ToggleTip => T("Seçili hücrenin bulunduğu satırı ve sütunu vurgular. Tıklayarak açıp kapatabilirsiniz.",
                                             "Highlights the row and column of the active cell.");
         public static string ColorLabel => T("Renk", "Color");
         public static string ColorTip => T("Vurgu rengini seçin.", "Choose the highlight color.");
@@ -42,16 +42,16 @@ namespace FocusCell
         public static string OpacityLabel => T("Opaklık", "Opacity");
         public static string ModeLabel => T("Göster", "Show");
         public static string ShortcutLabel => T("Kısayol (Ctrl+Shift+Q)", "Shortcut (Ctrl+Shift+Q)");
-        public static string ShortcutTip => T("Açıkken Ctrl+Shift+Q vurguyu açıp kapatır. Bu tuşları kullanan başka bir komut varsa kapalı bırakın.",
+        public static string ShortcutTip => T("İşaretlerseniz Ctrl+Shift+Q tuşlarıyla vurguyu açıp kapatabilirsiniz. Bu tuşları başka bir iş için kullanıyorsanız işaretlemeyin.",
                                               "When on, Ctrl+Shift+Q turns the highlight on or off. Leave it off if another command uses these keys.");
         public static string AutoUpdateLabel => T("Otomatik güncelle", "Update automatically");
-        public static string AutoUpdateTip => T("Açıkken günde bir kez GitHub'da yeni sürüm olup olmadığına bakar. İmzası doğrulanan sürümü indirir; Excel yeniden açıldığında geçerli olur.",
+        public static string AutoUpdateTip => T("İşaretliyse FocusCell günde bir kez GitHub'da yeni sürüm olup olmadığına bakar. İmzası doğrulanan yeni sürümü indirip kurar. Yeni sürüm, Excel'i bir sonraki açışınızda devreye girer.",
             "When on, checks GitHub for a new version once a day. A version whose signature checks out is downloaded and takes effect the next time Excel starts.");
-        public static string UpdatePending(string version) => T("v" + version + " yüklendi. Excel'i yeniden açtığınızda geçerli olacak.",
+        public static string UpdatePending(string version) => T("v" + version + " kuruldu. Excel'i yeniden açtığınızda devreye girecek.",
             "v" + version + " is installed and takes effect the next time Excel starts.");
         public static string VersionLine(string version) => T("Kurulu sürüm: v", "Installed version: v") + version;
         public static string ResetLabel => T("Varsayılana Dön", "Reset");
-        public static string ResetTip => T("Rengi, opaklığı ve gösterimi varsayılana döndürür.",
+        public static string ResetTip => T("Rengi, opaklığı ve gösterimi ilk ayarlarına döndürür.",
                                            "Restores the default color, opacity and display.");
 
         public static string Mode(HighlightMode mode)

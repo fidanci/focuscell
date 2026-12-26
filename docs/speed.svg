@@ -2,7 +2,7 @@
 <style>@keyframes b0{0%{transform:scaleX(0)} 9.1%{transform:scaleX(1)} 92%{transform:scaleX(1);opacity:1} 100%{transform:scaleX(1);opacity:0}} .b0{transform-box:fill-box;transform-origin:left;animation:b0 6.0s cubic-bezier(.3,.7,.4,1) infinite} @keyframes t0{0%,8.2%{opacity:0} 9.1%,92%{opacity:1} 100%{opacity:0}} .t0{animation:t0 6.0s linear infinite} @keyframes b1{0%{transform:scaleX(0)} 26.7%{transform:scaleX(1)} 92%{transform:scaleX(1);opacity:1} 100%{transform:scaleX(1);opacity:0}} .b1{transform-box:fill-box;transform-origin:left;animation:b1 6.0s cubic-bezier(.3,.7,.4,1) infinite} @keyframes t1{0%,24.0%{opacity:0} 26.7%,92%{opacity:1} 100%{opacity:0}} .t1{animation:t1 6.0s linear infinite} @media (prefers-reduced-motion: reduce){.b0,.b1,.t0,.t1{animation:none}} text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}</style>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b16"/><stop offset="1" stop-color="#123d2a"/></linearGradient></defs>
 <rect width="880" height="190" rx="16" fill="url(#bg)"/>
-<text x="36" y="40" font-size="15" fill="#d1fae5" font-weight="600">Hücre seçiminden vurgunun ekranda görünmesine · Selection to highlight on screen</text>
+<text x="36" y="40" font-size="15" fill="#d1fae5" font-weight="600">Hücre seçildikten sonra vurgunun ekrana gelme süresi · Time from selecting a cell to the highlight on screen</text>
 <text x="36" y="87" font-size="16" fill="#ffffff" font-weight="700">FocusCell</text>
 <rect x="190" y="70" width="190" height="24" rx="6" fill="#3ddc84" fill-opacity=".18"/>
 <rect class="b0" x="190" y="70" width="120" height="24" rx="6" fill="#3ddc84"/>
@@ -11,5 +11,5 @@
 <rect x="190" y="118" width="480" height="24" rx="6" fill="#8b9a93" fill-opacity=".18"/>
 <rect class="b1" x="190" y="118" width="350" height="24" rx="6" fill="#8b9a93"/>
 <text class="t1" x="682" y="136" font-size="16" fill="#ffffff" font-weight="700">35 ms <tspan font-weight="400" fill="#a7c4b5" font-size="13">p90 48 ms</tspan></text>
-<text x="36" y="172" font-size="12" fill="#a7c4b5">Ortanca, Excel 365 64 bit · Median, Excel 365 64-bit. Açık renk çubuk: en yavaş %10 · Light bar: slowest 10%</text>
+<text x="36" y="172" font-size="12" fill="#a7c4b5">Medyan değerler, Excel 365 (64 bit) · Median, Excel 365 (64-bit). Açık renkli çubuk: en yavaş %10 · Light bar: slowest 10%</text>
 </svg>

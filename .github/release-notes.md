@@ -6,8 +6,8 @@ Installation steps (Turkish and English) are in the [README](https://github.com/
 
 ---
 
-**FocusCell64.xll** — 64 bit Office (çoğu kurulum) · **FocusCell32.xll** — 32 bit Office
+**FocusCell64.xll**: 64 bit Office için (kurulumların çoğu böyledir) · **FocusCell32.xll**: 32 bit Office için
 
-Hangisi gerektiğini bilmiyor musunuz? Excel → Dosya → Hesap → Excel Hakkında: ilk satırın sonunda "64 bit" veya "32 bit" yazar.
+Hangisine ihtiyacınız olduğunu bilmiyorsanız Excel'de Dosya → Hesap → Excel Hakkında penceresini açın. İlk satırın sonunda "64 bit" ya da "32 bit" yazar.
 
-Kurulum adımları (Türkçe ve İngilizce) [README](https://github.com/fidanci/focuscell#readme) dosyasındadır. Dosya sağlama toplamları `SHA256SUMS.txt` içindedir. `.sig` dosyaları, kurulu kopyaların kendini güncellemeden önce doğruladığı imzalardır; bunları indirmeniz gerekmez.
+Kurulum adımlarını Türkçe ve İngilizce olarak [README](https://github.com/fidanci/focuscell#readme) sayfasında bulabilirsiniz. Dosyaların SHA-256 değerleri `SHA256SUMS.txt` dosyasındadır. `.sig` dosyaları, eklentinin kendini güncellemeden önce kontrol ettiği imzalardır; bunları indirmenize gerek yoktur.
