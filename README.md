@@ -184,6 +184,10 @@ Derlenen dosyalar `src\FocusCell\bin\Release\net48\publish\` klasörüne yazıl�
 FocusCell is a lightweight Excel add-in that highlights the row and column of the active cell,
 so you never lose your place in large sheets.
 
+<p align="center">
+  <img src="docs/navigate-en.gif" alt="Moving around an Excel sheet: the row and column of the active cell stay highlighted" width="880">
+</p>
+
 ### Why FocusCell?
 
 - **Fast:** A new selection shows on screen in about 12 ms, compared with 35 ms for Excel's own
@@ -232,13 +236,15 @@ If there is no **Unblock** check box, the file is not blocked; go on to the next
 3. In the small window that opens, click **Browse**. Go to the folder from step 2, select the file and click **OK**.
 4. In the list, make sure the box next to **Focuscell64** (or **Focuscell32** for the 32-bit file) is checked, then click **OK**.
 
+<p align="center"><img src="docs/install-addins-en.png" alt="The Add-ins window with the Browse button and Focuscell64 checked" width="420"></p>
+
 **That's it.** The **FocusCell** tab appears at the top of Excel and the highlight starts working right away.
 From now on FocusCell loads by itself every time you open Excel; there is nothing else to do.
 
 ### Usage
 
 <p align="center">
-  <img src="docs/customize.gif" alt="Changing the color, opacity and display, then turning the highlight off and on" width="880">
+  <img src="docs/customize-en.gif" alt="Changing the color, opacity and display, then turning the highlight off and on" width="880">
 </p>
 
 On the **FocusCell** tab:

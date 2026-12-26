@@ -16,6 +16,12 @@ namespace FocusCell
             {
                 if (_turkish == null)
                 {
+#if DEBUG
+                    // Dev builds only: force a language for screenshots ("tr" or "en").
+                    using (var dev = Microsoft.Win32.Registry.CurrentUser.OpenSubKey(@"Software\FocusCell\Dev"))
+                        if (dev?.GetValue("Language") is string language) _turkish = language == "tr";
+                    if (_turkish != null) return _turkish.Value;
+#endif
                     try
                     {
                         dynamic app = ExcelDnaUtil.Application;
