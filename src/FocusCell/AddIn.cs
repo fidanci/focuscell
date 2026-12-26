@@ -34,6 +34,15 @@ namespace FocusCell
         /// <summary>Dev builds only: brings the FocusCell tab to the front for UI checks.</summary>
         [ExcelCommand(Name = "FocusCell.Dev.ShowTab")]
         public static void ShowTab() => Ribbon.ActivateTab();
+
+        /// <summary>Dev builds only: re-reads the settings from the registry, for scripted demos.</summary>
+        [ExcelCommand(Name = "FocusCell.Dev.Reload")]
+        public static void Reload()
+        {
+            Settings.Load();
+            Controller.Instance?.ApplySettings();
+            Ribbon.Invalidate();
+        }
 #endif
     }
 }

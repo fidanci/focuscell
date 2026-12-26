@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="FocusCell: the row and column of the active cell highlighted in an Excel sheet">
+<style>
+.row{animation:row 9s cubic-bezier(.45,0,.25,1) infinite} .col{animation:col 9s cubic-bezier(.45,0,.25,1) infinite} .cell{animation:cell 9s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes row{0.00%,14.00% {transform:translateY(44px)} 20.00%,34.00% {transform:translateY(44px)} 40.00%,54.00% {transform:translateY(110px)} 60.00%,74.00% {transform:translateY(88px)} 80.00%,94.00% {transform:translateY(22px)} 100% {transform:translateY(44px)}} @keyframes col{0.00%,14.00% {transform:translateX(52px)} 20.00%,34.00% {transform:translateX(208px)} 40.00%,54.00% {transform:translateX(208px)} 60.00%,74.00% {transform:translateX(104px)} 80.00%,94.00% {transform:translateX(260px)} 100% {transform:translateX(52px)}} @keyframes cell{0.00%,14.00% {transform:translate(52px,44px)} 20.00%,34.00% {transform:translate(208px,44px)} 40.00%,54.00% {transform:translate(208px,110px)} 60.00%,74.00% {transform:translate(104px,88px)} 80.00%,94.00% {transform:translate(260px,22px)} 100% {transform:translate(52px,44px)}}
+@media (prefers-reduced-motion: reduce){.row,.col,.cell{animation:none}}
+text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b16"/><stop offset="1" stop-color="#123d2a"/></linearGradient><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".35"/></filter><clipPath id="sheet"><rect x="40" y="28" width="390" height="174" rx="6"/></clipPath></defs>
+<rect width="880" height="230" rx="16" fill="url(#bg)"/>
+<g filter="url(#sh)"><rect x="40" y="28" width="390" height="174" rx="6" fill="#fff"/></g>
+<g clip-path="url(#sheet)">
+<rect x="40" y="28" width="390" height="20" fill="#f3f4f6"/><rect x="40" y="28" width="26" height="174" fill="#f3f4f6"/>
+<rect class="row" x="66" y="48" width="364" height="22" fill="#00B24D" fill-opacity=".22"/>
+<rect class="col" x="66" y="48" width="52" height="154" fill="#00B24D" fill-opacity=".22"/>
+<rect class="row" x="40" y="48" width="26" height="22" fill="#c6e8d4"/>
+<rect class="col" x="66" y="28" width="52" height="20" fill="#c6e8d4"/>
+<rect x="73" y="57" width="17" height="4" rx="2" fill="#4b5563"/>
+<rect x="125" y="57" width="29" height="4" rx="2" fill="#4b5563"/>
+<rect x="177" y="57" width="16" height="4" rx="2" fill="#4b5563"/>
+<rect x="235" y="57" width="31" height="4" rx="2" fill="#4b5563"/>
+<rect x="355" y="57" width="15" height="4" rx="2" fill="#4b5563"/>
+<rect x="391" y="57" width="31" height="4" rx="2" fill="#4b5563"/>
+<rect x="73" y="79" width="19" height="4" rx="2" fill="#9ca3af"/>
+<rect x="177" y="79" width="14" height="4" rx="2" fill="#9ca3af"/>
+<rect x="296" y="79" width="22" height="4" rx="2" fill="#9ca3af"/>
+<rect x="347" y="79" width="23" height="4" rx="2" fill="#9ca3af"/>
+<rect x="397" y="79" width="25" height="4" rx="2" fill="#9ca3af"/>
+<rect x="73" y="101" width="33" height="4" rx="2" fill="#9ca3af"/>
+<rect x="125" y="101" width="26" height="4" rx="2" fill="#9ca3af"/>
+<rect x="177" y="101" width="19" height="4" rx="2" fill="#9ca3af"/>
+<rect x="244" y="101" width="22" height="4" rx="2" fill="#9ca3af"/>
+<rect x="287" y="101" width="31" height="4" rx="2" fill="#9ca3af"/>
+<rect x="399" y="101" width="23" height="4" rx="2" fill="#9ca3af"/>
+<rect x="73" y="123" width="23" height="4" rx="2" fill="#9ca3af"/>
+<rect x="177" y="123" width="27" height="4" rx="2" fill="#9ca3af"/>
+<rect x="243" y="123" width="23" height="4" rx="2" fill="#9ca3af"/>
+<rect x="299" y="123" width="19" height="4" rx="2" fill="#9ca3af"/>
+<rect x="348" y="123" width="22" height="4" rx="2" fill="#9ca3af"/>
+<rect x="407" y="123" width="15" height="4" rx="2" fill="#9ca3af"/>
+<rect x="73" y="145" width="28" height="4" rx="2" fill="#9ca3af"/>
+<rect x="125" y="145" width="22" height="4" rx="2" fill="#9ca3af"/>
+<rect x="177" y="145" width="34" height="4" rx="2" fill="#9ca3af"/>
+<rect x="242" y="145" width="24" height="4" rx="2" fill="#9ca3af"/>
+<rect x="283" y="145" width="35" height="4" rx="2" fill="#9ca3af"/>
+<rect x="343" y="145" width="27" height="4" rx="2" fill="#9ca3af"/>
+<rect x="73" y="167" width="28" height="4" rx="2" fill="#9ca3af"/>
+<rect x="125" y="167" width="25" height="4" rx="2" fill="#9ca3af"/>
+<rect x="177" y="167" width="32" height="4" rx="2" fill="#9ca3af"/>
+<rect x="235" y="167" width="31" height="4" rx="2" fill="#9ca3af"/>
+<rect x="294" y="167" width="24" height="4" rx="2" fill="#9ca3af"/>
+<rect x="355" y="167" width="15" height="4" rx="2" fill="#9ca3af"/>
+<rect x="400" y="167" width="22" height="4" rx="2" fill="#9ca3af"/>
+<rect x="73" y="189" width="33" height="4" rx="2" fill="#9ca3af"/>
+<rect x="177" y="189" width="19" height="4" rx="2" fill="#9ca3af"/>
+<rect x="252" y="189" width="14" height="4" rx="2" fill="#9ca3af"/>
+<rect x="282" y="189" width="36" height="4" rx="2" fill="#9ca3af"/>
+<rect x="347" y="189" width="23" height="4" rx="2" fill="#9ca3af"/>
+<rect x="398" y="189" width="24" height="4" rx="2" fill="#9ca3af"/>
+<line x1="66" y1="28" x2="66" y2="202" stroke="#e1e4e8"/>
+<line x1="118" y1="28" x2="118" y2="202" stroke="#e1e4e8"/>
+<line x1="170" y1="28" x2="170" y2="202" stroke="#e1e4e8"/>
+<line x1="222" y1="28" x2="222" y2="202" stroke="#e1e4e8"/>
+<line x1="274" y1="28" x2="274" y2="202" stroke="#e1e4e8"/>
+<line x1="326" y1="28" x2="326" y2="202" stroke="#e1e4e8"/>
+<line x1="378" y1="28" x2="378" y2="202" stroke="#e1e4e8"/>
+<line x1="430" y1="28" x2="430" y2="202" stroke="#e1e4e8"/>
+<line x1="40" y1="48" x2="430" y2="48" stroke="#e1e4e8"/>
+<line x1="40" y1="70" x2="430" y2="70" stroke="#e1e4e8"/>
+<line x1="40" y1="92" x2="430" y2="92" stroke="#e1e4e8"/>
+<line x1="40" y1="114" x2="430" y2="114" stroke="#e1e4e8"/>
+<line x1="40" y1="136" x2="430" y2="136" stroke="#e1e4e8"/>
+<line x1="40" y1="158" x2="430" y2="158" stroke="#e1e4e8"/>
+<line x1="40" y1="180" x2="430" y2="180" stroke="#e1e4e8"/>
+<line x1="40" y1="202" x2="430" y2="202" stroke="#e1e4e8"/>
+<line x1="66" y1="28" x2="66" y2="202" stroke="#cfd4da"/><line x1="40" y1="48" x2="430" y2="48" stroke="#cfd4da"/>
+<text x="92.0" y="42" font-size="11" fill="#57606a" text-anchor="middle">A</text>
+<text x="144.0" y="42" font-size="11" fill="#57606a" text-anchor="middle">B</text>
+<text x="196.0" y="42" font-size="11" fill="#57606a" text-anchor="middle">C</text>
+<text x="248.0" y="42" font-size="11" fill="#57606a" text-anchor="middle">D</text>
+<text x="300.0" y="42" font-size="11" fill="#57606a" text-anchor="middle">E</text>
+<text x="352.0" y="42" font-size="11" fill="#57606a" text-anchor="middle">F</text>
+<text x="404.0" y="42" font-size="11" fill="#57606a" text-anchor="middle">G</text>
+<text x="53.0" y="63" font-size="11" fill="#57606a" text-anchor="middle">1</text>
+<text x="53.0" y="85" font-size="11" fill="#57606a" text-anchor="middle">2</text>
+<text x="53.0" y="107" font-size="11" fill="#57606a" text-anchor="middle">3</text>
+<text x="53.0" y="129" font-size="11" fill="#57606a" text-anchor="middle">4</text>
+<text x="53.0" y="151" font-size="11" fill="#57606a" text-anchor="middle">5</text>
+<text x="53.0" y="173" font-size="11" fill="#57606a" text-anchor="middle">6</text>
+<text x="53.0" y="195" font-size="11" fill="#57606a" text-anchor="middle">7</text>
+<rect class="cell" x="67" y="49" width="50" height="20" fill="none" stroke="#107C41" stroke-width="2.5"/>
+</g>
+<text x="486" y="92" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-1">Focus<tspan fill="#3ddc84">Cell</tspan></text>
+<text x="488" y="128" font-size="18" fill="#d1fae5">Excel için hızlı satır ve sütun vurgusu</text>
+<text x="488" y="152" font-size="18" fill="#a7c4b5">Fast row and column highlight for Excel</text>
+<rect x="488" y="172" width="128" height="26" rx="13" fill="#ffffff" fill-opacity=".1" stroke="#3ddc84" stroke-opacity=".45"/>
+<text x="552" y="189.5" font-size="13" fill="#e6fff1" text-anchor="middle">Excel 2007–365</text>
+<rect x="626.4" y="172" width="106" height="26" rx="13" fill="#ffffff" fill-opacity=".1" stroke="#3ddc84" stroke-opacity=".45"/>
+<text x="679" y="189.5" font-size="13" fill="#e6fff1" text-anchor="middle">32 / 64 bit</text>
+<rect x="742.0" y="172" width="45" height="26" rx="13" fill="#ffffff" fill-opacity=".1" stroke="#3ddc84" stroke-opacity=".45"/>
+<text x="764" y="189.5" font-size="13" fill="#e6fff1" text-anchor="middle">MIT</text>
+</svg>

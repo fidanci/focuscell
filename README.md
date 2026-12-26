@@ -1,8 +1,22 @@
-# FocusCell
+<h1 align="center">
+  <img src="docs/banner.svg" alt="FocusCell" width="880">
+</h1>
 
-**[Türkçe](#türkçe) · [English](#english)**
+<p align="center">
+  <a href="https://github.com/fidanci/focuscell/releases/latest"><img src="https://img.shields.io/github/v/release/fidanci/focuscell?label=s%C3%BCr%C3%BCm%20%C2%B7%20release&color=00B24D" alt="Release"></a>
+  <a href="https://github.com/fidanci/focuscell/releases"><img src="https://img.shields.io/github/downloads/fidanci/focuscell/total?label=indirme%20%C2%B7%20downloads&color=107C41" alt="Downloads"></a>
+  <a href="https://github.com/fidanci/focuscell/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/fidanci/focuscell/build.yml?branch=main&label=build" alt="Build"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/fidanci/focuscell?color=555" alt="MIT"></a>
+</p>
 
-![FocusCell: the row and column of the active cell highlighted in Excel](docs/screenshot.png)
+<p align="center">
+  <a href="https://github.com/fidanci/focuscell/releases/latest"><b>⬇ İndir · Download</b></a>
+  &nbsp;·&nbsp; <a href="#türkçe">Türkçe</a> &nbsp;·&nbsp; <a href="#english">English</a>
+</p>
+
+<p align="center">
+  <img src="docs/navigate.gif" alt="Moving around an Excel sheet: the row and column of the active cell stay highlighted" width="880">
+</p>
 
 ---
 
@@ -39,6 +53,10 @@ Büyük tablolarda hangi satırda ve sütunda olduğunuzu kaybetmezsiniz.
 Üstte **FocusCell** sekmesi belirir. Vurgu hemen açılır ve sonraki açılışlarda kendiliğinden çalışır.
 
 ### Kullanım
+
+<p align="center">
+  <img src="docs/customize.gif" alt="Renk, opaklık ve gösterim değiştiriliyor, vurgu kapatılıp açılıyor" width="880">
+</p>
 
 **FocusCell** sekmesinde:
 
@@ -95,6 +113,10 @@ Birden fazla monitörde farklı ölçeklendirme henüz test edilmedi.
 ### Performans
 
 Excel 365 (64 bit) üzerinde ölçülmüştür. Ölçüm, hücre seçildiği andan vurgunun ekranda görüldüğü ana kadar geçen süredir:
+
+<p align="center">
+  <img src="docs/speed.svg" alt="Ortanca süre: FocusCell 12 ms, Excel'in Odak Hücresi 35 ms" width="880">
+</p>
 
 | | FocusCell | Excel'in Odak Hücresi |
 |---|---|---|
@@ -156,6 +178,10 @@ The **FocusCell** tab appears. The highlight is on right away and starts with Ex
 
 ### Usage
 
+<p align="center">
+  <img src="docs/customize.gif" alt="Changing the color, opacity and display, then turning the highlight off and on" width="880">
+</p>
+
 On the **FocusCell** tab:
 
 | Button | What it does |
@@ -210,6 +236,10 @@ Multiple monitors with different scaling have not been tested yet.
 ### Performance
 
 Measured on Excel 365 (64-bit). The time is from the moment a cell is selected until the highlight is on screen:
+
+<p align="center">
+  <img src="docs/speed.svg" alt="Median time: FocusCell 12 ms, Excel's Focus Cell 35 ms" width="880">
+</p>
 
 | | FocusCell | Excel's Focus Cell |
 |---|---|---|
