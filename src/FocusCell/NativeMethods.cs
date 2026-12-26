@@ -12,7 +12,15 @@ namespace FocusCell
         public const int WS_EX_NOACTIVATE = 0x08000000;
         public const int WS_EX_TOOLWINDOW = 0x00000080;
 
+        public const int WM_SIZE = 0x0005;
         public const int WM_PAINT = 0x000F;
+        public const int WM_WINDOWPOSCHANGED = 0x0047;
+        public const int WM_NCDESTROY = 0x0082;
+        public const int WM_HSCROLL = 0x0114;
+        public const int WM_VSCROLL = 0x0115;
+        public const int WM_MOUSEWHEEL = 0x020A;
+        public const int WM_MOUSEHWHEEL = 0x020E;
+        public const int WM_APP = 0x8000;
         public const int WM_ERASEBKGND = 0x0014;
         public const int WM_NCHITTEST = 0x0084;
         public const int HTTRANSPARENT = -1;
@@ -85,6 +93,50 @@ namespace FocusCell
 
         [DllImport("gdi32.dll")]
         public static extern bool DeleteObject(IntPtr obj);
+
+        public delegate IntPtr SubclassProc(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam, IntPtr idSubclass, IntPtr refData);
+
+        [DllImport("comctl32.dll")]
+        public static extern bool SetWindowSubclass(IntPtr hWnd, SubclassProc proc, IntPtr idSubclass, IntPtr refData);
+
+        [DllImport("comctl32.dll")]
+        public static extern bool RemoveWindowSubclass(IntPtr hWnd, SubclassProc proc, IntPtr idSubclass);
+
+        [DllImport("comctl32.dll")]
+        public static extern IntPtr DefSubclassProc(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
+
+        public const int WH_KEYBOARD = 2;
+        public const int WH_MOUSE = 7;
+        public const int WM_TIMER = 0x0113;
+        public const int WM_MOUSEMOVE = 0x0200;
+        public const int WM_NCMOUSEMOVE = 0x00A0;
+        public const int MK_LBUTTON = 0x0001;
+
+        public delegate IntPtr HookProc(int code, IntPtr wParam, IntPtr lParam);
+
+        [DllImport("user32.dll")]
+        public static extern IntPtr SetWindowsHookEx(int idHook, HookProc proc, IntPtr hMod, int threadId);
+
+        [DllImport("user32.dll")]
+        public static extern bool UnhookWindowsHookEx(IntPtr hook);
+
+        [DllImport("user32.dll")]
+        public static extern IntPtr CallNextHookEx(IntPtr hook, int code, IntPtr wParam, IntPtr lParam);
+
+        [DllImport("kernel32.dll")]
+        public static extern int GetCurrentThreadId();
+
+        [DllImport("user32.dll")]
+        public static extern short GetAsyncKeyState(int key);
+
+        [DllImport("user32.dll")]
+        public static extern IntPtr SetTimer(IntPtr hWnd, IntPtr id, uint elapse, IntPtr proc);
+
+        [DllImport("user32.dll")]
+        public static extern bool KillTimer(IntPtr hWnd, IntPtr id);
+
+        [DllImport("user32.dll")]
+        public static extern bool PostMessage(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
 
         [DllImport("user32.dll", EntryPoint = "SetWindowLongW")]
         private static extern int SetWindowLong32(IntPtr hWnd, int index, int value);

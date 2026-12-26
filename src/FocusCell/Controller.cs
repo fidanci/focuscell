@@ -11,10 +11,12 @@ namespace FocusCell
 
         private readonly Excel.Application _app;
         private readonly Overlay _overlay = new Overlay();
+        private readonly WindowWatcher _watcher;
 
         private Controller(Excel.Application app)
         {
             _app = app;
+            _watcher = new WindowWatcher(Refresh);
             _overlay.SetColor(Settings.Color, Settings.Alpha);
             _app.SheetSelectionChange += OnSelectionChange;
             _app.SheetActivate += OnSheetEvent;
@@ -51,7 +53,10 @@ namespace FocusCell
             try
             {
                 if (Geometry.TryCompute(_app.ActiveWindow, out Crosshair c))
+                {
+                    _watcher.Watch(c.Owner, c.Grid);
                     _overlay.Show(c.Owner, c.Left, c.Right, c.Top, c.Bottom);
+                }
                 else
                     _overlay.Hide();
             }
@@ -74,6 +79,7 @@ namespace FocusCell
             _app.WindowActivate -= OnWindowEvent;
             _app.WindowResize -= OnWindowEvent;
             _app.WindowDeactivate -= OnWindowDeactivate;
+            _watcher.Dispose();
             _overlay.Dispose();
         }
     }

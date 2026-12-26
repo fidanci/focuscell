@@ -8,6 +8,7 @@ namespace FocusCell
     internal struct Crosshair
     {
         public IntPtr Owner;
+        public IntPtr Grid;
         public RECT Left, Right, Top, Bottom;
     }
 
@@ -64,6 +65,7 @@ namespace FocusCell
             }
 
             result.Owner = owner;
+            result.Grid = grid;
             if (rowPane != null && y1 > y0)
             {
                 if (colPane != null && x1 > x0)
