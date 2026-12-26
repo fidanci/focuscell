@@ -19,6 +19,7 @@ Büyük tablolarda hangi satırda ve sütunda olduğunuzu kaybetmezsiniz.
   Biçimlendirme, ad veya kural eklenmez; Geri Al (Ctrl+Z) geçmişiniz korunur.
 - **Kendiliğinden çalışır:** Excel açılınca açılır, kapanınca kapanır.
 - **Kendi sekmesi:** Üstteki "FocusCell" sekmesinden açıp kapatabilir, rengini değiştirebilirsiniz.
+- **Kendini günceller:** Yeni sürümler imzaları doğrulanarak kendiliğinden kurulur.
 - **Excel'in rengiyle aynı:** Varsayılan renk, Excel 365'in Odak Hücresi rengiyle birebir aynıdır.
 - **Açık kaynak:** Kodun tamamı burada, şifresiz.
 
@@ -49,8 +50,23 @@ Büyük tablolarda hangi satırda ve sütunda olduğunuzu kaybetmezsiniz.
 | **Göster** | Satır ve sütun, yalnızca satır veya yalnızca sütun. |
 | **Kısayol (Ctrl+Shift+Q)** | Açıkken Ctrl+Shift+Q vurguyu açıp kapatır. Varsayılan olarak kapalıdır. |
 | **Varsayılana Dön** | Rengi, opaklığı ve gösterimi ilk hallerine döndürür. |
+| **Otomatik güncelle** | Yeni sürümleri kendiliğinden kurar (aşağıya bakın). Varsayılan olarak açıktır. |
 
 Ayarlar `HKEY_CURRENT_USER\Software\FocusCell` altında saklanır.
+
+### Güncellemeler
+
+**Otomatik güncelle** açıkken FocusCell, Excel açıldığında günde en fazla bir kez GitHub'daki son sürüme bakar.
+Yeni sürüm varsa indirir ve kurulu dosyanın yerine koyar. Değişiklik, Excel'i bir sonraki açışınızda geçerli olur.
+Kurdeledeki onay kutusunun üzerine gelince kurulu sürümü ve bekleyen güncellemeyi görebilirsiniz.
+
+- Her sürüm, yalnızca proje sahibinin bilgisayarında duran bir anahtarla imzalanır. İmzası tutmayan dosya kurulmaz.
+  Bu yüzden GitHub hesabı ele geçirilse bile sahte bir güncelleme kurulamaz.
+- Eski bir sürüme geri dönülmez; dosya yalnızca daha yeni bir sürümle değiştirilir.
+- GitHub'a yalnızca son sürümün numarası sorulur. Sizinle ilgili bir bilgi gönderilmez.
+- İnternet yoksa, bir proxy engelliyorsa ya da dosyanın bulunduğu klasöre yazılamıyorsa hiçbir şey değişmez. Ertesi gün yeniden denenir.
+
+İsterseniz güncellemeleri kapatıp yeni sürümleri [Releases](https://github.com/fidanci/focuscell/releases) sayfasından elle indirebilirsiniz.
 
 ### Kaldırma
 
@@ -119,6 +135,7 @@ so you never lose your place in large sheets.
   No formatting, names or rules are added, and your Undo (Ctrl+Z) history is kept.
 - **Always on:** Starts with Excel and stops when Excel closes.
 - **Its own tab:** Turn it on or off and change its color from the "FocusCell" ribbon tab.
+- **Updates itself:** New versions install automatically after their signature is checked.
 - **Matches Excel:** The default color is the same as Excel 365's Focus Cell color.
 - **Open source:** All of the code is here, with no password.
 
@@ -149,8 +166,23 @@ On the **FocusCell** tab:
 | **Show** | Row and column, row only, or column only. |
 | **Shortcut (Ctrl+Shift+Q)** | When checked, Ctrl+Shift+Q turns the highlight on or off. Off by default. |
 | **Reset** | Restores the default color, opacity and display. |
+| **Update automatically** | Installs new versions automatically (see below). On by default. |
 
 Settings are stored under `HKEY_CURRENT_USER\Software\FocusCell`.
+
+### Updates
+
+With **Update automatically** on, FocusCell checks GitHub for the latest version at most once a day, when Excel starts.
+If there is a new version, it downloads it and puts it in place of the installed file. The change takes effect the next time you start Excel.
+Point at the check box on the ribbon to see the installed version and any pending update.
+
+- Every release is signed with a key that is kept only on the maintainer's computer. A file whose signature does not match is not installed,
+  so even someone who took over the GitHub account could not push a fake update.
+- It never goes back to an older version; the file is only replaced by a newer one.
+- The only thing asked of GitHub is the latest version number. Nothing about you is sent.
+- If there is no internet, a proxy blocks it, or the add-in's folder cannot be written to, nothing changes. It tries again the next day.
+
+You can turn updates off and download new versions yourself from the [Releases](https://github.com/fidanci/focuscell/releases) page.
 
 ### Uninstalling
 

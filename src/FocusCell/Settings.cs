@@ -1,3 +1,5 @@
+using System;
+using System.Globalization;
 using Microsoft.Win32;
 
 namespace FocusCell
@@ -20,6 +22,9 @@ namespace FocusCell
         public static HighlightMode Mode { get; private set; } = HighlightMode.Both;
         /// <summary>Ctrl+Shift+Q toggles the highlight. Off by default so no Excel key is taken unasked.</summary>
         public static bool Shortcut { get; private set; }
+        /// <summary>Install signed updates from GitHub Releases once a day. On by default.</summary>
+        public static bool AutoUpdate { get; private set; } = true;
+        public static DateTime LastUpdateCheck { get; private set; } = DateTime.MinValue;
 
         public static void Load()
         {
@@ -32,6 +37,10 @@ namespace FocusCell
                 int mode = Read(key, nameof(Mode), 0);
                 Mode = mode >= 0 && mode <= 2 ? (HighlightMode)mode : HighlightMode.Both;
                 Shortcut = Read(key, nameof(Shortcut), 0) != 0;
+                AutoUpdate = Read(key, nameof(AutoUpdate), 1) != 0;
+                if (key.GetValue(nameof(LastUpdateCheck)) is string last &&
+                    DateTime.TryParse(last, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind, out var time))
+                    LastUpdateCheck = time;
             }
         }
 
@@ -40,6 +49,14 @@ namespace FocusCell
         public static void SetAlpha(byte value) { Alpha = value; Write(nameof(Alpha), value); }
         public static void SetMode(HighlightMode value) { Mode = value; Write(nameof(Mode), (int)value); }
         public static void SetShortcut(bool value) { Shortcut = value; Write(nameof(Shortcut), value ? 1 : 0); }
+        public static void SetAutoUpdate(bool value) { AutoUpdate = value; Write(nameof(AutoUpdate), value ? 1 : 0); }
+
+        public static void SetLastUpdateCheck(DateTime utc)
+        {
+            LastUpdateCheck = utc;
+            using (var key = Registry.CurrentUser.CreateSubKey(KeyPath))
+                key.SetValue(nameof(LastUpdateCheck), utc.ToString("o", CultureInfo.InvariantCulture), RegistryValueKind.String);
+        }
 
         /// <summary>Back to the defaults; the on/off state is kept.</summary>
         public static void ResetLook()

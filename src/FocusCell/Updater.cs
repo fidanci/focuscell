@@ -1,0 +1,199 @@
+using System;
+using System.IO;
+using System.Net;
+using System.Reflection;
+using System.Runtime.Serialization;
+using System.Runtime.Serialization.Json;
+using System.Security.Cryptography;
+using System.Text;
+using System.Text.RegularExpressions;
+using System.Threading;
+using ExcelDna.Integration;
+using Microsoft.Win32;
+
+namespace FocusCell
+{
+    /// <summary>
+    /// Keeps the installed add-in up to date from GitHub Releases.
+    ///
+    /// Once a day, on a background thread, it asks GitHub for the latest release. If that release is
+    /// newer, it downloads the add-in for this Excel's bitness and its signature. The signature must
+    /// verify against a key built into this file (see tools/Publish-Release.ps1), over the version,
+    /// the file name and the file's bytes, so a changed file, an older version or the other bitness's
+    /// file is refused. A verified file replaces the installed one in place; Excel loads it the next
+    /// time it starts. Any failure leaves the installed add-in as it is and is tried again next day.
+    /// </summary>
+    internal static class Updater
+    {
+        private const string Repository = "fidanci/focuscell";
+        private const int MaxDownloadBytes = 20 * 1024 * 1024;
+        private const int TimeoutMs = 30000;
+        private static readonly TimeSpan CheckInterval = TimeSpan.FromHours(24);
+
+        // Public keys of the release signing key. To change keys, ship a release that lists both the
+        // old and the new key, sign later releases with the new key, then remove the old one.
+        private static readonly string[] PublicKeys =
+        {
+            "<RSAKeyValue><Modulus>nHKVuNJtqUJvmfZwXqrS/e8Hdzk0Lhq0cuseVnBmvkSL8uhmx6CUbNwH5UlQtT2LBjeCjgPSwkVhZ45aIQvl8Oc05YQlqMB2biQHvP98sukSDwBoY4/StM2HBKJoUuorNTZoz/zx+2+BVZSC8Av2vBkNVHaE09XfoV2S8YN8ZqRd/3t82BZP7dHgN6cxntBgQgDWdVehX6XeGrx8CaF+rU9uD05mCzSZzotQ0GbcgeMXXXNNWzPQpQGRuUhCYfOB2P5D1zMEFnWZdU3jBsvxbQhdkkD41w9+T4zXPtrJRqpfdKOyhXVyJIxuXYfg+48qhH5r7jiT3VLuGcDfy1d0CGWNGj6z8GZzWVC0q0Csq2GanzYoGayphZdXJvYZuuyK5qSpuGdk9X0OwiGzyWwQb+8OgNK1LfkndVUciF+0kKwAAFF/4666vvbvxpQ0Cp6oKZP5guySvlwgxI4DDT8/ngDqiniPibcdr1r4sPxqlHAoeSi08DCmCHj79vJvLh5J</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>",
+        };
+
+        private static readonly Regex TagPattern = new Regex(@"^v(0|[1-9]\d{0,4})\.(0|[1-9]\d{0,4})\.(0|[1-9]\d{0,4})$");
+
+        private static string ApiUrl = "https://api.github.com/repos/" + Repository + "/releases/latest";
+        private static string DownloadBase = "https://github.com/" + Repository + "/releases/download/";
+        private static string[] Keys = PublicKeys;
+
+        /// <summary>Version of an update that has been installed and takes effect when Excel restarts.</summary>
+        public static string PendingVersion { get; private set; }
+
+        public static Version CurrentVersion => Assembly.GetExecutingAssembly().GetName().Version;
+
+        public static void Start()
+        {
+            string xll = ExcelDnaUtil.XllPath;
+            DeleteQuietly(xll + ".old");
+            DeleteQuietly(xll + ".new");
+#if DEBUG
+            UseDevServer();
+#endif
+            if (!Settings.AutoUpdate || DateTime.UtcNow - Settings.LastUpdateCheck < CheckInterval) return;
+
+            var thread = new Thread(() => Run(xll)) { IsBackground = true, Priority = ThreadPriority.BelowNormal, Name = "FocusCell update" };
+            thread.Start();
+        }
+
+        private static void Run(string xll)
+        {
+            try
+            {
+                Settings.SetLastUpdateCheck(DateTime.UtcNow);
+                string version = LatestVersion();
+                if (version == null || new Version(version) <= CurrentVersion) return;
+
+                string asset = Environment.Is64BitProcess ? "FocusCell64.xll" : "FocusCell32.xll";
+                string url = DownloadBase + "v" + version + "/" + asset;
+                byte[] file = Download(url, MaxDownloadBytes);
+                byte[] signature = Convert.FromBase64String(Encoding.ASCII.GetString(Download(url + ".sig", 4096)).Trim());
+                if (!Verify(version, asset, file, signature))
+                {
+                    Log.Write("update: signature check failed for " + version);
+                    return;
+                }
+
+                Install(xll, file);
+                PendingVersion = version;
+                Log.Write("update: installed " + version);
+                ExcelAsyncUtil.QueueAsMacro(Ribbon.Invalidate);
+            }
+            catch (Exception ex)
+            {
+                // Offline, blocked by a proxy, a read-only folder: try again on a later day.
+                Log.Write("update: " + ex.GetType().Name + ": " + ex.Message);
+            }
+        }
+
+        private static string LatestVersion()
+        {
+            Release release;
+            using (var stream = new MemoryStream(Download(ApiUrl, 1024 * 1024)))
+                release = (Release)new DataContractJsonSerializer(typeof(Release)).ReadObject(stream);
+            var match = TagPattern.Match(release?.TagName ?? string.Empty);
+            return match.Success ? match.Value.Substring(1) : null;
+        }
+
+        /// <summary>The signed bytes: UTF-8 "FocusCell|version|asset|" followed by the file.</summary>
+        internal static bool Verify(string version, string asset, byte[] file, byte[] signature)
+        {
+            byte[] prefix = Encoding.UTF8.GetBytes("FocusCell|" + version + "|" + asset + "|");
+            byte[] payload = new byte[prefix.Length + file.Length];
+            Buffer.BlockCopy(prefix, 0, payload, 0, prefix.Length);
+            Buffer.BlockCopy(file, 0, payload, prefix.Length, file.Length);
+
+            foreach (string key in Keys)
+            {
+                using (var rsa = new RSACng())
+                {
+                    rsa.FromXmlString(key);
+                    if (rsa.VerifyData(payload, signature, HashAlgorithmName.SHA256, RSASignaturePadding.Pss)) return true;
+                }
+            }
+            return false;
+        }
+
+        /// <summary>
+        /// Puts the new file in place of the running one. Windows allows replacing a loaded DLL because
+        /// File.Replace renames it to the backup name first; the backup is deleted at the next start.
+        /// </summary>
+        private static void Install(string xll, byte[] file)
+        {
+            using (var mutex = new Mutex(false, @"Local\FocusCellUpdate"))
+            {
+                if (!mutex.WaitOne(0)) return; // another Excel is updating
+                try
+                {
+                    string staged = xll + ".new";
+                    string backup = xll + ".old";
+                    File.WriteAllBytes(staged, file);
+                    if (File.Exists(backup)) File.Delete(backup); // fails if another Excel still runs it: retry later
+                    File.Replace(staged, xll, backup);
+                }
+                finally
+                {
+                    mutex.ReleaseMutex();
+                }
+            }
+        }
+
+        private static byte[] Download(string url, int maxBytes)
+        {
+            var request = (HttpWebRequest)WebRequest.Create(url);
+            request.UserAgent = "FocusCell/" + CurrentVersion;
+            request.Accept = url == ApiUrl ? "application/vnd.github+json" : "application/octet-stream";
+            request.Timeout = TimeoutMs;
+            request.ReadWriteTimeout = TimeoutMs;
+            request.AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate;
+
+            using (var response = (HttpWebResponse)request.GetResponse())
+            using (var stream = response.GetResponseStream())
+            using (var buffer = new MemoryStream())
+            {
+                if (response.ContentLength > maxBytes) throw new InvalidDataException("download too large");
+                var chunk = new byte[81920];
+                int read;
+                while ((read = stream.Read(chunk, 0, chunk.Length)) > 0)
+                {
+                    if (buffer.Length + read > maxBytes) throw new InvalidDataException("download too large");
+                    buffer.Write(chunk, 0, read);
+                }
+                return buffer.ToArray();
+            }
+        }
+
+        private static void DeleteQuietly(string path)
+        {
+            try { if (File.Exists(path)) File.Delete(path); }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
+        }
+
+#if DEBUG
+        /// <summary>Dev builds only: test against a local server and a test key instead of GitHub.</summary>
+        private static void UseDevServer()
+        {
+            using (var key = Registry.CurrentUser.OpenSubKey(@"Software\FocusCell\Dev"))
+            {
+                if (!(key?.GetValue("UpdateServer") is string server) || !(key.GetValue("UpdateKey") is string publicKey)) return;
+                ApiUrl = server + "/latest";
+                DownloadBase = server + "/download/";
+                Keys = new[] { publicKey };
+            }
+        }
+#endif
+
+        [DataContract]
+        private sealed class Release
+        {
+            [DataMember(Name = "tag_name")] public string TagName { get; set; }
+        }
+    }
+}

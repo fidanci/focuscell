@@ -9,6 +9,8 @@ namespace FocusCell
         public void AutoOpen()
         {
             Settings.Load();
+            Log.Write("AutoOpen " + Updater.CurrentVersion);
+            Updater.Start();
             // Wait until Excel is ready for object-model calls before hooking events.
             ExcelAsyncUtil.QueueAsMacro(() => Controller.Start((Excel.Application)ExcelDnaUtil.Application));
         }

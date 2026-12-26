@@ -39,6 +39,8 @@ namespace FocusCell
                     getPressed='GetPressed' onAction='OnToggle' />
           <button id='ResetLook' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                   imageMso='Undo' onAction='OnReset' />
+          <checkBox id='AutoUpdateCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
         </group>
       </tab>
     </tabs>
@@ -84,6 +86,7 @@ namespace FocusCell
                 case "ModeDropDown": return Strings.ModeLabel;
                 case "ResetLook": return Strings.ResetLabel;
                 case "ShortcutCheck": return Strings.ShortcutLabel;
+                case "AutoUpdateCheck": return Strings.AutoUpdateLabel;
                 default: return string.Empty;
             }
         }
@@ -96,6 +99,7 @@ namespace FocusCell
                 case "ColorGallery": return Strings.ColorTip;
                 case "ResetLook": return Strings.ResetTip;
                 case "ShortcutCheck": return Strings.ShortcutTip;
+                case "AutoUpdateCheck": return AutoUpdateTip();
                 default: return string.Empty;
             }
         }
@@ -103,8 +107,23 @@ namespace FocusCell
         public object GetImage(IRibbonControl control) =>
             control.Id == "ColorGallery" ? Icons.Swatch(Settings.Color, 32) : Icons.Crosshair(Settings.Color, Settings.Alpha);
 
-        public bool GetPressed(IRibbonControl control) =>
-            control.Id == "ShortcutCheck" ? Settings.Shortcut : Settings.Enabled;
+        public bool GetPressed(IRibbonControl control)
+        {
+            switch (control.Id)
+            {
+                case "ShortcutCheck": return Settings.Shortcut;
+                case "AutoUpdateCheck": return Settings.AutoUpdate;
+                default: return Settings.Enabled;
+            }
+        }
+
+        private static string AutoUpdateTip()
+        {
+            var current = Updater.CurrentVersion;
+            string version = current.Major + "." + current.Minor + "." + current.Build;
+            string status = Updater.PendingVersion != null ? Strings.UpdatePending(Updater.PendingVersion) : Strings.VersionLine(version);
+            return Strings.AutoUpdateTip + "\n\n" + status;
+        }
 
         public int GetItemCount(IRibbonControl control)
         {
@@ -142,8 +161,12 @@ namespace FocusCell
 
         public void OnToggle(IRibbonControl control, bool pressed)
         {
-            if (control.Id == "ShortcutCheck") Settings.SetShortcut(pressed);
-            else Settings.SetEnabled(pressed);
+            switch (control.Id)
+            {
+                case "ShortcutCheck": Settings.SetShortcut(pressed); break;
+                case "AutoUpdateCheck": Settings.SetAutoUpdate(pressed); break;
+                default: Settings.SetEnabled(pressed); break;
+            }
             Changed();
         }
 
