@@ -1,4 +1,4 @@
-**What's new:** automatic updates work now. v1.0.0 and v1.0.1 could not connect to GitHub, so if you have one of them, install this version by hand once (same steps as the first install). Later versions install themselves.
+**What's new:** FocusCell now speaks Excel's language. The ribbon, menus and messages appear in whatever language your Excel uses, in 105 languages. If you have v1.0.2, this update installs itself. If you have v1.0.0 or v1.0.1, install this version by hand once (same steps as the first install).
 
 **FocusCell64.xll** — 64-bit Office (most installs) · **FocusCell32.xll** — 32-bit Office
 
@@ -8,7 +8,7 @@ Installation steps (Turkish and English) are in the [README](https://github.com/
 
 ---
 
-**Yenilikler:** Otomatik güncelleme artık çalışıyor. v1.0.0 ve v1.0.1 GitHub'a bağlanamıyordu. Bu sürümlerden birini kullanıyorsanız bu sürümü bir kez elle kurun (ilk kurulumla aynı adımlar). Sonraki sürümler kendiliğinden kurulur.
+**Yenilikler:** FocusCell artık Excel'in dilini konuşuyor. Şerit, menüler ve mesajlar Excel hangi dildeyse o dilde görünür (105 dil). v1.0.2 kullanıyorsanız bu güncelleme kendiliğinden kurulur. v1.0.0 veya v1.0.1 kullanıyorsanız bu sürümü bir kez elle kurun (ilk kurulumla aynı adımlar).
 
 **FocusCell64.xll**: 64 bit Office için (kurulumların çoğu böyledir) · **FocusCell32.xll**: 32 bit Office için
 
