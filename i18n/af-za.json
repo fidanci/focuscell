@@ -33,6 +33,9 @@
     "BookOffTip": "Geen uitlig op enige blad van hierdie werkboek nie. Op hierdie rekenaar gestoor, nie in die werkboek nie.",
     "SelectionLabel": "Hele keuse",
     "SelectionTip": "As verskeie selle gekies is, lig al hul rye en kolomme uit.",
+    "AlwaysLabel": "Altyd",
+    "SearchOnlyLabel": "Slegs tydens soek",
+    "SearchOnlyTip": "Wys die uitlig net terwyl Soek en Vervang oop is.",
     "Opacity": [
       "Lig",
       "Normaal (Excel)",

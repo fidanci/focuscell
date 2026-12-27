@@ -33,6 +33,9 @@
     "BookOffTip": "Na nobenem listu tega delovnega zvezka ni poudarka. Shranjeno v tem računalniku, ne v delovnem zvezku.",
     "SelectionLabel": "Celoten izbor",
     "SelectionTip": "Ko je izbranih več celic, poudari vse njihove vrstice in stolpce.",
+    "AlwaysLabel": "Vedno",
+    "SearchOnlyLabel": "Samo med iskanjem",
+    "SearchOnlyTip": "Poudarek prikaže samo, dokler je odprto Iskanje in zamenjava.",
     "Opacity": [
       "Rahlo",
       "Običajno (Excel)",

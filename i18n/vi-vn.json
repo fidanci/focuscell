@@ -33,6 +33,9 @@
     "BookOffTip": "Không tô sáng trên trang tính nào của sổ làm việc này. Lưu trên máy tính này, không lưu trong sổ làm việc.",
     "SelectionLabel": "Toàn bộ vùng chọn",
     "SelectionTip": "Khi chọn nhiều ô, tô sáng tất cả các hàng và cột của chúng.",
+    "AlwaysLabel": "Luôn luôn",
+    "SearchOnlyLabel": "Chỉ khi tìm kiếm",
+    "SearchOnlyTip": "Chỉ hiện tô sáng khi Tìm và Thay thế đang mở.",
     "Opacity": [
       "Nhạt",
       "Bình thường (Excel)",

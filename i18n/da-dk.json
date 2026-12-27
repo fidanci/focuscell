@@ -33,6 +33,9 @@
     "BookOffTip": "Ingen fremhævning på nogen ark i denne projektmappe. Gemmes på denne computer, ikke i projektmappen.",
     "SelectionLabel": "Hele markeringen",
     "SelectionTip": "Når flere celler er markeret, fremhæves alle deres rækker og kolonner.",
+    "AlwaysLabel": "Altid",
+    "SearchOnlyLabel": "Kun ved søgning",
+    "SearchOnlyTip": "Viser kun fremhævningen, mens Søg og erstat er åben.",
     "Opacity": [
       "Let",
       "Normal (Excel)",

@@ -33,6 +33,9 @@
     "BookOffTip": "Babu haskakawa a kowane shafi na wannan littafin aiki. Ana adana shi a wannan kwamfuta, ba a littafin aiki ba.",
     "SelectionLabel": "Duk zaɓin",
     "SelectionTip": "Idan an zaɓi sel da yawa, yana haskaka dukan layukansu da ginshiƙansu.",
+    "AlwaysLabel": "Koyaushe",
+    "SearchOnlyLabel": "Sai lokacin nema",
+    "SearchOnlyTip": "Yana nuna haskakawa ne kawai lokacin da Nemo ka Musanya yake buɗe.",
     "Opacity": [
       "Mara ƙarfi",
       "Na al'ada (Excel)",

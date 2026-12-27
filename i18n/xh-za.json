@@ -33,6 +33,9 @@
     "BookOffTip": "Akukho kuqaqambisa kulo naliphi na iphepha lale ncwadi yokusebenza. Igcinwa kule khompyutha, hayi kwincwadi yokusebenza.",
     "SelectionLabel": "Ukhetho lonke",
     "SelectionTip": "Xa kukhethwe iiseli ezininzi, iqaqambisa yonke imiqolo neekholamu zazo.",
+    "AlwaysLabel": "Rhoqo",
+    "SearchOnlyLabel": "Xa ukhangela kuphela",
+    "SearchOnlyTip": "Ibonisa ukuqaqambisa kuphela xa uFumana kwaye Utshintshe evuliwe.",
     "Opacity": [
       "Lula",
       "Eqhelekileyo (Excel)",

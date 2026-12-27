@@ -33,6 +33,9 @@
     "BookOffTip": "Sen realce en ningunha folla deste libro. Gárdase neste computador, non no libro.",
     "SelectionLabel": "Toda a selección",
     "SelectionTip": "Cando hai varias celas seleccionadas, realza todas as súas filas e columnas.",
+    "AlwaysLabel": "Sempre",
+    "SearchOnlyLabel": "Só ao buscar",
+    "SearchOnlyTip": "Mostra o realce só mentres Buscar e substituír está aberto.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

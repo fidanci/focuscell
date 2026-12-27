@@ -33,6 +33,9 @@
     "BookOffTip": "Sin resaltado en ninguna hoja de este libro. Se guarda en este equipo, no en el libro.",
     "SelectionLabel": "Toda la selección",
     "SelectionTip": "Cuando hay varias celdas seleccionadas, resalta todas sus filas y columnas.",
+    "AlwaysLabel": "Siempre",
+    "SearchOnlyLabel": "Solo al buscar",
+    "SearchOnlyTip": "Muestra el resaltado solo mientras Buscar y reemplazar está abierto.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

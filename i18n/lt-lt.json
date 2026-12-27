@@ -33,6 +33,9 @@
     "BookOffTip": "Jokiame šios darbaknygės lape paryškinimo nėra. Įrašoma šiame kompiuteryje, ne darbaknygėje.",
     "SelectionLabel": "Visa žymė",
     "SelectionTip": "Kai pažymėti keli langeliai, paryškina visas jų eilutes ir stulpelius.",
+    "AlwaysLabel": "Visada",
+    "SearchOnlyLabel": "Tik ieškant",
+    "SearchOnlyTip": "Paryškinimas rodomas tik tada, kai atidarytas langas „Ieškoti ir pakeisti“.",
     "Opacity": [
       "Silpnas",
       "Įprastas (Excel)",

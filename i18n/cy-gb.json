@@ -33,6 +33,9 @@
     "BookOffTip": "Dim amlygu ar unrhyw ddalen yn y llyfr gwaith hwn. Wedi'i gadw ar y cyfrifiadur hwn, nid yn y llyfr gwaith.",
     "SelectionLabel": "Y dewis cyfan",
     "SelectionTip": "Pan fydd sawl cell wedi'u dewis, amlygu eu holl resi a cholofnau.",
+    "AlwaysLabel": "Bob amser",
+    "SearchOnlyLabel": "Wrth chwilio yn unig",
+    "SearchOnlyTip": "Dangos yr amlygu dim ond tra bo Canfod a Disodli ar agor.",
     "Opacity": [
       "Ysgafn",
       "Arferol (Excel)",

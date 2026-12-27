@@ -33,6 +33,9 @@
     "BookOffTip": "No highlight on any sheet of this workbook. Saved on this computer, not in the workbook.",
     "SelectionLabel": "Whole selection",
     "SelectionTip": "When several cells are selected, highlight all of their rows and columns.",
+    "AlwaysLabel": "Always",
+    "SearchOnlyLabel": "Only while searching",
+    "SearchOnlyTip": "Show the highlight only while Find and Replace is open.",
     "Opacity": [
       "Light",
       "Normal (Excel)",

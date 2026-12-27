@@ -33,6 +33,9 @@
     "BookOffTip": "Keng Markéierung op iergendengem Blat vun dëser Aarbechtsmapp. Op dësem Computer gespäichert, net an der Aarbechtsmapp.",
     "SelectionLabel": "Ganz Auswiel",
     "SelectionTip": "Wa méi Zelle gewielt sinn, ginn all hir Zeilen a Kolonnen markéiert.",
+    "AlwaysLabel": "Ëmmer",
+    "SearchOnlyLabel": "Just beim Sichen",
+    "SearchOnlyTip": "Weist d'Markéierung just, soulaang „Sichen an Ersetzen“ op ass.",
     "Opacity": [
       "Liicht",
       "Normal (Excel)",

@@ -33,6 +33,9 @@
     "BookOffTip": "Hakuna kuangazia kwenye laha yoyote ya kitabu hiki cha kazi. Huhifadhiwa kwenye kompyuta hii, si kwenye kitabu cha kazi.",
     "SelectionLabel": "Uteuzi wote",
     "SelectionTip": "Visanduku kadhaa vikiteuliwa, huangazia safu mlalo na safu wima zao zote.",
+    "AlwaysLabel": "Kila mara",
+    "SearchOnlyLabel": "Wakati wa kutafuta tu",
+    "SearchOnlyTip": "Huonyesha kuangazia tu wakati Tafuta na Ubadilishe imefunguliwa.",
     "Opacity": [
       "Hafifu",
       "Kawaida (Excel)",

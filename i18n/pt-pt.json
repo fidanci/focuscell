@@ -33,6 +33,9 @@
     "BookOffTip": "Sem realce em nenhuma folha deste livro. Guardado neste computador, não no livro.",
     "SelectionLabel": "Toda a seleção",
     "SelectionTip": "Quando estão selecionadas várias células, realça todas as respetivas linhas e colunas.",
+    "AlwaysLabel": "Sempre",
+    "SearchOnlyLabel": "Só ao procurar",
+    "SearchOnlyTip": "Mostra o realce apenas enquanto Localizar e Substituir estiver aberto.",
     "Opacity": [
       "Ligeira",
       "Normal (Excel)",

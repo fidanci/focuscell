@@ -33,6 +33,9 @@
     "BookOffTip": "L-ebda enfasi fl-ebda folja ta' dan il-workbook. Issalvat f'dan il-kompjuter, mhux fil-workbook.",
     "SelectionLabel": "L-għażla kollha",
     "SelectionTip": "Meta jintgħażlu diversi ċelel, jenfasizza r-ringieli u l-kolonni kollha tagħhom.",
+    "AlwaysLabel": "Dejjem",
+    "SearchOnlyLabel": "Waqt it-tfittxija biss",
+    "SearchOnlyTip": "Juri l-enfasi biss waqt li Sib u Ibdel ikun miftuħ.",
     "Opacity": [
       "Ħafifa",
       "Normali (Excel)",

@@ -33,6 +33,9 @@
     "BookOffTip": "Nevienā šīs darbgrāmatas lapā nav izcēluma. Saglabāts šajā datorā, nevis darbgrāmatā.",
     "SelectionLabel": "Visa atlase",
     "SelectionTip": "Ja atlasītas vairākas šūnas, izceļ visas to rindas un kolonnas.",
+    "AlwaysLabel": "Vienmēr",
+    "SearchOnlyLabel": "Tikai meklējot",
+    "SearchOnlyTip": "Rāda izcēlumu tikai tad, kad ir atvērts logs “Atrast un aizstāt”.",
     "Opacity": [
       "Viegla",
       "Parasta (Excel)",

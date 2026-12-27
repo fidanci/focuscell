@@ -33,6 +33,9 @@
     "BookOffTip": "Na žádném listu tohoto sešitu se nezvýrazňuje. Uloženo v tomto počítači, ne v sešitu.",
     "SelectionLabel": "Celý výběr",
     "SelectionTip": "Když je vybráno více buněk, zvýrazní všechny jejich řádky a sloupce.",
+    "AlwaysLabel": "Vždy",
+    "SearchOnlyLabel": "Jen při hledání",
+    "SearchOnlyTip": "Zvýraznění se zobrazí jen při otevřeném dialogu Najít a nahradit.",
     "Opacity": [
       "Slabé",
       "Normální (Excel)",

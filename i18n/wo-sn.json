@@ -33,6 +33,9 @@
     "BookOffTip": "Amul leeral ci benn xët ci téereb liggéey bii. Dañuy denc ci ordinatëer bii, du ci téereb liggéey bi.",
     "SelectionLabel": "Tànn bi yépp",
     "SelectionTip": "Bu ñu tànnee ay xaana yu bari, day leeral seeni rëdd ak seeni kolonn yépp.",
+    "AlwaysLabel": "Saa su nekk",
+    "SearchOnlyLabel": "Bu ñuy seet rekk",
+    "SearchOnlyTip": "Day wone leeral bi rekk bu Seet ak Wuutal ubbeekoo.",
     "Opacity": [
       "Woyof",
       "Bu baax (Excel)",

@@ -33,6 +33,9 @@
     "BookOffTip": "Tidak ada sorotan di lembar mana pun dalam buku kerja ini. Disimpan di komputer ini, bukan di buku kerja.",
     "SelectionLabel": "Seluruh pilihan",
     "SelectionTip": "Saat beberapa sel dipilih, sorot semua baris dan kolomnya.",
+    "AlwaysLabel": "Selalu",
+    "SearchOnlyLabel": "Hanya saat mencari",
+    "SearchOnlyTip": "Tampilkan sorotan hanya saat Temukan dan Ganti terbuka.",
     "Opacity": [
       "Ringan",
       "Normal (Excel)",

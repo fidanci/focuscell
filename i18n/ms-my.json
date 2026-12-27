@@ -33,6 +33,9 @@
   "BookOffTip": "Tiada serlahan pada mana-mana helaian buku kerja ini. Disimpan pada komputer ini, bukan dalam buku kerja.",
   "SelectionLabel": "Seluruh pilihan",
   "SelectionTip": "Apabila beberapa sel dipilih, serlahkan semua baris dan lajurnya.",
+  "AlwaysLabel": "Sentiasa",
+  "SearchOnlyLabel": "Hanya semasa mencari",
+  "SearchOnlyTip": "Tunjukkan serlahan hanya semasa Cari dan Ganti dibuka.",
   "Opacity": [
    "Ringan",
    "Biasa (Excel)",

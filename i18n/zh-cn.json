@@ -33,6 +33,9 @@
     "BookOffTip": "此工作簿的所有工作表都不突出显示。设置保存在此计算机上，而不是工作簿中。",
     "SelectionLabel": "整个选定区域",
     "SelectionTip": "选中多个单元格时，突出显示它们的所有行和列。",
+    "AlwaysLabel": "始终",
+    "SearchOnlyLabel": "仅在查找时",
+    "SearchOnlyTip": "仅在“查找和替换”打开时显示突出显示。",
     "Opacity": [
       "浅",
       "正常 (Excel)",

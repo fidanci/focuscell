@@ -33,6 +33,9 @@
     "BookOffTip": "Tämän työkirjan taulukoissa ei korosteta. Tallennetaan tähän tietokoneeseen, ei työkirjaan.",
     "SelectionLabel": "Koko valinta",
     "SelectionTip": "Kun valittuna on useita soluja, korostaa kaikki niiden rivit ja sarakkeet.",
+    "AlwaysLabel": "Aina",
+    "SearchOnlyLabel": "Vain haettaessa",
+    "SearchOnlyTip": "Näyttää korostuksen vain, kun Etsi ja korvaa on auki.",
     "Opacity": [
       "Kevyt",
       "Normaali (Excel)",

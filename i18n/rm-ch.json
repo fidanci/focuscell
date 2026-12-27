@@ -33,6 +33,9 @@
     "BookOffTip": "Nagina accentuaziun sin ils fegls da quest cudesch da lavur. Memorisà sin quest computer, betg en il cudesch da lavur.",
     "SelectionLabel": "Entira selecziun",
     "SelectionTip": "Sche pliras cellas èn selecziunadas, vegnan tut lur lingias e colonnas accentuadas.",
+    "AlwaysLabel": "Adina",
+    "SearchOnlyLabel": "Mo durant tschertgar",
+    "SearchOnlyTip": "Mussa l'accentuaziun mo durant che Tschertgar e remplazzar è avert.",
     "Opacity": [
       "Levs",
       "Normal (Excel)",

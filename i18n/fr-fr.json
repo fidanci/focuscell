@@ -33,6 +33,9 @@
     "BookOffTip": "Aucune surbrillance sur les feuilles de ce classeur. Enregistré sur cet ordinateur, pas dans le classeur.",
     "SelectionLabel": "Toute la sélection",
     "SelectionTip": "Lorsque plusieurs cellules sont sélectionnées, met en surbrillance toutes leurs lignes et colonnes.",
+    "AlwaysLabel": "Toujours",
+    "SearchOnlyLabel": "Seulement pendant la recherche",
+    "SearchOnlyTip": "Affiche la surbrillance uniquement lorsque Rechercher et remplacer est ouvert.",
     "Opacity": [
       "Légère",
       "Normale (Excel)",

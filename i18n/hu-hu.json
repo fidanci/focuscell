@@ -33,6 +33,9 @@
     "BookOffTip": "A munkafüzet egyik munkalapján sincs kiemelés. Ezen a számítógépen tárolódik, nem a munkafüzetben.",
     "SelectionLabel": "Teljes kijelölés",
     "SelectionTip": "Ha több cella van kijelölve, az összes sorukat és oszlopukat kiemeli.",
+    "AlwaysLabel": "Mindig",
+    "SearchOnlyLabel": "Csak kereséskor",
+    "SearchOnlyTip": "Csak akkor jelenik meg a kiemelés, amikor a Keresés és csere nyitva van.",
     "Opacity": [
       "Halvány",
       "Normál (Excel)",

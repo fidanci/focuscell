@@ -33,6 +33,9 @@
     "BookOffTip": "Ingen markering på något blad i den här arbetsboken. Sparas på den här datorn, inte i arbetsboken.",
     "SelectionLabel": "Hela markeringen",
     "SelectionTip": "När flera celler är markerade markeras alla deras rader och kolumner.",
+    "AlwaysLabel": "Alltid",
+    "SearchOnlyLabel": "Bara vid sökning",
+    "SearchOnlyTip": "Visar markeringen bara medan Sök och ersätt är öppet.",
     "Opacity": [
       "Lätt",
       "Normal (Excel)",

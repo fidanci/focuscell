@@ -33,6 +33,9 @@
     "BookOffTip": "Fără evidențiere în nicio foaie a acestui registru de lucru. Salvat pe acest computer, nu în registrul de lucru.",
     "SelectionLabel": "Toată selecția",
     "SelectionTip": "Când sunt selectate mai multe celule, evidențiază toate rândurile și coloanele lor.",
+    "AlwaysLabel": "Întotdeauna",
+    "SearchOnlyLabel": "Doar la căutare",
+    "SearchOnlyTip": "Afișează evidențierea doar cât timp Găsire și înlocuire este deschisă.",
     "Opacity": [
       "Slabă",
       "Normală (Excel)",

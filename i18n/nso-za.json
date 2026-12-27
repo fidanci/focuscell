@@ -33,6 +33,9 @@
   "BookOffTip": "Ga go na go gatelela letlakaleng lefe goba lefe la puku ye ya mošomo. E bolokwa khomphutheng ye, e sego pukung ya mošomo.",
   "SelectionLabel": "Kgetho ka moka",
   "SelectionTip": "Ge go kgethilwe disele tše mmalwa, e gatelela methaladi le dikholomo tša tšona ka moka.",
+  "AlwaysLabel": "Ka mehla",
+  "SearchOnlyLabel": "Fela ge go nyakwa",
+  "SearchOnlyTip": "E bontšha go gatelela fela ge Hwetša le Tšeela legato e bulegile.",
   "Opacity": [
    "Bonolo",
    "Tlwaelegilego (Excel)",

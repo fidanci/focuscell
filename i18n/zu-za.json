@@ -33,6 +33,9 @@
     "BookOffTip": "Akukho kugqamisa kunoma yiliphi ishidi lale ncwadi yokusebenza. Kugcinwa kule khompyutha, hhayi encwadini yokusebenza.",
     "SelectionLabel": "Ukukhetha konke",
     "SelectionTip": "Uma kukhethwe amaseli amaningi, igqamisa yonke imigqa namakholomu awo.",
+    "AlwaysLabel": "Njalo",
+    "SearchOnlyLabel": "Lapho kuseshwa kuphela",
+    "SearchOnlyTip": "Ibonisa ukugqamisa kuphela lapho Thola futhi Ushintshe kuvuliwe.",
     "Opacity": [
       "Kancane",
       "Okujwayelekile (Excel)",

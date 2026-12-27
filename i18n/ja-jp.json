@@ -33,6 +33,9 @@
     "BookOffTip": "このブックのどのシートでも強調表示しません。設定はブックではなく、このコンピューターに保存されます。",
     "SelectionLabel": "選択範囲全体",
     "SelectionTip": "複数のセルを選択しているときは、その行と列をすべて強調表示します。",
+    "AlwaysLabel": "常に",
+    "SearchOnlyLabel": "検索中のみ",
+    "SearchOnlyTip": "[検索と置換] が開いているときだけ強調表示します。",
     "Opacity": [
       "薄い",
       "標準 (Excel)",

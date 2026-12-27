@@ -33,6 +33,9 @@
     "BookOffTip": "Engin áhersla á neinni síðu þessarar vinnubókar. Vistað í þessari tölvu, ekki í vinnubókinni.",
     "SelectionLabel": "Allt valið",
     "SelectionTip": "Þegar mörg hólf eru valin eru allar línur þeirra og dálkar auðkenndir.",
+    "AlwaysLabel": "Alltaf",
+    "SearchOnlyLabel": "Aðeins við leit",
+    "SearchOnlyTip": "Sýnir áhersluna aðeins á meðan Leita og skipta út er opið.",
     "Opacity": [
       "Létt",
       "Venjulegt (Excel)",

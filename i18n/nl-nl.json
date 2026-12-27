@@ -33,6 +33,9 @@
     "BookOffTip": "Geen markering op de bladen van deze werkmap. Opgeslagen op deze computer, niet in de werkmap.",
     "SelectionLabel": "Hele selectie",
     "SelectionTip": "Als meerdere cellen zijn geselecteerd, worden al hun rijen en kolommen gemarkeerd.",
+    "AlwaysLabel": "Altijd",
+    "SearchOnlyLabel": "Alleen tijdens zoeken",
+    "SearchOnlyTip": "Toont de markering alleen zolang Zoeken en vervangen open is.",
     "Opacity": [
       "Licht",
       "Normaal (Excel)",

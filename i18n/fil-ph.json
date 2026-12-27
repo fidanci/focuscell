@@ -33,6 +33,9 @@
     "BookOffTip": "Walang highlight sa alinmang sheet ng workbook na ito. Naka-save sa computer na ito, hindi sa workbook.",
     "SelectionLabel": "Buong pinili",
     "SelectionTip": "Kapag maraming cell ang napili, ini-highlight ang lahat ng kanilang row at column.",
+    "AlwaysLabel": "Palagi",
+    "SearchOnlyLabel": "Kapag naghahanap lang",
+    "SearchOnlyTip": "Ipakita lang ang highlight habang nakabukas ang Hanapin at Palitan.",
     "Opacity": [
       "Mahina",
       "Normal (Excel)",

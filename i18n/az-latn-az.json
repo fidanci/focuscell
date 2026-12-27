@@ -33,6 +33,9 @@
     "BookOffTip": "Bu iş kitabının heç bir vərəqində vurğu yoxdur. İş kitabında deyil, bu kompüterdə saxlanılır.",
     "SelectionLabel": "Bütün seçim",
     "SelectionTip": "Bir neçə xana seçildikdə onların bütün sətir və sütunlarını vurğulayır.",
+    "AlwaysLabel": "Həmişə",
+    "SearchOnlyLabel": "Yalnız axtarışda",
+    "SearchOnlyTip": "Vurğunu yalnız Tap və Əvəz et açıq olanda göstərir.",
     "Opacity": [
       "Zəif",
       "Normal (Excel)",

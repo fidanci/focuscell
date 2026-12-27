@@ -33,6 +33,9 @@
     "BookOffTip": "Brak wyróżnienia w żadnym arkuszu tego skoroszytu. Zapisywane na tym komputerze, nie w skoroszycie.",
     "SelectionLabel": "Całe zaznaczenie",
     "SelectionTip": "Gdy zaznaczono kilka komórek, wyróżnia wszystkie ich wiersze i kolumny.",
+    "AlwaysLabel": "Zawsze",
+    "SearchOnlyLabel": "Tylko podczas wyszukiwania",
+    "SearchOnlyTip": "Pokazuje wyróżnienie tylko wtedy, gdy okno Znajdowanie i zamienianie jest otwarte.",
     "Opacity": [
       "Lekkie",
       "Normalne (Excel)",

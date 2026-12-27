@@ -33,6 +33,9 @@
     "BookOffTip": "Enweghị nkọwapụta na mpempe ọ bụla nke akwụkwọ ọrụ a. A na-echekwa ya na kọmputa a, ọ bụghị n'akwụkwọ ọrụ.",
     "SelectionLabel": "Nhọrọ niile",
     "SelectionTip": "Mgbe a họrọ ọtụtụ sel, na-akọwapụta ahịrị na kọlụm ha niile.",
+    "AlwaysLabel": "Mgbe niile",
+    "SearchOnlyLabel": "Naanị mgbe a na-achọ",
+    "SearchOnlyTip": "Na-egosi nkọwapụta naanị mgbe Chọta ma Dochie meghere.",
     "Opacity": [
       "Dị nro",
       "Nkịtị (Excel)",

@@ -33,6 +33,9 @@
     "BookOffTip": "Ez dago nabarmentzerik liburu honetako orrietan. Ordenagailu honetan gordetzen da, ez liburuan.",
     "SelectionLabel": "Hautapen osoa",
     "SelectionTip": "Hainbat gelaxka hautatuta daudenean, haien errenkada eta zutabe guztiak nabarmentzen ditu.",
+    "AlwaysLabel": "Beti",
+    "SearchOnlyLabel": "Bilatzean soilik",
+    "SearchOnlyTip": "Bilatu eta ordeztu irekita dagoenean soilik erakusten du nabarmentzea.",
     "Opacity": [
       "Arina",
       "Normala (Excel)",

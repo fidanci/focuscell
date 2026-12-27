@@ -21,9 +21,16 @@ namespace FocusCell
     <tabs>
       <tab id='FocusCellTab' label='FocusCell'>
         <group id='HighlightGroup' getLabel='GetLabel'>
-          <toggleButton id='ToggleHighlight' size='large' getImage='GetImage'
-                        getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
-                        getPressed='GetPressed' onAction='OnToggle' />
+          <splitButton id='HighlightSplit' size='large'>
+            <toggleButton id='ToggleHighlight' getImage='GetImage'
+                          getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                          getPressed='GetPressed' onAction='OnToggle' />
+            <menu id='HighlightMenu'>
+              <toggleButton id='AlwaysItem' getLabel='GetLabel' getPressed='GetPressed' onAction='OnToggle' />
+              <toggleButton id='SearchOnlyItem' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                            getPressed='GetPressed' onAction='OnToggle' />
+            </menu>
+          </splitButton>
           <gallery id='ColorGallery' size='large' columns='4' itemWidth='16' itemHeight='16'
                    getImage='GetImage' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                    getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
@@ -107,6 +114,8 @@ namespace FocusCell
                 case "StyleDropDown": return Strings.StyleLabel;
                 case "CellBorderCheck": return Strings.CellBorderLabel;
                 case "SelectionCheck": return Strings.SelectionLabel;
+                case "AlwaysItem": return Strings.AlwaysLabel;
+                case "SearchOnlyItem": return Strings.SearchOnlyLabel;
                 case "SheetOffCheck": return Strings.SheetOffLabel;
                 case "BookOffCheck": return Strings.BookOffLabel;
                 case "ResetLook": return Strings.ResetLabel;
@@ -126,6 +135,7 @@ namespace FocusCell
                 case "ResetLook": return Strings.ResetTip;
                 case "CellBorderCheck": return Strings.CellBorderTip;
                 case "SelectionCheck": return Strings.SelectionTip;
+                case "SearchOnlyItem": return Strings.SearchOnlyTip;
                 case "SheetOffCheck": return Strings.SheetOffTip;
                 case "BookOffCheck": return Strings.BookOffTip;
                 case "ShortcutCheck": return Strings.ShortcutTip;
@@ -152,6 +162,8 @@ namespace FocusCell
                 case "AutoUpdateCheck": return Settings.AutoUpdate;
                 case "CellBorderCheck": return Settings.CellBorder;
                 case "SelectionCheck": return Settings.WholeSelection;
+                case "AlwaysItem": return !Settings.SearchOnly;
+                case "SearchOnlyItem": return Settings.SearchOnly;
                 case "SheetOffCheck":
                     return ActiveSheet(out string book, out string sheet) &&
                            (Exclusions.Current.IsWorkbookOff(book) || Exclusions.Current.IsSheetOff(book, sheet));
@@ -267,6 +279,9 @@ namespace FocusCell
                 case "AutoUpdateCheck": Settings.SetAutoUpdate(pressed); break;
                 case "CellBorderCheck": Settings.SetCellBorder(pressed); break;
                 case "SelectionCheck": Settings.SetWholeSelection(pressed); break;
+                // The two menu items act as a choice: picking one also turns the highlight on.
+                case "AlwaysItem": Settings.SetSearchOnly(false); Settings.SetEnabled(true); break;
+                case "SearchOnlyItem": Settings.SetSearchOnly(true); Settings.SetEnabled(true); break;
                 case "SheetOffCheck": SetOff(false, pressed); break;
                 case "BookOffCheck": SetOff(true, pressed); break;
                 default: Settings.SetEnabled(pressed); break;

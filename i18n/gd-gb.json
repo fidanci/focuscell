@@ -33,6 +33,9 @@
   "BookOffTip": "Gun soillseachadh air duilleag sam bith dhen leabhar-obrach seo. Air a shàbhaladh air a' choimpiutair seo, chan ann san leabhar-obrach.",
   "SelectionLabel": "An taghadh slàn",
   "SelectionTip": "Nuair a thèid iomadh cealla a thaghadh, soillsichidh seo na sreathan is na colbhan aca uile.",
+  "AlwaysLabel": "An-còmhnaidh",
+  "SearchOnlyLabel": "Rè lorg a-mhàin",
+  "SearchOnlyTip": "Seall an soillseachadh dìreach fhad 's a tha Lorg is cuir na àite fosgailte.",
   "Opacity": [
    "Aotrom",
    "Àbhaisteach (Excel)",

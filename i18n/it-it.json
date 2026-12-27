@@ -33,6 +33,9 @@
     "BookOffTip": "Nessuna evidenziazione nei fogli di questa cartella di lavoro. Salvato su questo computer, non nella cartella di lavoro.",
     "SelectionLabel": "Intera selezione",
     "SelectionTip": "Quando sono selezionate più celle, evidenzia tutte le loro righe e colonne.",
+    "AlwaysLabel": "Sempre",
+    "SearchOnlyLabel": "Solo durante la ricerca",
+    "SearchOnlyTip": "Mostra l'evidenziazione solo quando Trova e sostituisci è aperto.",
     "Opacity": [
       "Leggera",
       "Normale (Excel)",

@@ -33,6 +33,9 @@
     "BookOffTip": "Kay llamk'ana librop mayqin raphinpipas mana riqsichiyqa kanchu. Kay computadorapi waqaychakun, manan llamk'ana librupichu.",
     "SelectionLabel": "Lliw akllasqa",
     "SelectionTip": "Achka celdakuna akllasqa kaptin, lliw siq'inkunata sayaq siq'inkunatapas riqsichin.",
+    "AlwaysLabel": "Sapa kuti",
+    "SearchOnlyLabel": "Maskhaspalla",
+    "SearchOnlyTip": "Riqsichiyta rikuchin Maskay hinallataq Rantiy kichasqa kachkaptinlla.",
     "Opacity": [
       "Llamp'u",
       "Sapan (Excel)",

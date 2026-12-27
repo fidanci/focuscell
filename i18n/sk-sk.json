@@ -33,6 +33,9 @@
     "BookOffTip": "Na žiadnom hárku tohto zošita sa nezvýrazňuje. Uložené v tomto počítači, nie v zošite.",
     "SelectionLabel": "Celý výber",
     "SelectionTip": "Keď je vybratých viac buniek, zvýrazní všetky ich riadky a stĺpce.",
+    "AlwaysLabel": "Vždy",
+    "SearchOnlyLabel": "Iba pri hľadaní",
+    "SearchOnlyTip": "Zvýraznenie sa zobrazí iba pri otvorenom dialógovom okne Hľadať a nahradiť.",
     "Opacity": [
       "Slabé",
       "Normálne (Excel)",

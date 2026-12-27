@@ -33,6 +33,9 @@
     "BookOffTip": "Bu ishchi kitobning hech bir varagʻida ajratish yoʻq. Ishchi kitobda emas, shu kompyuterda saqlanadi.",
     "SelectionLabel": "Butun tanlov",
     "SelectionTip": "Bir nechta katak tanlanganda, ularning barcha satr va ustunlarini ajratadi.",
+    "AlwaysLabel": "Har doim",
+    "SearchOnlyLabel": "Faqat qidirganda",
+    "SearchOnlyTip": "Ajratishni faqat Topish va almashtirish ochiq boʻlganda koʻrsatadi.",
     "Opacity": [
       "Yengil",
       "Oddiy (Excel)",

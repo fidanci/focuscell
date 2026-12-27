@@ -33,6 +33,9 @@
     "BookOffTip": "Pa theksim në asnjë fletë të këtij libri pune. Ruhet në këtë kompjuter, jo në librin e punës.",
     "SelectionLabel": "E gjithë përzgjedhja",
     "SelectionTip": "Kur janë përzgjedhur disa qeliza, thekson të gjitha rreshtat dhe kolonat e tyre.",
+    "AlwaysLabel": "Gjithmonë",
+    "SearchOnlyLabel": "Vetëm gjatë kërkimit",
+    "SearchOnlyTip": "Shfaq theksimin vetëm kur Gjej dhe zëvendëso është i hapur.",
     "Opacity": [
       "I lehtë",
       "Normal (Excel)",

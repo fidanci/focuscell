@@ -33,6 +33,9 @@
     "BookOffTip": "Nema isticanja ni na jednom listu ove radne sveske. Sprema se na ovaj računar, ne u radnu svesku.",
     "SelectionLabel": "Cijeli odabir",
     "SelectionTip": "Kada je odabrano više ćelija, ističe sve njihove redove i kolone.",
+    "AlwaysLabel": "Uvijek",
+    "SearchOnlyLabel": "Samo pri pretraživanju",
+    "SearchOnlyTip": "Prikazuje isticanje samo dok je otvoreno Pronađi i zamijeni.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

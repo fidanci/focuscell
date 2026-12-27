@@ -33,6 +33,9 @@
   "BookOffTip": "Ga go na go gatelela mo letlhareng lepe la buka eno ya tiro. E bolokwa mo khomphiutareng eno, e seng mo bukeng ya tiro.",
   "SelectionLabel": "Tlhopho yotlhe",
   "SelectionTip": "Fa go tlhophilwe disele di le mmalwa, e gatelela mela le dikholomo tsa tsone tsotlhe.",
+  "AlwaysLabel": "Ka metlha",
+  "SearchOnlyLabel": "Fela fa go batlwa",
+  "SearchOnlyTip": "E bontsha go gatelela fela fa Batla le Emisetsa e butswe.",
   "Opacity": [
    "Bonolo",
    "Tlwaelegileng (Excel)",

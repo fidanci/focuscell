@@ -33,6 +33,9 @@
     "BookOffTip": "Kò sí ìfihàn lórí ìwé kankan nínú ìwé iṣẹ́ yìí. A fi pamọ́ sórí kọ̀ǹpútà yìí, kì í ṣe sínú ìwé iṣẹ́.",
     "SelectionLabel": "Gbogbo ìyàn",
     "SelectionTip": "Nígbà tí a bá yan ọ̀pọ̀ sẹ́ẹ̀lì, ó máa ṣe ìfihàn gbogbo ìlà àti ọ̀wọ̀n wọn.",
+    "AlwaysLabel": "Nígbà gbogbo",
+    "SearchOnlyLabel": "Nígbà wíwá nìkan",
+    "SearchOnlyTip": "Ó máa fi ìfihàn hàn nígbà tí Wá kí o sì Rọ́pò bá ṣí sílẹ̀ nìkan.",
     "Opacity": [
       "Fẹ́ẹ́rẹ́",
       "Déédé (Excel)",

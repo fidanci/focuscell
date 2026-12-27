@@ -105,7 +105,7 @@ namespace FocusCell
 
         public void Refresh()
         {
-            if (!Settings.Enabled)
+            if (!Settings.Enabled || (Settings.SearchOnly && !(_findOpen = FindDialogOpen())))
             {
                 _overlay.Hide();
                 return;
@@ -178,6 +178,13 @@ namespace FocusCell
             if (!Settings.Enabled) return;
             GetWindowThreadProcessId(GetForegroundWindow(), out int process);
             if (process != _processId) return;
+            if (Settings.SearchOnly)
+            {
+                // Opening or closing Find and Replace raises no event; notice it here.
+                bool open = FindDialogOpen();
+                if (open != _findOpen) { _findOpen = open; Refresh(); return; }
+                if (!open) return;
+            }
             try
             {
                 Excel.Window window = _app.ActiveWindow;
@@ -194,6 +201,27 @@ namespace FocusCell
             {
                 // Busy (a dialog, cell editing): try again on the next tick.
             }
+        }
+
+        private bool _findOpen;
+
+        /// <summary>
+        /// True while Excel's Find and Replace dialog is open. Excel's built-in dialogs share the
+        /// window class bosa_sdm_XL9; Find and Replace is the one that stays open beside the sheet
+        /// (modeless), so its owner window is enabled, while a modal dialog such as Go To disables it.
+        /// </summary>
+        private static bool FindDialogOpen()
+        {
+            for (IntPtr h = FindWindowEx(IntPtr.Zero, IntPtr.Zero, "bosa_sdm_XL9", null); h != IntPtr.Zero;
+                 h = FindWindowEx(IntPtr.Zero, h, "bosa_sdm_XL9", null))
+            {
+                if (!IsWindowVisible(h)) continue;
+                GetWindowThreadProcessId(h, out int process);
+                if (process != _processId) continue;
+                IntPtr owner = GetWindow(h, GW_OWNER);
+                if (owner != IntPtr.Zero && IsWindowEnabled(owner)) return true;
+            }
+            return false;
         }
 
         private static readonly int _processId = System.Diagnostics.Process.GetCurrentProcess().Id;

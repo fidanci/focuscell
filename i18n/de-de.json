@@ -33,6 +33,9 @@
     "BookOffTip": "Auf keinem Blatt dieser Arbeitsmappe wird etwas hervorgehoben. Wird auf diesem Computer gespeichert, nicht in der Arbeitsmappe.",
     "SelectionLabel": "Gesamte Auswahl",
     "SelectionTip": "Wenn mehrere Zellen ausgewählt sind, werden alle ihre Zeilen und Spalten hervorgehoben.",
+    "AlwaysLabel": "Immer",
+    "SearchOnlyLabel": "Nur beim Suchen",
+    "SearchOnlyTip": "Zeigt die Hervorhebung nur, solange „Suchen und Ersetzen“ geöffnet ist.",
     "Opacity": [
       "Leicht",
       "Normal (Excel)",

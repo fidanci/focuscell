@@ -33,6 +33,9 @@
     "BookOffTip": "Gan aibhsiú ar aon bhileog den leabhar oibre seo. Sábháilte ar an ríomhaire seo, ní sa leabhar oibre.",
     "SelectionLabel": "An roghnú ar fad",
     "SelectionTip": "Nuair a roghnaítear roinnt ceall, aibhsítear a sraitheanna agus a gcolúin go léir.",
+    "AlwaysLabel": "I gcónaí",
+    "SearchOnlyLabel": "Le linn cuardaigh amháin",
+    "SearchOnlyTip": "Taispeáin an aibhsiú ach amháin nuair atá Aimsigh agus Ionadaigh oscailte.",
     "Opacity": [
       "Éadrom",
       "Gnáth (Excel)",

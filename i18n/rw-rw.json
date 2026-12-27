@@ -33,6 +33,9 @@
   "BookOffTip": "Nta kugaragaza ku rupapuro na rumwe rw'iki gitabo cy'akazi. Bibikwa kuri iyi mudasobwa, si mu gitabo cy'akazi.",
   "SelectionLabel": "Ihitamo ryose",
   "SelectionTip": "Iyo hatoranyijwe utuzu twinshi, igaragaza imirongo n'inkingi byatwo byose.",
+  "AlwaysLabel": "Buri gihe",
+  "SearchOnlyLabel": "Mu gushakisha gusa",
+  "SearchOnlyTip": "Igaragaza gusa iyo Shakisha kandi Usimbuze ifunguye.",
   "Opacity": [
    "Byoroheje",
    "Bisanzwe (Excel)",

@@ -33,6 +33,9 @@
     "BookOffTip": "Selle töövihiku üheski lehes esiletõstu pole. Salvestatakse sellesse arvutisse, mitte töövihikusse.",
     "SelectionLabel": "Kogu valik",
     "SelectionTip": "Kui valitud on mitu lahtrit, tõstetakse esile kõik nende read ja veerud.",
+    "AlwaysLabel": "Alati",
+    "SearchOnlyLabel": "Ainult otsimisel",
+    "SearchOnlyTip": "Näitab esiletõstu ainult siis, kui Otsing ja asendus on avatud.",
     "Opacity": [
       "Kerge",
       "Tavaline (Excel)",

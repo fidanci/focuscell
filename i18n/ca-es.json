@@ -33,6 +33,9 @@
     "BookOffTip": "Sense ressaltat en cap full d'aquest llibre. Es desa en aquest ordinador, no al llibre.",
     "SelectionLabel": "Tota la selecció",
     "SelectionTip": "Quan hi ha diverses cel·les seleccionades, ressalta totes les seves files i columnes.",
+    "AlwaysLabel": "Sempre",
+    "SearchOnlyLabel": "Només en cercar",
+    "SearchOnlyTip": "Mostra el ressaltat només mentre Cerca i substitueix està obert.",
     "Opacity": [
       "Suau",
       "Normal (Excel)",

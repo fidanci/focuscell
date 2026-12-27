@@ -33,6 +33,9 @@
     "BookOffTip": "Kāore he miramira i ngā rau katoa o tēnei pukamahi. Ka tiakina ki tēnei rorohiko, kaua ki te pukamahi.",
     "SelectionLabel": "Te kōwhiringa katoa",
     "SelectionTip": "Ina kōwhiria he maha ngā pūtau, ka miramira i ō rātou rārangi me ō rātou tīwae katoa.",
+    "AlwaysLabel": "I ngā wā katoa",
+    "SearchOnlyLabel": "Ina rapu anake",
+    "SearchOnlyTip": "Me whakaatu te miramira ina tuwhera a Kimihia me te Whakakapi anake.",
     "Opacity": [
       "Māmā",
       "Noa (Excel)",

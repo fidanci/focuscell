@@ -33,6 +33,9 @@
     "BookOffTip": "Inga utheving på nokon ark i denne arbeidsboka. Lagra på denne datamaskina, ikkje i arbeidsboka.",
     "SelectionLabel": "Heile merkte området",
     "SelectionTip": "Når fleire celler er merkte, blir alle radene og kolonnane deira utheva.",
+    "AlwaysLabel": "Alltid",
+    "SearchOnlyLabel": "Berre ved søk",
+    "SearchOnlyTip": "Viser uthevinga berre medan Søk og erstatt er open.",
     "Opacity": [
       "Lett",
       "Normal (Excel)",
