@@ -1,4 +1,4 @@
-**What's new:** clearer Turkish tooltips on the FocusCell tab.
+**What's new:** automatic updates work now. v1.0.0 and v1.0.1 could not connect to GitHub, so if you have one of them, install this version by hand once (same steps as the first install). Later versions install themselves.
 
 **FocusCell64.xll** — 64-bit Office (most installs) · **FocusCell32.xll** — 32-bit Office
 
@@ -8,7 +8,7 @@ Installation steps (Turkish and English) are in the [README](https://github.com/
 
 ---
 
-**Yenilikler:** FocusCell sekmesindeki Türkçe ipuçları daha anlaşılır hale getirildi.
+**Yenilikler:** Otomatik güncelleme artık çalışıyor. v1.0.0 ve v1.0.1 GitHub'a bağlanamıyordu. Bu sürümlerden birini kullanıyorsanız bu sürümü bir kez elle kurun (ilk kurulumla aynı adımlar). Sonraki sürümler kendiliğinden kurulur.
 
 **FocusCell64.xll**: 64 bit Office için (kurulumların çoğu böyledir) · **FocusCell32.xll**: 32 bit Office için
 

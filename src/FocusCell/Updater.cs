@@ -67,6 +67,9 @@ namespace FocusCell
             try
             {
                 Settings.SetLastUpdateCheck(DateTime.UtcNow);
+                // Inside Excel, .NET does not know the add-in's target framework and offers only SSL 3
+                // and TLS 1.0, which GitHub refuses. Add TLS 1.2, keeping what the process already allows.
+                ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12;
                 string version = LatestVersion();
                 if (version == null || new Version(version) <= CurrentVersion) return;
 
