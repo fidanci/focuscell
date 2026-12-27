@@ -218,10 +218,6 @@
         "Har bir versiya faqat ishlab chiquvchining kompyuterida turgan kalit bilan imzolanadi. Imzosi noto‘g‘ri fayl hech qachon o‘rnatilmaydi, qo‘shimcha hech qachon eski versiyaga qaytmaydi. GitHub’dan faqat eng so‘nggi versiya raqami so‘raladi; siz haqingizda hech narsa yuborilmaydi."
       ],
       [
-        "Kutools o‘qish tartibi yoki LocalizeXL’ning bepul muqobili qaysi?",
-        "FocusCell – faol katakning satri va ustunini ajratib ko‘rsatish uchun Kutools for Excel o‘qish tartibi (Reading Layout), LocalizeXL va ZenCel’ning bepul, ochiq kodli muqobili."
-      ],
-      [
         "Uni qanday o‘chiraman?",
         "Fayl → Parametrlar → Qo‘shimchalar → Excel qo‘shimchalari → O‘tish, FocusCell belgisini olib tashlang, so‘ng faylni o‘chiring."
       ]

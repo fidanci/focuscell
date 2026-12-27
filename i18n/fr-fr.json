@@ -218,10 +218,6 @@
         "Chaque version est signée avec une clé conservée uniquement sur l'ordinateur du développeur. Un fichier dont la signature ne correspond pas n'est jamais installé, et le complément ne revient jamais à une version plus ancienne. Seul le dernier numéro de version est demandé à GitHub ; aucune information vous concernant n'est envoyée."
       ],
       [
-        "Quelle alternative gratuite à la Disposition de lecture de Kutools ou à LocalizeXL ?",
-        "FocusCell est une alternative gratuite et open source à la Disposition de lecture (Reading Layout) de Kutools for Excel, à LocalizeXL et à ZenCel pour mettre en surbrillance la ligne et la colonne de la cellule active."
-      ],
-      [
         "Comment le désinstaller ?",
         "Fichier → Options → Compléments → Compléments Excel → Atteindre, décochez FocusCell, puis supprimez le fichier."
       ]

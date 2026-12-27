@@ -218,10 +218,6 @@
         "Fiecare versiune este semnată cu o cheie păstrată doar pe computerul dezvoltatorului. Un fișier cu semnătură greșită nu se instalează niciodată, iar programul nu revine niciodată la o versiune mai veche. De la GitHub se cere doar numărul celei mai noi versiuni; nu se trimite nimic despre dvs."
       ],
       [
-        "Care este o alternativă gratuită la Aspectul de citire Kutools sau la LocalizeXL?",
-        "FocusCell este o alternativă gratuită și open source la Aspectul de citire (Reading Layout) din Kutools for Excel, la LocalizeXL și la ZenCel pentru evidențierea rândului și coloanei celulei active."
-      ],
-      [
         "Cum îl dezinstalez?",
         "Fișier → Opțiuni → Programe de completare → Programe de completare Excel → Salt, debifați FocusCell, apoi ștergeți fișierul."
       ]

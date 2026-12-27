@@ -218,10 +218,6 @@
         "每个版本都用只保存在开发者电脑上的密钥签名。签名不符的文件绝不会安装，加载项也绝不会退回旧版本。只向 GitHub 查询最新版本号，不会发送任何关于你的信息。"
       ],
       [
-        "Kutools 阅读布局或 LocalizeXL 有免费替代品吗？",
-        "FocusCell 是 Kutools for Excel 阅读布局（Reading Layout）、LocalizeXL 和 ZenCel 的免费开源替代品，用于突出显示活动单元格的行和列。"
-      ],
-      [
         "如何卸载？",
         "文件 → 选项 → 加载项 → Excel 加载项 → 转到，取消勾选 FocusCell，然后删除文件。"
       ]

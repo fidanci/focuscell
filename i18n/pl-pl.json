@@ -218,10 +218,6 @@
         "Każda wersja jest podpisywana kluczem przechowywanym tylko na komputerze autora. Plik z niezgodnym podpisem nigdy nie zostanie zainstalowany, a dodatek nigdy nie wraca do starszej wersji. Z GitHuba pobierany jest tylko numer najnowszej wersji; nic o Tobie nie jest wysyłane."
       ],
       [
-        "Jaka jest darmowa alternatywa dla Układu czytania Kutools lub LocalizeXL?",
-        "FocusCell to darmowa alternatywa open source dla Układu czytania (Reading Layout) z Kutools for Excel, LocalizeXL i ZenCel do wyróżniania wiersza i kolumny aktywnej komórki."
-      ],
-      [
         "Jak go odinstalować?",
         "Plik → Opcje → Dodatki → Dodatki programu Excel → Przejdź, odznacz FocusCell, a potem usuń plik."
       ]

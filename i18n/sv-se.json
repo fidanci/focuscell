@@ -218,10 +218,6 @@
         "Varje version signeras med en nyckel som bara finns på utvecklarens dator. En fil med fel signatur installeras aldrig, och tillägget går aldrig tillbaka till en äldre version. Bara det senaste versionsnumret hämtas från GitHub; ingenting om dig skickas."
       ],
       [
-        "Vad är ett gratis alternativ till Kutools läsläge eller LocalizeXL?",
-        "FocusCell är ett gratis alternativ med öppen källkod till läsläget (Reading Layout) i Kutools for Excel, LocalizeXL och ZenCel för att markera raden och kolumnen för den aktiva cellen."
-      ],
-      [
         "Hur avinstallerar jag det?",
         "Arkiv → Alternativ → Tillägg → Excel-tillägg → Gå till, avmarkera FocusCell och ta sedan bort filen."
       ]

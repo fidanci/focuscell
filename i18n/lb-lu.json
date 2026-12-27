@@ -218,10 +218,6 @@
         "All Versioun gëtt mat engem Schlëssel ënnerschriwwen, deen nëmmen um Computer vum Entwéckler ass. E Fichier mat enger falscher Ënnerschrëft gëtt ni installéiert, an den Add-in geet ni op eng méi al Versioun zeréck. Bei GitHub gëtt nëmmen déi lescht Versiounsnummer ugefrot; näischt iwwer Iech gëtt geschéckt."
       ],
       [
-        "Wat ass eng gratis Alternativ zum Kutools-Leselayout oder LocalizeXL?",
-        "FocusCell ass eng gratis Open-Source-Alternativ zum Leselayout (Reading Layout) vu Kutools for Excel, LocalizeXL a ZenCel, fir d'Zeil an d'Kolonn vun der aktiver Zell ervirzehiewen."
-      ],
-      [
         "Wéi deinstalléieren ech et?",
         "Fichier → Optiounen → Add-ins → Excel-Add-ins → Lass, FocusCell ofhaken, duerno de Fichier läschen."
       ]

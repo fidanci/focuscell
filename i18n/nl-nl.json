@@ -218,10 +218,6 @@
         "Elke versie wordt ondertekend met een sleutel die alleen op de computer van de ontwikkelaar staat. Een bestand met een ongeldige handtekening wordt nooit geïnstalleerd, en de invoegtoepassing gaat nooit terug naar een oudere versie. Aan GitHub wordt alleen het nieuwste versienummer gevraagd; er wordt niets over jou verstuurd."
       ],
       [
-        "Wat is een gratis alternatief voor de leesweergave van Kutools of LocalizeXL?",
-        "FocusCell is een gratis opensource-alternatief voor de leesweergave (Reading Layout) van Kutools for Excel, LocalizeXL en ZenCel om de rij en kolom van de actieve cel te markeren."
-      ],
-      [
         "Hoe verwijder ik het?",
         "Bestand → Opties → Invoegtoepassingen → Excel-invoegtoepassingen → Start, vink FocusCell uit en verwijder daarna het bestand."
       ]

@@ -218,10 +218,6 @@
         "Cada versió se signa amb una clau que només és a l'ordinador del desenvolupador. Un fitxer amb una signatura que no coincideix no s'instal·la mai, i el complement no torna mai a una versió anterior. Al GitHub només se li demana el número de la darrera versió; no s'envia res sobre tu."
       ],
       [
-        "Quina alternativa gratuïta hi ha a la disposició de lectura de Kutools o a LocalizeXL?",
-        "FocusCell és una alternativa gratuïta i de codi obert a la disposició de lectura (Reading Layout) de Kutools for Excel, a LocalizeXL i a ZenCel per ressaltar la fila i la columna de la cel·la activa."
-      ],
-      [
         "Com el desinstal·lo?",
         "Fitxer → Opcions → Complements → Complements de l'Excel → Ves, desmarca FocusCell i després suprimeix el fitxer."
       ]

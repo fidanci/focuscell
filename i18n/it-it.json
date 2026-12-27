@@ -218,10 +218,6 @@
         "Ogni versione è firmata con una chiave conservata solo sul computer dello sviluppatore. Un file con firma non valida non viene mai installato e il componente non torna mai a una versione precedente. A GitHub viene chiesto solo il numero dell'ultima versione; nulla su di te viene inviato."
       ],
       [
-        "Qual è un'alternativa gratuita al Layout di lettura di Kutools o a LocalizeXL?",
-        "FocusCell è un'alternativa gratuita e open source al Layout di lettura (Reading Layout) di Kutools for Excel, a LocalizeXL e a ZenCel per evidenziare la riga e la colonna della cella attiva."
-      ],
-      [
         "Come si disinstalla?",
         "File → Opzioni → Componenti aggiuntivi → Componenti aggiuntivi di Excel → Vai, deseleziona FocusCell, quindi elimina il file."
       ]

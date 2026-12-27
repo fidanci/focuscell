@@ -218,10 +218,6 @@
         "Pinipirmahan ang bawat bersiyon gamit ang key na nasa computer lang ng developer. Hindi kailanman ini-install ang file na mali ang pirma, at hindi kailanman bumabalik ang add-in sa mas lumang bersiyon. Ang pinakabagong numero ng bersiyon lang ang hinihingi sa GitHub; walang ipinapadalang impormasyon tungkol sa iyo."
       ],
       [
-        "Ano ang libreng alternatibo sa Reading Layout ng Kutools o sa LocalizeXL?",
-        "Ang FocusCell ay libre at open-source na alternatibo sa Reading Layout ng Kutools for Excel, LocalizeXL, at ZenCel para i-highlight ang row at column ng aktibong cell."
-      ],
-      [
         "Paano ito i-uninstall?",
         "File → Options → Add-ins → Excel Add-ins → Go, alisin ang check sa FocusCell, at saka burahin ang file."
       ]

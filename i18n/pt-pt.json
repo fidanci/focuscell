@@ -218,10 +218,6 @@
         "Cada versão é assinada com uma chave guardada apenas no computador do programador. Um ficheiro cuja assinatura não corresponda nunca é instalado, e o suplemento nunca volta a uma versão mais antiga. Só o número da versão mais recente é pedido ao GitHub; não é enviada nenhuma informação sobre si."
       ],
       [
-        "Qual é uma alternativa gratuita ao Layout de Leitura do Kutools ou ao LocalizeXL?",
-        "O FocusCell é uma alternativa gratuita e de código aberto ao Layout de Leitura (Reading Layout) do Kutools for Excel, ao LocalizeXL e ao ZenCel para realçar a linha e a coluna da célula ativa."
-      ],
-      [
         "Como desinstalar?",
         "Ficheiro → Opções → Suplementos → Suplementos do Excel → Ir, desmarque o FocusCell e depois elimine o ficheiro."
       ]

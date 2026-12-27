@@ -218,10 +218,6 @@
     "Setiap versi ditandatangani dengan kunci yang hanya ada pada komputer pembangun. Fail yang mempunyai tandatangan yang salah tidak akan dipasang, dan tambahan tidak akan kembali ke versi lama. Hanya nombor versi terkini yang diminta daripada GitHub; tiada data tentang anda yang dihantar."
    ],
    [
-    "Apa alternatif percuma untuk Reka Letak Bacaan Kutools atau LocalizeXL?",
-    "FocusCell adalah alternatif percuma dan sumber terbuka untuk Reka Letak Bacaan (Reading Layout) Kutools for Excel, LocalizeXL, dan ZenCel untuk menyerlahkan baris dan lajur sel aktif."
-   ],
-   [
     "Bagaimanakah cara menyahpasangnya?",
     "Fail → Pilihan → Tambahan → Tambahan Excel → Buka, nyahtanda FocusCell, kemudian padam fail-nya."
    ]

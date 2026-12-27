@@ -218,10 +218,6 @@
         "Vsaka različica je podpisana s ključem, ki je samo v računalniku razvijalca. Datoteka z napačnim podpisom se nikoli ne namesti, dodatek pa se nikoli ne vrne na starejšo različico. Od GitHuba se zahteva le številka najnovejše različice; o vas se ne pošlje nič."
       ],
       [
-        "Katera je brezplačna alternativa postavitvi za branje v Kutools ali LocalizeXL?",
-        "FocusCell je brezplačna odprtokodna alternativa postavitvi za branje (Reading Layout) iz Kutools for Excel, LocalizeXL in ZenCel za označevanje vrstice in stolpca aktivne celice."
-      ],
-      [
         "Kako ga odstranim?",
         "Datoteka → Možnosti → Dodatki → Excelovi dodatki → Pojdi, počistite FocusCell in nato izbrišite datoteko."
       ]

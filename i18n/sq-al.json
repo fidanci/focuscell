@@ -218,10 +218,6 @@
         "Çdo version nënshkruhet me një çelës që ndodhet vetëm në kompjuterin e zhvilluesit. Një skedar me nënshkrim të gabuar nuk instalohet kurrë dhe shtojca nuk kthehet kurrë në një version më të vjetër. Nga GitHub kërkohet vetëm numri i versionit më të ri; asgjë për ju nuk dërgohet."
       ],
       [
-        "Cila është një alternativë falas për Paraqitjen e leximit të Kutools ose LocalizeXL?",
-        "FocusCell është alternativë falas me burim të hapur për Paraqitjen e leximit (Reading Layout) të Kutools for Excel, LocalizeXL dhe ZenCel për theksimin e rreshtit dhe shtyllës së qelizës aktive."
-      ],
-      [
         "Si ta çinstaloj?",
         "Skedari → Opsionet → Shtojcat → Shtojcat e Excel → Shko, hiqni shenjën nga FocusCell dhe pastaj fshini skedarin."
       ]

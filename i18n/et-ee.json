@@ -218,10 +218,6 @@
         "Iga versioon allkirjastatakse võtmega, mis on ainult arendaja arvutis. Vale allkirjaga faili ei paigaldata kunagi ja lisandmoodul ei lähe kunagi tagasi vanemale versioonile. GitHubilt küsitakse ainult uusima versiooni numbrit; sinu kohta ei saadeta midagi."
       ],
       [
-        "Mis on tasuta alternatiiv Kutoolsi lugemispaigutusele või LocalizeXL-ile?",
-        "FocusCell on tasuta avatud lähtekoodiga alternatiiv Kutools for Exceli lugemispaigutusele (Reading Layout), LocalizeXL-ile ja ZenCelile aktiivse lahtri rea ja veeru esiletõstmiseks."
-      ],
-      [
         "Kuidas seda desinstallida?",
         "Fail → Suvandid → Lisandmoodulid → Exceli lisandmoodulid → Mine, tühjenda FocusCelli märkeruut ja kustuta seejärel fail."
       ]

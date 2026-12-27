@@ -218,10 +218,6 @@
         "Cada versión asínase cunha chave que só está no ordenador do desenvolvedor. Un ficheiro cunha sinatura que non coincide nunca se instala, e o complemento nunca volve a unha versión anterior. A GitHub só se lle pide o número da última versión; non se envía nada sobre ti."
       ],
       [
-        "Que alternativa gratuíta hai ao deseño de lectura de Kutools ou a LocalizeXL?",
-        "FocusCell é unha alternativa gratuíta e de código aberto ao deseño de lectura (Reading Layout) de Kutools for Excel, a LocalizeXL e a ZenCel para resaltar a fila e a columna da cela activa."
-      ],
-      [
         "Como o desinstalo?",
         "Ficheiro → Opcións → Complementos → Complementos de Excel → Ir, desmarca FocusCell e despois elimina o ficheiro."
       ]

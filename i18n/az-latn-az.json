@@ -218,10 +218,6 @@
         "Hər versiya yalnız tərtibatçının kompüterində olan açarla imzalanır. İmzası səhv olan fayl heç vaxt quraşdırılmır, əlavə heç vaxt köhnə versiyaya qayıtmır. GitHub-dan yalnız ən son versiya nömrəsi soruşulur; sizin haqqınızda heç nə göndərilmir."
       ],
       [
-        "Kutools Oxu Düzümü və ya LocalizeXL üçün pulsuz alternativ nədir?",
-        "FocusCell, Kutools for Excel-in Oxu Düzümü (Reading Layout), LocalizeXL və ZenCel üçün aktiv xananın sətrini və sütununu vurğulayan pulsuz, açıq mənbəli alternativdir."
-      ],
-      [
         "Necə silmək olar?",
         "Fayl → Seçimlər → Əlavələr → Excel Əlavələri → Keç, FocusCell işarəsini götürün, sonra faylı silin."
       ]

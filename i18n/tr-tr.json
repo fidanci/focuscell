@@ -107,7 +107,6 @@
       ["Vurguyu özelleştirebilir miyim?", "Evet. FocusCell sekmesinden satıra ve sütuna ayrı renk verebilir, dolgu yerine ince çizgiler seçebilir, etkin hücreye çerçeve ekleyebilir ve başlıkları vurgulayabilirsiniz. Vurguyu tek bir sayfada ya da dosyada kapatabilir veya yalnızca Bul ve Değiştir açıkken gösterebilirsiniz."],
       ["Hangi Excel sürümlerinde çalışır?", "Windows için Excel 2007 ve sonrası, Microsoft 365 dahil, 32 ve 64 bit. Mac için Excel, web için Excel ve WPS Office desteklenmez."],
       ["Otomatik güncelleme güvenli mi?", "Her sürüm, yalnızca geliştiricinin bilgisayarında duran bir anahtarla imzalanır. İmzası tutmayan dosya asla kurulmaz ve eklenti eski bir sürüme dönmez. GitHub'dan yalnızca son sürüm numarası istenir; sizinle ilgili hiçbir bilgi gönderilmez."],
-      ["LocalizeXL ya da Kutools Okuma Düzeni yerine ücretsiz ne kullanabilirim?", "FocusCell; LocalizeXL, ZenCel ve Kutools for Excel'in Okuma Düzeni (Reading Layout) özelliğine ücretsiz ve açık kaynak bir alternatiftir."],
       ["Nasıl kaldırırım?", "Dosya → Seçenekler → Eklentiler → Excel Eklentileri → Git penceresinde FocusCell'in işaretini kaldırın, sonra dosyayı silin."]
     ],
     "foot": ["MIT lisanslı, açık kaynak", "Kaynak kod", "Sürümler", "Hata bildir"],

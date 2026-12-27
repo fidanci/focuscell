@@ -218,10 +218,6 @@
         "Katra versija tiek parakstīta ar atslēgu, kas glabājas tikai izstrādātāja datorā. Fails ar nepareizu parakstu nekad netiek instalēts, un pievienojumprogramma nekad neatgriežas pie vecākas versijas. No GitHub tiek prasīts tikai jaunākās versijas numurs; nekas par jums netiek sūtīts."
       ],
       [
-        "Kāda ir bezmaksas alternatīva Kutools lasīšanas izkārtojumam vai LocalizeXL?",
-        "FocusCell ir bezmaksas atvērtā pirmkoda alternatīva Kutools for Excel lasīšanas izkārtojumam (Reading Layout), LocalizeXL un ZenCel aktīvās šūnas rindas un kolonnas izcelšanai."
-      ],
-      [
         "Kā to atinstalēt?",
         "Fails → Opcijas → Pievienojumprogrammas → Excel pievienojumprogrammas → Aiziet, noņemiet atzīmi no FocusCell un pēc tam izdzēsiet failu."
       ]

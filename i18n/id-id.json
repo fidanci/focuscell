@@ -218,10 +218,6 @@
         "Setiap versi ditandatangani dengan kunci yang hanya ada di komputer pengembang. File dengan tanda tangan yang salah tidak pernah dipasang, dan add-in tidak pernah kembali ke versi lama. Hanya nomor versi terbaru yang diminta dari GitHub; tidak ada data tentang Anda yang dikirim."
       ],
       [
-        "Apa alternatif gratis untuk Tata Letak Baca Kutools atau LocalizeXL?",
-        "FocusCell adalah alternatif gratis dan sumber terbuka untuk Tata Letak Baca (Reading Layout) Kutools for Excel, LocalizeXL, dan ZenCel untuk menyorot baris dan kolom sel aktif."
-      ],
-      [
         "Bagaimana cara menghapusnya?",
         "File → Opsi → Add-in → Add-in Excel → Buka, hapus centang FocusCell, lalu hapus file-nya."
       ]

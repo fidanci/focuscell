@@ -218,10 +218,6 @@
         "Kull verżjoni tiġi ffirmata b'ċavetta li tinsab biss fuq il-kompjuter tal-iżviluppatur. Fajl b'firma ħażina qatt ma jiġi installat, u l-add-in qatt ma jmur lura għal verżjoni eqdem. Jintalab biss in-numru tal-aħħar verżjoni minn GitHub; xejn dwarek ma jintbagħat."
       ],
       [
-        "X'inhi alternattiva b'xejn għal Reading Layout ta' Kutools jew LocalizeXL?",
-        "FocusCell huwa alternattiva b'xejn u b'sors miftuħ għal Reading Layout ta' Kutools for Excel, LocalizeXL u ZenCel biex tenfasizza r-ringiela u l-kolonna taċ-ċella attiva."
-      ],
-      [
         "Kif inneħħih?",
         "Fajl → Għażliet → Add-ins → Add-ins ta' Excel → Mur, neħħi l-marka minn FocusCell, imbagħad ħassar il-fajl."
       ]

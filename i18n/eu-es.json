@@ -218,10 +218,6 @@
         "Bertsio bakoitza garatzailearen ordenagailuan soilik dagoen gako batekin sinatzen da. Sinadura okerra duen fitxategia ez da inoiz instalatzen, eta osagarria ez da inoiz bertsio zaharrago batera itzultzen. GitHub-i azken bertsioaren zenbakia soilik eskatzen zaio; ez da zuri buruzko ezer bidaltzen."
       ],
       [
-        "Zein da Kutools-en irakurketa-diseinuaren edo LocalizeXL-ren ordezko doakoa?",
-        "FocusCell Kutools for Excel-en irakurketa-diseinuaren (Reading Layout), LocalizeXL-ren eta ZenCel-en ordezko doako eta kode irekikoa da, gelaxka aktiboaren errenkada eta zutabea nabarmentzeko."
-      ],
-      [
         "Nola desinstalatu?",
         "Fitxategia → Aukerak → Osagarriak → Excel-en osagarriak → Joan, kendu FocusCell-en marka eta ezabatu fitxategia."
       ]

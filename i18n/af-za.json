@@ -218,10 +218,6 @@
         "Elke weergawe word onderteken met 'n sleutel wat net op die ontwikkelaar se rekenaar is. 'n Lêer met 'n verkeerde handtekening word nooit geïnstalleer nie, en die byvoeging gaan nooit terug na 'n ouer weergawe nie. Net die nuutste weergawenommer word by GitHub gevra; niks oor jou word gestuur nie."
       ],
       [
-        "Wat is 'n gratis alternatief vir Kutools se Leesuitleg of LocalizeXL?",
-        "FocusCell is 'n gratis oopbron-alternatief vir Kutools for Excel se Leesuitleg (Reading Layout), LocalizeXL en ZenCel om die aktiewe sel se ry en kolom uit te lig."
-      ],
-      [
         "Hoe deïnstalleer ek dit?",
         "Lêer → Opsies → Byvoegings → Excel-byvoegings → Gaan, ontmerk FocusCell, en vee dan die lêer uit."
       ]

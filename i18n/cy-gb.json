@@ -218,10 +218,6 @@
         "Caiff pob fersiwn ei llofnodi ag allwedd sydd ar gyfrifiadur y datblygwr yn unig. Ni chaiff ffeil â llofnod anghywir byth ei gosod, ac nid yw'r ychwanegyn byth yn mynd yn ôl i fersiwn hŷn. Dim ond rhif y fersiwn ddiweddaraf a ofynnir gan GitHub; does dim amdanoch chi'n cael ei anfon."
       ],
       [
-        "Beth yw dewis arall am ddim yn lle Cynllun Darllen Kutools neu LocalizeXL?",
-        "Mae FocusCell yn ddewis arall cod agored am ddim yn lle Cynllun Darllen (Reading Layout) Kutools for Excel, LocalizeXL a ZenCel ar gyfer amlygu rhes a cholofn y gell weithredol."
-      ],
-      [
         "Sut mae ei ddadosod?",
         "Ffeil → Opsiynau → Ychwanegion → Ychwanegion Excel → Mynd, dad-diciwch FocusCell ac yna dilëwch y ffeil."
       ]

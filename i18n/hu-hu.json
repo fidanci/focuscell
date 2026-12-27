@@ -218,10 +218,6 @@
         "Minden kiadást olyan kulccsal írunk alá, amely csak a fejlesztő számítógépén van meg. Hibás aláírású fájl soha nem települ, és a bővítmény soha nem tér vissza régebbi verzióra. A GitHubtól csak a legújabb verziószámot kéri le; önről semmilyen adatot nem küld."
       ],
       [
-        "Mi a Kutools Olvasási elrendezés vagy a LocalizeXL ingyenes alternatívája?",
-        "A FocusCell a Kutools for Excel Olvasási elrendezésének (Reading Layout), a LocalizeXL-nek és a ZenCelnek ingyenes, nyílt forráskódú alternatívája az aktív cella sorának és oszlopának kiemelésére."
-      ],
-      [
         "Hogyan távolíthatom el?",
         "Fájl → Beállítások → Bővítmények → Excel-bővítmények → Ugrás, vegye ki a pipát a FocusCell elől, majd törölje a fájlt."
       ]

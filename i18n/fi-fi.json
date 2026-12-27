@@ -218,10 +218,6 @@
         "Jokainen versio allekirjoitetaan avaimella, joka on vain kehittäjän tietokoneella. Tiedostoa, jonka allekirjoitus ei täsmää, ei koskaan asenneta, eikä apuohjelma koskaan palaa vanhempaan versioon. GitHubilta kysytään vain uusimman version numero; sinusta ei lähetetä mitään."
       ],
       [
-        "Mikä on ilmainen vaihtoehto Kutoolsin lukunäkymälle tai LocalizeXL:lle?",
-        "FocusCell on ilmainen avoimen lähdekoodin vaihtoehto Kutools for Excelin lukunäkymälle (Reading Layout), LocalizeXL:lle ja ZenCelille aktiivisen solun rivin ja sarakkeen korostamiseen."
-      ],
-      [
         "Miten poistan sen?",
         "Tiedosto → Asetukset → Apuohjelmat → Excel-apuohjelmat → Siirry, poista FocusCellin valinta ja poista sitten tiedosto."
       ]

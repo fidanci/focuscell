@@ -218,10 +218,6 @@
         "每個版本都以只存放在開發者電腦上的金鑰簽署。簽章不符的檔案絕不會安裝，增益集也絕不會退回舊版本。只會向 GitHub 查詢最新版本號碼，不會傳送任何關於您的資訊。"
       ],
       [
-        "Kutools 閱讀版面或 LocalizeXL 有免費替代方案嗎？",
-        "FocusCell 是 Kutools for Excel 閱讀版面（Reading Layout）、LocalizeXL 與 ZenCel 的免費開源替代方案，用來醒目提示作用中儲存格的列與欄。"
-      ],
-      [
         "如何解除安裝？",
         "檔案 → 選項 → 增益集 → Excel 增益集 → 執行，取消勾選 FocusCell，然後刪除檔案。"
       ]

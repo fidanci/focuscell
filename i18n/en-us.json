@@ -107,7 +107,6 @@
       ["Can I customize the highlight?", "Yes. On the FocusCell tab you can give the row and the column their own colors, use thin lines instead of a fill, add a border around the active cell and highlight the headings. You can also turn the highlight off on one sheet or in one file, or show it only while Find and Replace is open."],
       ["Which Excel versions are supported?", "Excel for Windows 2007 and later, including Microsoft 365, in 32-bit and 64-bit. Excel for Mac, Excel for the web and WPS Office are not supported."],
       ["Is the automatic update safe?", "Every release is signed with a key kept only on the maintainer's computer. A file whose signature does not match is never installed, and the add-in never goes back to an older version. Only the latest version number is requested from GitHub; nothing about you is sent."],
-      ["What is a free alternative to Kutools Reading Layout or LocalizeXL?", "FocusCell is a free, open-source alternative to Kutools for Excel's Reading Layout, LocalizeXL and ZenCel for highlighting the active cell's row and column."],
       ["How do I uninstall it?", "File → Options → Add-ins → Excel Add-ins → Go, uncheck FocusCell, then delete the file."]
     ],
     "foot": ["MIT licensed, open source", "Source code", "Releases", "Report a bug"],

@@ -218,10 +218,6 @@
         "Každá verze je podepsaná klíčem, který je jen v počítači vývojáře. Soubor s neplatným podpisem se nikdy nenainstaluje a doplněk se nikdy nevrátí ke starší verzi. Z GitHubu se zjišťuje jen číslo nejnovější verze; nic o vás se neodesílá."
       ],
       [
-        "Jaká je bezplatná alternativa k rozložení pro čtení v Kutools nebo k LocalizeXL?",
-        "FocusCell je bezplatná alternativa s otevřeným kódem k rozložení pro čtení (Reading Layout) z Kutools for Excel, k LocalizeXL a k ZenCel pro zvýraznění řádku a sloupce aktivní buňky."
-      ],
-      [
         "Jak ho odinstalovat?",
         "Soubor → Možnosti → Doplňky → Doplňky aplikace Excel → Přejít, zrušte zaškrtnutí FocusCell a pak soubor smažte."
       ]

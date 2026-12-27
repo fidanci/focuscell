@@ -218,10 +218,6 @@
         "Kiekviena versija pasirašoma raktu, kuris laikomas tik kūrėjo kompiuteryje. Failas su netinkamu parašu niekada neįdiegiamas, o papildinys niekada negrįžta prie senesnės versijos. Iš „GitHub“ prašoma tik naujausios versijos numerio; apie jus nieko nesiunčiama."
       ],
       [
-        "Kokia nemokama alternatyva „Kutools“ skaitymo maketui arba LocalizeXL?",
-        "FocusCell – nemokama atvirojo kodo alternatyva „Kutools for Excel“ skaitymo maketui (Reading Layout), LocalizeXL ir ZenCel aktyviojo langelio eilutei ir stulpeliui paryškinti."
-      ],
-      [
         "Kaip jį pašalinti?",
         "Failas → Parinktys → Papildiniai → „Excel“ papildiniai → Eiti, nuimkite žymę nuo FocusCell ir tada ištrinkite failą."
       ]

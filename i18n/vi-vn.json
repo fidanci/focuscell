@@ -218,10 +218,6 @@
         "Mỗi phiên bản được ký bằng khóa chỉ có trên máy của nhà phát triển. Tệp có chữ ký sai không bao giờ được cài, và phần bổ trợ không bao giờ quay về phiên bản cũ. Chỉ số phiên bản mới nhất được hỏi từ GitHub; không gửi gì về bạn."
       ],
       [
-        "Có lựa chọn miễn phí nào thay cho Bố cục đọc của Kutools hay LocalizeXL?",
-        "FocusCell là lựa chọn miễn phí, mã nguồn mở thay cho Bố cục đọc (Reading Layout) của Kutools for Excel, LocalizeXL và ZenCel để tô sáng hàng và cột của ô hiện hoạt."
-      ],
-      [
         "Gỡ cài đặt thế nào?",
         "Tệp → Tùy chọn → Phần bổ trợ → Phần bổ trợ Excel → Đi, bỏ chọn FocusCell, rồi xóa tệp."
       ]

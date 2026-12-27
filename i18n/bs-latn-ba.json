@@ -218,10 +218,6 @@
         "Svaka verzija je potpisana ključem koji postoji samo na računaru autora. Datoteka sa pogrešnim potpisom se nikad ne instalira, a dodatak se nikad ne vraća na stariju verziju. Od GitHuba se traži samo broj najnovije verzije; ništa o vama se ne šalje."
       ],
       [
-        "Koja je besplatna zamjena za Kutools raspored za čitanje ili LocalizeXL?",
-        "FocusCell je besplatna zamjena otvorenog koda za raspored za čitanje (Reading Layout) iz Kutools for Excel, LocalizeXL i ZenCel za isticanje reda i kolone aktivne ćelije."
-      ],
-      [
         "Kako da ga deinstaliram?",
         "Datoteka → Opcije → Programski dodaci → Excel programski dodaci → Idi, uklonite oznaku sa FocusCell, a zatim izbrišite datoteku."
       ]
