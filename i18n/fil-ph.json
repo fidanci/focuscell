@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Pag-highlight",
+    "ToggleLabel": "I-highlight",
+    "ToggleTip": "Hina-highlight ang row at column ng aktibong cell. I-click para i-on o i-off.",
+    "ColorLabel": "Kulay",
+    "ColorTip": "Piliin ang kulay ng highlight.",
+    "MoreColors": "Higit pang Kulay...",
+    "OpacityLabel": "Opacity",
+    "ModeLabel": "Ipakita",
+    "ShortcutLabel": "Shortcut (Ctrl+Shift+Q)",
+    "ShortcutTip": "Kapag naka-on, ino-on o ino-off ng Ctrl+Shift+Q ang highlight. Iwanang naka-off kung may ibang command na gumagamit ng mga key na ito.",
+    "AutoUpdateLabel": "Awtomatikong i-update",
+    "AutoUpdateTip": "Kapag naka-on, tumitingin ito sa GitHub ng bagong bersyon isang beses bawat araw. Dina-download ang bersyong may wastong lagda at gagana ito sa susunod na pagbukas ng Excel.",
+    "UpdatePending": "Naka-install na ang v{0} at gagana ito sa susunod na pagbukas ng Excel.",
+    "VersionLine": "Naka-install na bersyon: v{0}",
+    "ResetLabel": "I-reset",
+    "ResetTip": "Ibinabalik ang default na kulay, opacity at pagpapakita.",
+    "ModeBoth": "Row at column",
+    "ModeRow": "Row lang",
+    "ModeColumn": "Column lang",
+    "Opacity": [
+      "Mahina",
+      "Normal (Excel)",
+      "Malakas",
+      "Napakalakas"
+    ],
+    "Color": [
+      "Berde (Excel)",
+      "Asul",
+      "Teal",
+      "Lila",
+      "Pink",
+      "Pula",
+      "Kahel",
+      "Dilaw"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Libreng Excel add-in na nagha-highlight ng row at column ng aktibong cell",
+    "description": "Ang FocusCell ay libre at open-source na Excel add-in na nagha-highlight ng row at column ng aktibong cell (crosshair). Mas mabilis kaysa sa built-in na feature ng Excel. Excel 2007–365, 32/64-bit, Windows.",
+    "og_title": "FocusCell – i-highlight ang aktibong row at column sa Excel",
+    "og_desc": "Libre at open-source na Excel add-in. Mas mabilis kaysa sa built-in na feature ng Excel. Excel 2007–365, 32/64-bit.",
+    "ld_desc": "Libre at open-source na Excel add-in na nagha-highlight ng row at column ng aktibong cell.",
+    "home": "Home ng FocusCell",
+    "sections": "Mga seksiyon",
+    "nav": [
+      "Paghahambing",
+      "Bakit",
+      "Pag-install",
+      "Mga tanong"
+    ],
+    "lang": "Wika",
+    "other": "Iba pa",
+    "theme": "Lumipat sa light mode",
+    "theme_dark": "Lumipat sa dark mode",
+    "dl": "I-download",
+    "chip": "Libreng add-in para sa Excel",
+    "h1": "Hindi mo na mawawala ang row.",
+    "lead": "Hina-highlight ng FocusCell ang row at column ng napiling cell. Subukan sa sheet: mag-click ng cell o gamitin ang mga arrow key.",
+    "cta": "I-download ang FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 at 64-bit · MIT license",
+    "hl": "Naka-on ang highlight",
+    "hl_off": "Naka-off ang highlight",
+    "color": "Kulay",
+    "colors": [
+      "Berde",
+      "Asul",
+      "Kahel",
+      "Rosas",
+      "Lila"
+    ],
+    "opacity": "Opacity",
+    "ops": [
+      "Magaan",
+      "Normal",
+      "Matapang"
+    ],
+    "show": "Ipakita",
+    "modes": [
+      "Pareho",
+      "Row",
+      "Column"
+    ],
+    "sheet": "Sample na sheet: gumalaw gamit ang mga arrow key",
+    "note": "Live na demo. Ganito rin ang ginagawa ng totoong add-in sa grid ng Excel.",
+    "H": [
+      "Buwan",
+      "Rehiyon",
+      "Produkto",
+      "Dami",
+      "Presyo ₱",
+      "Benta ₱",
+      "Target ₱",
+      "Aktwal %"
+    ],
+    "months": [
+      "Ene",
+      "Peb",
+      "Mar",
+      "Abr",
+      "May",
+      "Hun"
+    ],
+    "regions": {
+      "north": "Hilaga",
+      "west": "Kanluran",
+      "south": "Timog",
+      "central": "Gitna",
+      "east": "Silangan",
+      "northeast": "Hilagang-silangan",
+      "southwest": "Timog-kanluran"
+    },
+    "products": {
+      "notebook": "Kuwaderno",
+      "pen": "Bolpen",
+      "folder": "Folder",
+      "planner": "Planner"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Slow motion · 10×",
+    "race_h": "Parehong mga cell ang pinipili. Alin ang unang nagha-highlight?",
+    "race_p": "Ang FocusCell sa kaliwa ay nagha-highlight sa loob ng 12 ms, ang built-in na feature ng Excel sa kanan sa loob ng 35 ms. Binagalan nang 10 beses ang paghahambing para makita mo ang pagkakaiba.",
+    "excel": "Built-in na feature ng Excel",
+    "race_fine": "Mga nasukat na median, Excel 365 (64-bit). Pinakamabagal na 10%: FocusCell 19 ms, Excel 48 ms. Kapag idle, gumagamit ang FocusCell ng mga 16 ms na CPU kada 10 segundo.",
+    "why": [
+      [
+        "0",
+        "rule na idinadagdag sa file mo",
+        "Iginuguhit ang highlight sa hiwalay na layer sa ibabaw ng mga cell. Walang idinadagdag na formatting, conditional formatting, o macro, at buo pa rin ang Undo history mo."
+      ],
+      [
+        "1×",
+        "I-install at kalimutan",
+        "Nagsisimula at nagsasara ito kasabay ng Excel. Kusang nag-i-install ang mga bagong bersiyon matapos suriin ang digital signature."
+      ],
+      [
+        "2007",
+        "hanggang 365, lahat ng Excel",
+        "Gumagana sa 32 at 64-bit na Excel sa Windows. Sinusunod ng interface ang wika ng Excel sa 105 wika, at bukas ang lahat ng code."
+      ]
+    ],
+    "inst_h": "Naka-install sa loob ng dalawang minuto.",
+    "steps": [
+      [
+        "I-download",
+        "FocusCell64.xll para sa 64-bit na Office, FocusCell32.xll para sa 32-bit."
+      ],
+      [
+        "Ilipat sa permanenteng folder",
+        "Doon nilo-load ng Excel ang add-in tuwing magsisimula ito."
+      ],
+      [
+        "I-unblock",
+        "Right-click → Properties → Unblock."
+      ],
+      [
+        "Idagdag sa Excel",
+        "File → Options → Add-ins → Go… → Browse."
+      ],
+      [
+        "Nananatili kang nakatutok.",
+        "Magbukas ng kahit anong workbook: laging kita ang row at column mo."
+      ]
+    ],
+    "cta_h": "Wala nang \"saang row nga ba ako?\"",
+    "cta_b": "I-download nang libre",
+    "faq_h": "Mga madalas itanong",
+    "faq_a": "Tanong",
+    "faq_b": "Sagot",
+    "faq_hint": "Mag-click ng row para mabasa ang sagot.",
+    "faq": [
+      [
+        "Paano i-highlight ang aktibong row at column sa Excel?",
+        "I-install ang FocusCell gaya ng nasa itaas. Hina-highlight nito ang row at column ng napiling cell sa bawat workbook nang hindi binabago ang file. May built-in na feature din ang Excel 365 sa View tab; mas mabilis ang FocusCell at gumagana rin sa Excel 2007–2021."
+      ],
+      [
+        "Libre ba ito?",
+        "Oo. Libre at open source ang FocusCell sa ilalim ng MIT license."
+      ],
+      [
+        "Binabago ba nito ang workbook ko?",
+        "Hindi. Walang isinusulat sa file: walang formatting, conditional formatting, pangalan, o VBA. Nananatili ang Undo history."
+      ],
+      [
+        "Aling mga bersiyon ng Excel ang suportado?",
+        "Excel para sa Windows 2007 pataas, kasama ang Microsoft 365, sa 32 at 64-bit. Hindi suportado ang Excel para sa Mac, Excel para sa web, at WPS Office."
+      ],
+      [
+        "Ligtas ba ang awtomatikong pag-update?",
+        "Pinipirmahan ang bawat bersiyon gamit ang key na nasa computer lang ng developer. Hindi kailanman ini-install ang file na mali ang pirma, at hindi kailanman bumabalik ang add-in sa mas lumang bersiyon. Ang pinakabagong numero ng bersiyon lang ang hinihingi sa GitHub; walang ipinapadalang impormasyon tungkol sa iyo."
+      ],
+      [
+        "Ano ang libreng alternatibo sa Reading Layout ng Kutools o sa LocalizeXL?",
+        "Ang FocusCell ay libre at open-source na alternatibo sa Reading Layout ng Kutools for Excel, LocalizeXL, at ZenCel para i-highlight ang row at column ng aktibong cell."
+      ],
+      [
+        "Paano ito i-uninstall?",
+        "File → Options → Add-ins → Excel Add-ins → Go, alisin ang check sa FocusCell, at saka burahin ang file."
+      ]
+    ],
+    "foot": [
+      "MIT license, open source",
+      "Source code",
+      "Mga release",
+      "Mag-ulat ng bug"
+    ],
+    "lp_title": "Pumili ng wika",
+    "lp_search": "Maghanap ng wika…",
+    "lp_close": "Isara",
+    "lp_cols": [
+      "Sariling pangalan",
+      "Wika",
+      "Code"
+    ],
+    "lp_count": "{n} sa {total} wika",
+    "lp_keys": "↑ ↓ lumipat · Enter pumili · Esc isara",
+    "lp_none": "Walang wikang tugma sa \"{q}\".",
+    "sug_text": "Mayroon ding Filipino na bersiyon ang pahinang ito.",
+    "sug_btn": "Basahin sa Filipino",
+    "sug_close": "Isara"
+  }
+}

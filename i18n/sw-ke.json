@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Kuangazia",
+    "ToggleLabel": "Angazia",
+    "ToggleTip": "Huangazia safu mlalo na safu wima ya kisanduku amilifu. Bofya ili kuwasha au kuzima.",
+    "ColorLabel": "Rangi",
+    "ColorTip": "Chagua rangi ya kuangazia.",
+    "MoreColors": "Rangi Zaidi...",
+    "OpacityLabel": "Uangavu",
+    "ModeLabel": "Onyesha",
+    "ShortcutLabel": "Njia ya mkato (Ctrl+Shift+Q)",
+    "ShortcutTip": "Ikiwashwa, Ctrl+Shift+Q huwasha au kuzima kuangazia. Iache imezimwa ikiwa amri nyingine inatumia vitufe hivi.",
+    "AutoUpdateLabel": "Sasisha kiotomatiki",
+    "AutoUpdateTip": "Ikiwashwa, hukagua toleo jipya kwenye GitHub mara moja kwa siku. Toleo lenye sahihi halali hupakuliwa na huanza kufanya kazi Excel itakapoanza tena.",
+    "UpdatePending": "v{0} imesakinishwa na itaanza kufanya kazi Excel itakapoanza tena.",
+    "VersionLine": "Toleo lililosakinishwa: v{0}",
+    "ResetLabel": "Weka upya",
+    "ResetTip": "Hurejesha rangi, uangavu na mwonekano chaguomsingi.",
+    "ModeBoth": "Safu mlalo na wima",
+    "ModeRow": "Safu mlalo pekee",
+    "ModeColumn": "Safu wima pekee",
+    "Opacity": [
+      "Hafifu",
+      "Kawaida (Excel)",
+      "Kali",
+      "Kali sana"
+    ],
+    "Color": [
+      "Kijani (Excel)",
+      "Samawati",
+      "Kijani-samawati",
+      "Zambarau",
+      "Waridi",
+      "Nyekundu",
+      "Machungwa",
+      "Njano"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – nyongeza ya bure ya Excel inayoangazia safu mlalo na safu wima ya kisanduku amilifu",
+    "description": "FocusCell ni nyongeza ya bure ya Excel yenye msimbo huria inayoangazia safu mlalo na safu wima (mstari mtambuka) wa kisanduku amilifu. Ni ya haraka kuliko kipengele kilichojengwa ndani ya Excel. Excel 2007–365, biti 32/64, Windows.",
+    "og_title": "FocusCell – angazia safu mlalo na safu wima amilifu katika Excel",
+    "og_desc": "Nyongeza ya bure ya Excel yenye msimbo huria. Ya haraka kuliko kipengele kilichojengwa ndani ya Excel. Excel 2007–365, biti 32/64.",
+    "ld_desc": "Nyongeza ya bure ya Excel yenye msimbo huria inayoangazia safu mlalo na safu wima ya kisanduku amilifu.",
+    "home": "Ukurasa wa nyumbani wa FocusCell",
+    "sections": "Sehemu",
+    "nav": [
+      "Ulinganisho",
+      "Kwa nini",
+      "Sakinisha",
+      "Maswali"
+    ],
+    "lang": "Lugha",
+    "other": "Nyingine",
+    "theme": "Badili hadi hali ya mwanga",
+    "theme_dark": "Badili hadi hali ya giza",
+    "dl": "Pakua",
+    "chip": "Nyongeza ya bure ya Excel",
+    "h1": "Usipoteze safu mlalo tena.",
+    "lead": "FocusCell huangazia safu mlalo na safu wima ya kisanduku ulichochagua. Jaribu kwenye laha: bofya kisanduku au tumia vitufe vya mishale.",
+    "cta": "Pakua FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "Biti 32 na 64 · Leseni ya MIT",
+    "hl": "Kuangazia kumewashwa",
+    "hl_off": "Kuangazia kumezimwa",
+    "color": "Rangi",
+    "colors": [
+      "Kijani",
+      "Samawati",
+      "Machungwa",
+      "Waridi",
+      "Zambarau"
+    ],
+    "opacity": "Uangavu",
+    "ops": [
+      "Hafifu",
+      "Kawaida",
+      "Nzito"
+    ],
+    "show": "Onyesha",
+    "modes": [
+      "Zote mbili",
+      "Safu mlalo",
+      "Safu wima"
+    ],
+    "sheet": "Laha ya mfano: sogea kwa vitufe vya mishale",
+    "note": "Onyesho hai. Nyongeza halisi hufanya vivyo hivyo kwenye gridi ya Excel.",
+    "H": [
+      "Mwezi",
+      "Eneo",
+      "Bidhaa",
+      "Idadi",
+      "Bei KSh",
+      "Mauzo KSh",
+      "Lengo KSh",
+      "Halisi %"
+    ],
+    "months": [
+      "Jan",
+      "Feb",
+      "Mac",
+      "Apr",
+      "Mei",
+      "Jun"
+    ],
+    "regions": {
+      "north": "Kaskazini",
+      "west": "Magharibi",
+      "south": "Kusini",
+      "central": "Kati",
+      "east": "Mashariki",
+      "northeast": "Kaskazini Mashariki",
+      "southwest": "Kusini Magharibi"
+    },
+    "products": {
+      "notebook": "Daftari",
+      "pen": "Kalamu",
+      "folder": "Folda",
+      "planner": "Shajara"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Mwendo wa polepole · 10×",
+    "race_h": "Visanduku vilevile vinachaguliwa. Kipi kinaangazia kwanza?",
+    "race_p": "Kushoto, FocusCell huangazia kwa ms 12; kulia, kipengele kilichojengwa ndani ya Excel kwa ms 35. Ulinganisho unaenda polepole mara 10 ili tofauti ionekane.",
+    "excel": "Kipengele kilichojengwa ndani ya Excel",
+    "race_fine": "Nyakati za wastani zilizopimwa, Excel 365 (biti 64). Asilimia 10 za polepole zaidi: FocusCell ms 19, Excel ms 48. Ikiwa haifanyi kazi, FocusCell hutumia takriban ms 16 za CPU kila sekunde 10.",
+    "why": [
+      [
+        "0",
+        "kanuni kwenye faili lako",
+        "Kuangazia huchorwa kwenye tabaka tofauti juu ya visanduku. Hakuna umbizo, umbizo la masharti wala makro inayoongezwa, na historia ya Tendua inabaki salama."
+      ],
+      [
+        "1×",
+        "Sakinisha kisha usahau",
+        "Huanza na kufunga pamoja na Excel. Matoleo mapya hujisakinisha baada ya sahihi ya kidijitali kukaguliwa."
+      ],
+      [
+        "2007",
+        "hadi 365, kila Excel",
+        "Hufanya kazi kwenye Excel ya biti 32 na 64 katika Windows. Kiolesura hufuata lugha ya Excel katika lugha 105, na msimbo wote ni huria."
+      ]
+    ],
+    "inst_h": "Imesakinishwa kwa dakika mbili.",
+    "steps": [
+      [
+        "Pakua",
+        "FocusCell64.xll kwa Office ya biti 64, FocusCell32.xll kwa biti 32."
+      ],
+      [
+        "Hamishia kwenye folda ya kudumu",
+        "Excel hupakia nyongeza kutoka hapo kila inapoanza."
+      ],
+      [
+        "Ondoa kizuizi",
+        "Bofya kulia → Sifa → Ondoa kizuizi."
+      ],
+      [
+        "Ongeza kwenye Excel",
+        "Faili → Chaguo → Nyongeza → Nenda… → Vinjari."
+      ],
+      [
+        "Umakini wako unabaki.",
+        "Fungua kitabu chochote cha kazi: safu mlalo na safu wima yako huonekana kila wakati."
+      ]
+    ],
+    "cta_h": "Hakuna tena \"nilikuwa safu mlalo gani?\"",
+    "cta_b": "Pakua bure",
+    "faq_h": "Maswali yanayoulizwa mara kwa mara",
+    "faq_a": "Swali",
+    "faq_b": "Jibu",
+    "faq_hint": "Bofya safu mlalo kusoma jibu.",
+    "faq": [
+      [
+        "Ninaangaziaje safu mlalo na safu wima amilifu katika Excel?",
+        "Sakinisha FocusCell kama inavyoonyeshwa hapo juu. Huangazia safu mlalo na safu wima ya kisanduku ulichochagua katika kila kitabu cha kazi bila kubadilisha faili. Excel 365 pia ina kipengele kilichojengwa ndani kwenye kichupo cha Mwonekano; FocusCell ni ya haraka zaidi na hufanya kazi pia katika Excel 2007–2021."
+      ],
+      [
+        "Je, ni bure?",
+        "Ndiyo. FocusCell ni bure na ya msimbo huria chini ya leseni ya MIT."
+      ],
+      [
+        "Je, inabadilisha kitabu changu cha kazi?",
+        "Hapana. Hakuna kinachoandikwa kwenye faili: hakuna umbizo, umbizo la masharti, majina wala VBA. Historia ya Tendua inahifadhiwa."
+      ],
+      [
+        "Matoleo gani ya Excel yanatumika?",
+        "Excel ya Windows 2007 na baadaye, ikiwemo Microsoft 365, biti 32 na 64. Excel ya Mac, Excel ya wavuti na WPS Office hazitumiki."
+      ],
+      [
+        "Je, usasishaji otomatiki ni salama?",
+        "Kila toleo hutiwa sahihi kwa ufunguo ulio kwenye kompyuta ya msanidi pekee. Faili yenye sahihi isiyo sahihi haisakinishwi kamwe, na nyongeza hairudi kamwe kwenye toleo la zamani. GitHub huulizwa nambari ya toleo jipya zaidi pekee; hakuna chochote kukuhusu kinachotumwa."
+      ],
+      [
+        "Mbadala wa bure wa Mpangilio wa Kusoma wa Kutools au LocalizeXL ni upi?",
+        "FocusCell ni mbadala wa bure wa msimbo huria wa Mpangilio wa Kusoma (Reading Layout) wa Kutools for Excel, LocalizeXL na ZenCel kwa kuangazia safu mlalo na safu wima ya kisanduku amilifu."
+      ],
+      [
+        "Ninaiondoaje?",
+        "Faili → Chaguo → Nyongeza → Nyongeza za Excel → Nenda, ondoa alama ya FocusCell, kisha futa faili."
+      ]
+    ],
+    "foot": [
+      "Leseni ya MIT, msimbo huria",
+      "Msimbo chanzo",
+      "Matoleo",
+      "Ripoti hitilafu"
+    ],
+    "lp_title": "Chagua lugha",
+    "lp_search": "Tafuta lugha…",
+    "lp_close": "Funga",
+    "lp_cols": [
+      "Jina asili",
+      "Lugha",
+      "Msimbo"
+    ],
+    "lp_count": "Lugha {n} kati ya {total}",
+    "lp_keys": "↑ ↓ sogea · Enter chagua · Esc funga",
+    "lp_none": "Hakuna lugha inayolingana na \"{q}\".",
+    "sug_text": "Ukurasa huu unapatikana pia kwa Kiswahili.",
+    "sug_btn": "Soma kwa Kiswahili",
+    "sug_close": "Funga"
+  }
+}

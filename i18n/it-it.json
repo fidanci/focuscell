@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Evidenziazione",
+    "ToggleLabel": "Evidenzia",
+    "ToggleTip": "Evidenzia la riga e la colonna della cella attiva. Fare clic per attivarla o disattivarla.",
+    "ColorLabel": "Colore",
+    "ColorTip": "Scegliere il colore dell'evidenziazione.",
+    "MoreColors": "Altri colori...",
+    "OpacityLabel": "Opacità",
+    "ModeLabel": "Mostra",
+    "ShortcutLabel": "Scelta rapida (CTRL+MAIUSC+Q)",
+    "ShortcutTip": "Se attivata, CTRL+MAIUSC+Q attiva o disattiva l'evidenziazione. Lasciarla disattivata se un altro comando usa questi tasti.",
+    "AutoUpdateLabel": "Aggiorna automaticamente",
+    "AutoUpdateTip": "Se attivata, verifica una volta al giorno su GitHub se c'è una nuova versione. Una versione con firma valida viene scaricata e diventa effettiva al successivo avvio di Excel.",
+    "UpdatePending": "La v{0} è installata e diventerà effettiva al successivo avvio di Excel.",
+    "VersionLine": "Versione installata: v{0}",
+    "ResetLabel": "Reimposta",
+    "ResetTip": "Ripristina colore, opacità e visualizzazione predefiniti.",
+    "ModeBoth": "Riga e colonna",
+    "ModeRow": "Solo riga",
+    "ModeColumn": "Solo colonna",
+    "Opacity": [
+      "Leggera",
+      "Normale (Excel)",
+      "Marcata",
+      "Molto marcata"
+    ],
+    "Color": [
+      "Verde (Excel)",
+      "Blu",
+      "Turchese",
+      "Viola",
+      "Rosa",
+      "Rosso",
+      "Arancione",
+      "Giallo"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Componente aggiuntivo gratuito per Excel che evidenzia riga e colonna della cella attiva",
+    "description": "FocusCell è un componente aggiuntivo gratuito e open source per Excel che evidenzia la riga e la colonna della cella attiva (un mirino). Più veloce della funzione integrata di Excel. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – evidenzia la riga e la colonna attive in Excel",
+    "og_desc": "Componente aggiuntivo gratuito e open source per Excel. Più veloce della funzione integrata di Excel. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Componente aggiuntivo gratuito e open source per Excel che evidenzia la riga e la colonna della cella attiva.",
+    "home": "Home di FocusCell",
+    "sections": "Sezioni",
+    "nav": [
+      "Confronto",
+      "Perché",
+      "Installazione",
+      "Domande"
+    ],
+    "lang": "Lingua",
+    "other": "Altre",
+    "theme": "Passa alla modalità chiara",
+    "theme_dark": "Passa alla modalità scura",
+    "dl": "Scarica",
+    "chip": "Componente aggiuntivo gratuito per Excel",
+    "h1": "Non perdere mai più la riga.",
+    "lead": "FocusCell evidenzia la riga e la colonna della cella selezionata. Provalo nel foglio: fai clic su una cella o usa i tasti freccia.",
+    "cta": "Scarica FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 e 64 bit · licenza MIT",
+    "hl": "Evidenziazione attiva",
+    "hl_off": "Evidenziazione disattivata",
+    "color": "Colore",
+    "colors": [
+      "Verde",
+      "Blu",
+      "Arancione",
+      "Rosa",
+      "Viola"
+    ],
+    "opacity": "Opacità",
+    "ops": [
+      "Leggera",
+      "Normale",
+      "Marcata"
+    ],
+    "show": "Mostra",
+    "modes": [
+      "Entrambe",
+      "Riga",
+      "Colonna"
+    ],
+    "sheet": "Foglio di prova: spostati con i tasti freccia",
+    "note": "Demo dal vivo. Il vero componente aggiuntivo fa lo stesso nella griglia di Excel.",
+    "H": [
+      "Mese",
+      "Area",
+      "Prodotto",
+      "Pezzi",
+      "Prezzo €",
+      "Vendite €",
+      "Obiettivo €",
+      "Reale %"
+    ],
+    "months": [
+      "gen",
+      "feb",
+      "mar",
+      "apr",
+      "mag",
+      "giu"
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "Ovest",
+      "south": "Sud",
+      "central": "Centro",
+      "east": "Est",
+      "northeast": "Nord-est",
+      "southwest": "Sud-ovest"
+    },
+    "products": {
+      "notebook": "Quaderno",
+      "pen": "Penna",
+      "folder": "Cartella",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Rallentatore · 10×",
+    "race_h": "Vengono selezionate le stesse celle. Quale evidenzia per prima?",
+    "race_p": "FocusCell, a sinistra, evidenzia in 12 ms; la funzione integrata di Excel, a destra, in 35 ms. Il confronto è rallentato di 10 volte per rendere visibile la differenza.",
+    "excel": "Funzione integrata di Excel",
+    "race_fine": "Tempi mediani misurati, Excel 365 (64 bit). Il 10% più lento: FocusCell 19 ms, Excel 48 ms. A riposo FocusCell usa circa 16 ms di CPU ogni 10 secondi.",
+    "why": [
+      [
+        "0",
+        "regole aggiunte al file",
+        "L'evidenziazione viene disegnata su un livello separato sopra le celle. Non vengono aggiunti formati, formattazione condizionale o macro, e la cronologia di Annulla resta intatta."
+      ],
+      [
+        "1×",
+        "Installalo e dimenticalo",
+        "Si avvia e si chiude con Excel. Le nuove versioni si installano da sole dopo la verifica della firma digitale."
+      ],
+      [
+        "2007",
+        "fino a 365, ogni Excel",
+        "Funziona in Excel a 32 e 64 bit su Windows. L'interfaccia segue la lingua di Excel in 105 lingue e tutto il codice è aperto."
+      ]
+    ],
+    "inst_h": "Si installa in due minuti.",
+    "steps": [
+      [
+        "Scarica",
+        "FocusCell64.xll per Office a 64 bit, FocusCell32.xll per 32 bit."
+      ],
+      [
+        "Spostalo in una cartella fissa",
+        "Excel carica il componente aggiuntivo da lì a ogni avvio."
+      ],
+      [
+        "Sbloccalo",
+        "Clic destro → Proprietà → Annulla blocco."
+      ],
+      [
+        "Aggiungilo a Excel",
+        "File → Opzioni → Componenti aggiuntivi → Vai… → Sfoglia."
+      ],
+      [
+        "Resti concentrato.",
+        "Apri una cartella di lavoro qualsiasi: la tua riga e la tua colonna sono sempre in vista."
+      ]
+    ],
+    "cta_h": "Non chiederti più «in che riga ero?»",
+    "cta_b": "Scarica gratis",
+    "faq_h": "Domande frequenti",
+    "faq_a": "Domanda",
+    "faq_b": "Risposta",
+    "faq_hint": "Fai clic su una riga per leggere la risposta.",
+    "faq": [
+      [
+        "Come si evidenziano la riga e la colonna attive in Excel?",
+        "Installa FocusCell come mostrato sopra. Evidenzia la riga e la colonna della cella selezionata in ogni cartella di lavoro, senza modificare il file. Excel 365 ha anche una funzione integrata nella scheda Visualizza; FocusCell è più veloce e funziona anche in Excel 2007–2021."
+      ],
+      [
+        "È gratuito?",
+        "Sì. FocusCell è gratuito e open source con licenza MIT."
+      ],
+      [
+        "Modifica la mia cartella di lavoro?",
+        "No. Nel file non viene scritto nulla: niente formati, formattazione condizionale, nomi o VBA. La cronologia di Annulla viene mantenuta."
+      ],
+      [
+        "Quali versioni di Excel sono supportate?",
+        "Excel per Windows 2007 e successive, incluso Microsoft 365, a 32 e 64 bit. Excel per Mac, Excel per il Web e WPS Office non sono supportati."
+      ],
+      [
+        "L'aggiornamento automatico è sicuro?",
+        "Ogni versione è firmata con una chiave conservata solo sul computer dello sviluppatore. Un file con firma non valida non viene mai installato e il componente non torna mai a una versione precedente. A GitHub viene chiesto solo il numero dell'ultima versione; nulla su di te viene inviato."
+      ],
+      [
+        "Qual è un'alternativa gratuita al Layout di lettura di Kutools o a LocalizeXL?",
+        "FocusCell è un'alternativa gratuita e open source al Layout di lettura (Reading Layout) di Kutools for Excel, a LocalizeXL e a ZenCel per evidenziare la riga e la colonna della cella attiva."
+      ],
+      [
+        "Come si disinstalla?",
+        "File → Opzioni → Componenti aggiuntivi → Componenti aggiuntivi di Excel → Vai, deseleziona FocusCell, quindi elimina il file."
+      ]
+    ],
+    "foot": [
+      "Licenza MIT, open source",
+      "Codice sorgente",
+      "Versioni",
+      "Segnala un bug"
+    ],
+    "lp_title": "Scegli una lingua",
+    "lp_search": "Cerca una lingua…",
+    "lp_close": "Chiudi",
+    "lp_cols": [
+      "Nome originale",
+      "Lingua",
+      "Codice"
+    ],
+    "lp_count": "{n} lingue su {total}",
+    "lp_keys": "↑ ↓ sposta · Invio scegli · Esc chiudi",
+    "lp_none": "Nessuna lingua corrisponde a «{q}».",
+    "sug_text": "Questa pagina è disponibile anche in italiano.",
+    "sug_btn": "Leggi in italiano",
+    "sug_close": "Chiudi"
+  }
+}

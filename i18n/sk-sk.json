@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Zvýraznenie",
+    "ToggleLabel": "Zvýrazniť",
+    "ToggleTip": "Zvýrazní riadok a stĺpec aktívnej bunky. Kliknutím zvýraznenie zapnete alebo vypnete.",
+    "ColorLabel": "Farba",
+    "ColorTip": "Vyberte farbu zvýraznenia.",
+    "MoreColors": "Ďalšie farby...",
+    "OpacityLabel": "Nepriehľadnosť",
+    "ModeLabel": "Zobraziť",
+    "ShortcutLabel": "Klávesová skratka (Ctrl+Shift+Q)",
+    "ShortcutTip": "Keď je táto možnosť zapnutá, Ctrl+Shift+Q zapína a vypína zvýraznenie. Nechajte ju vypnutú, ak tieto klávesy používa iný príkaz.",
+    "AutoUpdateLabel": "Aktualizovať automaticky",
+    "AutoUpdateTip": "Keď je táto možnosť zapnutá, raz denne sa na GitHube hľadá nová verzia. Verzia s platným podpisom sa stiahne a začne platiť pri ďalšom spustení Excelu.",
+    "UpdatePending": "Verzia v{0} je nainštalovaná a začne platiť pri ďalšom spustení Excelu.",
+    "VersionLine": "Nainštalovaná verzia: v{0}",
+    "ResetLabel": "Obnoviť predvolené",
+    "ResetTip": "Obnoví predvolenú farbu, nepriehľadnosť a zobrazenie.",
+    "ModeBoth": "Riadok a stĺpec",
+    "ModeRow": "Len riadok",
+    "ModeColumn": "Len stĺpec",
+    "Opacity": [
+      "Slabé",
+      "Normálne (Excel)",
+      "Výrazné",
+      "Veľmi výrazné"
+    ],
+    "Color": [
+      "Zelená (Excel)",
+      "Modrá",
+      "Tyrkysová",
+      "Fialová",
+      "Ružová",
+      "Červená",
+      "Oranžová",
+      "Žltá"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – bezplatný doplnok Excelu, ktorý zvýrazní riadok a stĺpec aktívnej bunky",
+    "description": "FocusCell je bezplatný doplnok Excelu s otvoreným kódom, ktorý zvýrazní riadok a stĺpec aktívnej bunky (zameriavač). Rýchlejší ako vstavaná funkcia Excelu. Excel 2007–365, 32/64 bitov, Windows.",
+    "og_title": "FocusCell – zvýraznite aktívny riadok a stĺpec v Exceli",
+    "og_desc": "Bezplatný doplnok Excelu s otvoreným kódom. Rýchlejší ako vstavaná funkcia Excelu. Excel 2007–365, 32/64 bitov.",
+    "ld_desc": "Bezplatný doplnok Excelu s otvoreným kódom, ktorý zvýrazní riadok a stĺpec aktívnej bunky.",
+    "home": "Domov FocusCell",
+    "sections": "Sekcie",
+    "nav": [
+      "Porovnanie",
+      "Prečo",
+      "Inštalácia",
+      "Otázky"
+    ],
+    "lang": "Jazyk",
+    "other": "Ďalšie",
+    "theme": "Prepnúť na svetlý režim",
+    "theme_dark": "Prepnúť na tmavý režim",
+    "dl": "Stiahnuť",
+    "chip": "Bezplatný doplnok pre Excel",
+    "h1": "Už nikdy nestratíte riadok.",
+    "lead": "FocusCell zvýrazní riadok a stĺpec vybratej bunky. Vyskúšajte to v tabuľke: kliknite na bunku alebo použite šípky.",
+    "cta": "Stiahnuť FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 a 64 bitov · licencia MIT",
+    "hl": "Zvýraznenie zapnuté",
+    "hl_off": "Zvýraznenie vypnuté",
+    "color": "Farba",
+    "colors": [
+      "Zelená",
+      "Modrá",
+      "Oranžová",
+      "Ružová",
+      "Fialová"
+    ],
+    "opacity": "Nepriehľadnosť",
+    "ops": [
+      "Slabé",
+      "Normálne",
+      "Výrazné"
+    ],
+    "show": "Zobraziť",
+    "modes": [
+      "Oboje",
+      "Riadok",
+      "Stĺpec"
+    ],
+    "sheet": "Ukážková tabuľka: pohybujte sa šípkami",
+    "note": "Živá ukážka. Skutočný doplnok robí to isté v mriežke Excelu.",
+    "H": [
+      "Mesiac",
+      "Oblasť",
+      "Produkt",
+      "Kusy",
+      "Cena €",
+      "Tržby €",
+      "Cieľ €",
+      "Plnenie %"
+    ],
+    "months": [
+      "jan",
+      "feb",
+      "mar",
+      "apr",
+      "máj",
+      "jún"
+    ],
+    "regions": {
+      "north": "Sever",
+      "west": "Západ",
+      "south": "Juh",
+      "central": "Stred",
+      "east": "Východ",
+      "northeast": "Severovýchod",
+      "southwest": "Juhozápad"
+    },
+    "products": {
+      "notebook": "Zošit",
+      "pen": "Pero",
+      "folder": "Dosky",
+      "planner": "Diár"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Spomalene · 10×",
+    "race_h": "Vyberajú sa rovnaké bunky. Kde sa zvýraznenie objaví skôr?",
+    "race_p": "FocusCell vľavo zvýrazní za 12 ms, vstavaná funkcia Excelu vpravo za 35 ms. Porovnanie beží 10× pomalšie, aby bol rozdiel vidieť.",
+    "excel": "Vstavaná funkcia Excelu",
+    "race_fine": "Namerané mediány, Excel 365 (64 bitov). Najpomalších 10 %: FocusCell 19 ms, Excel 48 ms. Pri nečinnosti FocusCell spotrebuje asi 16 ms procesora každých 10 sekúnd.",
+    "why": [
+      [
+        "0",
+        "pravidiel pridaných do súboru",
+        "Zvýraznenie sa kreslí na samostatnú vrstvu nad bunkami. Nepridávajú sa žiadne formáty, podmienené formátovanie ani makrá a história Späť zostáva nedotknutá."
+      ],
+      [
+        "1×",
+        "Nainštalujte a zabudnite",
+        "Spúšťa sa a zatvára spolu s Excelom. Nové verzie sa nainštalujú samy po overení digitálneho podpisu."
+      ],
+      [
+        "2007",
+        "až 365, každý Excel",
+        "Funguje v 32-bitovom aj 64-bitovom Exceli vo Windows. Rozhranie sa riadi jazykom Excelu v 105 jazykoch a celý kód je otvorený."
+      ]
+    ],
+    "inst_h": "Inštalácia za dve minúty.",
+    "steps": [
+      [
+        "Stiahnite",
+        "FocusCell64.xll pre 64-bitový Office, FocusCell32.xll pre 32-bitový."
+      ],
+      [
+        "Presuňte do trvalého priečinka",
+        "Excel doplnok pri každom spustení načíta odtiaľ."
+      ],
+      [
+        "Odblokujte",
+        "Pravé tlačidlo → Vlastnosti → Odblokovať."
+      ],
+      [
+        "Pridajte do Excelu",
+        "Súbor → Možnosti → Doplnky → Prejsť… → Prehľadávať."
+      ],
+      [
+        "Sústredenie zostáva.",
+        "Otvorte ľubovoľný zošit: váš riadok a stĺpec sú vždy na očiach."
+      ]
+    ],
+    "cta_h": "Už nikdy „v ktorom riadku som bol?“",
+    "cta_b": "Stiahnuť zadarmo",
+    "faq_h": "Časté otázky",
+    "faq_a": "Otázka",
+    "faq_b": "Odpoveď",
+    "faq_hint": "Kliknutím na riadok si prečítate odpoveď.",
+    "faq": [
+      [
+        "Ako v Exceli zvýrazniť aktívny riadok a stĺpec?",
+        "Nainštalujte FocusCell podľa návodu vyššie. Zvýrazní riadok a stĺpec vybratej bunky vo všetkých zošitoch bez zmeny súboru. Excel 365 má aj vstavanú funkciu na karte Zobraziť; FocusCell je rýchlejší a funguje aj v Exceli 2007–2021."
+      ],
+      [
+        "Je zadarmo?",
+        "Áno. FocusCell je zadarmo a s otvoreným kódom pod licenciou MIT."
+      ],
+      [
+        "Mení môj zošit?",
+        "Nie. Do súboru sa nič nezapisuje: žiadne formáty, podmienené formátovanie, názvy ani VBA. História Späť zostáva zachovaná."
+      ],
+      [
+        "Ktoré verzie Excelu sú podporované?",
+        "Excel pre Windows 2007 a novší vrátane Microsoft 365, 32-bitový aj 64-bitový. Excel pre Mac, Excel pre web a WPS Office podporované nie sú."
+      ],
+      [
+        "Je automatická aktualizácia bezpečná?",
+        "Každá verzia je podpísaná kľúčom, ktorý je iba v počítači vývojára. Súbor s neplatným podpisom sa nikdy nenainštaluje a doplnok sa nikdy nevráti k staršej verzii. Z GitHubu sa zisťuje iba číslo najnovšej verzie; nič o vás sa neodosiela."
+      ],
+      [
+        "Aká je bezplatná alternatíva k rozloženiu na čítanie v Kutools alebo k LocalizeXL?",
+        "FocusCell je bezplatná alternatíva s otvoreným kódom k rozloženiu na čítanie (Reading Layout) z Kutools for Excel, k LocalizeXL a k ZenCel na zvýraznenie riadka a stĺpca aktívnej bunky."
+      ],
+      [
+        "Ako ho odinštalovať?",
+        "Súbor → Možnosti → Doplnky → Doplnky programu Excel → Prejsť, zrušte začiarknutie FocusCell a potom súbor odstráňte."
+      ]
+    ],
+    "foot": [
+      "Licencia MIT, otvorený kód",
+      "Zdrojový kód",
+      "Verzie",
+      "Nahlásiť chybu"
+    ],
+    "lp_title": "Vyberte jazyk",
+    "lp_search": "Hľadať jazyk…",
+    "lp_close": "Zavrieť",
+    "lp_cols": [
+      "Vlastný názov",
+      "Jazyk",
+      "Kód"
+    ],
+    "lp_count": "{n} z {total} jazykov",
+    "lp_keys": "↑ ↓ posun · Enter vybrať · Esc zavrieť",
+    "lp_none": "Žiadny jazyk nezodpovedá „{q}“.",
+    "sug_text": "Táto stránka je k dispozícii aj v slovenčine.",
+    "sug_btn": "Čítať po slovensky",
+    "sug_close": "Zavrieť"
+  }
+}

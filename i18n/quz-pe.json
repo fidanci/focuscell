@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Rikuchiy",
+    "ToggleLabel": "Rikuchiy",
+    "ToggleTip": "Llamk'aq ch'uspaq siq'inta, sayaq siq'intawan rikuchin. Ñit'iy hap'ichinapaq utaq wañuchinapaq.",
+    "ColorLabel": "Llimp'i",
+    "ColorTip": "Rikuchiypa llimp'inta akllay.",
+    "MoreColors": "Aswan llimp'ikuna...",
+    "OpacityLabel": "Mana rikukuq kay",
+    "ModeLabel": "Rikuchiy",
+    "ShortcutLabel": "Utqhay ñan (Ctrl+Shift+Q)",
+    "ShortcutTip": "Hap'ichisqa kaptin, Ctrl+Shift+Q rikuchiyta hap'ichin utaq wañuchin. Wañusqata saqiy, huk kamachiy kay llavekunata llamk'achiptin.",
+    "AutoUpdateLabel": "Kikillanmanta musuqchay",
+    "AutoUpdateTip": "Hap'ichisqa kaptin, sapa p'unchaw huk kuti GitHub-pi musuq versionta maskhan. Allin silq'usqa version uraykachikun, hamuq kuti Excel qallariptin llamk'ayta qallarin.",
+    "UpdatePending": "v{0} churasqañam, hamuq kuti Excel qallariptin llamk'ayta qallarinqa.",
+    "VersionLine": "Churasqa version: v{0}",
+    "ResetLabel": "Kaqmanta churay",
+    "ResetTip": "Ñawpaq llimp'ita, mana rikukuq kayta, rikuchiytawan kutichin.",
+    "ModeBoth": "Siq'i, sayaq siq'iwan",
+    "ModeRow": "Siq'illa",
+    "ModeColumn": "Sayaq siq'illa",
+    "Opacity": [
+      "Llamp'u",
+      "Sapan (Excel)",
+      "Kallpasapa",
+      "Ancha kallpasapa"
+    ],
+    "Color": [
+      "Q'omer (Excel)",
+      "Anqas",
+      "Anqas q'omer",
+      "Kulli",
+      "Puka-yuraq",
+      "Puka",
+      "Qillu-puka",
+      "Qillu"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – mana qullqiyuq Excel yapakuq, ruraq ch'uspaq siqanta kurkuntawan k'anchachin",
+    "description": "FocusCell nisqaqa mana qullqiyuq, kichasqa pukyuyuq Excel yapakuqmi, ruraq ch'uspaq siqanta kurkuntawan (chakatasqa) k'anchachin. Excel ukhupi kaq ruranamantapas aswan utqaymi. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – Excelpi ruraq siqata kurkutawan k'anchachiy",
+    "og_desc": "Mana qullqiyuq, kichasqa pukyuyuq Excel yapakuq. Excel ukhupi kaq ruranamantapas aswan utqay. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Mana qullqiyuq, kichasqa pukyuyuq Excel yapakuq, ruraq ch'uspaq siqanta kurkuntawan k'anchachin.",
+    "home": "FocusCell qallariy p'anqa",
+    "sections": "T'aqakuna",
+    "nav": [
+      "Tupachiy",
+      "Imarayku",
+      "Churay",
+      "Tapukuykuna"
+    ],
+    "lang": "Simi",
+    "other": "Hukkuna",
+    "theme": "K'anchay laya man tikray",
+    "theme_dark": "Tutayaq laya man tikray",
+    "dl": "Uraqachiy",
+    "chip": "Excelpaq mana qullqiyuq yapakuq",
+    "h1": "Manaña hayk'appas siqaykita chinkachinkichu.",
+    "lead": "FocusCell akllasqa ch'uspaq siqanta kurkuntawan k'anchachin. Raphipi yachay: huk ch'uspata ñit'iy utaq wach'i llaveta llamk'achiy.",
+    "cta": "FocusCell uraqachiy",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 64 bitwan · MIT saqiy",
+    "hl": "K'anchachiy hap'isqa",
+    "hl_off": "K'anchachiy wañusqa",
+    "color": "Llimp'i",
+    "colors": [
+      "Q'umir",
+      "Anqas",
+      "Q'illmu",
+      "Panti",
+      "Kulli"
+    ],
+    "opacity": "Rakhu kay",
+    "ops": [
+      "Llamp'u",
+      "Sapa kuti",
+      "Sinchi"
+    ],
+    "show": "Rikuchiy",
+    "modes": [
+      "Iskayninku",
+      "Siqa",
+      "Kurku"
+    ],
+    "sheet": "Rikch'ay raphi: wach'i llavekunawan puriy",
+    "note": "Kawsaq rikuchiy. Chiqap yapakuqqa Excel llikapi kaqllatataq ruran.",
+    "H": [
+      "Killa",
+      "Suyu",
+      "Ruru",
+      "Yupay",
+      "Chani S/",
+      "Rantikuy S/",
+      "Munasqa S/",
+      "Chiqap %"
+    ],
+    "months": [
+      "Qul",
+      "Hat",
+      "Pau",
+      "Ayr",
+      "Aym",
+      "Int"
+    ],
+    "regions": {
+      "north": "Chinchay",
+      "west": "Kuntisuyu",
+      "south": "Qulla",
+      "central": "Chawpi",
+      "east": "Antisuyu",
+      "northeast": "Chinchay-anti",
+      "southwest": "Qulla-kunti"
+    },
+    "products": {
+      "notebook": "Qillqana p'anqa",
+      "pen": "Qillqana",
+      "folder": "Q'imiq",
+      "planner": "P'unchaw qillqa"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Allillamanta · 10×",
+    "race_h": "Kikin ch'uspakunam akllasqa. ¿Mayqintaq ñawpaqta k'anchachin?",
+    "race_p": "Lluq'i ladupi FocusCell 12 mspi k'anchachin; paña ladupi Excel ukhupi kaq rurana 35 mspi. Tupachiyqa 10 kuti allillamanta purin, hukniray rikukunanpaq.",
+    "excel": "Excel ukhupi kaq rurana",
+    "race_fine": "Tupusqa chawpi pachakuna, Excel 365 (64 bit). Aswan qhipa 10%: FocusCell 19 ms, Excel 48 ms. Mana llamk'achkaspa FocusCell sapa 10 sikundupi 16 ms CPU hina llamk'achin.",
+    "why": [
+      [
+        "0",
+        "kamachiy willayniykipi",
+        "K'anchachiyqa ch'uspakuna hawapi sapaq patapi siq'isqa. Mana ima laya, kamachisqa laya, nitaq macro yapakunchu, Kutichiy willakuypas kikillanmi qhipakun."
+      ],
+      [
+        "1×",
+        "Churay, qunqay",
+        "Excelwan kuska qallarin wichqakuntaq. Musuq ruraykunaqa digital silq'u qhawasqa kaptinmi kikinmanta churakun."
+      ],
+      [
+        "2007",
+        "–365, llapan Excel",
+        "Windowspi 32 64 bit Excelpi llamk'an. Rikuchiyninqa 105 simipi Excelpa siminta qatin, llapan kodigopas kichasqam."
+      ]
+    ],
+    "inst_h": "Iskay minutupi churasqa.",
+    "steps": [
+      [
+        "Uraqachiy",
+        "64 bit Officepaq FocusCell64.xll, 32 bitpaq FocusCell32.xll."
+      ],
+      [
+        "Mana kuyuq q'imiqman apay",
+        "Excel sapa qallariypi chaymanta yapakuqta apamun."
+      ],
+      [
+        "Hark'ayta qichuy",
+        "Paña ñit'iy → Kaqninkuna → Hark'ayta qichuy."
+      ],
+      [
+        "Excelman yapay",
+        "Willañiqi → Akllanakuna → Yapakuqkuna → Riy… → Maskay."
+      ],
+      [
+        "Yuyayniyki qhipakun.",
+        "Mayqin llamk'ana p'anqatapas kichay: siqayki kurkuykipas sapa kuti rikukun."
+      ]
+    ],
+    "cta_h": "Manaña «¿mayqin siqapitaq karqani?» nispa",
+    "cta_b": "Mana qullqiyuq uraqachiy",
+    "faq_h": "Sapa kuti tapukuykuna",
+    "faq_a": "Tapukuy",
+    "faq_b": "Kutichiy",
+    "faq_hint": "Huk siqata ñit'iy kutichiyta ñawinchanaykipaq.",
+    "faq": [
+      [
+        "¿Imaynatam Excelpi ruraq siqata kurkutawan k'anchachisaq?",
+        "Hawapi rikuchisqa hina FocusCellta churay. Sapa llamk'ana p'anqapi akllasqa ch'uspaq siqanta kurkuntawan k'anchachin, willañiqita mana tikraspa. Excel 365pa Qhaway t'aqanpipas ukhupi kaq rurana kallantaq; FocusCellqa aswan utqaymi, Excel 2007–2021pipas llamk'allantaq."
+      ],
+      [
+        "¿Mana qullqiyuqchu?",
+        "Arí. FocusCellqa MIT saqiy ukhupi mana qullqiyuq, kichasqa pukyuyuqmi."
+      ],
+      [
+        "¿Llamk'ana p'anqayta tikranchu?",
+        "Manam. Willañiqipi mana imapas qillqasqachu: mana laya, kamachisqa laya, sutikuna nitaq VBA. Kutichiy willakuyqa waqaychasqam."
+      ],
+      [
+        "¿Mayqin Excel ruraykunatam yanapan?",
+        "Windowspaq Excel 2007 qhipankunapas, Microsoft 365wan kuska, 32 64 bitwan. Macpaq Excel, webpaq Excel WPS Officepas mana yanapasqachu."
+      ],
+      [
+        "¿Kikinmanta musuqyachiyqa mana manchakuypaqchu?",
+        "Sapa rurayqa ruraqpa computadoranpi kaq llavellawanmi silq'usqa. Mana allin silq'uyuq willañiqiqa manam hayk'appas churakunchu, yapakuqpas manam hayk'appas mawk'a rurayman kutinchu. GitHubmantaqa aswan musuq ruraypa yupayllanmi mañakun; qammanta mana imapas apachisqachu."
+      ],
+      [
+        "¿Ima mana qullqiyuqtaq Kutools Reading Layoutpa utaq LocalizeXLpa rantinpaq?",
+        "FocusCellqa Kutools for Excelpa Reading Layoutnin, LocalizeXL, ZenCelpa rantinpaq mana qullqiyuq, kichasqa pukyuyuqmi, ruraq ch'uspaq siqanta kurkuntawan k'anchachinanpaq."
+      ],
+      [
+        "¿Imaynatam qichusaq?",
+        "Willañiqi → Akllanakuna → Yapakuqkuna → Excel yapakuqkuna → Riy, FocusCell unanchata qichuy, chaymanta willañiqita pichay."
+      ]
+    ],
+    "foot": [
+      "MIT saqiy, kichasqa pukyu",
+      "Pukyu kodigo",
+      "Rurakuna",
+      "Pantayta willay"
+    ],
+    "lp_title": "Simita akllay",
+    "lp_search": "Simita maskay…",
+    "lp_close": "Wichqay",
+    "lp_cols": [
+      "Kikin suti",
+      "Simi",
+      "Kodigo"
+    ],
+    "lp_count": "{total} simimanta {n}",
+    "lp_keys": "↑ ↓ puriy · Enter akllay · Esc wichqay",
+    "lp_none": "Manam «{q}»wan tupaq simi kanchu.",
+    "sug_text": "Kay p'anqaqa runasimipipas kanmi.",
+    "sug_btn": "Runasimipi ñawinchay",
+    "sug_close": "Wichqay"
+  }
+}

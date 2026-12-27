@@ -2,90 +2,97 @@ using ExcelDna.Integration;
 
 namespace FocusCell
 {
-    /// <summary>UI text in Turkish or English, chosen from Excel's UI language.</summary>
-    internal static class Strings
+    /// <summary>
+    /// UI text in Excel's own UI language. The text lives in i18n/*.json and is compiled
+    /// into Strings.g.cs by tools/build_i18n.py; a language Excel uses that is not there
+    /// falls back to English.
+    /// </summary>
+    internal static partial class Strings
     {
         private const int MsoLanguageIdUI = 2;
-        private const int Turkish = 1055;
+        private const string English = "en-us";
 
-        private static bool? _turkish;
+        private static string[] _texts;
 
-        private static bool IsTurkish
+        /// <summary>The catalog code in use, such as "de-de".</summary>
+        public static string Language { get; private set; } = English;
+
+        private static string[] Texts
         {
             get
             {
-                if (_turkish == null)
+                if (_texts == null)
                 {
-#if DEBUG
-                    // Dev builds only: force a language for screenshots ("tr" or "en").
-                    using (var dev = Microsoft.Win32.Registry.CurrentUser.OpenSubKey(@"Software\FocusCell\Dev"))
-                        if (dev?.GetValue("Language") is string language) _turkish = language == "tr";
-                    if (_turkish != null) return _turkish.Value;
-#endif
-                    try
-                    {
-                        dynamic app = ExcelDnaUtil.Application;
-                        _turkish = (int)app.LanguageSettings.LanguageID[MsoLanguageIdUI] == Turkish;
-                    }
-                    catch
-                    {
-                        _turkish = false;
-                    }
+                    Language = Detect();
+                    _texts = Table[Language];
                 }
-                return _turkish.Value;
+                return _texts;
             }
         }
 
-        private static string T(string tr, string en) => IsTurkish ? tr : en;
+        private static string Detect()
+        {
+#if DEBUG
+            // Dev builds only: force a language for screenshots, as a catalog code ("de-de") or "tr"/"en".
+            using (var dev = Microsoft.Win32.Registry.CurrentUser.OpenSubKey(@"Software\FocusCell\Dev"))
+                if (dev?.GetValue("Language") is string forced)
+                {
+                    forced = forced.ToLowerInvariant();
+                    if (forced == "tr") forced = "tr-tr";
+                    if (forced == "en") forced = English;
+                    if (Table.ContainsKey(forced)) return forced;
+                }
+#endif
+            try
+            {
+                dynamic app = ExcelDnaUtil.Application;
+                return FromLcid((int)app.LanguageSettings.LanguageID[MsoLanguageIdUI]);
+            }
+            catch
+            {
+                return English;
+            }
+        }
 
-        public static string GroupHighlight => T("Vurgu", "Highlight");
-        public static string ToggleLabel => T("Vurgula", "Highlight");
-        public static string ToggleTip => T("Seçili hücrenin bulunduğu satırı ve sütunu vurgular. Tıklayarak açıp kapatabilirsiniz.",
-                                            "Highlights the row and column of the active cell.");
-        public static string ColorLabel => T("Renk", "Color");
-        public static string ColorTip => T("Vurgu rengini seçin.", "Choose the highlight color.");
-        public static string MoreColors => T("Diğer Renkler...", "More Colors...");
-        public static string OpacityLabel => T("Opaklık", "Opacity");
-        public static string ModeLabel => T("Göster", "Show");
-        public static string ShortcutLabel => T("Kısayol (Ctrl+Shift+Q)", "Shortcut (Ctrl+Shift+Q)");
-        public static string ShortcutTip => T("İşaretlerseniz Ctrl+Shift+Q tuşlarıyla vurguyu açıp kapatabilirsiniz. Bu tuşları başka bir iş için kullanıyorsanız işaretlemeyin.",
-                                              "When on, Ctrl+Shift+Q turns the highlight on or off. Leave it off if another command uses these keys.");
-        public static string AutoUpdateLabel => T("Otomatik güncelle", "Update automatically");
-        public static string AutoUpdateTip => T("İşaretliyse FocusCell günde bir kez GitHub'da yeni sürüm olup olmadığına bakar. İmzası doğrulanan yeni sürümü indirip kurar. Yeni sürüm, Excel'i bir sonraki açışınızda devreye girer.",
-            "When on, checks GitHub for a new version once a day. A version whose signature checks out is downloaded and takes effect the next time Excel starts.");
-        public static string UpdatePending(string version) => T("v" + version + " kuruldu. Excel'i yeniden açtığınızda devreye girecek.",
-            "v" + version + " is installed and takes effect the next time Excel starts.");
-        public static string VersionLine(string version) => T("Kurulu sürüm: v", "Installed version: v") + version;
-        public static string ResetLabel => T("Varsayılana Dön", "Reset");
-        public static string ResetTip => T("Rengi, opaklığı ve gösterimi ilk ayarlarına döndürür.",
-                                           "Restores the default color, opacity and display.");
+        /// <summary>Exact language first, then the same language in another region, then English.</summary>
+        internal static string FromLcid(int lcid)
+        {
+            if (Lcids.TryGetValue(lcid, out string code) && Table.ContainsKey(code)) return code;
+            if (PrimaryLanguages.TryGetValue(lcid & 0x3FF, out code) && Table.ContainsKey(code)) return code;
+            return English;
+        }
+
+        private static string T(int key) => Texts[key] ?? Table[English][key];
+
+        public static string GroupHighlight => T(KGroupHighlight);
+        public static string ToggleLabel => T(KToggleLabel);
+        public static string ToggleTip => T(KToggleTip);
+        public static string ColorLabel => T(KColorLabel);
+        public static string ColorTip => T(KColorTip);
+        public static string MoreColors => T(KMoreColors);
+        public static string OpacityLabel => T(KOpacityLabel);
+        public static string ModeLabel => T(KModeLabel);
+        public static string ShortcutLabel => T(KShortcutLabel);
+        public static string ShortcutTip => T(KShortcutTip);
+        public static string AutoUpdateLabel => T(KAutoUpdateLabel);
+        public static string AutoUpdateTip => T(KAutoUpdateTip);
+        public static string UpdatePending(string version) => T(KUpdatePending).Replace("{0}", version);
+        public static string VersionLine(string version) => T(KVersionLine).Replace("{0}", version);
+        public static string ResetLabel => T(KResetLabel);
+        public static string ResetTip => T(KResetTip);
 
         public static string Mode(HighlightMode mode)
         {
             switch (mode)
             {
-                case HighlightMode.Row: return T("Yalnızca satır", "Row only");
-                case HighlightMode.Column: return T("Yalnızca sütun", "Column only");
-                default: return T("Satır ve sütun", "Row and column");
+                case HighlightMode.Row: return T(KModeRow);
+                case HighlightMode.Column: return T(KModeColumn);
+                default: return T(KModeBoth);
             }
         }
 
-        public static string Opacity(int index)
-        {
-            switch (index)
-            {
-                case 0: return T("Hafif", "Light");
-                case 1: return T("Normal (Excel)", "Normal (Excel)");
-                case 2: return T("Belirgin", "Strong");
-                default: return T("Çok belirgin", "Very strong");
-            }
-        }
+        public static string Opacity(int index) => T(KOpacity0 + index);
 
-        public static string Color(int index)
-        {
-            string[] tr = { "Yeşil (Excel)", "Mavi", "Turkuaz", "Mor", "Pembe", "Kırmızı", "Turuncu", "Sarı" };
-            string[] en = { "Green (Excel)", "Blue", "Teal", "Purple", "Pink", "Red", "Orange", "Yellow" };
-            return IsTurkish ? tr[index] : en[index];
-        }
+        public static string Color(int index) => T(KColor0 + index);
     }
 }

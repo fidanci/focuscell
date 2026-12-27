@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Haskakawa",
+    "ToggleLabel": "Haskaka",
+    "ToggleTip": "Yana haskaka layi da shafin sel mai aiki. Danna don kunna ko kashe shi.",
+    "ColorLabel": "Launi",
+    "ColorTip": "Zaɓi launin haskakawa.",
+    "MoreColors": "Ƙarin Launuka...",
+    "OpacityLabel": "Rashin bayyana",
+    "ModeLabel": "Nuna",
+    "ShortcutLabel": "Gajeriyar hanya (Ctrl+Shift+Q)",
+    "ShortcutTip": "Idan an kunna, Ctrl+Shift+Q yana kunna ko kashe haskakawa. Bar shi a kashe idan wani umarni yana amfani da waɗannan maɓallan.",
+    "AutoUpdateLabel": "Sabunta kai tsaye",
+    "AutoUpdateTip": "Idan an kunna, yana duba sabon siga a GitHub sau ɗaya a rana. Ana sauke sigar da ke da sa hannu mai inganci kuma za ta fara aiki idan Excel ya sake farawa.",
+    "UpdatePending": "An shigar da v{0} kuma za ta fara aiki idan Excel ya sake farawa.",
+    "VersionLine": "Sigar da aka shigar: v{0}",
+    "ResetLabel": "Sake saitawa",
+    "ResetTip": "Yana dawo da tsoffin launi, rashin bayyana da nuni.",
+    "ModeBoth": "Layi da shafi",
+    "ModeRow": "Layi kawai",
+    "ModeColumn": "Shafi kawai",
+    "Opacity": [
+      "Mara ƙarfi",
+      "Na al'ada (Excel)",
+      "Mai ƙarfi",
+      "Mai ƙarfi sosai"
+    ],
+    "Color": [
+      "Kore (Excel)",
+      "Shuɗi",
+      "Shuɗi-kore",
+      "Shunayya",
+      "Ruwan hoda",
+      "Ja",
+      "Lemu",
+      "Rawaya"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – ƙarin Excel kyauta da ke haskaka layi da shafi na tantanin da ke aiki",
+    "description": "FocusCell ƙarin Excel ne kyauta mai buɗaɗɗen tushe da ke haskaka layi da shafi (giciye) na tantanin da ke aiki. Ya fi fasalin da ke cikin Excel sauri. Excel 2007–365, bit 32/64, Windows.",
+    "og_title": "FocusCell – haskaka layi da shafi masu aiki a Excel",
+    "og_desc": "Ƙarin Excel kyauta mai buɗaɗɗen tushe. Ya fi fasalin da ke cikin Excel sauri. Excel 2007–365, bit 32/64.",
+    "ld_desc": "Ƙarin Excel kyauta mai buɗaɗɗen tushe da ke haskaka layi da shafi na tantanin da ke aiki.",
+    "home": "Shafin farko na FocusCell",
+    "sections": "Sassa",
+    "nav": [
+      "Kwatanta",
+      "Me yasa",
+      "Shigarwa",
+      "Tambayoyi"
+    ],
+    "lang": "Harshe",
+    "other": "Wasu",
+    "theme": "Canja zuwa yanayin haske",
+    "theme_dark": "Canja zuwa yanayin duhu",
+    "dl": "Sauke",
+    "chip": "Ƙarin kyauta don Excel",
+    "h1": "Ba za ka sake rasa layinka ba.",
+    "lead": "FocusCell yana haskaka layi da shafi na tantanin da ka zaɓa. Gwada a kan takardar: danna tantani ko yi amfani da maɓallan kibiya.",
+    "cta": "Sauke FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "Bit 32 da 64 · Lasisin MIT",
+    "hl": "Haskakawa a kunne",
+    "hl_off": "Haskakawa a kashe",
+    "color": "Launi",
+    "colors": [
+      "Kore",
+      "Shuɗi",
+      "Lemu",
+      "Ruwan hoda",
+      "Shunayya"
+    ],
+    "opacity": "Kauri",
+    "ops": [
+      "Sauƙi",
+      "Na al'ada",
+      "Mai ƙarfi"
+    ],
+    "show": "Nuna",
+    "modes": [
+      "Duka biyu",
+      "Layi",
+      "Shafi"
+    ],
+    "sheet": "Takardar misali: motsa da maɓallan kibiya",
+    "note": "Nuni kai tsaye. Ainihin ƙarin yana yin haka a grid na Excel.",
+    "H": [
+      "Wata",
+      "Yanki",
+      "Kaya",
+      "Adadi",
+      "Farashi ₦",
+      "Tallace-tallace ₦",
+      "Manufa ₦",
+      "Ainihi %"
+    ],
+    "months": [
+      "Jan",
+      "Fab",
+      "Mar",
+      "Afi",
+      "May",
+      "Yun"
+    ],
+    "regions": {
+      "north": "Arewa",
+      "west": "Yamma",
+      "south": "Kudu",
+      "central": "Tsakiya",
+      "east": "Gabas",
+      "northeast": "Arewa maso Gabas",
+      "southwest": "Kudu maso Yamma"
+    },
+    "products": {
+      "notebook": "Littafin rubutu",
+      "pen": "Alƙalami",
+      "folder": "Fayil",
+      "planner": "Littafin kwanan wata"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "A hankali · 10×",
+    "race_h": "Ana zaɓar tantanai iri ɗaya. Wanne ne zai fara haskakawa?",
+    "race_p": "A hagu, FocusCell yana haskakawa cikin 12 ms; a dama, fasalin da ke cikin Excel cikin 35 ms. Kwatancen yana tafiya a hankali sau 10 don a ga bambancin.",
+    "excel": "Fasalin da ke cikin Excel",
+    "race_fine": "Lokutan tsaka-tsaki da aka auna, Excel 365 (bit 64). Kashi 10% mafi jinkiri: FocusCell 19 ms, Excel 48 ms. Idan babu aiki, FocusCell yana amfani da kusan 16 ms na CPU kowane daƙiƙa 10.",
+    "why": [
+      [
+        "0",
+        "dokoki a fayil ɗinka",
+        "Ana zana haskakawar a kan wani mataki daban sama da tantanai. Ba a ƙara tsari, tsari mai sharaɗi ko macro ba, kuma tarihin Sokewa yana nan daram."
+      ],
+      [
+        "1×",
+        "Shigar ka manta",
+        "Yana farawa da rufewa tare da Excel. Sabbin sigogi suna shiga da kansu bayan an tabbatar da sa hannun dijital."
+      ],
+      [
+        "2007",
+        "zuwa 365, kowane Excel",
+        "Yana aiki a Excel na bit 32 da 64 a Windows. Fuskar yana bin harshen Excel a cikin harsuna 105, kuma duk lambar a buɗe take."
+      ]
+    ],
+    "inst_h": "Shigarwa cikin mintuna biyu.",
+    "steps": [
+      [
+        "Sauke",
+        "FocusCell64.xll don Office na bit 64, FocusCell32.xll don bit 32."
+      ],
+      [
+        "Matsar zuwa babban fayil na dindindin",
+        "Excel yana ɗora ƙarin daga can duk lokacin da ya fara."
+      ],
+      [
+        "Cire toshewa",
+        "Danna dama → Kaddarori → Cire toshewa."
+      ],
+      [
+        "Ƙara zuwa Excel",
+        "Fayil → Zaɓuɓɓuka → Ƙari → Je… → Bincika."
+      ],
+      [
+        "Hankalinka yana nan.",
+        "Buɗe kowane littafin aiki: layinka da shafinka koyaushe suna bayyana."
+      ]
+    ],
+    "cta_h": "Babu sauran \"a wane layi nake?\"",
+    "cta_b": "Sauke kyauta",
+    "faq_h": "Tambayoyin da ake yawan yi",
+    "faq_a": "Tambaya",
+    "faq_b": "Amsa",
+    "faq_hint": "Danna layi don karanta amsar.",
+    "faq": [
+      [
+        "Ta yaya zan haskaka layi da shafi masu aiki a Excel?",
+        "Shigar da FocusCell kamar yadda aka nuna a sama. Yana haskaka layi da shafi na tantanin da aka zaɓa a kowane littafin aiki ba tare da canza fayil ba. Excel 365 ma yana da fasali a ciki a shafin Duba; FocusCell ya fi sauri kuma yana aiki a Excel 2007–2021."
+      ],
+      [
+        "Kyauta ne?",
+        "Eh. FocusCell kyauta ne kuma mai buɗaɗɗen tushe ƙarƙashin lasisin MIT."
+      ],
+      [
+        "Yana canza littafin aikina?",
+        "A'a. Ba a rubuta komai a fayil ba: babu tsari, tsari mai sharaɗi, sunaye ko VBA. Ana kiyaye tarihin Sokewa."
+      ],
+      [
+        "Wadanne sigogin Excel ake tallafawa?",
+        "Excel na Windows 2007 zuwa gaba, har da Microsoft 365, bit 32 da 64. Ba a tallafa wa Excel na Mac, Excel na yanar gizo da WPS Office ba."
+      ],
+      [
+        "Sabuntawa ta atomatik lafiya ce?",
+        "Ana sa hannu kan kowace siga da maɓalli da ke kan kwamfutar mai haɓakawa kaɗai. Fayil mai sa hannun da ba daidai ba ba zai taɓa shiga ba, kuma ƙarin ba zai taɓa komawa tsohuwar siga ba. Lambar sabuwar siga kaɗai ake tambaya daga GitHub; ba a aika komai game da kai."
+      ],
+      [
+        "Menene madadin kyauta ga Reading Layout na Kutools ko LocalizeXL?",
+        "FocusCell madadin kyauta ne mai buɗaɗɗen tushe ga Reading Layout na Kutools for Excel, LocalizeXL da ZenCel don haskaka layi da shafi na tantanin da ke aiki."
+      ],
+      [
+        "Ta yaya zan cire shi?",
+        "Fayil → Zaɓuɓɓuka → Ƙari → Ƙarin Excel → Je, cire alamar FocusCell, sannan ka goge fayil ɗin."
+      ]
+    ],
+    "foot": [
+      "Lasisin MIT, buɗaɗɗen tushe",
+      "Lambar tushe",
+      "Sigogi",
+      "Ba da rahoton kuskure"
+    ],
+    "lp_title": "Zaɓi harshe",
+    "lp_search": "Nemi harshe…",
+    "lp_close": "Rufe",
+    "lp_cols": [
+      "Sunan asali",
+      "Harshe",
+      "Lamba"
+    ],
+    "lp_count": "Harsuna {n} cikin {total}",
+    "lp_keys": "↑ ↓ motsa · Enter zaɓa · Esc rufe",
+    "lp_none": "Babu harshen da ya dace da \"{q}\".",
+    "sug_text": "Ana samun wannan shafin a Hausa ma.",
+    "sug_btn": "Karanta a Hausa",
+    "sug_close": "Rufe"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Korostus",
+    "ToggleLabel": "Korosta",
+    "ToggleTip": "Korostaa aktiivisen solun rivin ja sarakkeen. Ota käyttöön tai poista käytöstä napsauttamalla.",
+    "ColorLabel": "Väri",
+    "ColorTip": "Valitse korostuksen väri.",
+    "MoreColors": "Lisää värejä...",
+    "OpacityLabel": "Peittävyys",
+    "ModeLabel": "Näytä",
+    "ShortcutLabel": "Pikanäppäin (Ctrl+Vaihto+Q)",
+    "ShortcutTip": "Kun tämä on käytössä, Ctrl+Vaihto+Q ottaa korostuksen käyttöön tai poistaa sen käytöstä. Jätä tämä pois käytöstä, jos jokin muu komento käyttää näitä näppäimiä.",
+    "AutoUpdateLabel": "Päivitä automaattisesti",
+    "AutoUpdateTip": "Kun tämä on käytössä, GitHubista tarkistetaan kerran päivässä, onko uutta versiota. Kelvollisella allekirjoituksella varustettu versio ladataan, ja se tulee voimaan, kun Excel käynnistetään seuraavan kerran.",
+    "UpdatePending": "v{0} on asennettu ja tulee voimaan, kun Excel käynnistetään seuraavan kerran.",
+    "VersionLine": "Asennettu versio: v{0}",
+    "ResetLabel": "Palauta",
+    "ResetTip": "Palauttaa oletusvärin, -peittävyyden ja -näkymän.",
+    "ModeBoth": "Rivi ja sarake",
+    "ModeRow": "Vain rivi",
+    "ModeColumn": "Vain sarake",
+    "Opacity": [
+      "Kevyt",
+      "Normaali (Excel)",
+      "Voimakas",
+      "Erittäin voimakas"
+    ],
+    "Color": [
+      "Vihreä (Excel)",
+      "Sininen",
+      "Turkoosi",
+      "Violetti",
+      "Vaaleanpunainen",
+      "Punainen",
+      "Oranssi",
+      "Keltainen"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – ilmainen Excel-apuohjelma, joka korostaa aktiivisen solun rivin ja sarakkeen",
+    "description": "FocusCell on ilmainen avoimen lähdekoodin Excel-apuohjelma, joka korostaa aktiivisen solun rivin ja sarakkeen (hiusristikko). Nopeampi kuin Excelin sisäinen toiminto. Excel 2007–365, 32/64-bittinen, Windows.",
+    "og_title": "FocusCell – korosta aktiivinen rivi ja sarake Excelissä",
+    "og_desc": "Ilmainen avoimen lähdekoodin Excel-apuohjelma. Nopeampi kuin Excelin sisäinen toiminto. Excel 2007–365, 32/64-bittinen.",
+    "ld_desc": "Ilmainen avoimen lähdekoodin Excel-apuohjelma, joka korostaa aktiivisen solun rivin ja sarakkeen.",
+    "home": "FocusCell etusivu",
+    "sections": "Osiot",
+    "nav": [
+      "Vertailu",
+      "Miksi",
+      "Asennus",
+      "Kysymykset"
+    ],
+    "lang": "Kieli",
+    "other": "Muut",
+    "theme": "Vaihda vaaleaan tilaan",
+    "theme_dark": "Vaihda tummaan tilaan",
+    "dl": "Lataa",
+    "chip": "Ilmainen apuohjelma Exceliin",
+    "h1": "Älä enää koskaan hukkaa riviä.",
+    "lead": "FocusCell korostaa valitun solun rivin ja sarakkeen. Kokeile taulukossa: napsauta solua tai käytä nuolinäppäimiä.",
+    "cta": "Lataa FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32- ja 64-bittinen · MIT-lisenssi",
+    "hl": "Korostus päällä",
+    "hl_off": "Korostus pois",
+    "color": "Väri",
+    "colors": [
+      "Vihreä",
+      "Sininen",
+      "Oranssi",
+      "Pinkki",
+      "Violetti"
+    ],
+    "opacity": "Peittävyys",
+    "ops": [
+      "Kevyt",
+      "Normaali",
+      "Vahva"
+    ],
+    "show": "Näytä",
+    "modes": [
+      "Molemmat",
+      "Rivi",
+      "Sarake"
+    ],
+    "sheet": "Esimerkkitaulukko: liiku nuolinäppäimillä",
+    "note": "Live-demo. Oikea apuohjelma tekee saman Excelin ruudukossa.",
+    "H": [
+      "Kuukausi",
+      "Alue",
+      "Tuote",
+      "Kpl",
+      "Hinta €",
+      "Myynti €",
+      "Tavoite €",
+      "Toteuma %"
+    ],
+    "months": [
+      "tammi",
+      "helmi",
+      "maalis",
+      "huhti",
+      "touko",
+      "kesä"
+    ],
+    "regions": {
+      "north": "Pohjoinen",
+      "west": "Länsi",
+      "south": "Etelä",
+      "central": "Keski",
+      "east": "Itä",
+      "northeast": "Koillinen",
+      "southwest": "Lounainen"
+    },
+    "products": {
+      "notebook": "Vihko",
+      "pen": "Kynä",
+      "folder": "Kansio",
+      "planner": "Kalenteri"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Hidastus · 10×",
+    "race_h": "Samat solut valitaan. Kumpi korostaa ensin?",
+    "race_p": "Vasemmalla FocusCell korostaa 12 ms:ssa, oikealla Excelin sisäinen toiminto 35 ms:ssa. Vertailu on hidastettu 10-kertaisesti, jotta ero näkyy.",
+    "excel": "Excelin sisäinen toiminto",
+    "race_fine": "Mitatut mediaaniajat, Excel 365 (64-bittinen). Hitain 10 %: FocusCell 19 ms, Excel 48 ms. Joutokäynnillä FocusCell käyttää noin 16 ms suoritinaikaa 10 sekunnin välein.",
+    "why": [
+      [
+        "0",
+        "sääntöä tiedostoosi",
+        "Korostus piirretään omalle tasolleen solujen päälle. Muotoiluja, ehdollisia muotoiluja tai makroja ei lisätä, ja Kumoa-historia säilyy ennallaan."
+      ],
+      [
+        "1×",
+        "Asenna ja unohda",
+        "Käynnistyy ja sulkeutuu Excelin mukana. Uudet versiot asentuvat itsestään, kun niiden digitaalinen allekirjoitus on tarkistettu."
+      ],
+      [
+        "2007",
+        "–365, mikä tahansa Excel",
+        "Toimii 32- ja 64-bittisessä Excelissä Windowsissa. Käyttöliittymä seuraa Excelin kieltä 105 kielellä, ja kaikki koodi on avointa."
+      ]
+    ],
+    "inst_h": "Asennettu kahdessa minuutissa.",
+    "steps": [
+      [
+        "Lataa",
+        "FocusCell64.xll 64-bittiselle Officelle, FocusCell32.xll 32-bittiselle."
+      ],
+      [
+        "Siirrä pysyvään kansioon",
+        "Excel lataa apuohjelman sieltä joka käynnistyksessä."
+      ],
+      [
+        "Poista esto",
+        "Napsauta hiiren kakkospainikkeella → Ominaisuudet → Poista esto."
+      ],
+      [
+        "Lisää Exceliin",
+        "Tiedosto → Asetukset → Apuohjelmat → Siirry… → Selaa."
+      ],
+      [
+        "Keskittyminen säilyy.",
+        "Avaa mikä tahansa työkirja: rivisi ja sarakkeesi näkyvät aina."
+      ]
+    ],
+    "cta_h": "Ei enää koskaan ”millä rivillä olinkaan?”",
+    "cta_b": "Lataa ilmaiseksi",
+    "faq_h": "Usein kysytyt kysymykset",
+    "faq_a": "Kysymys",
+    "faq_b": "Vastaus",
+    "faq_hint": "Lue vastaus napsauttamalla riviä.",
+    "faq": [
+      [
+        "Miten korostan aktiivisen rivin ja sarakkeen Excelissä?",
+        "Asenna FocusCell yllä kuvatulla tavalla. Se korostaa valitun solun rivin ja sarakkeen kaikissa työkirjoissa muuttamatta tiedostoa. Excel 365:n Näytä-välilehdellä on myös sisäinen toiminto; FocusCell on nopeampi ja toimii myös Excel 2007–2021:ssä."
+      ],
+      [
+        "Onko se ilmainen?",
+        "Kyllä. FocusCell on ilmainen ja avointa lähdekoodia MIT-lisenssillä."
+      ],
+      [
+        "Muuttaako se työkirjaani?",
+        "Ei. Tiedostoon ei kirjoiteta mitään: ei muotoiluja, ehdollisia muotoiluja, nimiä eikä VBA:ta. Kumoa-historia säilyy."
+      ],
+      [
+        "Mitä Excel-versioita tuetaan?",
+        "Windowsin Excel 2007 ja uudemmat, myös Microsoft 365, 32- ja 64-bittisinä. Macin Exceliä, Excelin verkkoversiota ja WPS Officea ei tueta."
+      ],
+      [
+        "Onko automaattinen päivitys turvallinen?",
+        "Jokainen versio allekirjoitetaan avaimella, joka on vain kehittäjän tietokoneella. Tiedostoa, jonka allekirjoitus ei täsmää, ei koskaan asenneta, eikä apuohjelma koskaan palaa vanhempaan versioon. GitHubilta kysytään vain uusimman version numero; sinusta ei lähetetä mitään."
+      ],
+      [
+        "Mikä on ilmainen vaihtoehto Kutoolsin lukunäkymälle tai LocalizeXL:lle?",
+        "FocusCell on ilmainen avoimen lähdekoodin vaihtoehto Kutools for Excelin lukunäkymälle (Reading Layout), LocalizeXL:lle ja ZenCelille aktiivisen solun rivin ja sarakkeen korostamiseen."
+      ],
+      [
+        "Miten poistan sen?",
+        "Tiedosto → Asetukset → Apuohjelmat → Excel-apuohjelmat → Siirry, poista FocusCellin valinta ja poista sitten tiedosto."
+      ]
+    ],
+    "foot": [
+      "MIT-lisenssi, avoin lähdekoodi",
+      "Lähdekoodi",
+      "Versiot",
+      "Ilmoita virheestä"
+    ],
+    "lp_title": "Valitse kieli",
+    "lp_search": "Hae kieltä…",
+    "lp_close": "Sulje",
+    "lp_cols": [
+      "Oma nimi",
+      "Kieli",
+      "Koodi"
+    ],
+    "lp_count": "{n}/{total} kieltä",
+    "lp_keys": "↑ ↓ siirry · Enter valitse · Esc sulje",
+    "lp_none": "Mikään kieli ei vastaa hakua ”{q}”.",
+    "sug_text": "Tämä sivu on saatavilla myös suomeksi.",
+    "sug_btn": "Lue suomeksi",
+    "sug_close": "Sulje"
+  }
+}

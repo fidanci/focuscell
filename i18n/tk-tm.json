@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Saýlap görkezmek",
+    "ToggleLabel": "Saýla",
+    "ToggleTip": "Işjeň öýjügiň setirini we sütünini saýlap görkezýär. Açmak ýa-da öçürmek üçin basyň.",
+    "ColorLabel": "Reňk",
+    "ColorTip": "Saýlamagyň reňkini saýlaň.",
+    "MoreColors": "Başga reňkler...",
+    "OpacityLabel": "Dury däldigi",
+    "ModeLabel": "Görkez",
+    "ShortcutLabel": "Gysga ýol (Ctrl+Shift+Q)",
+    "ShortcutTip": "Açyk bolanda Ctrl+Shift+Q saýlamagy açýar ýa-da öçürýär. Bu düwmeleri başga buýruk ulanýan bolsa, öçük goýuň.",
+    "AutoUpdateLabel": "Awtomatik täzele",
+    "AutoUpdateTip": "Açyk bolanda günde bir gezek GitHub-da täze wersiýa barlanýar. Goly dogry wersiýa ýüklenýär we Excel indiki gezek açylanda güýje girýär.",
+    "UpdatePending": "v{0} gurnaldy we Excel indiki gezek açylanda güýje girer.",
+    "VersionLine": "Gurnalan wersiýa: v{0}",
+    "ResetLabel": "Başlangyja gaýtar",
+    "ResetTip": "Adaty reňki, dury däldigi we görnüşi dikeldýär.",
+    "ModeBoth": "Setir we sütün",
+    "ModeRow": "Diňe setir",
+    "ModeColumn": "Diňe sütün",
+    "Opacity": [
+      "Ýeňil",
+      "Adaty (Excel)",
+      "Güýçli",
+      "Örän güýçli"
+    ],
+    "Color": [
+      "Ýaşyl (Excel)",
+      "Gök",
+      "Pirözegök",
+      "Benewşe",
+      "Gülgüne",
+      "Gyzyl",
+      "Mämişi",
+      "Sary"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – işjeň öýjügiň setirini we sütünini tapawutlandyrýan mugt Excel goşmaçasy",
+    "description": "FocusCell işjeň öýjügiň setirini we sütünini (atanak çyzyk) tapawutlandyrýan mugt, açyk çeşmeli Excel goşmaçasydyr. Excel-iň içki aýratynlygyndan çalt. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – Excel-de işjeň setiri we sütüni tapawutlandyryň",
+    "og_desc": "Mugt, açyk çeşmeli Excel goşmaçasy. Excel-iň içki aýratynlygyndan çalt. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Işjeň öýjügiň setirini we sütünini tapawutlandyrýan mugt, açyk çeşmeli Excel goşmaçasy.",
+    "home": "FocusCell baş sahypa",
+    "sections": "Bölümler",
+    "nav": [
+      "Deňeşdirme",
+      "Näme üçin",
+      "Gurnamak",
+      "Soraglar"
+    ],
+    "lang": "Dil",
+    "other": "Başga",
+    "theme": "Ýagty tertibe geç",
+    "theme_dark": "Garaňky tertibe geç",
+    "dl": "Ýükle",
+    "chip": "Excel üçin mugt goşmaça",
+    "h1": "Setiri indi hiç haçan ýitirmersiňiz.",
+    "lead": "FocusCell saýlanan öýjügiň setirini we sütünini tapawutlandyrýar. Tablisada synap görüň: öýjüge basyň ýa-da ok düwmelerini ulanyň.",
+    "cta": "FocusCell-i ýükle",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 we 64 bit · MIT ygtyýarnamasy",
+    "hl": "Tapawutlandyrma açyk",
+    "hl_off": "Tapawutlandyrma ýapyk",
+    "color": "Reňk",
+    "colors": [
+      "Ýaşyl",
+      "Gök",
+      "Mämişi",
+      "Gülgüne",
+      "Benewşe"
+    ],
+    "opacity": "Dykyzlyk",
+    "ops": [
+      "Ýeňil",
+      "Adaty",
+      "Güýçli"
+    ],
+    "show": "Görkez",
+    "modes": [
+      "Ikisi hem",
+      "Setir",
+      "Sütün"
+    ],
+    "sheet": "Nusga tablisa: ok düwmeleri bilen hereket ediň",
+    "note": "Göni görkeziş. Hakyky goşmaça Excel gözeneginde edil şuny edýär.",
+    "H": [
+      "Aý",
+      "Sebit",
+      "Önüm",
+      "Sany",
+      "Baha TMT",
+      "Satuw TMT",
+      "Maksat TMT",
+      "Hakyky %"
+    ],
+    "months": [
+      "ýan",
+      "few",
+      "mart",
+      "apr",
+      "maý",
+      "iýun"
+    ],
+    "regions": {
+      "north": "Demirgazyk",
+      "west": "Günbatar",
+      "south": "Günorta",
+      "central": "Merkez",
+      "east": "Gündogar",
+      "northeast": "Demirgazyk-gündogar",
+      "southwest": "Günorta-günbatar"
+    },
+    "products": {
+      "notebook": "Depder",
+      "pen": "Ruçka",
+      "folder": "Bukja",
+      "planner": "Gündelik"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Haýal hereket · 10×",
+    "race_h": "Şol bir öýjükler saýlanýar. Haýsysy ilki tapawutlandyrýar?",
+    "race_p": "Çepdäki FocusCell 12 ms-da, sagdaky Excel-iň içki aýratynlygy 35 ms-da tapawutlandyrýar. Tapawut görüner ýaly deňeşdirme 10 esse haýal işleýär.",
+    "excel": "Excel-iň içki aýratynlygy",
+    "race_fine": "Ölçelen mediana wagtlary, Excel 365 (64 bit). Iň haýal 10%: FocusCell 19 ms, Excel 48 ms. Boş durka FocusCell her 10 sekuntda takmynan 16 ms CPU ulanýar.",
+    "why": [
+      [
+        "0",
+        "düzgün faýlyňyzda",
+        "Tapawutlandyrma öýjükleriň üstündäki aýratyn gatlakda çekilýär. Hiç hili format, şertli format ýa-da makros goşulmaýar, yzyna gaýtarmak taryhy üýtgemeýär."
+      ],
+      [
+        "1×",
+        "Gurnaň we ýatdan çykaryň",
+        "Excel bilen bile açylýar we ýapylýar. Täze wersiýalar sanly gol barlanandan soň özi gurnalýar."
+      ],
+      [
+        "2007",
+        "–365, islendik Excel",
+        "Windows-daky 32 we 64 bitli Excel-de işleýär. Interfeýs 105 dilde Excel-iň diline uýýar, ähli kod açyk."
+      ]
+    ],
+    "inst_h": "Iki minutda gurnalýar.",
+    "steps": [
+      [
+        "Ýükläň",
+        "64 bitli Office üçin FocusCell64.xll, 32 bit üçin FocusCell32.xll."
+      ],
+      [
+        "Hemişelik bukja geçiriň",
+        "Excel her açylanda goşmaçany şol ýerden ýükleýär."
+      ],
+      [
+        "Blokdan çykaryň",
+        "Sag düwme → Häsiýetler → Blokdan çykar."
+      ],
+      [
+        "Excel-e goşuň",
+        "Faýl → Sazlamalar → Goşmaçalar → Geç… → Gözle."
+      ],
+      [
+        "Ünsüňiz saklanýar.",
+        "Islendik iş kitabyny açyň: setiriňiz we sütüniňiz hemişe görünýär."
+      ]
+    ],
+    "cta_h": "Indi hiç haçan \"haýsy setirdedim?\" ýok",
+    "cta_b": "Mugt ýükle",
+    "faq_h": "Köp berilýän soraglar",
+    "faq_a": "Sorag",
+    "faq_b": "Jogap",
+    "faq_hint": "Jogaby okamak üçin setire basyň.",
+    "faq": [
+      [
+        "Excel-de işjeň setiri we sütüni nädip tapawutlandyrmaly?",
+        "FocusCell-i ýokardaky ýaly gurnaň. Ol faýly üýtgetmän her iş kitabynda saýlanan öýjügiň setirini we sütünini tapawutlandyrýar. Excel 365-iň Görnüş bölüminde içki aýratynlyk hem bar; FocusCell has çalt we Excel 2007–2021-de hem işleýär."
+      ],
+      [
+        "Bu mugtmy?",
+        "Hawa. FocusCell MIT ygtyýarnamasy bilen mugt we açyk çeşmeli."
+      ],
+      [
+        "Iş kitabymy üýtgedýärmi?",
+        "Ýok. Faýla hiç zat ýazylmaýar: ne format, ne şertli format, ne atlar, ne VBA. Yzyna gaýtarmak taryhy saklanýar."
+      ],
+      [
+        "Excel-iň haýsy wersiýalary goldanýar?",
+        "Windows üçin Excel 2007 we soňkylar, Microsoft 365 hem, 32 we 64 bit. Mac üçin Excel, web üçin Excel we WPS Office goldanmaýar."
+      ],
+      [
+        "Awtomatik täzelenme howpsuzmy?",
+        "Her wersiýa diňe öndürijiniň kompýuterindäki açar bilen gol çekilýär. Goly nädogry faýl hiç haçan gurnalmaýar, goşmaça hiç haçan köne wersiýa dolanmaýar. GitHub-dan diňe iň soňky wersiýa belgisi soralýar; siz barada hiç zat iberilmeýär."
+      ],
+      [
+        "Kutools okamak tertibiniň ýa-da LocalizeXL-iň mugt alternatiwasy näme?",
+        "FocusCell işjeň öýjügiň setirini we sütünini tapawutlandyrmak üçin Kutools for Excel okamak tertibiniň (Reading Layout), LocalizeXL we ZenCel-iň mugt, açyk çeşmeli alternatiwasydyr."
+      ],
+      [
+        "Ony nädip aýyrmaly?",
+        "Faýl → Sazlamalar → Goşmaçalar → Excel goşmaçalary → Geç, FocusCell bellisini aýyryň, soňra faýly pozuň."
+      ]
+    ],
+    "foot": [
+      "MIT ygtyýarnamasy, açyk çeşme",
+      "Çeşme kody",
+      "Wersiýalar",
+      "Ýalňyşlyk habar ber"
+    ],
+    "lp_title": "Dil saýlaň",
+    "lp_search": "Dil gözle…",
+    "lp_close": "Ýap",
+    "lp_cols": [
+      "Öz ady",
+      "Dil",
+      "Kod"
+    ],
+    "lp_count": "{total} dilden {n}",
+    "lp_keys": "↑ ↓ hereket · Enter saýla · Esc ýap",
+    "lp_none": "\"{q}\" bilen gabat gelýän dil ýok.",
+    "sug_text": "Bu sahypa türkmen dilinde hem bar.",
+    "sug_btn": "Türkmençe oka",
+    "sug_close": "Ýap"
+  }
+}

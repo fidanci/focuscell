@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Markering",
+    "ToggleLabel": "Markeren",
+    "ToggleTip": "Markeert de rij en kolom van de actieve cel. Klik om dit in of uit te schakelen.",
+    "ColorLabel": "Kleur",
+    "ColorTip": "Kies de kleur van de markering.",
+    "MoreColors": "Meer kleuren...",
+    "OpacityLabel": "Dekking",
+    "ModeLabel": "Weergeven",
+    "ShortcutLabel": "Sneltoets (Ctrl+Shift+Q)",
+    "ShortcutTip": "Als dit is ingeschakeld, schakelt Ctrl+Shift+Q de markering in of uit. Laat dit uit als een andere opdracht deze toetsen gebruikt.",
+    "AutoUpdateLabel": "Automatisch bijwerken",
+    "AutoUpdateTip": "Als dit is ingeschakeld, wordt één keer per dag op GitHub gecontroleerd of er een nieuwe versie is. Een versie met een geldige handtekening wordt gedownload en werkt de volgende keer dat Excel start.",
+    "UpdatePending": "v{0} is geïnstalleerd en werkt de volgende keer dat Excel start.",
+    "VersionLine": "Geïnstalleerde versie: v{0}",
+    "ResetLabel": "Opnieuw instellen",
+    "ResetTip": "Zet de standaardkleur, -dekking en -weergave terug.",
+    "ModeBoth": "Rij en kolom",
+    "ModeRow": "Alleen rij",
+    "ModeColumn": "Alleen kolom",
+    "Opacity": [
+      "Licht",
+      "Normaal (Excel)",
+      "Sterk",
+      "Zeer sterk"
+    ],
+    "Color": [
+      "Groen (Excel)",
+      "Blauw",
+      "Turquoise",
+      "Paars",
+      "Roze",
+      "Rood",
+      "Oranje",
+      "Geel"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Gratis Excel-invoegtoepassing die de rij en kolom van de actieve cel markeert",
+    "description": "FocusCell is een gratis opensource-invoegtoepassing voor Excel die de rij en kolom van de actieve cel markeert (een vizier). Sneller dan de ingebouwde functie van Excel. Excel 2007–365, 32/64-bits, Windows.",
+    "og_title": "FocusCell – markeer de actieve rij en kolom in Excel",
+    "og_desc": "Gratis opensource-invoegtoepassing voor Excel. Sneller dan de ingebouwde functie van Excel. Excel 2007–365, 32/64-bits.",
+    "ld_desc": "Gratis opensource-invoegtoepassing voor Excel die de rij en kolom van de actieve cel markeert.",
+    "home": "FocusCell-startpagina",
+    "sections": "Secties",
+    "nav": [
+      "Vergelijking",
+      "Waarom",
+      "Installatie",
+      "Vragen"
+    ],
+    "lang": "Taal",
+    "other": "Overige",
+    "theme": "Naar lichte modus",
+    "theme_dark": "Naar donkere modus",
+    "dl": "Downloaden",
+    "chip": "Gratis invoegtoepassing voor Excel",
+    "h1": "Raak nooit meer je rij kwijt.",
+    "lead": "FocusCell markeert de rij en kolom van de geselecteerde cel. Probeer het in het werkblad: klik op een cel of gebruik de pijltoetsen.",
+    "cta": "FocusCell downloaden",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32- en 64-bits · MIT-licentie",
+    "hl": "Markering aan",
+    "hl_off": "Markering uit",
+    "color": "Kleur",
+    "colors": [
+      "Groen",
+      "Blauw",
+      "Oranje",
+      "Roze",
+      "Paars"
+    ],
+    "opacity": "Dekking",
+    "ops": [
+      "Licht",
+      "Normaal",
+      "Sterk"
+    ],
+    "show": "Weergeven",
+    "modes": [
+      "Beide",
+      "Rij",
+      "Kolom"
+    ],
+    "sheet": "Voorbeeldwerkblad: beweeg met de pijltoetsen",
+    "note": "Live demo. De echte invoegtoepassing doet hetzelfde in het raster van Excel.",
+    "H": [
+      "Maand",
+      "Regio",
+      "Product",
+      "Aantal",
+      "Prijs €",
+      "Omzet €",
+      "Doel €",
+      "Werkelijk %"
+    ],
+    "months": [
+      "jan",
+      "feb",
+      "mrt",
+      "apr",
+      "mei",
+      "jun"
+    ],
+    "regions": {
+      "north": "Noord",
+      "west": "West",
+      "south": "Zuid",
+      "central": "Midden",
+      "east": "Oost",
+      "northeast": "Noordoost",
+      "southwest": "Zuidwest"
+    },
+    "products": {
+      "notebook": "Schrift",
+      "pen": "Pen",
+      "folder": "Map",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Slow motion · 10×",
+    "race_h": "Dezelfde cellen worden geselecteerd. Welke markeert als eerste?",
+    "race_p": "FocusCell links markeert in 12 ms, de ingebouwde functie van Excel rechts in 35 ms. De vergelijking loopt 10 keer trager zodat je het verschil ziet.",
+    "excel": "Ingebouwde functie van Excel",
+    "race_fine": "Gemeten mediaantijden, Excel 365 (64-bits). Traagste 10%: FocusCell 19 ms, Excel 48 ms. In rust gebruikt FocusCell ongeveer 16 ms CPU per 10 seconden.",
+    "why": [
+      [
+        "0",
+        "regels toegevoegd aan je bestand",
+        "De markering wordt op een aparte laag boven de cellen getekend. Er worden geen opmaak, voorwaardelijke opmaak of macro's toegevoegd, en je geschiedenis van Ongedaan maken blijft intact."
+      ],
+      [
+        "1×",
+        "Installeren en vergeten",
+        "Het start en stopt met Excel. Nieuwe versies installeren zichzelf nadat hun digitale handtekening is gecontroleerd."
+      ],
+      [
+        "2007",
+        "tot 365, elke Excel",
+        "Werkt in 32- en 64-bits Excel op Windows. De interface volgt de taal van Excel in 105 talen, en alle code is open."
+      ]
+    ],
+    "inst_h": "In twee minuten geïnstalleerd.",
+    "steps": [
+      [
+        "Downloaden",
+        "FocusCell64.xll voor 64-bits Office, FocusCell32.xll voor 32-bits."
+      ],
+      [
+        "Naar een vaste map verplaatsen",
+        "Excel laadt de invoegtoepassing daar bij elke start vandaan."
+      ],
+      [
+        "Blokkering opheffen",
+        "Rechtsklik → Eigenschappen → Blokkering opheffen."
+      ],
+      [
+        "Aan Excel toevoegen",
+        "Bestand → Opties → Invoegtoepassingen → Start… → Bladeren."
+      ],
+      [
+        "Jij houdt de focus.",
+        "Open een willekeurige werkmap: je rij en kolom blijven altijd in beeld."
+      ]
+    ],
+    "cta_h": "Vraag je nooit meer af: ‘op welke rij zat ik?’",
+    "cta_b": "Gratis downloaden",
+    "faq_h": "Veelgestelde vragen",
+    "faq_a": "Vraag",
+    "faq_b": "Antwoord",
+    "faq_hint": "Klik op een rij om het antwoord te lezen.",
+    "faq": [
+      [
+        "Hoe markeer ik de actieve rij en kolom in Excel?",
+        "Installeer FocusCell zoals hierboven. Het markeert de rij en kolom van de geselecteerde cel in elke werkmap, zonder het bestand te wijzigen. Excel 365 heeft ook een ingebouwde functie op het tabblad Beeld; FocusCell is sneller en werkt ook in Excel 2007–2021."
+      ],
+      [
+        "Is het gratis?",
+        "Ja. FocusCell is gratis en opensource onder de MIT-licentie."
+      ],
+      [
+        "Wijzigt het mijn werkmap?",
+        "Nee. Er wordt niets in het bestand geschreven: geen opmaak, voorwaardelijke opmaak, namen of VBA. De geschiedenis van Ongedaan maken blijft behouden."
+      ],
+      [
+        "Welke Excel-versies worden ondersteund?",
+        "Excel voor Windows 2007 en later, inclusief Microsoft 365, in 32- en 64-bits. Excel voor Mac, Excel voor het web en WPS Office worden niet ondersteund."
+      ],
+      [
+        "Is de automatische update veilig?",
+        "Elke versie wordt ondertekend met een sleutel die alleen op de computer van de ontwikkelaar staat. Een bestand met een ongeldige handtekening wordt nooit geïnstalleerd, en de invoegtoepassing gaat nooit terug naar een oudere versie. Aan GitHub wordt alleen het nieuwste versienummer gevraagd; er wordt niets over jou verstuurd."
+      ],
+      [
+        "Wat is een gratis alternatief voor de leesweergave van Kutools of LocalizeXL?",
+        "FocusCell is een gratis opensource-alternatief voor de leesweergave (Reading Layout) van Kutools for Excel, LocalizeXL en ZenCel om de rij en kolom van de actieve cel te markeren."
+      ],
+      [
+        "Hoe verwijder ik het?",
+        "Bestand → Opties → Invoegtoepassingen → Excel-invoegtoepassingen → Start, vink FocusCell uit en verwijder daarna het bestand."
+      ]
+    ],
+    "foot": [
+      "MIT-licentie, opensource",
+      "Broncode",
+      "Versies",
+      "Fout melden"
+    ],
+    "lp_title": "Kies een taal",
+    "lp_search": "Taal zoeken…",
+    "lp_close": "Sluiten",
+    "lp_cols": [
+      "Eigen naam",
+      "Taal",
+      "Code"
+    ],
+    "lp_count": "{n} van {total} talen",
+    "lp_keys": "↑ ↓ verplaatsen · Enter kiezen · Esc sluiten",
+    "lp_none": "Geen taal komt overeen met ‘{q}’.",
+    "sug_text": "Deze pagina is ook in het Nederlands beschikbaar.",
+    "sug_btn": "Lees in het Nederlands",
+    "sug_close": "Sluiten"
+  }
+}

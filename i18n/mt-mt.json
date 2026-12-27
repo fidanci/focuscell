@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Enfasi",
+    "ToggleLabel": "Enfasizza",
+    "ToggleTip": "Jenfasizza r-ringiela u l-kolonna taċ-ċellola attiva. Ikklikkja biex tixgħelha jew titfiha.",
+    "ColorLabel": "Kulur",
+    "ColorTip": "Agħżel il-kulur tal-enfasi.",
+    "MoreColors": "Aktar Kuluri...",
+    "OpacityLabel": "Opaċità",
+    "ModeLabel": "Uri",
+    "ShortcutLabel": "Shortcut (Ctrl+Shift+Q)",
+    "ShortcutTip": "Meta tkun mixgħula, Ctrl+Shift+Q jixgħel jew jitfi l-enfasi. Ħalliha mitfija jekk kmand ieħor juża dawn iċ-ċwievet.",
+    "AutoUpdateLabel": "Aġġorna awtomatikament",
+    "AutoUpdateTip": "Meta tkun mixgħula, tiċċekkja GitHub darba kuljum għal verżjoni ġdida. Verżjoni b'firma valida titniżżel u tidħol fis-seħħ id-darba li jmiss li jinfetaħ l-Excel.",
+    "UpdatePending": "Il-v{0} ġiet installata u tidħol fis-seħħ id-darba li jmiss li jinfetaħ l-Excel.",
+    "VersionLine": "Verżjoni installata: v{0}",
+    "ResetLabel": "Irrisettja",
+    "ResetTip": "Terġa' ġġib il-kulur, l-opaċità u l-wiri awtomatiċi.",
+    "ModeBoth": "Ringiela u kolonna",
+    "ModeRow": "Ringiela biss",
+    "ModeColumn": "Kolonna biss",
+    "Opacity": [
+      "Ħafifa",
+      "Normali (Excel)",
+      "Qawwija",
+      "Qawwija ħafna"
+    ],
+    "Color": [
+      "Aħdar (Excel)",
+      "Blu",
+      "Turkważ",
+      "Vjola",
+      "Roża",
+      "Aħmar",
+      "Oranġjo",
+      "Isfar"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – add-in b'xejn għal Excel li jenfasizza r-ringiela u l-kolonna taċ-ċella attiva",
+    "description": "FocusCell huwa add-in b'xejn u b'sors miftuħ għal Excel li jenfasizza r-ringiela u l-kolonna (salib) taċ-ċella attiva. Aktar mgħaġġel mill-funzjoni integrata ta' Excel. Excel 2007–365, 32/64-bit, Windows.",
+    "og_title": "FocusCell – enfasizza r-ringiela u l-kolonna attivi f'Excel",
+    "og_desc": "Add-in b'xejn u b'sors miftuħ għal Excel. Aktar mgħaġġel mill-funzjoni integrata ta' Excel. Excel 2007–365, 32/64-bit.",
+    "ld_desc": "Add-in b'xejn u b'sors miftuħ għal Excel li jenfasizza r-ringiela u l-kolonna taċ-ċella attiva.",
+    "home": "Paġna ewlenija ta' FocusCell",
+    "sections": "Taqsimiet",
+    "nav": [
+      "Paragun",
+      "Għaliex",
+      "Installa",
+      "Mistoqsijiet"
+    ],
+    "lang": "Lingwa",
+    "other": "Oħrajn",
+    "theme": "Aqleb għall-modalità ċara",
+    "theme_dark": "Aqleb għall-modalità skura",
+    "dl": "Niżżel",
+    "chip": "Add-in b'xejn għal Excel",
+    "h1": "Qatt aktar ma titlef ir-ringiela.",
+    "lead": "FocusCell jenfasizza r-ringiela u l-kolonna taċ-ċella magħżula. Ipprova fuq il-folja: ikklikkja ċella jew uża l-vleġeġ.",
+    "cta": "Niżżel FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 u 64-bit · Liċenzja MIT",
+    "hl": "Enfasi mixgħula",
+    "hl_off": "Enfasi mitfija",
+    "color": "Kulur",
+    "colors": [
+      "Aħdar",
+      "Blu",
+      "Oranġjo",
+      "Roża",
+      "Vjola"
+    ],
+    "opacity": "Opaċità",
+    "ops": [
+      "Ħafifa",
+      "Normali",
+      "Qawwija"
+    ],
+    "show": "Uri",
+    "modes": [
+      "It-tnejn",
+      "Ringiela",
+      "Kolonna"
+    ],
+    "sheet": "Folja ta' eżempju: imxi bil-vleġeġ",
+    "note": "Demo ħajja. L-add-in veru jagħmel l-istess fil-grilja ta' Excel.",
+    "H": [
+      "Xahar",
+      "Reġjun",
+      "Prodott",
+      "Kwantità",
+      "Prezz €",
+      "Bejgħ €",
+      "Mira €",
+      "Attwali %"
+    ],
+    "months": [
+      "Jan",
+      "Fra",
+      "Mar",
+      "Apr",
+      "Mej",
+      "Ġun"
+    ],
+    "regions": {
+      "north": "Tramuntana",
+      "west": "Punent",
+      "south": "Nofsinhar",
+      "central": "Ċentru",
+      "east": "Lvant",
+      "northeast": "Grigal",
+      "southwest": "Lbiċ"
+    },
+    "products": {
+      "notebook": "Kopja",
+      "pen": "Pinna",
+      "folder": "Folder",
+      "planner": "Djarju"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Bil-mod · 10×",
+    "race_h": "Jintgħażlu l-istess ċelel. Liema wieħed jenfasizza l-ewwel?",
+    "race_p": "Fuq ix-xellug, FocusCell jenfasizza f'12 ms; fuq il-lemin, il-funzjoni integrata ta' Excel f'35 ms. Il-paragun jimxi 10 darbiet aktar bil-mod biex tidher id-differenza.",
+    "excel": "Il-funzjoni integrata ta' Excel",
+    "race_fine": "Ħinijiet medjani mkejla, Excel 365 (64-bit). L-10% l-aktar bil-mod: FocusCell 19 ms, Excel 48 ms. Meta ma jkunx qed jaħdem, FocusCell juża madwar 16 ms ta' CPU kull 10 sekondi.",
+    "why": [
+      [
+        "0",
+        "regoli fil-fajl tiegħek",
+        "L-enfasi tinġibed fuq saff separat fuq iċ-ċelel. Ma jiżdied l-ebda format, format kondizzjonali jew makro, u l-istorja ta' Ħassar l-azzjoni tibqa' sħiħa."
+      ],
+      [
+        "1×",
+        "Installa u insa",
+        "Jibda u jagħlaq ma' Excel. Verżjonijiet ġodda jinstallaw waħedhom wara li tiġi ċċekkjata l-firma diġitali."
+      ],
+      [
+        "2007",
+        "sa 365, kull Excel",
+        "Jaħdem f'Excel 32 u 64-bit fuq Windows. L-interfaċċa ssegwi l-lingwa ta' Excel f'105 lingwi, u l-kodiċi kollu huwa miftuħ."
+      ]
+    ],
+    "inst_h": "Installat f'żewġ minuti.",
+    "steps": [
+      [
+        "Niżżel",
+        "FocusCell64.xll għal Office 64-bit, FocusCell32.xll għal 32-bit."
+      ],
+      [
+        "Ċaqlaq għal folder permanenti",
+        "Excel jgħabbi l-add-in minn hemm kull darba li jibda."
+      ],
+      [
+        "Neħħi l-imblokk",
+        "Ikklikkja bil-lemin → Proprjetajiet → Neħħi l-imblokk."
+      ],
+      [
+        "Żid ma' Excel",
+        "Fajl → Għażliet → Add-ins → Mur… → Fittex."
+      ],
+      [
+        "Il-fokus tiegħek jibqa'.",
+        "Iftaħ kwalunkwe workbook: ir-ringiela u l-kolonna tiegħek dejjem jidhru."
+      ]
+    ],
+    "cta_h": "Qatt aktar \"f'liema ringiela kont?\"",
+    "cta_b": "Niżżel b'xejn",
+    "faq_h": "Mistoqsijiet frekwenti",
+    "faq_a": "Mistoqsija",
+    "faq_b": "Tweġiba",
+    "faq_hint": "Ikklikkja ringiela biex taqra t-tweġiba.",
+    "faq": [
+      [
+        "Kif nenfasizza r-ringiela u l-kolonna attivi f'Excel?",
+        "Installa FocusCell kif muri hawn fuq. Jenfasizza r-ringiela u l-kolonna taċ-ċella magħżula f'kull workbook mingħajr ma jbiddel il-fajl. Excel 365 għandu wkoll funzjoni integrata fit-tab Dehra; FocusCell huwa aktar mgħaġġel u jaħdem ukoll f'Excel 2007–2021."
+      ],
+      [
+        "Huwa b'xejn?",
+        "Iva. FocusCell huwa b'xejn u b'sors miftuħ taħt il-liċenzja MIT."
+      ],
+      [
+        "Ibiddel il-workbook tiegħi?",
+        "Le. Xejn ma jinkiteb fil-fajl: l-ebda format, format kondizzjonali, ismijiet jew VBA. L-istorja ta' Ħassar l-azzjoni tinżamm."
+      ],
+      [
+        "Liema verżjonijiet ta' Excel huma appoġġjati?",
+        "Excel għal Windows 2007 u aktar tard, inkluż Microsoft 365, 32 u 64-bit. Excel għal Mac, Excel għall-web u WPS Office mhumiex appoġġjati."
+      ],
+      [
+        "L-aġġornament awtomatiku huwa sigur?",
+        "Kull verżjoni tiġi ffirmata b'ċavetta li tinsab biss fuq il-kompjuter tal-iżviluppatur. Fajl b'firma ħażina qatt ma jiġi installat, u l-add-in qatt ma jmur lura għal verżjoni eqdem. Jintalab biss in-numru tal-aħħar verżjoni minn GitHub; xejn dwarek ma jintbagħat."
+      ],
+      [
+        "X'inhi alternattiva b'xejn għal Reading Layout ta' Kutools jew LocalizeXL?",
+        "FocusCell huwa alternattiva b'xejn u b'sors miftuħ għal Reading Layout ta' Kutools for Excel, LocalizeXL u ZenCel biex tenfasizza r-ringiela u l-kolonna taċ-ċella attiva."
+      ],
+      [
+        "Kif inneħħih?",
+        "Fajl → Għażliet → Add-ins → Add-ins ta' Excel → Mur, neħħi l-marka minn FocusCell, imbagħad ħassar il-fajl."
+      ]
+    ],
+    "foot": [
+      "Liċenzja MIT, sors miftuħ",
+      "Kodiċi sors",
+      "Verżjonijiet",
+      "Irrapporta bug"
+    ],
+    "lp_title": "Agħżel lingwa",
+    "lp_search": "Fittex lingwa…",
+    "lp_close": "Agħlaq",
+    "lp_cols": [
+      "Isem nattiv",
+      "Lingwa",
+      "Kodiċi"
+    ],
+    "lp_count": "{n} minn {total} lingwi",
+    "lp_keys": "↑ ↓ imxi · Enter agħżel · Esc agħlaq",
+    "lp_none": "L-ebda lingwa ma taqbel ma' \"{q}\".",
+    "sug_text": "Din il-paġna hija disponibbli wkoll bil-Malti.",
+    "sug_btn": "Aqra bil-Malti",
+    "sug_close": "Agħlaq"
+  }
+}

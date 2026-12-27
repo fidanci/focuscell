@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Ajratib ko'rsatish",
+    "ToggleLabel": "Ajratish",
+    "ToggleTip": "Faol katakning satri va ustunini ajratib ko'rsatadi. Yoqish yoki o'chirish uchun bosing.",
+    "ColorLabel": "Rang",
+    "ColorTip": "Ajratish rangini tanlang.",
+    "MoreColors": "Boshqa ranglar...",
+    "OpacityLabel": "Xiralik",
+    "ModeLabel": "Ko'rsatish",
+    "ShortcutLabel": "Tezkor tugma (Ctrl+Shift+Q)",
+    "ShortcutTip": "Yoqilganda Ctrl+Shift+Q ajratishni yoqadi yoki o'chiradi. Bu tugmalarni boshqa buyruq ishlatsa, o'chiq qoldiring.",
+    "AutoUpdateLabel": "Avtomatik yangilash",
+    "AutoUpdateTip": "Yoqilganda kuniga bir marta GitHub'da yangi versiya tekshiriladi. Imzosi haqiqiy versiya yuklab olinadi va Excel keyingi safar ishga tushganda kuchga kiradi.",
+    "UpdatePending": "v{0} o'rnatildi va Excel keyingi safar ishga tushganda kuchga kiradi.",
+    "VersionLine": "O'rnatilgan versiya: v{0}",
+    "ResetLabel": "Asliga qaytarish",
+    "ResetTip": "Standart rang, xiralik va ko'rinishni tiklaydi.",
+    "ModeBoth": "Satr va ustun",
+    "ModeRow": "Faqat satr",
+    "ModeColumn": "Faqat ustun",
+    "Opacity": [
+      "Yengil",
+      "Oddiy (Excel)",
+      "Kuchli",
+      "Juda kuchli"
+    ],
+    "Color": [
+      "Yashil (Excel)",
+      "Ko'k",
+      "Feruza",
+      "Binafsha",
+      "Pushti",
+      "Qizil",
+      "To'q sariq",
+      "Sariq"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – faol katakning satri va ustunini ajratib ko‘rsatadigan bepul Excel qo‘shimchasi",
+    "description": "FocusCell – faol katakning satri va ustunini (nishon chizig‘i) ajratib ko‘rsatadigan bepul, ochiq kodli Excel qo‘shimchasi. Excel’ning ichki funksiyasidan tezroq. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – Excel’da faol satr va ustunni ajratib ko‘rsating",
+    "og_desc": "Bepul, ochiq kodli Excel qo‘shimchasi. Excel’ning ichki funksiyasidan tezroq. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Faol katakning satri va ustunini ajratib ko‘rsatadigan bepul, ochiq kodli Excel qo‘shimchasi.",
+    "home": "FocusCell bosh sahifa",
+    "sections": "Bo‘limlar",
+    "nav": [
+      "Taqqoslash",
+      "Nega",
+      "O‘rnatish",
+      "Savollar"
+    ],
+    "lang": "Til",
+    "other": "Boshqa",
+    "theme": "Yorug‘ rejimga o‘tish",
+    "theme_dark": "Qorong‘i rejimga o‘tish",
+    "dl": "Yuklab olish",
+    "chip": "Excel uchun bepul qo‘shimcha",
+    "h1": "Endi satrni hech qachon yo‘qotmaysiz.",
+    "lead": "FocusCell tanlangan katakning satri va ustunini ajratib ko‘rsatadi. Jadvalda sinab ko‘ring: katakni bosing yoki strelka tugmalaridan foydalaning.",
+    "cta": "FocusCell’ni yuklab olish",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 va 64 bit · MIT litsenziyasi",
+    "hl": "Ajratish yoqilgan",
+    "hl_off": "Ajratish o‘chirilgan",
+    "color": "Rang",
+    "colors": [
+      "Yashil",
+      "Ko‘k",
+      "To‘q sariq",
+      "Pushti",
+      "Binafsha"
+    ],
+    "opacity": "Shaffofsizlik",
+    "ops": [
+      "Yengil",
+      "Oddiy",
+      "Kuchli"
+    ],
+    "show": "Ko‘rsatish",
+    "modes": [
+      "Ikkalasi",
+      "Satr",
+      "Ustun"
+    ],
+    "sheet": "Namuna jadval: strelka tugmalari bilan harakatlaning",
+    "note": "Jonli namoyish. Haqiqiy qo‘shimcha Excel to‘rida xuddi shuni qiladi.",
+    "H": [
+      "Oy",
+      "Hudud",
+      "Mahsulot",
+      "Soni",
+      "Narx so‘m",
+      "Savdo so‘m",
+      "Maqsad so‘m",
+      "Haqiqiy %"
+    ],
+    "months": [
+      "yan",
+      "fev",
+      "mar",
+      "apr",
+      "may",
+      "iyn"
+    ],
+    "regions": {
+      "north": "Shimol",
+      "west": "G‘arb",
+      "south": "Janub",
+      "central": "Markaz",
+      "east": "Sharq",
+      "northeast": "Shimoli-sharq",
+      "southwest": "Janubi-g‘arb"
+    },
+    "products": {
+      "notebook": "Daftar",
+      "pen": "Ruchka",
+      "folder": "Jild",
+      "planner": "Kundalik"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Sekin harakat · 10×",
+    "race_h": "Bir xil kataklar tanlanadi. Qaysi biri birinchi ajratadi?",
+    "race_p": "Chapdagi FocusCell 12 ms da, o‘ngdagi Excel’ning ichki funksiyasi 35 ms da ajratadi. Farq ko‘rinishi uchun taqqoslash 10 baravar sekin ishlaydi.",
+    "excel": "Excel’ning ichki funksiyasi",
+    "race_fine": "O‘lchangan median vaqtlar, Excel 365 (64 bit). Eng sekin 10%: FocusCell 19 ms, Excel 48 ms. Bo‘sh turganda FocusCell har 10 soniyada taxminan 16 ms protsessor vaqtini ishlatadi.",
+    "why": [
+      [
+        "0",
+        "qoida faylingizda",
+        "Ajratish kataklar ustidagi alohida qatlamda chiziladi. Hech qanday format, shartli formatlash yoki makros qo‘shilmaydi, bekor qilish tarixi o‘zgarmaydi."
+      ],
+      [
+        "1×",
+        "O‘rnating va unuting",
+        "Excel bilan birga ochiladi va yopiladi. Yangi versiyalar raqamli imzo tekshirilgach o‘zi o‘rnatiladi."
+      ],
+      [
+        "2007",
+        "–365, har qanday Excel",
+        "Windows’dagi 32 va 64 bitli Excel’da ishlaydi. Interfeys 105 tilda Excel tiliga moslashadi, barcha kod ochiq."
+      ]
+    ],
+    "inst_h": "Ikki daqiqada o‘rnatiladi.",
+    "steps": [
+      [
+        "Yuklab oling",
+        "64 bitli Office uchun FocusCell64.xll, 32 bit uchun FocusCell32.xll."
+      ],
+      [
+        "Doimiy jildga ko‘chiring",
+        "Excel har ishga tushganda qo‘shimchani o‘sha yerdan yuklaydi."
+      ],
+      [
+        "Blokdan chiqaring",
+        "O‘ng tugma → Xususiyatlar → Blokdan chiqarish."
+      ],
+      [
+        "Excel’ga qo‘shing",
+        "Fayl → Parametrlar → Qo‘shimchalar → O‘tish… → Ko‘rib chiqish."
+      ],
+      [
+        "Diqqatingiz saqlanadi.",
+        "Istalgan ish kitobini oching: satringiz va ustuningiz doim ko‘rinadi."
+      ]
+    ],
+    "cta_h": "Endi hech qachon «qaysi satrda edim?» demaysiz",
+    "cta_b": "Bepul yuklab olish",
+    "faq_h": "Ko‘p beriladigan savollar",
+    "faq_a": "Savol",
+    "faq_b": "Javob",
+    "faq_hint": "Javobni o‘qish uchun satrni bosing.",
+    "faq": [
+      [
+        "Excel’da faol satr va ustunni qanday ajratib ko‘rsatish mumkin?",
+        "FocusCell’ni yuqoridagidek o‘rnating. U faylni o‘zgartirmasdan har bir ish kitobida tanlangan katakning satri va ustunini ajratib ko‘rsatadi. Excel 365’ning Ko‘rinish yorlig‘ida ichki funksiya ham bor; FocusCell tezroq va Excel 2007–2021’da ham ishlaydi."
+      ],
+      [
+        "Bu bepulmi?",
+        "Ha. FocusCell MIT litsenziyasi ostida bepul va ochiq kodli."
+      ],
+      [
+        "Ish kitobimni o‘zgartiradimi?",
+        "Yo‘q. Faylga hech narsa yozilmaydi: na format, na shartli formatlash, na nomlar, na VBA. Bekor qilish tarixi saqlanadi."
+      ],
+      [
+        "Excel’ning qaysi versiyalari qo‘llab-quvvatlanadi?",
+        "Windows uchun Excel 2007 va keyingilari, Microsoft 365 bilan birga, 32 va 64 bit. Mac uchun Excel, veb uchun Excel va WPS Office qo‘llab-quvvatlanmaydi."
+      ],
+      [
+        "Avtomatik yangilash xavfsizmi?",
+        "Har bir versiya faqat ishlab chiquvchining kompyuterida turgan kalit bilan imzolanadi. Imzosi noto‘g‘ri fayl hech qachon o‘rnatilmaydi, qo‘shimcha hech qachon eski versiyaga qaytmaydi. GitHub’dan faqat eng so‘nggi versiya raqami so‘raladi; siz haqingizda hech narsa yuborilmaydi."
+      ],
+      [
+        "Kutools o‘qish tartibi yoki LocalizeXL’ning bepul muqobili qaysi?",
+        "FocusCell – faol katakning satri va ustunini ajratib ko‘rsatish uchun Kutools for Excel o‘qish tartibi (Reading Layout), LocalizeXL va ZenCel’ning bepul, ochiq kodli muqobili."
+      ],
+      [
+        "Uni qanday o‘chiraman?",
+        "Fayl → Parametrlar → Qo‘shimchalar → Excel qo‘shimchalari → O‘tish, FocusCell belgisini olib tashlang, so‘ng faylni o‘chiring."
+      ]
+    ],
+    "foot": [
+      "MIT litsenziyasi, ochiq kod",
+      "Manba kodi",
+      "Versiyalar",
+      "Xato haqida xabar berish"
+    ],
+    "lp_title": "Tilni tanlang",
+    "lp_search": "Til qidirish…",
+    "lp_close": "Yopish",
+    "lp_cols": [
+      "Asl nomi",
+      "Til",
+      "Kod"
+    ],
+    "lp_count": "{total} tildan {n}",
+    "lp_keys": "↑ ↓ harakat · Enter tanlash · Esc yopish",
+    "lp_none": "«{q}» ga mos til yo‘q.",
+    "sug_text": "Bu sahifa o‘zbek tilida ham bor.",
+    "sug_btn": "O‘zbekcha o‘qish",
+    "sug_close": "Yopish"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Markering",
+    "ToggleLabel": "Markera",
+    "ToggleTip": "Markerar raden och kolumnen för den aktiva cellen. Klicka för att slå på eller av.",
+    "ColorLabel": "Färg",
+    "ColorTip": "Välj färg för markeringen.",
+    "MoreColors": "Fler färger...",
+    "OpacityLabel": "Opacitet",
+    "ModeLabel": "Visa",
+    "ShortcutLabel": "Kortkommando (Ctrl+Skift+Q)",
+    "ShortcutTip": "När det är på slår Ctrl+Skift+Q på eller av markeringen. Låt det vara av om ett annat kommando använder de här tangenterna.",
+    "AutoUpdateLabel": "Uppdatera automatiskt",
+    "AutoUpdateTip": "När det är på söker FocusCell efter en ny version på GitHub en gång om dagen. En version med giltig signatur laddas ned och börjar gälla nästa gång Excel startas.",
+    "UpdatePending": "v{0} är installerad och börjar gälla nästa gång Excel startas.",
+    "VersionLine": "Installerad version: v{0}",
+    "ResetLabel": "Återställ",
+    "ResetTip": "Återställer standardfärg, opacitet och visning.",
+    "ModeBoth": "Rad och kolumn",
+    "ModeRow": "Endast rad",
+    "ModeColumn": "Endast kolumn",
+    "Opacity": [
+      "Lätt",
+      "Normal (Excel)",
+      "Stark",
+      "Mycket stark"
+    ],
+    "Color": [
+      "Grön (Excel)",
+      "Blå",
+      "Turkos",
+      "Lila",
+      "Rosa",
+      "Röd",
+      "Orange",
+      "Gul"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – kostnadsfritt Excel-tillägg som markerar raden och kolumnen för den aktiva cellen",
+    "description": "FocusCell är ett kostnadsfritt Excel-tillägg med öppen källkod som markerar raden och kolumnen för den aktiva cellen (ett hårkors). Snabbare än Excels inbyggda funktion. Excel 2007–365, 32/64 bitar, Windows.",
+    "og_title": "FocusCell – markera den aktiva raden och kolumnen i Excel",
+    "og_desc": "Kostnadsfritt Excel-tillägg med öppen källkod. Snabbare än Excels inbyggda funktion. Excel 2007–365, 32/64 bitar.",
+    "ld_desc": "Kostnadsfritt Excel-tillägg med öppen källkod som markerar raden och kolumnen för den aktiva cellen.",
+    "home": "FocusCell startsida",
+    "sections": "Avsnitt",
+    "nav": [
+      "Jämförelse",
+      "Varför",
+      "Installation",
+      "Frågor"
+    ],
+    "lang": "Språk",
+    "other": "Fler",
+    "theme": "Byt till ljust läge",
+    "theme_dark": "Byt till mörkt läge",
+    "dl": "Ladda ned",
+    "chip": "Kostnadsfritt tillägg för Excel",
+    "h1": "Tappa aldrig bort raden igen.",
+    "lead": "FocusCell markerar raden och kolumnen för den markerade cellen. Prova i bladet: klicka på en cell eller använd piltangenterna.",
+    "cta": "Ladda ned FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 och 64 bitar · MIT-licens",
+    "hl": "Markering på",
+    "hl_off": "Markering av",
+    "color": "Färg",
+    "colors": [
+      "Grön",
+      "Blå",
+      "Orange",
+      "Rosa",
+      "Lila"
+    ],
+    "opacity": "Opacitet",
+    "ops": [
+      "Lätt",
+      "Normal",
+      "Stark"
+    ],
+    "show": "Visa",
+    "modes": [
+      "Båda",
+      "Rad",
+      "Kolumn"
+    ],
+    "sheet": "Exempelblad: flytta med piltangenterna",
+    "note": "Livedemo. Det riktiga tillägget gör samma sak i Excels rutnät.",
+    "H": [
+      "Månad",
+      "Region",
+      "Produkt",
+      "Antal",
+      "Pris kr",
+      "Försäljning kr",
+      "Mål kr",
+      "Utfall %"
+    ],
+    "months": [
+      "jan.",
+      "feb.",
+      "mars",
+      "apr.",
+      "maj",
+      "juni"
+    ],
+    "regions": {
+      "north": "Norr",
+      "west": "Väst",
+      "south": "Syd",
+      "central": "Mitt",
+      "east": "Öst",
+      "northeast": "Nordost",
+      "southwest": "Sydväst"
+    },
+    "products": {
+      "notebook": "Skrivbok",
+      "pen": "Penna",
+      "folder": "Mapp",
+      "planner": "Kalender"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Slowmotion · 10×",
+    "race_h": "Samma celler markeras. Vilken markering syns först?",
+    "race_p": "FocusCell till vänster markerar på 12 ms, Excels inbyggda funktion till höger på 35 ms. Jämförelsen går 10 gånger långsammare så att du ser skillnaden.",
+    "excel": "Excels inbyggda funktion",
+    "race_fine": "Uppmätta mediantider, Excel 365 (64 bitar). Långsammaste 10 %: FocusCell 19 ms, Excel 48 ms. I viloläge använder FocusCell cirka 16 ms processortid var tionde sekund.",
+    "why": [
+      [
+        "0",
+        "regler i din fil",
+        "Markeringen ritas i ett eget lager ovanför cellerna. Ingen formatering, villkorsstyrd formatering eller makron läggs till, och historiken för Ångra lämnas orörd."
+      ],
+      [
+        "1×",
+        "Installera och glöm",
+        "Startar och stängs med Excel. Nya versioner installerar sig själva när den digitala signaturen har kontrollerats."
+      ],
+      [
+        "2007",
+        "till 365, alla Excel",
+        "Fungerar i 32- och 64-bitars Excel i Windows. Gränssnittet följer Excels språk på 105 språk, och all kod är öppen."
+      ]
+    ],
+    "inst_h": "Installerat på två minuter.",
+    "steps": [
+      [
+        "Ladda ned",
+        "FocusCell64.xll för 64-bitars Office, FocusCell32.xll för 32-bitars."
+      ],
+      [
+        "Flytta till en fast mapp",
+        "Excel läser in tillägget därifrån vid varje start."
+      ],
+      [
+        "Avblockera",
+        "Högerklicka → Egenskaper → Avblockera."
+      ],
+      [
+        "Lägg till i Excel",
+        "Arkiv → Alternativ → Tillägg → Gå till… → Bläddra."
+      ],
+      [
+        "Du behåller fokus.",
+        "Öppna vilken arbetsbok som helst: raden och kolumnen syns alltid."
+      ]
+    ],
+    "cta_h": "Fråga aldrig mer ”vilken rad var jag på?”",
+    "cta_b": "Ladda ned gratis",
+    "faq_h": "Vanliga frågor",
+    "faq_a": "Fråga",
+    "faq_b": "Svar",
+    "faq_hint": "Klicka på en rad för att läsa svaret.",
+    "faq": [
+      [
+        "Hur markerar jag den aktiva raden och kolumnen i Excel?",
+        "Installera FocusCell enligt ovan. Det markerar raden och kolumnen för den markerade cellen i alla arbetsböcker utan att ändra filen. Excel 365 har också en inbyggd funktion på fliken Visa; FocusCell är snabbare och fungerar även i Excel 2007–2021."
+      ],
+      [
+        "Är det gratis?",
+        "Ja. FocusCell är gratis och har öppen källkod under MIT-licensen."
+      ],
+      [
+        "Ändrar det min arbetsbok?",
+        "Nej. Ingenting skrivs till filen: ingen formatering, villkorsstyrd formatering, namn eller VBA. Historiken för Ångra behålls."
+      ],
+      [
+        "Vilka Excel-versioner stöds?",
+        "Excel för Windows 2007 och senare, inklusive Microsoft 365, i 32 och 64 bitar. Excel för Mac, Excel för webben och WPS Office stöds inte."
+      ],
+      [
+        "Är den automatiska uppdateringen säker?",
+        "Varje version signeras med en nyckel som bara finns på utvecklarens dator. En fil med fel signatur installeras aldrig, och tillägget går aldrig tillbaka till en äldre version. Bara det senaste versionsnumret hämtas från GitHub; ingenting om dig skickas."
+      ],
+      [
+        "Vad är ett gratis alternativ till Kutools läsläge eller LocalizeXL?",
+        "FocusCell är ett gratis alternativ med öppen källkod till läsläget (Reading Layout) i Kutools for Excel, LocalizeXL och ZenCel för att markera raden och kolumnen för den aktiva cellen."
+      ],
+      [
+        "Hur avinstallerar jag det?",
+        "Arkiv → Alternativ → Tillägg → Excel-tillägg → Gå till, avmarkera FocusCell och ta sedan bort filen."
+      ]
+    ],
+    "foot": [
+      "MIT-licens, öppen källkod",
+      "Källkod",
+      "Versioner",
+      "Rapportera fel"
+    ],
+    "lp_title": "Välj språk",
+    "lp_search": "Sök språk…",
+    "lp_close": "Stäng",
+    "lp_cols": [
+      "Eget namn",
+      "Språk",
+      "Kod"
+    ],
+    "lp_count": "{n} av {total} språk",
+    "lp_keys": "↑ ↓ flytta · Retur välj · Esc stäng",
+    "lp_none": "Inget språk matchar ”{q}”.",
+    "sug_text": "Den här sidan finns även på svenska.",
+    "sug_btn": "Läs på svenska",
+    "sug_close": "Stäng"
+  }
+}

@@ -15,6 +15,12 @@
 </p>
 
 <p align="center">
+  Diğer diller · Other languages:
+  <a href="https://fidanci.github.io/focuscell/de/">Deutsch</a> · <a href="https://fidanci.github.io/focuscell/es-es/">Español</a> · <a href="https://fidanci.github.io/focuscell/fr-fr/">Français</a> · <a href="https://fidanci.github.io/focuscell/it/">Italiano</a> · <a href="https://fidanci.github.io/focuscell/pt-br/">Português</a> · <a href="https://fidanci.github.io/focuscell/ru/">Русский</a> · <a href="https://fidanci.github.io/focuscell/pl/">Polski</a> · <a href="https://fidanci.github.io/focuscell/ja/">日本語</a> · <a href="https://fidanci.github.io/focuscell/zh-cn/">中文</a> · <a href="https://fidanci.github.io/focuscell/ko/">한국어</a> · <a href="https://fidanci.github.io/focuscell/ar/">العربية</a> · <a href="https://fidanci.github.io/focuscell/hi/">हिन्दी</a> ·
+  <a href="https://fidanci.github.io/focuscell/">+93</a>
+</p>
+
+<p align="center">
   <img src="docs/navigate.gif" alt="Moving around an Excel sheet: the row and column of the active cell stay highlighted" width="880">
 </p>
 
@@ -37,6 +43,7 @@ araçların yerine kullanılabilir.
 - **Kendiliğinden çalışır:** Excel'i açtığınızda başlar, kapattığınızda kapanır.
 - **Kendi sekmesi vardır:** Üstteki "FocusCell" sekmesinden vurguyu açıp kapatabilir ve rengini değiştirebilirsiniz.
 - **Kendini günceller:** Yeni sürümler, imzaları doğrulandıktan sonra kendiliğinden kurulur.
+- **Excel'in dilini konuşur:** Şerit ve pencereler, Excel hangi dildeyse o dilde görünür (105 dil).
 - **Rengi Excel'le aynıdır:** Varsayılan renk, Excel 365'in Odak Hücresi rengiyle birebir aynıdır.
 - **Açık kaynaklıdır:** Kodun tamamı bu sayfada, herkesin incelemesine açıktır.
 
@@ -200,6 +207,7 @@ It is free and open source: an alternative to LocalizeXL, ZenCel and the Reading
 - **Always on:** Starts with Excel and stops when Excel closes.
 - **Its own tab:** Turn it on or off and change its color from the "FocusCell" ribbon tab.
 - **Updates itself:** New versions install automatically after their signature is checked.
+- **Speaks Excel's language:** The ribbon and dialogs appear in whatever language Excel uses (105 languages).
 - **Matches Excel:** The default color is the same as Excel 365's Focus Cell color.
 - **Open source:** All of the code is here, with no password.
 

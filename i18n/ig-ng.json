@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Mmụke",
+    "ToggleLabel": "Mee ka ọ pụta ìhè",
+    "ToggleTip": "Na-eme ka ahịrị na kọlụm nke cell na-arụ ọrụ pụta ìhè. Pịa iji gbanye ma ọ bụ gbanyụọ ya.",
+    "ColorLabel": "Agba",
+    "ColorTip": "Họrọ agba mmụke.",
+    "MoreColors": "Agba ndị ọzọ...",
+    "OpacityLabel": "Opacity",
+    "ModeLabel": "Gosi",
+    "ShortcutLabel": "Ụzọ mkpirisi (Ctrl+Shift+Q)",
+    "ShortcutTip": "Mgbe agbanyere ya, Ctrl+Shift+Q na-agbanye ma ọ bụ na-agbanyụ mmụke. Hapụ ya ka ọ gbanyụọ ma ọ bụrụ na iwu ọzọ na-eji igodo ndị a.",
+    "AutoUpdateLabel": "Melite ozugbo",
+    "AutoUpdateTip": "Mgbe agbanyere ya, ọ na-elele GitHub otu ugboro kwa ụbọchị maka ụdị ọhụrụ. A na-ebudata ụdị nwere mbinye aka ziri ezi, ọ na-amalite ọrụ oge ọzọ Excel malitere.",
+    "UpdatePending": "Etinyela v{0}, ọ ga-amalite ọrụ oge ọzọ Excel malitere.",
+    "VersionLine": "Ụdị etinyere: v{0}",
+    "ResetLabel": "Tọgharịa",
+    "ResetTip": "Na-eweghachi agba, opacity na ngosipụta ndabara.",
+    "ModeBoth": "Ahịrị na kọlụm",
+    "ModeRow": "Naanị ahịrị",
+    "ModeColumn": "Naanị kọlụm",
+    "Opacity": [
+      "Dị nro",
+      "Nkịtị (Excel)",
+      "Siri ike",
+      "Siri ike nke ukwuu"
+    ],
+    "Color": [
+      "Akwụkwọ ndụ (Excel)",
+      "Acha anụnụ",
+      "Acha anụnụ-ndụ",
+      "Odo odo",
+      "Pink",
+      "Uhie",
+      "Oroma",
+      "Edo edo"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – mgbakwunye Excel n'efu nke na-eme ka ahịrị na kọlụm nke cell na-arụ ọrụ pụta ìhè",
+    "description": "FocusCell bụ mgbakwunye Excel n'efu, nke isi mmalite ya mepere emepe, nke na-eme ka ahịrị na kọlụm (obe) nke cell na-arụ ọrụ pụta ìhè. Ọ dị ngwa karịa atụmatụ dị n'ime Excel. Excel 2007–365, bit 32/64, Windows.",
+    "og_title": "FocusCell – mee ka ahịrị na kọlụm na-arụ ọrụ pụta ìhè n'Excel",
+    "og_desc": "Mgbakwunye Excel n'efu nke isi mmalite ya mepere emepe. Ọ dị ngwa karịa atụmatụ dị n'ime Excel. Excel 2007–365, bit 32/64.",
+    "ld_desc": "Mgbakwunye Excel n'efu nke na-eme ka ahịrị na kọlụm nke cell na-arụ ọrụ pụta ìhè.",
+    "home": "Ibe mbụ FocusCell",
+    "sections": "Ngalaba",
+    "nav": [
+      "Ntụnyere",
+      "Gịnị kpatara",
+      "Wụnye",
+      "Ajụjụ"
+    ],
+    "lang": "Asụsụ",
+    "other": "Ndị ọzọ",
+    "theme": "Gbanwee gaa n'ọnọdụ ìhè",
+    "theme_dark": "Gbanwee gaa n'ọnọdụ ọchịchịrị",
+    "dl": "Budata",
+    "chip": "Mgbakwunye n'efu maka Excel",
+    "h1": "Ị gaghị atụfu ahịrị gị ọzọ.",
+    "lead": "FocusCell na-eme ka ahịrị na kọlụm nke cell ị họọrọ pụta ìhè. Nwalee ya na mpempe akwụkwọ: pịa cell ma ọ bụ jiri igodo akụ.",
+    "cta": "Budata FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "Bit 32 na 64 · Ikike MIT",
+    "hl": "Mpụta ìhè dị",
+    "hl_off": "Mpụta ìhè agbanyụọ",
+    "color": "Agba",
+    "colors": [
+      "Akwụkwọ ndụ",
+      "Acha anụnụ",
+      "Oroma",
+      "Pinki",
+      "Odo odo"
+    ],
+    "opacity": "Oke",
+    "ops": [
+      "Dị nro",
+      "Nkịtị",
+      "Siri ike"
+    ],
+    "show": "Gosi",
+    "modes": [
+      "Ha abụọ",
+      "Ahịrị",
+      "Kọlụm"
+    ],
+    "sheet": "Mpempe akwụkwọ ihe atụ: jiri igodo akụ gagharịa",
+    "note": "Ngosi ndụ. Ezigbo mgbakwunye na-eme otu ihe ahụ na grid Excel.",
+    "H": [
+      "Ọnwa",
+      "Mpaghara",
+      "Ngwaahịa",
+      "Ọnụ ọgụgụ",
+      "Ọnụ ahịa ₦",
+      "Ire ere ₦",
+      "Ebumnuche ₦",
+      "N'ezie %"
+    ],
+    "months": [
+      "Jen",
+      "Feb",
+      "Maa",
+      "Epr",
+      "Mee",
+      "Juu"
+    ],
+    "regions": {
+      "north": "Ugwu",
+      "west": "Ọdịda anyanwụ",
+      "south": "Ndịda",
+      "central": "Etiti",
+      "east": "Ọwụwa anyanwụ",
+      "northeast": "Ugwu ọwụwa",
+      "southwest": "Ndịda ọdịda"
+    },
+    "products": {
+      "notebook": "Akwụkwọ ndetu",
+      "pen": "Mpịsị",
+      "folder": "Folda",
+      "planner": "Akwụkwọ ụbọchị"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Nwayọọ · 10×",
+    "race_h": "A na-ahọrọ otu cell ahụ. Kedu nke na-ebu ụzọ mee ka ọ pụta ìhè?",
+    "race_p": "N'aka ekpe, FocusCell na-eme ya na 12 ms; n'aka nri, atụmatụ dị n'ime Excel na 35 ms. Ntụnyere ahụ na-aga nwayọọ ugboro 10 ka ọdịiche ahụ pụta ìhè.",
+    "excel": "Atụmatụ dị n'ime Excel",
+    "race_fine": "Oge etiti a tụrụ, Excel 365 (bit 64). 10% kacha nwayọọ: FocusCell 19 ms, Excel 48 ms. Mgbe ọ na-adịghị arụ ọrụ, FocusCell na-eji ihe dị ka 16 ms CPU kwa sekọnd 10.",
+    "why": [
+      [
+        "0",
+        "iwu na faịlụ gị",
+        "A na-ese mpụta ìhè ahụ n'ọkwa dị iche n'elu cell. Ọ dịghị usoro, usoro nwere ọnọdụ ma ọ bụ macro a na-agbakwunye, akụkọ Mwepụ na-anọgide otu ahụ."
+      ],
+      [
+        "1×",
+        "Wụnye ma chefuo",
+        "Ọ na-amalite ma mechie ya na Excel. Ụdị ọhụrụ na-awụnye onwe ha mgbe a nyochachara mbinye aka dijitalụ."
+      ],
+      [
+        "2007",
+        "ruo 365, Excel ọ bụla",
+        "Ọ na-arụ ọrụ na Excel bit 32 na 64 na Windows. Ihu ya na-agbaso asụsụ Excel n'asụsụ 105, koodu niile mepere emepe."
+      ]
+    ],
+    "inst_h": "Awụnyere ya na nkeji abụọ.",
+    "steps": [
+      [
+        "Budata",
+        "FocusCell64.xll maka Office bit 64, FocusCell32.xll maka bit 32."
+      ],
+      [
+        "Bufee ya na folda na-adịgide adịgide",
+        "Excel na-ebugo mgbakwunye ahụ site n'ebe ahụ oge ọ bụla ọ malitere."
+      ],
+      [
+        "Wepụ mgbochi",
+        "Pịa aka nri → Njirimara → Wepụ mgbochi."
+      ],
+      [
+        "Tinye na Excel",
+        "Faịlụ → Nhọrọ → Mgbakwunye → Gaa… → Chọgharịa."
+      ],
+      [
+        "Uche gị na-anọgide.",
+        "Mepee akwụkwọ ọrụ ọ bụla: ahịrị gị na kọlụm gị na-apụta mgbe niile."
+      ]
+    ],
+    "cta_h": "Ọ dịghịzi \"n'ahịrị ole ka m nọ?\"",
+    "cta_b": "Budata n'efu",
+    "faq_h": "Ajụjụ a na-ajụkarị",
+    "faq_a": "Ajụjụ",
+    "faq_b": "Azịza",
+    "faq_hint": "Pịa ahịrị iji gụọ azịza ya.",
+    "faq": [
+      [
+        "Kedu ka m ga-esi mee ka ahịrị na kọlụm na-arụ ọrụ pụta ìhè n'Excel?",
+        "Wụnye FocusCell dị ka e gosiri n'elu. Ọ na-eme ka ahịrị na kọlụm nke cell a họọrọ pụta ìhè n'akwụkwọ ọrụ ọ bụla n'agbanweghị faịlụ ahụ. Excel 365 nwekwara atụmatụ dị n'ime ya na taabụ Nlele; FocusCell dị ngwa karị ma na-arụkwa ọrụ na Excel 2007–2021."
+      ],
+      [
+        "Ọ bụ n'efu?",
+        "Ee. FocusCell bụ n'efu ma mepee emepe n'okpuru ikike MIT."
+      ],
+      [
+        "Ọ na-agbanwe akwụkwọ ọrụ m?",
+        "Mba. Ọ dịghị ihe e dere na faịlụ: ọ dịghị usoro, usoro nwere ọnọdụ, aha ma ọ bụ VBA. A na-echekwa akụkọ Mwepụ."
+      ],
+      [
+        "Kedu ụdị Excel a na-akwado?",
+        "Excel maka Windows 2007 na ndị ọzọ sochiri ya, gụnyere Microsoft 365, bit 32 na 64. A naghị akwado Excel maka Mac, Excel maka weebụ na WPS Office."
+      ],
+      [
+        "Mmelite akpaaka ọ dị nchebe?",
+        "A na-eji igodo dị naanị na kọmputa onye mmepe binye aka n'ụdị ọ bụla. A gaghị awụnye faịlụ nwere mbinye aka na-ezighi ezi, mgbakwunye ahụ agaghịkwa alaghachi n'ụdị ochie. Naanị nọmba ụdị kacha ọhụrụ ka a na-ajụ GitHub; ọ dịghị ihe gbasara gị a na-eziga."
+      ],
+      [
+        "Gịnị bụ nnọchi n'efu maka Reading Layout nke Kutools ma ọ bụ LocalizeXL?",
+        "FocusCell bụ nnọchi n'efu mepere emepe maka Reading Layout nke Kutools for Excel, LocalizeXL na ZenCel iji mee ka ahịrị na kọlụm nke cell na-arụ ọrụ pụta ìhè."
+      ],
+      [
+        "Kedu ka m ga-esi wepụ ya?",
+        "Faịlụ → Nhọrọ → Mgbakwunye → Mgbakwunye Excel → Gaa, wepụ akara FocusCell, wee hichapụ faịlụ ahụ."
+      ]
+    ],
+    "foot": [
+      "Ikike MIT, mepere emepe",
+      "Koodu isi mmalite",
+      "Ụdị",
+      "Kọọ njehie"
+    ],
+    "lp_title": "Họrọ asụsụ",
+    "lp_search": "Chọọ asụsụ…",
+    "lp_close": "Mechie",
+    "lp_cols": [
+      "Aha nke ya",
+      "Asụsụ",
+      "Koodu"
+    ],
+    "lp_count": "Asụsụ {n} n'ime {total}",
+    "lp_keys": "↑ ↓ gagharịa · Enter họrọ · Esc mechie",
+    "lp_none": "Ọ dịghị asụsụ dabara na \"{q}\".",
+    "sug_text": "Ibe a dịkwa n'asụsụ Igbo.",
+    "sug_btn": "Gụọ n'Igbo",
+    "sug_close": "Mechie"
+  }
+}

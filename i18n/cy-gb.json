@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Amlygu",
+    "ToggleLabel": "Amlygu",
+    "ToggleTip": "Yn amlygu rhes a cholofn y gell weithredol. Cliciwch i'w droi ymlaen neu i ffwrdd.",
+    "ColorLabel": "Lliw",
+    "ColorTip": "Dewiswch liw'r amlygu.",
+    "MoreColors": "Rhagor o Liwiau...",
+    "OpacityLabel": "Didreiddedd",
+    "ModeLabel": "Dangos",
+    "ShortcutLabel": "Llwybr byr (Ctrl+Shift+Q)",
+    "ShortcutTip": "Pan fydd ymlaen, mae Ctrl+Shift+Q yn troi'r amlygu ymlaen neu i ffwrdd. Gadewch ef i ffwrdd os yw gorchymyn arall yn defnyddio'r bysellau hyn.",
+    "AutoUpdateLabel": "Diweddaru'n awtomatig",
+    "AutoUpdateTip": "Pan fydd ymlaen, mae'n chwilio am fersiwn newydd ar GitHub unwaith y dydd. Mae fersiwn â llofnod dilys yn cael ei llwytho i lawr ac yn dod i rym y tro nesaf y bydd Excel yn cychwyn.",
+    "UpdatePending": "Mae v{0} wedi'i gosod a bydd yn dod i rym y tro nesaf y bydd Excel yn cychwyn.",
+    "VersionLine": "Fersiwn wedi'i gosod: v{0}",
+    "ResetLabel": "Ailosod",
+    "ResetTip": "Yn adfer y lliw, y didreiddedd a'r dangosiad rhagosodedig.",
+    "ModeBoth": "Rhes a cholofn",
+    "ModeRow": "Rhes yn unig",
+    "ModeColumn": "Colofn yn unig",
+    "Opacity": [
+      "Ysgafn",
+      "Arferol (Excel)",
+      "Cryf",
+      "Cryf iawn"
+    ],
+    "Color": [
+      "Gwyrdd (Excel)",
+      "Glas",
+      "Gwyrddlas",
+      "Porffor",
+      "Pinc",
+      "Coch",
+      "Oren",
+      "Melyn"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – ychwanegyn Excel am ddim sy'n amlygu rhes a cholofn y gell weithredol",
+    "description": "Mae FocusCell yn ychwanegyn cod agored am ddim ar gyfer Excel sy'n amlygu rhes a cholofn y gell weithredol (croesflew). Cyflymach na nodwedd adeiledig Excel. Excel 2007–365, 32/64 did, Windows.",
+    "og_title": "FocusCell – amlygu'r rhes a'r golofn weithredol yn Excel",
+    "og_desc": "Ychwanegyn cod agored am ddim ar gyfer Excel. Cyflymach na nodwedd adeiledig Excel. Excel 2007–365, 32/64 did.",
+    "ld_desc": "Ychwanegyn cod agored am ddim ar gyfer Excel sy'n amlygu rhes a cholofn y gell weithredol.",
+    "home": "Hafan FocusCell",
+    "sections": "Adrannau",
+    "nav": [
+      "Cymhariaeth",
+      "Pam",
+      "Gosod",
+      "Cwestiynau"
+    ],
+    "lang": "Iaith",
+    "other": "Eraill",
+    "theme": "Newid i'r modd golau",
+    "theme_dark": "Newid i'r modd tywyll",
+    "dl": "Llwytho i lawr",
+    "chip": "Ychwanegyn am ddim ar gyfer Excel",
+    "h1": "Peidiwch byth â cholli'r rhes eto.",
+    "lead": "Mae FocusCell yn amlygu rhes a cholofn y gell a ddewiswyd. Rhowch gynnig arni yn y ddalen: cliciwch ar gell neu defnyddiwch y bysellau saeth.",
+    "cta": "Llwytho FocusCell i lawr",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 a 64 did · trwydded MIT",
+    "hl": "Amlygu ymlaen",
+    "hl_off": "Amlygu i ffwrdd",
+    "color": "Lliw",
+    "colors": [
+      "Gwyrdd",
+      "Glas",
+      "Oren",
+      "Pinc",
+      "Porffor"
+    ],
+    "opacity": "Didreiddedd",
+    "ops": [
+      "Ysgafn",
+      "Arferol",
+      "Cryf"
+    ],
+    "show": "Dangos",
+    "modes": [
+      "Y ddau",
+      "Rhes",
+      "Colofn"
+    ],
+    "sheet": "Dalen enghreifftiol: symudwch gyda'r bysellau saeth",
+    "note": "Arddangosiad byw. Mae'r ychwanegyn go iawn yn gwneud yr un peth yng ngrid Excel.",
+    "H": [
+      "Mis",
+      "Rhanbarth",
+      "Cynnyrch",
+      "Nifer",
+      "Pris £",
+      "Gwerthiant £",
+      "Targed £",
+      "Gwir %"
+    ],
+    "months": [
+      "Ion",
+      "Chwef",
+      "Maw",
+      "Ebr",
+      "Mai",
+      "Meh"
+    ],
+    "regions": {
+      "north": "Gogledd",
+      "west": "Gorllewin",
+      "south": "De",
+      "central": "Canolbarth",
+      "east": "Dwyrain",
+      "northeast": "Gogledd-ddwyrain",
+      "southwest": "De-orllewin"
+    },
+    "products": {
+      "notebook": "Llyfr nodiadau",
+      "pen": "Beiro",
+      "folder": "Ffolder",
+      "planner": "Dyddiadur"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Symudiad araf · 10×",
+    "race_h": "Dewisir yr un celloedd. Pa un sy'n amlygu gyntaf?",
+    "race_p": "Mae FocusCell ar y chwith yn amlygu mewn 12 ms, a nodwedd adeiledig Excel ar y dde mewn 35 ms. Mae'r gymhariaeth 10 gwaith yn arafach er mwyn i chi weld y gwahaniaeth.",
+    "excel": "Nodwedd adeiledig Excel",
+    "race_fine": "Amseroedd canolrif a fesurwyd, Excel 365 (64 did). Y 10% arafaf: FocusCell 19 ms, Excel 48 ms. Pan fydd yn segur, mae FocusCell yn defnyddio tua 16 ms o amser prosesydd bob 10 eiliad.",
+    "why": [
+      [
+        "0",
+        "rheol yn eich ffeil",
+        "Caiff yr amlygu ei dynnu ar haen ar wahân uwchben y celloedd. Nid oes fformatio, fformatio amodol na macros yn cael eu hychwanegu, ac mae'r hanes Dadwneud yn aros yn gyfan."
+      ],
+      [
+        "1×",
+        "Gosod ac anghofio",
+        "Mae'n cychwyn ac yn cau gydag Excel. Mae fersiynau newydd yn gosod eu hunain ar ôl gwirio eu llofnod digidol."
+      ],
+      [
+        "2007",
+        "i 365, pob Excel",
+        "Mae'n gweithio yn Excel 32 a 64 did ar Windows. Mae'r rhyngwyneb yn dilyn iaith Excel mewn 105 o ieithoedd, ac mae'r holl god yn agored."
+      ]
+    ],
+    "inst_h": "Wedi'i osod mewn dwy funud.",
+    "steps": [
+      [
+        "Llwytho i lawr",
+        "FocusCell64.xll ar gyfer Office 64 did, FocusCell32.xll ar gyfer 32 did."
+      ],
+      [
+        "Symud i ffolder parhaol",
+        "Mae Excel yn llwytho'r ychwanegyn oddi yno bob tro y mae'n cychwyn."
+      ],
+      [
+        "Dadrwystro",
+        "De-glicio → Priodweddau → Dadrwystro."
+      ],
+      [
+        "Ychwanegu at Excel",
+        "Ffeil → Opsiynau → Ychwanegion → Mynd… → Pori."
+      ],
+      [
+        "Rydych chi'n cadw ffocws.",
+        "Agorwch unrhyw lyfr gwaith: mae eich rhes a'ch colofn bob amser i'w gweld."
+      ]
+    ],
+    "cta_h": "Dim mwy o „ar ba res oeddwn i?”",
+    "cta_b": "Llwytho i lawr am ddim",
+    "faq_h": "Cwestiynau cyffredin",
+    "faq_a": "Cwestiwn",
+    "faq_b": "Ateb",
+    "faq_hint": "Cliciwch ar res i ddarllen yr ateb.",
+    "faq": [
+      [
+        "Sut mae amlygu'r rhes a'r golofn weithredol yn Excel?",
+        "Gosodwch FocusCell fel y dangosir uchod. Mae'n amlygu rhes a cholofn y gell a ddewiswyd ym mhob llyfr gwaith heb newid y ffeil. Mae gan Excel 365 nodwedd adeiledig ar y tab Gwedd hefyd; mae FocusCell yn gyflymach ac yn gweithio yn Excel 2007–2021 hefyd."
+      ],
+      [
+        "Ydy e am ddim?",
+        "Ydy. Mae FocusCell am ddim ac yn god agored o dan drwydded MIT."
+      ],
+      [
+        "Ydy e'n newid fy llyfr gwaith?",
+        "Nac ydy. Does dim yn cael ei ysgrifennu i'r ffeil: dim fformatio, fformatio amodol, enwau na VBA. Mae'r hanes Dadwneud yn cael ei gadw."
+      ],
+      [
+        "Pa fersiynau o Excel sy'n cael eu cefnogi?",
+        "Excel ar gyfer Windows 2007 ac yn ddiweddarach, gan gynnwys Microsoft 365, 32 a 64 did. Nid yw Excel ar gyfer Mac, Excel ar gyfer y we na WPS Office yn cael eu cefnogi."
+      ],
+      [
+        "Ydy'r diweddaru awtomatig yn ddiogel?",
+        "Caiff pob fersiwn ei llofnodi ag allwedd sydd ar gyfrifiadur y datblygwr yn unig. Ni chaiff ffeil â llofnod anghywir byth ei gosod, ac nid yw'r ychwanegyn byth yn mynd yn ôl i fersiwn hŷn. Dim ond rhif y fersiwn ddiweddaraf a ofynnir gan GitHub; does dim amdanoch chi'n cael ei anfon."
+      ],
+      [
+        "Beth yw dewis arall am ddim yn lle Cynllun Darllen Kutools neu LocalizeXL?",
+        "Mae FocusCell yn ddewis arall cod agored am ddim yn lle Cynllun Darllen (Reading Layout) Kutools for Excel, LocalizeXL a ZenCel ar gyfer amlygu rhes a cholofn y gell weithredol."
+      ],
+      [
+        "Sut mae ei ddadosod?",
+        "Ffeil → Opsiynau → Ychwanegion → Ychwanegion Excel → Mynd, dad-diciwch FocusCell ac yna dilëwch y ffeil."
+      ]
+    ],
+    "foot": [
+      "Trwydded MIT, cod agored",
+      "Cod ffynhonnell",
+      "Fersiynau",
+      "Rhoi gwybod am nam"
+    ],
+    "lp_title": "Dewis iaith",
+    "lp_search": "Chwilio am iaith…",
+    "lp_close": "Cau",
+    "lp_cols": [
+      "Enw brodorol",
+      "Iaith",
+      "Cod"
+    ],
+    "lp_count": "{n} o {total} iaith",
+    "lp_keys": "↑ ↓ symud · Enter dewis · Esc cau",
+    "lp_none": "Does dim iaith yn cyfateb i „{q}”.",
+    "sug_text": "Mae'r dudalen hon ar gael yn Gymraeg hefyd.",
+    "sug_btn": "Darllen yn Gymraeg",
+    "sug_close": "Cau"
+  }
+}

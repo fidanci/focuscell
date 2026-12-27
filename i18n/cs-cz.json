@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Zvýraznění",
+    "ToggleLabel": "Zvýraznit",
+    "ToggleTip": "Zvýrazní řádek a sloupec aktivní buňky. Kliknutím zvýraznění zapnete nebo vypnete.",
+    "ColorLabel": "Barva",
+    "ColorTip": "Zvolte barvu zvýraznění.",
+    "MoreColors": "Další barvy...",
+    "OpacityLabel": "Neprůhlednost",
+    "ModeLabel": "Zobrazit",
+    "ShortcutLabel": "Klávesová zkratka (Ctrl+Shift+Q)",
+    "ShortcutTip": "Když je tato možnost zapnutá, Ctrl+Shift+Q zapíná a vypíná zvýraznění. Nechte ji vypnutou, pokud tyto klávesy používá jiný příkaz.",
+    "AutoUpdateLabel": "Aktualizovat automaticky",
+    "AutoUpdateTip": "Když je tato možnost zapnutá, jednou denně se na GitHubu hledá nová verze. Verze s platným podpisem se stáhne a začne platit při příštím spuštění Excelu.",
+    "UpdatePending": "Verze v{0} je nainstalovaná a začne platit při příštím spuštění Excelu.",
+    "VersionLine": "Nainstalovaná verze: v{0}",
+    "ResetLabel": "Obnovit výchozí",
+    "ResetTip": "Obnoví výchozí barvu, neprůhlednost a zobrazení.",
+    "ModeBoth": "Řádek a sloupec",
+    "ModeRow": "Jen řádek",
+    "ModeColumn": "Jen sloupec",
+    "Opacity": [
+      "Slabé",
+      "Normální (Excel)",
+      "Výrazné",
+      "Velmi výrazné"
+    ],
+    "Color": [
+      "Zelená (Excel)",
+      "Modrá",
+      "Tyrkysová",
+      "Fialová",
+      "Růžová",
+      "Červená",
+      "Oranžová",
+      "Žlutá"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – bezplatný doplněk Excelu, který zvýrazní řádek a sloupec aktivní buňky",
+    "description": "FocusCell je bezplatný doplněk Excelu s otevřeným kódem, který zvýrazní řádek a sloupec aktivní buňky (zaměřovač). Rychlejší než vestavěná funkce Excelu. Excel 2007–365, 32/64 bitů, Windows.",
+    "og_title": "FocusCell – zvýrazněte aktivní řádek a sloupec v Excelu",
+    "og_desc": "Bezplatný doplněk Excelu s otevřeným kódem. Rychlejší než vestavěná funkce Excelu. Excel 2007–365, 32/64 bitů.",
+    "ld_desc": "Bezplatný doplněk Excelu s otevřeným kódem, který zvýrazní řádek a sloupec aktivní buňky.",
+    "home": "Domů FocusCell",
+    "sections": "Oddíly",
+    "nav": [
+      "Srovnání",
+      "Proč",
+      "Instalace",
+      "Otázky"
+    ],
+    "lang": "Jazyk",
+    "other": "Další",
+    "theme": "Přepnout na světlý režim",
+    "theme_dark": "Přepnout na tmavý režim",
+    "dl": "Stáhnout",
+    "chip": "Bezplatný doplněk pro Excel",
+    "h1": "Už nikdy neztratíte řádek.",
+    "lead": "FocusCell zvýrazní řádek a sloupec vybrané buňky. Vyzkoušejte to v tabulce: klikněte na buňku nebo použijte šipky.",
+    "cta": "Stáhnout FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 a 64 bitů · licence MIT",
+    "hl": "Zvýraznění zapnuto",
+    "hl_off": "Zvýraznění vypnuto",
+    "color": "Barva",
+    "colors": [
+      "Zelená",
+      "Modrá",
+      "Oranžová",
+      "Růžová",
+      "Fialová"
+    ],
+    "opacity": "Neprůhlednost",
+    "ops": [
+      "Slabé",
+      "Normální",
+      "Výrazné"
+    ],
+    "show": "Zobrazit",
+    "modes": [
+      "Obojí",
+      "Řádek",
+      "Sloupec"
+    ],
+    "sheet": "Ukázková tabulka: pohybujte se šipkami",
+    "note": "Živá ukázka. Skutečný doplněk dělá totéž v mřížce Excelu.",
+    "H": [
+      "Měsíc",
+      "Oblast",
+      "Produkt",
+      "Kusy",
+      "Cena Kč",
+      "Tržby Kč",
+      "Cíl Kč",
+      "Plnění %"
+    ],
+    "months": [
+      "led",
+      "úno",
+      "bře",
+      "dub",
+      "kvě",
+      "čvn"
+    ],
+    "regions": {
+      "north": "Sever",
+      "west": "Západ",
+      "south": "Jih",
+      "central": "Střed",
+      "east": "Východ",
+      "northeast": "Severovýchod",
+      "southwest": "Jihozápad"
+    },
+    "products": {
+      "notebook": "Sešit",
+      "pen": "Pero",
+      "folder": "Desky",
+      "planner": "Diář"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Zpomaleně · 10×",
+    "race_h": "Vybírají se stejné buňky. Kde se zvýraznění objeví dřív?",
+    "race_p": "FocusCell vlevo zvýrazní za 12 ms, vestavěná funkce Excelu vpravo za 35 ms. Srovnání běží 10× pomaleji, aby byl rozdíl vidět.",
+    "excel": "Vestavěná funkce Excelu",
+    "race_fine": "Naměřené mediány, Excel 365 (64 bitů). Nejpomalejších 10 %: FocusCell 19 ms, Excel 48 ms. V nečinnosti FocusCell spotřebuje asi 16 ms procesoru každých 10 sekund.",
+    "why": [
+      [
+        "0",
+        "pravidel přidaných do souboru",
+        "Zvýraznění se kreslí na samostatnou vrstvu nad buňkami. Nepřidávají se žádné formáty, podmíněné formátování ani makra a historie Zpět zůstává nedotčená."
+      ],
+      [
+        "1×",
+        "Nainstalujte a zapomeňte",
+        "Spouští se a zavírá spolu s Excelem. Nové verze se nainstalují samy po ověření digitálního podpisu."
+      ],
+      [
+        "2007",
+        "až 365, každý Excel",
+        "Funguje ve 32bitovém i 64bitovém Excelu ve Windows. Rozhraní se řídí jazykem Excelu ve 105 jazycích a celý kód je otevřený."
+      ]
+    ],
+    "inst_h": "Instalace za dvě minuty.",
+    "steps": [
+      [
+        "Stáhněte",
+        "FocusCell64.xll pro 64bitový Office, FocusCell32.xll pro 32bitový."
+      ],
+      [
+        "Přesuňte do trvalé složky",
+        "Excel doplněk při každém spuštění načte odtud."
+      ],
+      [
+        "Odblokujte",
+        "Pravé tlačítko → Vlastnosti → Odblokovat."
+      ],
+      [
+        "Přidejte do Excelu",
+        "Soubor → Možnosti → Doplňky → Přejít… → Procházet."
+      ],
+      [
+        "Soustředění zůstává.",
+        "Otevřete libovolný sešit: váš řádek a sloupec jsou vždy na očích."
+      ]
+    ],
+    "cta_h": "Už nikdy „na kterém řádku jsem byl?“",
+    "cta_b": "Stáhnout zdarma",
+    "faq_h": "Časté otázky",
+    "faq_a": "Otázka",
+    "faq_b": "Odpověď",
+    "faq_hint": "Kliknutím na řádek si přečtete odpověď.",
+    "faq": [
+      [
+        "Jak v Excelu zvýraznit aktivní řádek a sloupec?",
+        "Nainstalujte FocusCell podle návodu výše. Zvýrazní řádek a sloupec vybrané buňky ve všech sešitech, aniž by měnil soubor. Excel 365 má také vestavěnou funkci na kartě Zobrazení; FocusCell je rychlejší a funguje i v Excelu 2007–2021."
+      ],
+      [
+        "Je zdarma?",
+        "Ano. FocusCell je zdarma a s otevřeným kódem pod licencí MIT."
+      ],
+      [
+        "Mění můj sešit?",
+        "Ne. Do souboru se nic nezapisuje: žádné formáty, podmíněné formátování, názvy ani VBA. Historie Zpět zůstává zachována."
+      ],
+      [
+        "Které verze Excelu jsou podporované?",
+        "Excel pro Windows 2007 a novější včetně Microsoft 365, 32bitový i 64bitový. Excel pro Mac, Excel pro web a WPS Office podporované nejsou."
+      ],
+      [
+        "Je automatická aktualizace bezpečná?",
+        "Každá verze je podepsaná klíčem, který je jen v počítači vývojáře. Soubor s neplatným podpisem se nikdy nenainstaluje a doplněk se nikdy nevrátí ke starší verzi. Z GitHubu se zjišťuje jen číslo nejnovější verze; nic o vás se neodesílá."
+      ],
+      [
+        "Jaká je bezplatná alternativa k rozložení pro čtení v Kutools nebo k LocalizeXL?",
+        "FocusCell je bezplatná alternativa s otevřeným kódem k rozložení pro čtení (Reading Layout) z Kutools for Excel, k LocalizeXL a k ZenCel pro zvýraznění řádku a sloupce aktivní buňky."
+      ],
+      [
+        "Jak ho odinstalovat?",
+        "Soubor → Možnosti → Doplňky → Doplňky aplikace Excel → Přejít, zrušte zaškrtnutí FocusCell a pak soubor smažte."
+      ]
+    ],
+    "foot": [
+      "Licence MIT, otevřený kód",
+      "Zdrojový kód",
+      "Verze",
+      "Nahlásit chybu"
+    ],
+    "lp_title": "Vyberte jazyk",
+    "lp_search": "Hledat jazyk…",
+    "lp_close": "Zavřít",
+    "lp_cols": [
+      "Vlastní název",
+      "Jazyk",
+      "Kód"
+    ],
+    "lp_count": "{n} z {total} jazyků",
+    "lp_keys": "↑ ↓ posun · Enter vybrat · Esc zavřít",
+    "lp_none": "Žádný jazyk neodpovídá „{q}“.",
+    "sug_text": "Tato stránka je k dispozici i v češtině.",
+    "sug_btn": "Číst česky",
+    "sug_close": "Zavřít"
+  }
+}

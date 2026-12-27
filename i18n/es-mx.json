@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Resaltado",
+    "ToggleLabel": "Resaltar",
+    "ToggleTip": "Resalta la fila y la columna de la celda activa. Haz clic para activarlo o desactivarlo.",
+    "ColorLabel": "Color",
+    "ColorTip": "Elige el color del resaltado.",
+    "MoreColors": "Más colores...",
+    "OpacityLabel": "Opacidad",
+    "ModeLabel": "Mostrar",
+    "ShortcutLabel": "Método abreviado (Ctrl+Mayús+Q)",
+    "ShortcutTip": "Si está activado, Ctrl+Mayús+Q activa o desactiva el resaltado. Déjalo desactivado si otro comando usa estas teclas.",
+    "AutoUpdateLabel": "Actualizar automáticamente",
+    "AutoUpdateTip": "Si está activado, busca una versión nueva en GitHub una vez al día. Una versión con firma válida se descarga y se aplica la próxima vez que se inicie Excel.",
+    "UpdatePending": "La v{0} está instalada y se aplicará la próxima vez que se inicie Excel.",
+    "VersionLine": "Versión instalada: v{0}",
+    "ResetLabel": "Restablecer",
+    "ResetTip": "Restaura el color, la opacidad y la visualización predeterminados.",
+    "ModeBoth": "Fila y columna",
+    "ModeRow": "Solo fila",
+    "ModeColumn": "Solo columna",
+    "Opacity": [
+      "Suave",
+      "Normal (Excel)",
+      "Intensa",
+      "Muy intensa"
+    ],
+    "Color": [
+      "Verde (Excel)",
+      "Azul",
+      "Turquesa",
+      "Morado",
+      "Rosa",
+      "Rojo",
+      "Naranja",
+      "Amarillo"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Complemento gratuito de Excel que resalta la fila y la columna de la celda activa",
+    "description": "FocusCell es un complemento gratuito y de código abierto para Excel que resalta la fila y la columna de la celda activa (una cruz). Más rápido que la función integrada de Excel. Excel 2007–365, 32/64 bits, Windows.",
+    "og_title": "FocusCell – resalta la fila y la columna activas en Excel",
+    "og_desc": "Complemento gratuito y de código abierto para Excel. Más rápido que la función integrada de Excel. Excel 2007–365, 32/64 bits.",
+    "ld_desc": "Complemento gratuito y de código abierto para Excel que resalta la fila y la columna de la celda activa.",
+    "home": "Inicio de FocusCell",
+    "sections": "Secciones",
+    "nav": [
+      "Comparación",
+      "Por qué",
+      "Instalación",
+      "Preguntas"
+    ],
+    "lang": "Idioma",
+    "other": "Otros",
+    "theme": "Cambiar al modo claro",
+    "theme_dark": "Cambiar al modo oscuro",
+    "dl": "Descargar",
+    "chip": "Complemento gratuito para Excel",
+    "h1": "No vuelvas a perder la fila.",
+    "lead": "FocusCell resalta la fila y la columna de la celda seleccionada. Pruébalo en la hoja: haz clic en una celda o usa las teclas de flecha.",
+    "cta": "Descargar FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 y 64 bits · licencia MIT",
+    "hl": "Resaltado activado",
+    "hl_off": "Resaltado desactivado",
+    "color": "Color",
+    "colors": [
+      "Verde",
+      "Azul",
+      "Naranja",
+      "Rosa",
+      "Morado"
+    ],
+    "opacity": "Opacidad",
+    "ops": [
+      "Suave",
+      "Normal",
+      "Intensa"
+    ],
+    "show": "Mostrar",
+    "modes": [
+      "Ambos",
+      "Fila",
+      "Columna"
+    ],
+    "sheet": "Hoja de prueba: muévete con las teclas de flecha",
+    "note": "Demostración en vivo. El complemento real hace lo mismo en la cuadrícula de Excel.",
+    "H": [
+      "Mes",
+      "Región",
+      "Producto",
+      "Uds.",
+      "Precio $",
+      "Ventas $",
+      "Meta $",
+      "Real %"
+    ],
+    "months": [
+      "ene.",
+      "feb.",
+      "mar.",
+      "abr.",
+      "may.",
+      "jun."
+    ],
+    "regions": {
+      "north": "Norte",
+      "west": "Oeste",
+      "south": "Sur",
+      "central": "Centro",
+      "east": "Este",
+      "northeast": "Noreste",
+      "southwest": "Suroeste"
+    },
+    "products": {
+      "notebook": "Cuaderno",
+      "pen": "Pluma",
+      "folder": "Carpeta",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Cámara lenta · 10×",
+    "race_h": "Se seleccionan las mismas celdas. ¿Cuál resalta primero?",
+    "race_p": "FocusCell, a la izquierda, resalta en 12 ms; la función integrada de Excel, a la derecha, en 35 ms. La comparación va 10 veces más lenta para que veas la diferencia.",
+    "excel": "Función integrada de Excel",
+    "race_fine": "Tiempos medianos medidos, Excel 365 (64 bits). El 10 % más lento: FocusCell 19 ms, Excel 48 ms. En reposo, FocusCell usa unos 16 ms de CPU cada 10 segundos.",
+    "why": [
+      [
+        "0",
+        "reglas añadidas a tu archivo",
+        "El resaltado se dibuja en una capa aparte, encima de las celdas. No se agregan formatos, formatos condicionales ni macros, y tu historial de Deshacer queda intacto."
+      ],
+      [
+        "1×",
+        "Instalar y olvidarse",
+        "Se inicia y se cierra con Excel. Las versiones nuevas se instalan solas después de verificar su firma digital."
+      ],
+      [
+        "2007",
+        "a 365, todo Excel",
+        "Funciona en Excel de 32 y 64 bits en Windows. La interfaz sigue el idioma de Excel en 105 idiomas, y todo el código es abierto."
+      ]
+    ],
+    "inst_h": "Se instala en dos minutos.",
+    "steps": [
+      [
+        "Descarga",
+        "FocusCell64.xll para Office de 64 bits, FocusCell32.xll para 32 bits."
+      ],
+      [
+        "Muévelo a una carpeta fija",
+        "Excel carga el complemento desde ahí cada vez que se inicia."
+      ],
+      [
+        "Desbloquéalo",
+        "Clic derecho → Propiedades → Desbloquear."
+      ],
+      [
+        "Agrégalo a Excel",
+        "Archivo → Opciones → Complementos → Ir… → Examinar."
+      ],
+      [
+        "Mantienes el foco.",
+        "Abre cualquier libro: tu fila y tu columna siempre estarán a la vista."
+      ]
+    ],
+    "cta_h": "No vuelvas a preguntar «¿en qué fila estaba?»",
+    "cta_b": "Descargar gratis",
+    "faq_h": "Preguntas frecuentes",
+    "faq_a": "Pregunta",
+    "faq_b": "Respuesta",
+    "faq_hint": "Haz clic en una fila para leer la respuesta.",
+    "faq": [
+      [
+        "¿Cómo resalto la fila y la columna activas en Excel?",
+        "Instala FocusCell como se indica arriba. Resalta la fila y la columna de la celda seleccionada en todos los libros, sin cambiar el archivo. Excel 365 también tiene una función integrada en la pestaña Vista; FocusCell es más rápido y también funciona en Excel 2007–2021."
+      ],
+      [
+        "¿Es gratis?",
+        "Sí. FocusCell es gratuito y de código abierto, con licencia MIT."
+      ],
+      [
+        "¿Cambia mi libro?",
+        "No. No se escribe nada en el archivo: ni formatos, ni formatos condicionales, ni nombres, ni VBA. El historial de Deshacer se conserva."
+      ],
+      [
+        "¿Qué versiones de Excel son compatibles?",
+        "Excel para Windows 2007 y posteriores, incluido Microsoft 365, de 32 y 64 bits. Excel para Mac, Excel para la Web y WPS Office no son compatibles."
+      ],
+      [
+        "¿Es segura la actualización automática?",
+        "Cada versión se firma con una clave que solo está en el equipo del desarrollador. Un archivo cuya firma no coincide nunca se instala, y el complemento nunca vuelve a una versión anterior. A GitHub solo se le pide el número de la última versión; no se envía nada sobre ti."
+      ],
+      [
+        "¿Qué alternativa gratuita hay a la Vista de lectura de Kutools o a LocalizeXL?",
+        "FocusCell es una alternativa gratuita y de código abierto a la Vista de lectura (Reading Layout) de Kutools for Excel, a LocalizeXL y a ZenCel para resaltar la fila y la columna de la celda activa."
+      ],
+      [
+        "¿Cómo lo desinstalo?",
+        "Archivo → Opciones → Complementos → Complementos de Excel → Ir, desmarca FocusCell y luego elimina el archivo."
+      ]
+    ],
+    "foot": [
+      "Licencia MIT, código abierto",
+      "Código fuente",
+      "Versiones",
+      "Reportar un error"
+    ],
+    "lp_title": "Elegir idioma",
+    "lp_search": "Buscar idioma…",
+    "lp_close": "Cerrar",
+    "lp_cols": [
+      "Nombre propio",
+      "Idioma",
+      "Código"
+    ],
+    "lp_count": "{n} de {total} idiomas",
+    "lp_keys": "↑ ↓ mover · Entrar elegir · Esc cerrar",
+    "lp_none": "Ningún idioma coincide con «{q}».",
+    "sug_text": "Esta página también está en español de México.",
+    "sug_btn": "Leer en español",
+    "sug_close": "Cerrar"
+  }
+}

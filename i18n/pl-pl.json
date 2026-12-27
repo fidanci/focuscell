@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Wyróżnienie",
+    "ToggleLabel": "Wyróżnij",
+    "ToggleTip": "Wyróżnia wiersz i kolumnę aktywnej komórki. Kliknij, aby włączyć lub wyłączyć.",
+    "ColorLabel": "Kolor",
+    "ColorTip": "Wybierz kolor wyróżnienia.",
+    "MoreColors": "Więcej kolorów...",
+    "OpacityLabel": "Krycie",
+    "ModeLabel": "Pokaż",
+    "ShortcutLabel": "Skrót (Ctrl+Shift+Q)",
+    "ShortcutTip": "Gdy ta opcja jest włączona, Ctrl+Shift+Q włącza lub wyłącza wyróżnienie. Pozostaw ją wyłączoną, jeśli tych klawiszy używa inne polecenie.",
+    "AutoUpdateLabel": "Aktualizuj automatycznie",
+    "AutoUpdateTip": "Gdy ta opcja jest włączona, raz dziennie sprawdza w serwisie GitHub, czy jest nowa wersja. Wersja z prawidłowym podpisem jest pobierana i zaczyna działać przy następnym uruchomieniu programu Excel.",
+    "UpdatePending": "Zainstalowano v{0}. Zacznie działać przy następnym uruchomieniu programu Excel.",
+    "VersionLine": "Zainstalowana wersja: v{0}",
+    "ResetLabel": "Resetuj",
+    "ResetTip": "Przywraca domyślny kolor, krycie i sposób wyświetlania.",
+    "ModeBoth": "Wiersz i kolumna",
+    "ModeRow": "Tylko wiersz",
+    "ModeColumn": "Tylko kolumna",
+    "Opacity": [
+      "Lekkie",
+      "Normalne (Excel)",
+      "Wyraźne",
+      "Bardzo wyraźne"
+    ],
+    "Color": [
+      "Zielony (Excel)",
+      "Niebieski",
+      "Turkusowy",
+      "Fioletowy",
+      "Różowy",
+      "Czerwony",
+      "Pomarańczowy",
+      "Żółty"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – darmowy dodatek do Excela, który wyróżnia wiersz i kolumnę aktywnej komórki",
+    "description": "FocusCell to darmowy dodatek open source do Excela, który wyróżnia wiersz i kolumnę aktywnej komórki (celownik). Szybszy niż wbudowana funkcja Excela. Excel 2007–365, 32/64 bity, Windows.",
+    "og_title": "FocusCell – wyróżnij aktywny wiersz i kolumnę w Excelu",
+    "og_desc": "Darmowy dodatek open source do Excela. Szybszy niż wbudowana funkcja Excela. Excel 2007–365, 32/64 bity.",
+    "ld_desc": "Darmowy dodatek open source do Excela, który wyróżnia wiersz i kolumnę aktywnej komórki.",
+    "home": "Strona główna FocusCell",
+    "sections": "Sekcje",
+    "nav": [
+      "Porównanie",
+      "Dlaczego",
+      "Instalacja",
+      "Pytania"
+    ],
+    "lang": "Język",
+    "other": "Inne",
+    "theme": "Przełącz na tryb jasny",
+    "theme_dark": "Przełącz na tryb ciemny",
+    "dl": "Pobierz",
+    "chip": "Darmowy dodatek do Excela",
+    "h1": "Już nigdy nie zgubisz wiersza.",
+    "lead": "FocusCell wyróżnia wiersz i kolumnę zaznaczonej komórki. Wypróbuj w arkuszu: kliknij komórkę lub użyj klawiszy strzałek.",
+    "cta": "Pobierz FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 i 64 bity · licencja MIT",
+    "hl": "Wyróżnienie włączone",
+    "hl_off": "Wyróżnienie wyłączone",
+    "color": "Kolor",
+    "colors": [
+      "Zielony",
+      "Niebieski",
+      "Pomarańczowy",
+      "Różowy",
+      "Fioletowy"
+    ],
+    "opacity": "Krycie",
+    "ops": [
+      "Lekkie",
+      "Normalne",
+      "Wyraźne"
+    ],
+    "show": "Pokaż",
+    "modes": [
+      "Oba",
+      "Wiersz",
+      "Kolumna"
+    ],
+    "sheet": "Arkusz próbny: poruszaj się strzałkami",
+    "note": "Demo na żywo. Prawdziwy dodatek robi to samo w siatce Excela.",
+    "H": [
+      "Miesiąc",
+      "Region",
+      "Produkt",
+      "Ilość",
+      "Cena zł",
+      "Sprzedaż zł",
+      "Cel zł",
+      "Wykon. %"
+    ],
+    "months": [
+      "sty",
+      "lut",
+      "mar",
+      "kwi",
+      "maj",
+      "cze"
+    ],
+    "regions": {
+      "north": "Północ",
+      "west": "Zachód",
+      "south": "Południe",
+      "central": "Centrum",
+      "east": "Wschód",
+      "northeast": "Pn.-wsch.",
+      "southwest": "Pd.-zach."
+    },
+    "products": {
+      "notebook": "Zeszyt",
+      "pen": "Długopis",
+      "folder": "Teczka",
+      "planner": "Kalendarz"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Zwolnione tempo · 10×",
+    "race_h": "Zaznaczane są te same komórki. Które wyróżnienie pojawi się pierwsze?",
+    "race_p": "FocusCell po lewej wyróżnia w 12 ms, wbudowana funkcja Excela po prawej w 35 ms. Porównanie jest 10 razy wolniejsze, żeby było widać różnicę.",
+    "excel": "Funkcja wbudowana Excela",
+    "race_fine": "Zmierzone mediany, Excel 365 (64 bity). Najwolniejsze 10%: FocusCell 19 ms, Excel 48 ms. W bezczynności FocusCell zużywa około 16 ms procesora co 10 sekund.",
+    "why": [
+      [
+        "0",
+        "reguł dodanych do pliku",
+        "Wyróżnienie jest rysowane na osobnej warstwie nad komórkami. Nie są dodawane żadne formaty, formatowanie warunkowe ani makra, a historia cofania pozostaje nietknięta."
+      ],
+      [
+        "1×",
+        "Zainstaluj i zapomnij",
+        "Uruchamia się i zamyka razem z Excelem. Nowe wersje instalują się same po sprawdzeniu podpisu cyfrowego."
+      ],
+      [
+        "2007",
+        "do 365, każdy Excel",
+        "Działa w 32- i 64-bitowym Excelu w systemie Windows. Interfejs dopasowuje się do języka Excela w 105 językach, a cały kod jest otwarty."
+      ]
+    ],
+    "inst_h": "Instalacja w dwie minuty.",
+    "steps": [
+      [
+        "Pobierz",
+        "FocusCell64.xll dla 64-bitowego Office, FocusCell32.xll dla 32-bitowego."
+      ],
+      [
+        "Przenieś do stałego folderu",
+        "Excel wczytuje dodatek stamtąd przy każdym uruchomieniu."
+      ],
+      [
+        "Odblokuj",
+        "Prawy przycisk myszy → Właściwości → Odblokuj."
+      ],
+      [
+        "Dodaj do Excela",
+        "Plik → Opcje → Dodatki → Przejdź… → Przeglądaj."
+      ],
+      [
+        "Skupienie zostaje z Tobą.",
+        "Otwórz dowolny skoroszyt: Twój wiersz i kolumna są zawsze na widoku."
+      ]
+    ],
+    "cta_h": "Nigdy więcej „w którym wierszu byłem?”",
+    "cta_b": "Pobierz za darmo",
+    "faq_h": "Często zadawane pytania",
+    "faq_a": "Pytanie",
+    "faq_b": "Odpowiedź",
+    "faq_hint": "Kliknij wiersz, aby przeczytać odpowiedź.",
+    "faq": [
+      [
+        "Jak wyróżnić aktywny wiersz i kolumnę w Excelu?",
+        "Zainstaluj FocusCell, jak pokazano powyżej. Wyróżnia wiersz i kolumnę zaznaczonej komórki w każdym skoroszycie, bez zmieniania pliku. Excel 365 ma też wbudowaną funkcję na karcie Widok; FocusCell jest szybszy i działa także w Excelu 2007–2021."
+      ],
+      [
+        "Czy jest darmowy?",
+        "Tak. FocusCell jest darmowy i ma otwarty kod na licencji MIT."
+      ],
+      [
+        "Czy zmienia mój skoroszyt?",
+        "Nie. Do pliku nic nie jest zapisywane: żadnych formatów, formatowania warunkowego, nazw ani VBA. Historia cofania zostaje zachowana."
+      ],
+      [
+        "Które wersje Excela są obsługiwane?",
+        "Excel dla Windows 2007 i nowsze, w tym Microsoft 365, w wersjach 32- i 64-bitowych. Excel dla komputerów Mac, Excel dla sieci Web i WPS Office nie są obsługiwane."
+      ],
+      [
+        "Czy automatyczna aktualizacja jest bezpieczna?",
+        "Każda wersja jest podpisywana kluczem przechowywanym tylko na komputerze autora. Plik z niezgodnym podpisem nigdy nie zostanie zainstalowany, a dodatek nigdy nie wraca do starszej wersji. Z GitHuba pobierany jest tylko numer najnowszej wersji; nic o Tobie nie jest wysyłane."
+      ],
+      [
+        "Jaka jest darmowa alternatywa dla Układu czytania Kutools lub LocalizeXL?",
+        "FocusCell to darmowa alternatywa open source dla Układu czytania (Reading Layout) z Kutools for Excel, LocalizeXL i ZenCel do wyróżniania wiersza i kolumny aktywnej komórki."
+      ],
+      [
+        "Jak go odinstalować?",
+        "Plik → Opcje → Dodatki → Dodatki programu Excel → Przejdź, odznacz FocusCell, a potem usuń plik."
+      ]
+    ],
+    "foot": [
+      "Licencja MIT, open source",
+      "Kod źródłowy",
+      "Wersje",
+      "Zgłoś błąd"
+    ],
+    "lp_title": "Wybierz język",
+    "lp_search": "Szukaj języka…",
+    "lp_close": "Zamknij",
+    "lp_cols": [
+      "Nazwa własna",
+      "Język",
+      "Kod"
+    ],
+    "lp_count": "{n} z {total} języków",
+    "lp_keys": "↑ ↓ przesuń · Enter wybierz · Esc zamknij",
+    "lp_none": "Żaden język nie pasuje do „{q}”.",
+    "sug_text": "Ta strona jest dostępna także po polsku.",
+    "sug_btn": "Czytaj po polsku",
+    "sug_close": "Zamknij"
+  }
+}

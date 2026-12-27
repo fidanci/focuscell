@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Nabarmentzea",
+    "ToggleLabel": "Nabarmendu",
+    "ToggleTip": "Gelaxka aktiboaren errenkada eta zutabea nabarmentzen ditu. Egin klik aktibatzeko edo desaktibatzeko.",
+    "ColorLabel": "Kolorea",
+    "ColorTip": "Aukeratu nabarmentzearen kolorea.",
+    "MoreColors": "Kolore gehiago...",
+    "OpacityLabel": "Opakutasuna",
+    "ModeLabel": "Erakutsi",
+    "ShortcutLabel": "Lasterbidea (Ctrl+Shift+Q)",
+    "ShortcutTip": "Aktibatuta dagoenean, Ctrl+Shift+Q teklek nabarmentzea aktibatu edo desaktibatzen dute. Utzi desaktibatuta beste komando batek tekla horiek erabiltzen baditu.",
+    "AutoUpdateLabel": "Eguneratu automatikoki",
+    "AutoUpdateTip": "Aktibatuta dagoenean, egunean behin bertsio berririk dagoen begiratzen du GitHub-en. Sinadura baliozkoa duen bertsioa deskargatu egiten da, eta Excel abiarazten den hurrengo aldian hasten da erabiltzen.",
+    "UpdatePending": "v{0} instalatuta dago, eta Excel abiarazten den hurrengo aldian hasiko da erabiltzen.",
+    "VersionLine": "Instalatutako bertsioa: v{0}",
+    "ResetLabel": "Berrezarri",
+    "ResetTip": "Kolore, opakutasun eta bistaratze lehenetsiak leheneratzen ditu.",
+    "ModeBoth": "Errenkada eta zutabea",
+    "ModeRow": "Errenkada soilik",
+    "ModeColumn": "Zutabea soilik",
+    "Opacity": [
+      "Arina",
+      "Normala (Excel)",
+      "Indartsua",
+      "Oso indartsua"
+    ],
+    "Color": [
+      "Berdea (Excel)",
+      "Urdina",
+      "Urdin-berdea",
+      "Morea",
+      "Arrosa",
+      "Gorria",
+      "Laranja",
+      "Horia"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – gelaxka aktiboaren errenkada eta zutabea nabarmentzen dituen Excel osagarri doakoa",
+    "description": "FocusCell kode irekiko Excel osagarri doakoa da, gelaxka aktiboaren errenkada eta zutabea nabarmentzen dituena (gurutze bat). Excel-en funtzio integratua baino azkarragoa. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – nabarmendu errenkada eta zutabe aktiboak Excel-en",
+    "og_desc": "Kode irekiko Excel osagarri doakoa. Excel-en funtzio integratua baino azkarragoa. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Gelaxka aktiboaren errenkada eta zutabea nabarmentzen dituen kode irekiko Excel osagarri doakoa.",
+    "home": "FocusCell hasiera",
+    "sections": "Atalak",
+    "nav": [
+      "Konparazioa",
+      "Zergatik",
+      "Instalazioa",
+      "Galderak"
+    ],
+    "lang": "Hizkuntza",
+    "other": "Besteak",
+    "theme": "Aldatu modu argira",
+    "theme_dark": "Aldatu modu ilunera",
+    "dl": "Deskargatu",
+    "chip": "Excelerako osagarri doakoa",
+    "h1": "Ez duzu errenkada berriro galduko.",
+    "lead": "FocusCell-ek hautatutako gelaxkaren errenkada eta zutabea nabarmentzen ditu. Probatu orrian: egin klik gelaxka batean edo erabili gezi-teklak.",
+    "cta": "Deskargatu FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 eta 64 bit · MIT lizentzia",
+    "hl": "Nabarmentzea aktibo",
+    "hl_off": "Nabarmentzea desaktibo",
+    "color": "Kolorea",
+    "colors": [
+      "Berdea",
+      "Urdina",
+      "Laranja",
+      "Arrosa",
+      "Morea"
+    ],
+    "opacity": "Opakutasuna",
+    "ops": [
+      "Arina",
+      "Normala",
+      "Bizia"
+    ],
+    "show": "Erakutsi",
+    "modes": [
+      "Biak",
+      "Errenkada",
+      "Zutabea"
+    ],
+    "sheet": "Proba-orria: mugitu gezi-teklekin",
+    "note": "Zuzeneko demoa. Benetako osagarriak gauza bera egiten du Excel-en saretan.",
+    "H": [
+      "Hila",
+      "Eskualdea",
+      "Produktua",
+      "Unit.",
+      "Prezioa €",
+      "Salmentak €",
+      "Helburua €",
+      "Benetakoa %"
+    ],
+    "months": [
+      "urt.",
+      "ots.",
+      "mar.",
+      "api.",
+      "mai.",
+      "eka."
+    ],
+    "regions": {
+      "north": "Iparra",
+      "west": "Mendebaldea",
+      "south": "Hegoa",
+      "central": "Erdialdea",
+      "east": "Ekialdea",
+      "northeast": "Ipar-ekialdea",
+      "southwest": "Hego-mendebaldea"
+    },
+    "products": {
+      "notebook": "Koadernoa",
+      "pen": "Boligrafoa",
+      "folder": "Karpeta",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Kamera geldoa · 10×",
+    "race_h": "Gelaxka berak hautatzen dira. Zein nabarmentzen da lehenik?",
+    "race_p": "Ezkerreko FocusCell-ek 12 ms-tan nabarmentzen du; eskuineko Excel-en funtzio integratuak 35 ms-tan. Konparazioa 10 aldiz motelagoa da aldea ikus dezazun.",
+    "excel": "Excel-en funtzio integratua",
+    "race_fine": "Neurtutako mediana-denborak, Excel 365 (64 bit). % 10 motelenak: FocusCell 19 ms, Excel 48 ms. Geldirik dagoenean, FocusCell-ek 10 segundoan behin 16 ms inguru PUZ erabiltzen ditu.",
+    "why": [
+      [
+        "0",
+        "arau zure fitxategian",
+        "Nabarmentzea gelaxken gaineko geruza bereizi batean marrazten da. Ez da formaturik, baldintzapeko formaturik edo makrorik gehitzen, eta Desegin historia bere horretan geratzen da."
+      ],
+      [
+        "1×",
+        "Instalatu eta ahaztu",
+        "Excelekin batera abiarazi eta ixten da. Bertsio berriak beren kabuz instalatzen dira sinadura digitala egiaztatu ondoren."
+      ],
+      [
+        "2007",
+        "–365, edozein Excel",
+        "Windows-eko 32 eta 64 biteko Excel-en dabil. Interfazeak Excel-en hizkuntzari jarraitzen dio 105 hizkuntzatan, eta kode guztia irekia da."
+      ]
+    ],
+    "inst_h": "Bi minututan instalatuta.",
+    "steps": [
+      [
+        "Deskargatu",
+        "FocusCell64.xll 64 biteko Officerako, FocusCell32.xll 32 bitekorako."
+      ],
+      [
+        "Eraman karpeta finko batera",
+        "Excelek handik kargatzen du osagarria abiarazten den bakoitzean."
+      ],
+      [
+        "Desblokeatu",
+        "Egin klik eskuineko botoiarekin → Propietateak → Desblokeatu."
+      ],
+      [
+        "Gehitu Excel-i",
+        "Fitxategia → Aukerak → Osagarriak → Joan… → Arakatu."
+      ],
+      [
+        "Arreta mantentzen duzu.",
+        "Ireki edozein liburu: zure errenkada eta zutabea beti ikusgai daude."
+      ]
+    ],
+    "cta_h": "Inoiz ez berriro «zein errenkadatan nengoen?»",
+    "cta_b": "Deskargatu doan",
+    "faq_h": "Ohiko galderak",
+    "faq_a": "Galdera",
+    "faq_b": "Erantzuna",
+    "faq_hint": "Egin klik errenkada batean erantzuna irakurtzeko.",
+    "faq": [
+      [
+        "Nola nabarmendu errenkada eta zutabe aktiboak Excel-en?",
+        "Instalatu FocusCell goian adierazi bezala. Hautatutako gelaxkaren errenkada eta zutabea nabarmentzen ditu liburu guztietan, fitxategia aldatu gabe. Excel 365-ek funtzio integratu bat ere badu Ikusi fitxan; FocusCell azkarragoa da eta Excel 2007–2021-en ere badabil."
+      ],
+      [
+        "Doakoa da?",
+        "Bai. FocusCell doakoa eta kode irekikoa da, MIT lizentziarekin."
+      ],
+      [
+        "Nire liburua aldatzen du?",
+        "Ez. Ez da ezer idazten fitxategian: ez formaturik, ez baldintzapeko formaturik, ez izenik, ez VBArik. Desegin historia gordetzen da."
+      ],
+      [
+        "Zein Excel bertsio onartzen dira?",
+        "Windows-erako Excel 2007 eta berriagoak, Microsoft 365 barne, 32 eta 64 bitekoak. Mac-erako Excel, webeko Excel eta WPS Office ez dira onartzen."
+      ],
+      [
+        "Eguneratze automatikoa segurua da?",
+        "Bertsio bakoitza garatzailearen ordenagailuan soilik dagoen gako batekin sinatzen da. Sinadura okerra duen fitxategia ez da inoiz instalatzen, eta osagarria ez da inoiz bertsio zaharrago batera itzultzen. GitHub-i azken bertsioaren zenbakia soilik eskatzen zaio; ez da zuri buruzko ezer bidaltzen."
+      ],
+      [
+        "Zein da Kutools-en irakurketa-diseinuaren edo LocalizeXL-ren ordezko doakoa?",
+        "FocusCell Kutools for Excel-en irakurketa-diseinuaren (Reading Layout), LocalizeXL-ren eta ZenCel-en ordezko doako eta kode irekikoa da, gelaxka aktiboaren errenkada eta zutabea nabarmentzeko."
+      ],
+      [
+        "Nola desinstalatu?",
+        "Fitxategia → Aukerak → Osagarriak → Excel-en osagarriak → Joan, kendu FocusCell-en marka eta ezabatu fitxategia."
+      ]
+    ],
+    "foot": [
+      "MIT lizentzia, kode irekia",
+      "Iturburu-kodea",
+      "Bertsioak",
+      "Jakinarazi akatsa"
+    ],
+    "lp_title": "Aukeratu hizkuntza",
+    "lp_search": "Bilatu hizkuntza…",
+    "lp_close": "Itxi",
+    "lp_cols": [
+      "Jatorrizko izena",
+      "Hizkuntza",
+      "Kodea"
+    ],
+    "lp_count": "{total} hizkuntzatik {n}",
+    "lp_keys": "↑ ↓ mugitu · Sartu aukeratu · Esc itxi",
+    "lp_none": "Ez dago «{q}» bilaketarekin bat datorren hizkuntzarik.",
+    "sug_text": "Orri hau euskaraz ere badago.",
+    "sug_btn": "Irakurri euskaraz",
+    "sug_close": "Itxi"
+  }
+}

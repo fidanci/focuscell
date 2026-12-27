@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Realce",
+    "ToggleLabel": "Realçar",
+    "ToggleTip": "Realça a linha e a coluna da célula ativa. Clique para ativar ou desativar.",
+    "ColorLabel": "Cor",
+    "ColorTip": "Escolha a cor do realce.",
+    "MoreColors": "Mais Cores...",
+    "OpacityLabel": "Opacidade",
+    "ModeLabel": "Mostrar",
+    "ShortcutLabel": "Atalho (Ctrl+Shift+Q)",
+    "ShortcutTip": "Quando ativado, Ctrl+Shift+Q ativa ou desativa o realce. Deixe desativado se outro comando utilizar estas teclas.",
+    "AutoUpdateLabel": "Atualizar automaticamente",
+    "AutoUpdateTip": "Quando ativado, procura uma nova versão no GitHub uma vez por dia. Uma versão com assinatura válida é transferida e entra em vigor da próxima vez que o Excel for iniciado.",
+    "UpdatePending": "A v{0} está instalada e entra em vigor da próxima vez que o Excel for iniciado.",
+    "VersionLine": "Versão instalada: v{0}",
+    "ResetLabel": "Repor",
+    "ResetTip": "Repõe a cor, a opacidade e a apresentação predefinidas.",
+    "ModeBoth": "Linha e coluna",
+    "ModeRow": "Apenas linha",
+    "ModeColumn": "Apenas coluna",
+    "Opacity": [
+      "Ligeira",
+      "Normal (Excel)",
+      "Forte",
+      "Muito forte"
+    ],
+    "Color": [
+      "Verde (Excel)",
+      "Azul",
+      "Turquesa",
+      "Roxo",
+      "Cor-de-rosa",
+      "Vermelho",
+      "Laranja",
+      "Amarelo"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Suplemento gratuito do Excel que realça a linha e a coluna da célula ativa",
+    "description": "O FocusCell é um suplemento gratuito e de código aberto para o Excel que realça a linha e a coluna da célula ativa (uma mira). Mais rápido do que a funcionalidade nativa do Excel. Excel 2007–365, 32/64 bits, Windows.",
+    "og_title": "FocusCell – realce a linha e a coluna ativas no Excel",
+    "og_desc": "Suplemento gratuito e de código aberto para o Excel. Mais rápido do que a funcionalidade nativa do Excel. Excel 2007–365, 32/64 bits.",
+    "ld_desc": "Suplemento gratuito e de código aberto para Excel que realça a linha e a coluna da célula ativa.",
+    "home": "Página inicial do FocusCell",
+    "sections": "Secções",
+    "nav": [
+      "Comparação",
+      "Porquê",
+      "Instalação",
+      "Perguntas"
+    ],
+    "lang": "Idioma",
+    "other": "Outros",
+    "theme": "Mudar para o modo claro",
+    "theme_dark": "Mudar para o modo escuro",
+    "dl": "Transferir",
+    "chip": "Suplemento gratuito para Excel",
+    "h1": "Nunca mais perca a linha.",
+    "lead": "O FocusCell realça a linha e a coluna da célula selecionada. Experimente na folha: clique numa célula ou utilize as teclas de seta.",
+    "cta": "Transferir o FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 e 64 bits · licença MIT",
+    "hl": "Realce ativado",
+    "hl_off": "Realce desativado",
+    "color": "Cor",
+    "colors": [
+      "Verde",
+      "Azul",
+      "Laranja",
+      "Rosa",
+      "Roxo"
+    ],
+    "opacity": "Opacidade",
+    "ops": [
+      "Ligeira",
+      "Normal",
+      "Forte"
+    ],
+    "show": "Mostrar",
+    "modes": [
+      "Ambos",
+      "Linha",
+      "Coluna"
+    ],
+    "sheet": "Folha de teste: mova-se com as teclas de seta",
+    "note": "Demonstração em direto. O suplemento real faz o mesmo na grelha do Excel.",
+    "H": [
+      "Mês",
+      "Região",
+      "Produto",
+      "Qtd.",
+      "Preço €",
+      "Vendas €",
+      "Objetivo €",
+      "Real %"
+    ],
+    "months": [
+      "jan.",
+      "fev.",
+      "mar.",
+      "abr.",
+      "mai.",
+      "jun."
+    ],
+    "regions": {
+      "north": "Norte",
+      "west": "Oeste",
+      "south": "Sul",
+      "central": "Centro",
+      "east": "Este",
+      "northeast": "Nordeste",
+      "southwest": "Sudoeste"
+    },
+    "products": {
+      "notebook": "Caderno",
+      "pen": "Caneta",
+      "folder": "Pasta",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Câmara lenta · 10×",
+    "race_h": "As mesmas células são selecionadas. Qual realça primeiro?",
+    "race_p": "O FocusCell, à esquerda, realça em 12 ms; a funcionalidade nativa do Excel, à direita, em 35 ms. A comparação decorre 10 vezes mais devagar para que veja a diferença.",
+    "excel": "Funcionalidade do Excel",
+    "race_fine": "Tempos medianos medidos, Excel 365 (64 bits). Os 10% mais lentos: FocusCell 19 ms, Excel 48 ms. Em repouso, o FocusCell utiliza cerca de 16 ms de CPU a cada 10 segundos.",
+    "why": [
+      [
+        "0",
+        "regras adicionadas ao seu ficheiro",
+        "O realce é desenhado numa camada separada, acima das células. Não é adicionada nenhuma formatação, formatação condicional ou macro, e o seu histórico de Anular mantém-se intacto."
+      ],
+      [
+        "1×",
+        "Instale e esqueça",
+        "Inicia e fecha com o Excel. As novas versões instalam-se sozinhas depois de a assinatura digital ser verificada."
+      ],
+      [
+        "2007",
+        "a 365, todo Excel",
+        "Funciona no Excel de 32 e 64 bits no Windows. A interface acompanha o idioma do Excel em 105 idiomas, e todo o código é aberto."
+      ]
+    ],
+    "inst_h": "Instala-se em dois minutos.",
+    "steps": [
+      [
+        "Transfira",
+        "FocusCell64.xll para Office de 64 bits, FocusCell32.xll para 32 bits."
+      ],
+      [
+        "Mova-o para uma pasta fixa",
+        "O Excel carrega o suplemento a partir daí sempre que inicia."
+      ],
+      [
+        "Desbloqueie",
+        "Clique com o botão direito → Propriedades → Desbloquear."
+      ],
+      [
+        "Adicione-o ao Excel",
+        "Ficheiro → Opções → Suplementos → Ir… → Procurar."
+      ],
+      [
+        "Mantém o foco.",
+        "Abra qualquer livro: a sua linha e a sua coluna ficam sempre à vista."
+      ]
+    ],
+    "cta_h": "Nunca mais pergunte “em que linha estava?”",
+    "cta_b": "Transferir grátis",
+    "faq_h": "Perguntas frequentes",
+    "faq_a": "Pergunta",
+    "faq_b": "Resposta",
+    "faq_hint": "Clique numa linha para ler a resposta.",
+    "faq": [
+      [
+        "Como realçar a linha e a coluna ativas no Excel?",
+        "Instale o FocusCell como mostrado acima. Realça a linha e a coluna da célula selecionada em todos os livros, sem alterar o ficheiro. O Excel 365 também tem uma funcionalidade nativa no separador Ver; o FocusCell é mais rápido e também funciona no Excel 2007–2021."
+      ],
+      [
+        "É gratuito?",
+        "Sim. O FocusCell é gratuito e de código aberto, sob a licença MIT."
+      ],
+      [
+        "Altera o meu livro?",
+        "Não. Nada é escrito no ficheiro: nenhuma formatação, formatação condicional, nome ou VBA. O histórico de Anular é mantido."
+      ],
+      [
+        "Quais versões do Excel são compatíveis?",
+        "Excel para Windows 2007 ou posterior, incluindo o Microsoft 365, de 32 e 64 bits. Excel para Mac, Excel para a Web e WPS Office não são compatíveis."
+      ],
+      [
+        "A atualização automática é segura?",
+        "Cada versão é assinada com uma chave guardada apenas no computador do programador. Um ficheiro cuja assinatura não corresponda nunca é instalado, e o suplemento nunca volta a uma versão mais antiga. Só o número da versão mais recente é pedido ao GitHub; não é enviada nenhuma informação sobre si."
+      ],
+      [
+        "Qual é uma alternativa gratuita ao Layout de Leitura do Kutools ou ao LocalizeXL?",
+        "O FocusCell é uma alternativa gratuita e de código aberto ao Layout de Leitura (Reading Layout) do Kutools for Excel, ao LocalizeXL e ao ZenCel para realçar a linha e a coluna da célula ativa."
+      ],
+      [
+        "Como desinstalar?",
+        "Ficheiro → Opções → Suplementos → Suplementos do Excel → Ir, desmarque o FocusCell e depois elimine o ficheiro."
+      ]
+    ],
+    "foot": [
+      "Licença MIT, código aberto",
+      "Código-fonte",
+      "Versões",
+      "Comunicar um erro"
+    ],
+    "lp_title": "Escolher idioma",
+    "lp_search": "Pesquisar idioma…",
+    "lp_close": "Fechar",
+    "lp_cols": [
+      "Nome nativo",
+      "Idioma",
+      "Código"
+    ],
+    "lp_count": "{n} de {total} idiomas",
+    "lp_keys": "↑ ↓ mover · Enter escolher · Esc fechar",
+    "lp_none": "Nenhum idioma corresponde a “{q}”.",
+    "sug_text": "Esta página também está disponível em português europeu.",
+    "sug_btn": "Ler em português",
+    "sug_close": "Fechar"
+  }
+}

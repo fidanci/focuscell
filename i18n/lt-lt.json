@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Paryškinimas",
+    "ToggleLabel": "Paryškinti",
+    "ToggleTip": "Paryškina aktyvaus langelio eilutę ir stulpelį. Spustelėkite, kad įjungtumėte arba išjungtumėte.",
+    "ColorLabel": "Spalva",
+    "ColorTip": "Pasirinkite paryškinimo spalvą.",
+    "MoreColors": "Daugiau spalvų...",
+    "OpacityLabel": "Nepermatomumas",
+    "ModeLabel": "Rodyti",
+    "ShortcutLabel": "Spartusis klavišas (Ctrl+Shift+Q)",
+    "ShortcutTip": "Kai įjungta, Ctrl+Shift+Q įjungia arba išjungia paryškinimą. Palikite išjungtą, jei šiuos klavišus naudoja kita komanda.",
+    "AutoUpdateLabel": "Naujinti automatiškai",
+    "AutoUpdateTip": "Kai įjungta, kartą per dieną „GitHub“ tikrinama, ar yra nauja versija. Galiojančiu parašu pasirašyta versija atsisiunčiama ir pradeda veikti kitą kartą paleidus „Excel“.",
+    "UpdatePending": "Versija v{0} įdiegta ir pradės veikti kitą kartą paleidus „Excel“.",
+    "VersionLine": "Įdiegta versija: v{0}",
+    "ResetLabel": "Nustatyti iš naujo",
+    "ResetTip": "Atkuria numatytąją spalvą, nepermatomumą ir rodymą.",
+    "ModeBoth": "Eilutė ir stulpelis",
+    "ModeRow": "Tik eilutė",
+    "ModeColumn": "Tik stulpelis",
+    "Opacity": [
+      "Silpnas",
+      "Įprastas (Excel)",
+      "Stiprus",
+      "Labai stiprus"
+    ],
+    "Color": [
+      "Žalia (Excel)",
+      "Mėlyna",
+      "Žydra",
+      "Violetinė",
+      "Rožinė",
+      "Raudona",
+      "Oranžinė",
+      "Geltona"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – nemokamas „Excel“ papildinys, paryškinantis aktyviojo langelio eilutę ir stulpelį",
+    "description": "FocusCell – nemokamas atvirojo kodo „Excel“ papildinys, paryškinantis aktyviojo langelio eilutę ir stulpelį (taikiklį). Greitesnis nei įtaisyta „Excel“ funkcija. Excel 2007–365, 32/64 bitų, Windows.",
+    "og_title": "FocusCell – paryškinkite aktyvią eilutę ir stulpelį programoje „Excel“",
+    "og_desc": "Nemokamas atvirojo kodo „Excel“ papildinys. Greitesnis nei įtaisyta „Excel“ funkcija. Excel 2007–365, 32/64 bitų.",
+    "ld_desc": "Nemokamas atvirojo kodo „Excel“ papildinys, paryškinantis aktyviojo langelio eilutę ir stulpelį.",
+    "home": "FocusCell pradžia",
+    "sections": "Skyriai",
+    "nav": [
+      "Palyginimas",
+      "Kodėl",
+      "Diegimas",
+      "DUK"
+    ],
+    "lang": "Kalba",
+    "other": "Kitos",
+    "theme": "Perjungti į šviesų režimą",
+    "theme_dark": "Perjungti į tamsų režimą",
+    "dl": "Atsisiųsti",
+    "chip": "Nemokamas „Excel“ papildinys",
+    "h1": "Daugiau niekada nepameskite eilutės.",
+    "lead": "FocusCell paryškina pažymėto langelio eilutę ir stulpelį. Išbandykite lape: spustelėkite langelį arba naudokite rodyklių klavišus.",
+    "cta": "Atsisiųsti FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 ir 64 bitų · MIT licencija",
+    "hl": "Paryškinimas įjungtas",
+    "hl_off": "Paryškinimas išjungtas",
+    "color": "Spalva",
+    "colors": [
+      "Žalia",
+      "Mėlyna",
+      "Oranžinė",
+      "Rožinė",
+      "Violetinė"
+    ],
+    "opacity": "Nepermatomumas",
+    "ops": [
+      "Silpnas",
+      "Įprastas",
+      "Stiprus"
+    ],
+    "show": "Rodyti",
+    "modes": [
+      "Abu",
+      "Eilutė",
+      "Stulpelis"
+    ],
+    "sheet": "Pavyzdinis lapas: judėkite rodyklių klavišais",
+    "note": "Tiesioginė demonstracija. Tikrasis papildinys tą patį daro „Excel“ tinklelyje.",
+    "H": [
+      "Mėnuo",
+      "Regionas",
+      "Produktas",
+      "Vnt.",
+      "Kaina €",
+      "Pardavimai €",
+      "Tikslas €",
+      "Faktas %"
+    ],
+    "months": [
+      "saus.",
+      "vas.",
+      "kov.",
+      "bal.",
+      "geg.",
+      "birž."
+    ],
+    "regions": {
+      "north": "Šiaurė",
+      "west": "Vakarai",
+      "south": "Pietūs",
+      "central": "Centras",
+      "east": "Rytai",
+      "northeast": "Šiaurės rytai",
+      "southwest": "Pietvakariai"
+    },
+    "products": {
+      "notebook": "Sąsiuvinis",
+      "pen": "Rašiklis",
+      "folder": "Aplankas",
+      "planner": "Darbo knyga"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Sulėtintai · 10×",
+    "race_h": "Pažymimi tie patys langeliai. Kuris paryškinimas pasirodo pirmas?",
+    "race_p": "FocusCell kairėje paryškina per 12 ms, įtaisyta „Excel“ funkcija dešinėje – per 35 ms. Palyginimas sulėtintas 10 kartų, kad matytumėte skirtumą.",
+    "excel": "Įtaisyta „Excel“ funkcija",
+    "race_fine": "Išmatuotos medianos, Excel 365 (64 bitų). Lėčiausi 10 %: FocusCell 19 ms, Excel 48 ms. Neveikos metu FocusCell kas 10 sekundžių naudoja apie 16 ms procesoriaus laiko.",
+    "why": [
+      [
+        "0",
+        "taisyklių jūsų faile",
+        "Paryškinimas piešiamas atskirame sluoksnyje virš langelių. Nepridedamas joks formatavimas, sąlyginis formatavimas ar makrokomandos, o anuliavimo istorija lieka nepaliesta."
+      ],
+      [
+        "1×",
+        "Įdiekite ir pamirškite",
+        "Paleidžiamas ir uždaromas kartu su „Excel“. Naujos versijos įsidiegia pačios, patikrinus skaitmeninį parašą."
+      ],
+      [
+        "2007",
+        "iki 365, bet kuri „Excel“",
+        "Veikia 32 ir 64 bitų „Excel“ sistemoje „Windows“. Sąsaja seka „Excel“ kalbą 105 kalbomis, o visas kodas atviras."
+      ]
+    ],
+    "inst_h": "Įdiegta per dvi minutes.",
+    "steps": [
+      [
+        "Atsisiųskite",
+        "FocusCell64.xll 64 bitų „Office“, FocusCell32.xll 32 bitų."
+      ],
+      [
+        "Perkelkite į nuolatinį aplanką",
+        "„Excel“ kiekvieną kartą paleidžiant įkelia papildinį iš ten."
+      ],
+      [
+        "Atblokuokite",
+        "Dešiniuoju pelės mygtuku → Ypatybės → Atblokuoti."
+      ],
+      [
+        "Įtraukite į „Excel“",
+        "Failas → Parinktys → Papildiniai → Eiti… → Naršyti."
+      ],
+      [
+        "Išlaikote dėmesį.",
+        "Atidarykite bet kurią darbaknygę: jūsų eilutė ir stulpelis visada matomi."
+      ]
+    ],
+    "cta_h": "Daugiau niekada „kurioje eilutėje buvau?“",
+    "cta_b": "Atsisiųsti nemokamai",
+    "faq_h": "Dažnai užduodami klausimai",
+    "faq_a": "Klausimas",
+    "faq_b": "Atsakymas",
+    "faq_hint": "Spustelėkite eilutę, kad perskaitytumėte atsakymą.",
+    "faq": [
+      [
+        "Kaip „Excel“ paryškinti aktyvią eilutę ir stulpelį?",
+        "Įdiekite FocusCell, kaip parodyta aukščiau. Jis paryškina pažymėto langelio eilutę ir stulpelį visose darbaknygėse, nekeisdamas failo. „Excel 365“ skirtuke Rodinys yra ir įtaisyta funkcija; FocusCell greitesnis ir veikia ir „Excel 2007–2021“."
+      ],
+      [
+        "Ar jis nemokamas?",
+        "Taip. FocusCell nemokamas ir atvirojo kodo pagal MIT licenciją."
+      ],
+      [
+        "Ar jis keičia mano darbaknygę?",
+        "Ne. Į failą nieko nerašoma: jokio formatavimo, sąlyginio formatavimo, pavadinimų ar VBA. Anuliavimo istorija išsaugoma."
+      ],
+      [
+        "Kurios „Excel“ versijos palaikomos?",
+        "„Excel“, skirta „Windows“, 2007 ir naujesnės, įskaitant „Microsoft 365“, 32 ir 64 bitų. „Excel“, skirta „Mac“, „Excel“ žiniatinkliui ir WPS Office nepalaikomi."
+      ],
+      [
+        "Ar automatinis naujinimas saugus?",
+        "Kiekviena versija pasirašoma raktu, kuris laikomas tik kūrėjo kompiuteryje. Failas su netinkamu parašu niekada neįdiegiamas, o papildinys niekada negrįžta prie senesnės versijos. Iš „GitHub“ prašoma tik naujausios versijos numerio; apie jus nieko nesiunčiama."
+      ],
+      [
+        "Kokia nemokama alternatyva „Kutools“ skaitymo maketui arba LocalizeXL?",
+        "FocusCell – nemokama atvirojo kodo alternatyva „Kutools for Excel“ skaitymo maketui (Reading Layout), LocalizeXL ir ZenCel aktyviojo langelio eilutei ir stulpeliui paryškinti."
+      ],
+      [
+        "Kaip jį pašalinti?",
+        "Failas → Parinktys → Papildiniai → „Excel“ papildiniai → Eiti, nuimkite žymę nuo FocusCell ir tada ištrinkite failą."
+      ]
+    ],
+    "foot": [
+      "MIT licencija, atvirasis kodas",
+      "Išeitinis kodas",
+      "Versijos",
+      "Pranešti apie klaidą"
+    ],
+    "lp_title": "Pasirinkite kalbą",
+    "lp_search": "Ieškoti kalbos…",
+    "lp_close": "Uždaryti",
+    "lp_cols": [
+      "Savas pavadinimas",
+      "Kalba",
+      "Kodas"
+    ],
+    "lp_count": "{n} iš {total} kalbų",
+    "lp_keys": "↑ ↓ judėti · Enter pasirinkti · Esc uždaryti",
+    "lp_none": "Jokia kalba neatitinka „{q}“.",
+    "sug_text": "Šis puslapis yra ir lietuvių kalba.",
+    "sug_btn": "Skaityti lietuviškai",
+    "sug_close": "Uždaryti"
+  }
+}

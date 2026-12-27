@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Surbrillance",
+    "ToggleLabel": "Surbrillance",
+    "ToggleTip": "Met en surbrillance la ligne et la colonne de la cellule active. Cliquez pour l'activer ou la désactiver.",
+    "ColorLabel": "Couleur",
+    "ColorTip": "Choisissez la couleur de la surbrillance.",
+    "MoreColors": "Autres couleurs...",
+    "OpacityLabel": "Opacité",
+    "ModeLabel": "Afficher",
+    "ShortcutLabel": "Raccourci clavier (Ctrl+Maj+Q)",
+    "ShortcutTip": "Lorsque cette option est cochée, Ctrl+Maj+Q active ou désactive la surbrillance. Laissez-la décochée si une autre commande utilise ces touches.",
+    "AutoUpdateLabel": "Mettre à jour automatiquement",
+    "AutoUpdateTip": "Lorsque cette option est cochée, une nouvelle version est recherchée sur GitHub une fois par jour. Une version dont la signature est valide est téléchargée et entre en vigueur au prochain démarrage d'Excel.",
+    "UpdatePending": "La v{0} est installée et entrera en vigueur au prochain démarrage d'Excel.",
+    "VersionLine": "Version installée : v{0}",
+    "ResetLabel": "Réinitialiser",
+    "ResetTip": "Rétablit la couleur, l'opacité et l'affichage par défaut.",
+    "ModeBoth": "Ligne et colonne",
+    "ModeRow": "Ligne seulement",
+    "ModeColumn": "Colonne seulement",
+    "Opacity": [
+      "Légère",
+      "Normale (Excel)",
+      "Forte",
+      "Très forte"
+    ],
+    "Color": [
+      "Vert (Excel)",
+      "Bleu",
+      "Turquoise",
+      "Mauve",
+      "Rose",
+      "Rouge",
+      "Orange",
+      "Jaune"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Complément Excel gratuit qui met en surbrillance la ligne et la colonne de la cellule active",
+    "description": "FocusCell est un complément Excel gratuit et à code source ouvert qui met en surbrillance la ligne et la colonne de la cellule active (un réticule). Plus rapide que la fonction intégrée d'Excel. Excel 2007–365, 32/64 bits, Windows.",
+    "og_title": "FocusCell – mettez en surbrillance la ligne et la colonne actives dans Excel",
+    "og_desc": "Complément Excel gratuit et à code source ouvert. Plus rapide que la fonction intégrée d'Excel. Excel 2007–365, 32/64 bits.",
+    "ld_desc": "Complément Excel gratuit et à code source ouvert qui met en surbrillance la ligne et la colonne de la cellule active.",
+    "home": "Accueil FocusCell",
+    "sections": "Sections",
+    "nav": [
+      "Comparaison",
+      "Pourquoi",
+      "Installation",
+      "FAQ"
+    ],
+    "lang": "Langue",
+    "other": "Autres",
+    "theme": "Passer au mode clair",
+    "theme_dark": "Passer au mode sombre",
+    "dl": "Télécharger",
+    "chip": "Complément gratuit pour Excel",
+    "h1": "Ne perdez plus jamais votre ligne.",
+    "lead": "FocusCell met en surbrillance la ligne et la colonne de la cellule sélectionnée. Essayez-le dans la feuille : cliquez sur une cellule ou utilisez les touches fléchées.",
+    "cta": "Télécharger FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 et 64 bits · licence MIT",
+    "hl": "Surbrillance activée",
+    "hl_off": "Surbrillance désactivée",
+    "color": "Couleur",
+    "colors": [
+      "Vert",
+      "Bleu",
+      "Orange",
+      "Rose",
+      "Mauve"
+    ],
+    "opacity": "Opacité",
+    "ops": [
+      "Légère",
+      "Normale",
+      "Forte"
+    ],
+    "show": "Afficher",
+    "modes": [
+      "Les deux",
+      "Ligne",
+      "Colonne"
+    ],
+    "sheet": "Feuille de démonstration : déplacez-vous avec les touches fléchées",
+    "note": "Démo en direct. Le vrai complément fait la même chose dans la grille d'Excel.",
+    "H": [
+      "Mois",
+      "Région",
+      "Produit",
+      "Qté",
+      "Prix $",
+      "Ventes $",
+      "Cible $",
+      "Réel %"
+    ],
+    "months": [
+      "janv.",
+      "févr.",
+      "mars",
+      "avr.",
+      "mai",
+      "juin"
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "Ouest",
+      "south": "Sud",
+      "central": "Centre",
+      "east": "Est",
+      "northeast": "Nord-Est",
+      "southwest": "Sud-Ouest"
+    },
+    "products": {
+      "notebook": "Cahier",
+      "pen": "Stylo",
+      "folder": "Chemise",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Ralenti · 10×",
+    "race_h": "Les mêmes cellules sont sélectionnées. Laquelle s'affiche en premier?",
+    "race_p": "FocusCell, à gauche, met en surbrillance en 12 ms; la fonction intégrée d'Excel, à droite, en 35 ms. La comparaison est ralentie 10 fois pour que l'écart soit visible.",
+    "excel": "Fonction intégrée d'Excel",
+    "race_fine": "Temps médians mesurés, Excel 365 (64 bits). 10 % les plus lents : FocusCell 19 ms, Excel 48 ms. Au repos, FocusCell utilise environ 16 ms de processeur toutes les 10 secondes.",
+    "why": [
+      [
+        "0",
+        "règle ajoutée à votre fichier",
+        "La surbrillance est dessinée sur une couche distincte, au-dessus des cellules. Aucune mise en forme, mise en forme conditionnelle ou macro n'est ajoutée, et votre historique d'annulation reste intact."
+      ],
+      [
+        "1×",
+        "Installez-le et oubliez-le",
+        "Il démarre et se ferme avec Excel. Les nouvelles versions s'installent d'elles-mêmes une fois leur signature numérique vérifiée."
+      ],
+      [
+        "2007",
+        "à 365, tout Excel",
+        "Fonctionne dans Excel 32 et 64 bits sous Windows. L'interface suit la langue d'Excel dans 105 langues, et tout le code est ouvert."
+      ]
+    ],
+    "inst_h": "Installé en deux minutes.",
+    "steps": [
+      [
+        "Téléchargez-le",
+        "FocusCell64.xll pour Office 64 bits, FocusCell32.xll pour 32 bits."
+      ],
+      [
+        "Placez-le dans un dossier permanent",
+        "Excel charge le complément à partir de cet endroit à chaque démarrage."
+      ],
+      [
+        "Débloquez-le",
+        "Clic droit → Propriétés → Débloquer."
+      ],
+      [
+        "Ajoutez-le à Excel",
+        "Fichier → Options → Compléments → Atteindre… → Parcourir."
+      ],
+      [
+        "Vous restez concentré.",
+        "Ouvrez n'importe quel classeur : votre ligne et votre colonne restent toujours à l'œil."
+      ]
+    ],
+    "cta_h": "Ne vous demandez plus jamais « j'étais à quelle ligne? »",
+    "cta_b": "Télécharger gratuitement",
+    "faq_h": "Foire aux questions",
+    "faq_a": "Question",
+    "faq_b": "Réponse",
+    "faq_hint": "Cliquez sur une ligne pour lire la réponse.",
+    "faq": [
+      [
+        "Comment mettre en surbrillance la ligne et la colonne actives dans Excel?",
+        "Installez FocusCell comme indiqué ci-dessus. Il met en surbrillance la ligne et la colonne de la cellule sélectionnée dans tous les classeurs, sans modifier le fichier. Excel 365 offre aussi une fonction intégrée dans l'onglet Affichage; FocusCell est plus rapide et fonctionne aussi dans Excel 2007–2021."
+      ],
+      [
+        "Est-ce gratuit?",
+        "Oui. FocusCell est gratuit et à code source ouvert, sous licence MIT."
+      ],
+      [
+        "Est-ce que ça modifie mon classeur?",
+        "Non. Rien n'est écrit dans le fichier : aucune mise en forme, mise en forme conditionnelle, aucun nom ni VBA. L'historique d'annulation est conservé."
+      ],
+      [
+        "Quelles versions d'Excel sont prises en charge?",
+        "Excel pour Windows 2007 et versions ultérieures, y compris Microsoft 365, en 32 et 64 bits. Excel pour Mac, Excel pour le Web et WPS Office ne sont pas pris en charge."
+      ],
+      [
+        "La mise à jour automatique est-elle sécuritaire?",
+        "Chaque version est signée avec une clé conservée uniquement sur l'ordinateur du développeur. Un fichier dont la signature ne correspond pas n'est jamais installé, et le complément ne revient jamais à une version plus ancienne. Seul le dernier numéro de version est demandé à GitHub; aucune information à votre sujet n'est envoyée."
+      ],
+      [
+        "Quelle alternative gratuite à la Disposition de lecture de Kutools ou à LocalizeXL?",
+        "FocusCell est une solution gratuite et à code source ouvert qui remplace la Disposition de lecture (Reading Layout) de Kutools for Excel, LocalizeXL et ZenCel pour mettre en surbrillance la ligne et la colonne de la cellule active."
+      ],
+      [
+        "Comment le désinstaller?",
+        "Fichier → Options → Compléments → Compléments Excel → Atteindre, décochez FocusCell, puis supprimez le fichier."
+      ]
+    ],
+    "foot": [
+      "Licence MIT, code source ouvert",
+      "Code source",
+      "Versions",
+      "Signaler un bogue"
+    ],
+    "lp_title": "Choisir une langue",
+    "lp_search": "Rechercher une langue…",
+    "lp_close": "Fermer",
+    "lp_cols": [
+      "Nom d'origine",
+      "Langue",
+      "Code"
+    ],
+    "lp_count": "{n} langues sur {total}",
+    "lp_keys": "↑ ↓ se déplacer · Entrée choisir · Échap fermer",
+    "lp_none": "Aucune langue ne correspond à « {q} ».",
+    "sug_text": "Cette page est aussi offerte en français (Canada).",
+    "sug_btn": "Lire en français",
+    "sug_close": "Fermer"
+  }
+}

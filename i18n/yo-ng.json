@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Ìtẹnumọ́",
+    "ToggleLabel": "Tẹnumọ́",
+    "ToggleTip": "Ó ń tẹnumọ́ ìlà àti òpó sẹ́ẹ̀lì tó ń ṣiṣẹ́. Tẹ̀ láti tàn án tàbí pa á.",
+    "ColorLabel": "Àwọ̀",
+    "ColorTip": "Yan àwọ̀ ìtẹnumọ́.",
+    "MoreColors": "Àwọn àwọ̀ míì...",
+    "OpacityLabel": "Àìṣàfihàn",
+    "ModeLabel": "Fihàn",
+    "ShortcutLabel": "Ọ̀nà àbùjá (Ctrl+Shift+Q)",
+    "ShortcutTip": "Nígbà tó bá wà ní títàn, Ctrl+Shift+Q máa ń tan ìtẹnumọ́ tàbí pa á. Fi sílẹ̀ ní pípa tí àṣẹ míì bá ń lo àwọn bọ́tìnnì yìí.",
+    "AutoUpdateLabel": "Ṣe àfikún ìmúdójúìwọ̀n láìfọwọ́yí",
+    "AutoUpdateTip": "Nígbà tó bá wà ní títàn, ó máa ń yẹ GitHub wò lẹ́ẹ̀kan lójúmọ́ fún ẹ̀yà tuntun. Ẹ̀yà tó ní ìbuwọ́lù tó tọ́ ni a máa ń gbà sílẹ̀, ó sì máa bẹ̀rẹ̀ iṣẹ́ nígbà míì tí Excel bá bẹ̀rẹ̀.",
+    "UpdatePending": "A ti fi v{0} sílẹ̀, ó sì máa bẹ̀rẹ̀ iṣẹ́ nígbà míì tí Excel bá bẹ̀rẹ̀.",
+    "VersionLine": "Ẹ̀yà tí a fi sílẹ̀: v{0}",
+    "ResetLabel": "Tún tò",
+    "ResetTip": "Ó ń dá àwọ̀, àìṣàfihàn àti ìfihàn àkọ́kọ́ padà.",
+    "ModeBoth": "Ìlà àti òpó",
+    "ModeRow": "Ìlà nìkan",
+    "ModeColumn": "Òpó nìkan",
+    "Opacity": [
+      "Fẹ́ẹ́rẹ́",
+      "Déédé (Excel)",
+      "Lágbára",
+      "Lágbára gan-an"
+    ],
+    "Color": [
+      "Àwọ̀ ewé (Excel)",
+      "Búlúù",
+      "Àwọ̀ ewé-búlúù",
+      "Àlùkò",
+      "Píńkì",
+      "Pupa",
+      "Ọsàn",
+      "Ìyeyè"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – àfikún Excel ọ̀fẹ́ tí ń tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n sẹ́ẹ̀lì tó ń ṣiṣẹ́",
+    "description": "FocusCell jẹ́ àfikún Excel ọ̀fẹ́ orísun ṣíṣí tí ń tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n (àgbélébùú) sẹ́ẹ̀lì tó ń ṣiṣẹ́. Ó yára ju ẹ̀yà tí a kọ́ sínú Excel lọ. Excel 2007–365, bit 32/64, Windows.",
+    "og_title": "FocusCell – tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n tó ń ṣiṣẹ́ nínú Excel",
+    "og_desc": "Àfikún Excel ọ̀fẹ́ orísun ṣíṣí. Ó yára ju ẹ̀yà tí a kọ́ sínú Excel lọ. Excel 2007–365, bit 32/64.",
+    "ld_desc": "Àfikún Excel ọ̀fẹ́ orísun ṣíṣí tí ń tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n sẹ́ẹ̀lì tó ń ṣiṣẹ́.",
+    "home": "Ojú-ìwé àkọ́kọ́ FocusCell",
+    "sections": "Àwọn abala",
+    "nav": [
+      "Àfiwé",
+      "Kí nìdí",
+      "Fi sórí",
+      "Ìbéèrè"
+    ],
+    "lang": "Èdè",
+    "other": "Àwọn míràn",
+    "theme": "Yí padà sí ipò ìmọ́lẹ̀",
+    "theme_dark": "Yí padà sí ipò òkùnkùn",
+    "dl": "Ṣe ìgbàsílẹ̀",
+    "chip": "Àfikún ọ̀fẹ́ fún Excel",
+    "h1": "O kò ní pàdánù ìlà rẹ mọ́.",
+    "lead": "FocusCell ń tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n sẹ́ẹ̀lì tí o yàn. Gbìyànjú rẹ̀ lórí ìwé: tẹ sẹ́ẹ̀lì kan tàbí lo àwọn bọ́tìnì ọfà.",
+    "cta": "Ṣe ìgbàsílẹ̀ FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "Bit 32 àti 64 · Ìwé-àṣẹ MIT",
+    "hl": "Ìtànmọ́lẹ̀ tàn",
+    "hl_off": "Ìtànmọ́lẹ̀ pa",
+    "color": "Àwọ̀",
+    "colors": [
+      "Ewé",
+      "Búlúù",
+      "Ọsàn",
+      "Píǹkì",
+      "Elése àlùkò"
+    ],
+    "opacity": "Ìdìpọ̀",
+    "ops": [
+      "Fẹ́ẹ́rẹ́",
+      "Déédéé",
+      "Lágbára"
+    ],
+    "show": "Fi hàn",
+    "modes": [
+      "Méjèèjì",
+      "Ìlà",
+      "Ọ̀wọ̀n"
+    ],
+    "sheet": "Ìwé àpẹẹrẹ: lo àwọn bọ́tìnì ọfà láti rìn",
+    "note": "Àfihàn tààrà. Àfikún gidi ń ṣe bákan náà nínú àkọ̀jọ Excel.",
+    "H": [
+      "Oṣù",
+      "Agbègbè",
+      "Ọjà",
+      "Iye",
+      "Iye owó ₦",
+      "Títà ₦",
+      "Àfojúsùn ₦",
+      "Gidi %"
+    ],
+    "months": [
+      "Ṣẹ́r",
+      "Èrè",
+      "Ẹrẹ́",
+      "Ìgb",
+      "Ẹ̀bi",
+      "Òkú"
+    ],
+    "regions": {
+      "north": "Àríwá",
+      "west": "Ìwọ̀-oòrùn",
+      "south": "Gúúsù",
+      "central": "Àárín",
+      "east": "Ìlà-oòrùn",
+      "northeast": "Àríwá-ìlà",
+      "southwest": "Gúúsù-ìwọ̀"
+    },
+    "products": {
+      "notebook": "Ìwé àkọsílẹ̀",
+      "pen": "Gègé",
+      "folder": "Fódà",
+      "planner": "Ìwé ojoojúmọ́"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Díẹ̀díẹ̀ · 10×",
+    "race_h": "A yan àwọn sẹ́ẹ̀lì kan náà. Èwo ló kọ́kọ́ tan ìmọ́lẹ̀?",
+    "race_p": "Ní òsì, FocusCell ń tan ìmọ́lẹ̀ ní 12 ms; ní ọ̀tún, ẹ̀yà tí a kọ́ sínú Excel ní 35 ms. Àfiwé náà ń lọ ní ìlọ́po 10 díẹ̀díẹ̀ kí ìyàtọ̀ lè hàn.",
+    "excel": "Ẹ̀yà tí a kọ́ sínú Excel",
+    "race_fine": "Àkókò àárín tí a wọ̀n, Excel 365 (bit 64). 10% tó lọ́ra jù: FocusCell 19 ms, Excel 48 ms. Nígbà tí kò ṣiṣẹ́, FocusCell ń lo nǹkan bí 16 ms CPU ní gbogbo ìṣẹ́jú-àáyá 10.",
+    "why": [
+      [
+        "0",
+        "òfin nínú fáìlì rẹ",
+        "A ń ya ìtànmọ́lẹ̀ náà sórí ìpele ọ̀tọ̀ lókè àwọn sẹ́ẹ̀lì. Kò sí ìṣètò, ìṣètò onípò tàbí macro tí a fi kún, ìtàn Ìpadàsẹ́yìn sì wà bí ó ti wà."
+      ],
+      [
+        "1×",
+        "Fi sórí kí o gbàgbé",
+        "Ó ń bẹ̀rẹ̀ ó sì ń tì pẹ̀lú Excel. Àwọn ẹ̀dà tuntun ń fi ara wọn sórí lẹ́yìn tí a bá ṣàyẹ̀wò ìbuwọ́lù oní-nọ́ńbà."
+      ],
+      [
+        "2007",
+        "títí dé 365, gbogbo Excel",
+        "Ó ń ṣiṣẹ́ nínú Excel bit 32 àti 64 lórí Windows. Ojú-ìbánisọ̀rọ̀ ń tẹ̀lé èdè Excel ní èdè 105, gbogbo kóòdù sì ṣí sílẹ̀."
+      ]
+    ],
+    "inst_h": "Fífi sórí ní ìṣẹ́jú méjì.",
+    "steps": [
+      [
+        "Ṣe ìgbàsílẹ̀",
+        "FocusCell64.xll fún Office bit 64, FocusCell32.xll fún bit 32."
+      ],
+      [
+        "Gbé e sí fódà tó wà títí",
+        "Excel ń gbé àfikún náà láti ibẹ̀ ní gbogbo ìgbà tó bá bẹ̀rẹ̀."
+      ],
+      [
+        "Mú ìdènà kúrò",
+        "Tẹ ọ̀tún → Àwọn ohun-ìní → Mú ìdènà kúrò."
+      ],
+      [
+        "Fi kún Excel",
+        "Fáìlì → Àwọn àṣàyàn → Àwọn àfikún → Lọ… → Ṣàwárí."
+      ],
+      [
+        "Àfiyèsí rẹ wà.",
+        "Ṣí ìwé iṣẹ́ èyíkéyìí: ìlà àti ọ̀wọ̀n rẹ máa ń hàn nígbà gbogbo."
+      ]
+    ],
+    "cta_h": "Kò sí \"ìlà wo ni mo wà?\" mọ́",
+    "cta_b": "Ṣe ìgbàsílẹ̀ lọ́fẹ̀ẹ́",
+    "faq_h": "Àwọn ìbéèrè tí a máa ń béèrè",
+    "faq_a": "Ìbéèrè",
+    "faq_b": "Ìdáhùn",
+    "faq_hint": "Tẹ ìlà kan láti ka ìdáhùn.",
+    "faq": [
+      [
+        "Báwo ni mo ṣe lè tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n tó ń ṣiṣẹ́ nínú Excel?",
+        "Fi FocusCell sórí bí a ti fi hàn lókè. Ó ń tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n sẹ́ẹ̀lì tí a yàn nínú gbogbo ìwé iṣẹ́ láìyí fáìlì padà. Excel 365 tún ní ẹ̀yà tí a kọ́ sínú rẹ̀ lórí táàbù Wíwò; FocusCell yára jù, ó sì ń ṣiṣẹ́ nínú Excel 2007–2021 pẹ̀lú."
+      ],
+      [
+        "Ṣé ọ̀fẹ́ ni?",
+        "Bẹ́ẹ̀ni. FocusCell jẹ́ ọ̀fẹ́ àti orísun ṣíṣí lábẹ́ ìwé-àṣẹ MIT."
+      ],
+      [
+        "Ṣé ó ń yí ìwé iṣẹ́ mi padà?",
+        "Rárá. Kò sí ohun tí a kọ sínú fáìlì: kò sí ìṣètò, ìṣètò onípò, orúkọ tàbí VBA. A ń pa ìtàn Ìpadàsẹ́yìn mọ́."
+      ],
+      [
+        "Àwọn ẹ̀dà Excel wo ni a ṣe àtìlẹ́yìn fún?",
+        "Excel fún Windows 2007 sókè, pẹ̀lú Microsoft 365, bit 32 àti 64. A kò ṣe àtìlẹ́yìn fún Excel fún Mac, Excel fún wẹ́ẹ̀bù àti WPS Office."
+      ],
+      [
+        "Ṣé ìmúdójúìwọ̀n aládàáṣe wà láìléwu?",
+        "A ń fi kọ́kọ́rọ́ tó wà lórí kọ̀ǹpútà olùgbéejáde nìkan buwọ́lu gbogbo ẹ̀dà. Fáìlì tí ìbuwọ́lù rẹ̀ kò tọ́ kò ní wọlé láéláé, àfikún náà kò sì ní padà sí ẹ̀dà àtijọ́ láéláé. Nọ́ńbà ẹ̀dà tuntun jù nìkan ni a ń béèrè lọ́wọ́ GitHub; kò sí ohun kan nípa rẹ tí a ń fi ránṣẹ́."
+      ],
+      [
+        "Kí ni àyípadà ọ̀fẹ́ fún Reading Layout ti Kutools tàbí LocalizeXL?",
+        "FocusCell jẹ́ àyípadà ọ̀fẹ́ orísun ṣíṣí fún Reading Layout ti Kutools for Excel, LocalizeXL àti ZenCel láti tan ìmọ́lẹ̀ sí ìlà àti ọ̀wọ̀n sẹ́ẹ̀lì tó ń ṣiṣẹ́."
+      ],
+      [
+        "Báwo ni mo ṣe lè yọ ọ́ kúrò?",
+        "Fáìlì → Àwọn àṣàyàn → Àwọn àfikún → Àwọn àfikún Excel → Lọ, yọ àmì FocusCell kúrò, lẹ́yìn náà pa fáìlì náà rẹ́."
+      ]
+    ],
+    "foot": [
+      "Ìwé-àṣẹ MIT, orísun ṣíṣí",
+      "Kóòdù orísun",
+      "Àwọn ẹ̀dà",
+      "Jábọ̀ àṣìṣe"
+    ],
+    "lp_title": "Yan èdè",
+    "lp_search": "Wá èdè…",
+    "lp_close": "Tì",
+    "lp_cols": [
+      "Orúkọ abínibí",
+      "Èdè",
+      "Kóòdù"
+    ],
+    "lp_count": "Èdè {n} nínú {total}",
+    "lp_keys": "↑ ↓ rìn · Enter yàn · Esc tì",
+    "lp_none": "Kò sí èdè tó bá \"{q}\" mu.",
+    "sug_text": "Ojú-ìwé yìí wà ní èdè Yorùbá pẹ̀lú.",
+    "sug_btn": "Kà á ní Yorùbá",
+    "sug_close": "Tì"
+  }
+}

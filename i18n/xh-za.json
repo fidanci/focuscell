@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Ukuqaqambisa",
+    "ToggleLabel": "Qaqambisa",
+    "ToggleTip": "Iqaqambisa umqolo nekholamu yeseli esebenzayo. Cofa ukuze uyivule okanye uyicime.",
+    "ColorLabel": "Umbala",
+    "ColorTip": "Khetha umbala wokuqaqambisa.",
+    "MoreColors": "Imibala Engakumbi...",
+    "OpacityLabel": "Ukungacaci",
+    "ModeLabel": "Bonisa",
+    "ShortcutLabel": "Indlela emfutshane (Ctrl+Shift+Q)",
+    "ShortcutTip": "Xa ivuliwe, i-Ctrl+Shift+Q ivula okanye icime ukuqaqambisa. Yishiye icinyiwe ukuba omnye umyalelo usebenzisa la maqhosha.",
+    "AutoUpdateLabel": "Hlaziya ngokuzenzekelayo",
+    "AutoUpdateTip": "Xa ivuliwe, ijonga uguqulelo olutsha ku-GitHub kanye ngosuku. Uguqulelo olunomtyikityo osemthethweni luyakhutshelwa kwaye lusebenze xa i-Excel iqala kwakhona.",
+    "UpdatePending": "I-v{0} ifakiwe kwaye iza kusebenza xa i-Excel iqala kwakhona.",
+    "VersionLine": "Uguqulelo olufakiweyo: v{0}",
+    "ResetLabel": "Seta kwakhona",
+    "ResetTip": "Ibuyisela umbala, ukungacaci nomboniso osisiseko.",
+    "ModeBoth": "Umqolo nekholamu",
+    "ModeRow": "Umqolo kuphela",
+    "ModeColumn": "Ikholamu kuphela",
+    "Opacity": [
+      "Lula",
+      "Eqhelekileyo (Excel)",
+      "Yomelele",
+      "Yomelele kakhulu"
+    ],
+    "Color": [
+      "Luhlaza (Excel)",
+      "Bhlowu",
+      "Luhlaza-bhlowu",
+      "Mfusa",
+      "Pinki",
+      "Bomvu",
+      "Orenji",
+      "Mthubi"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – isongezelelo se-Excel sasimahla esiqaqambisa umqolo nekholam yeseli esebenzayo",
+    "description": "I-FocusCell sisongezelelo se-Excel sasimahla somthombo ovulekileyo esiqaqambisa umqolo nekholam (umnqamlezo) yeseli esebenzayo. Siyakhawuleza kunesixhobo esakhelwe ngaphakathi kwi-Excel. Excel 2007–365, 32/64-bit, Windows.",
+    "og_title": "FocusCell – qaqambisa umqolo nekholam esebenzayo kwi-Excel",
+    "og_desc": "Isongezelelo se-Excel sasimahla somthombo ovulekileyo. Siyakhawuleza kunesixhobo esakhelwe ngaphakathi kwi-Excel. Excel 2007–365, 32/64-bit.",
+    "ld_desc": "Isongezelelo se-Excel sasimahla somthombo ovulekileyo esiqaqambisa umqolo nekholam yeseli esebenzayo.",
+    "home": "Iphepha lasekhaya le-FocusCell",
+    "sections": "Amacandelo",
+    "nav": [
+      "Uthelekiso",
+      "Kutheni",
+      "Faka",
+      "Imibuzo"
+    ],
+    "lang": "Ulwimi",
+    "other": "Ezinye",
+    "theme": "Tshintshela kwimowudi ekhanyayo",
+    "theme_dark": "Tshintshela kwimowudi emnyama",
+    "dl": "Khuphela",
+    "chip": "Isongezelelo sasimahla se-Excel",
+    "h1": "Ungaphinde ulahlekelwe ngumqolo.",
+    "lead": "I-FocusCell iqaqambisa umqolo nekholam yeseli oyikhethileyo. Zama kwiphepha: cofa iseli okanye usebenzise amaqhosha olukhombo.",
+    "cta": "Khuphela i-FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 kunye ne-64-bit · Ilayisensi ye-MIT",
+    "hl": "Ukuqaqambisa kuvuliwe",
+    "hl_off": "Ukuqaqambisa kuvaliwe",
+    "color": "Umbala",
+    "colors": [
+      "Luhlaza",
+      "Bhlowu",
+      "Orenji",
+      "Pinki",
+      "Mfusa"
+    ],
+    "opacity": "Ukungabonakali",
+    "ops": [
+      "Lula",
+      "Qhelekileyo",
+      "Omeleleyo"
+    ],
+    "show": "Bonisa",
+    "modes": [
+      "Zombini",
+      "Umqolo",
+      "Ikholam"
+    ],
+    "sheet": "Iphepha lomzekelo: hamba ngamaqhosha olukhombo",
+    "note": "Umboniso ophilayo. Isongezelelo sokwenyani senza okufanayo kwigridi ye-Excel.",
+    "H": [
+      "Inyanga",
+      "Ingingqi",
+      "Imveliso",
+      "Inani",
+      "Ixabiso R",
+      "Intengiso R",
+      "Injongo R",
+      "Okwenyani %"
+    ],
+    "months": [
+      "Jan",
+      "Feb",
+      "Mat",
+      "Epr",
+      "Mey",
+      "Jun"
+    ],
+    "regions": {
+      "north": "Umntla",
+      "west": "Intshona",
+      "south": "Umzantsi",
+      "central": "Embindini",
+      "east": "Impuma",
+      "northeast": "Umntla-mpuma",
+      "southwest": "Umzantsi-ntshona"
+    },
+    "products": {
+      "notebook": "Incwadi yokubhala",
+      "pen": "Usiba",
+      "folder": "Ifolda",
+      "planner": "Idayari"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Kancinci · 10×",
+    "race_h": "Kukhethwa iiseli ezifanayo. Yeyiphi eqaqambisa kuqala?",
+    "race_p": "Ngasekhohlo, i-FocusCell iqaqambisa nge-12 ms; ngasekunene, isixhobo esakhelwe ngaphakathi kwi-Excel nge-35 ms. Uthelekiso luhamba kancinci izihlandlo ezili-10 ukuze umahluko ubonakale.",
+    "excel": "Isixhobo esakhelwe ngaphakathi kwi-Excel",
+    "race_fine": "Amaxesha aphakathi alinganisiweyo, Excel 365 (64-bit). Ezona 10% zicothayo: FocusCell 19 ms, Excel 48 ms. Xa ingasebenzi, i-FocusCell isebenzisa malunga ne-16 ms ye-CPU rhoqo kwimizuzwana eli-10.",
+    "why": [
+      [
+        "0",
+        "imithetho kwifayile yakho",
+        "Ukuqaqambisa kuzotywa kumaleko owahlukileyo ngaphezu kweeseli. Akukho fomathi, fomathi enemiqathango okanye i-macro eyongezwayo, kwaye imbali yoKurhoxisa ihlala injalo."
+      ],
+      [
+        "1×",
+        "Faka uze ulibale",
+        "Iqala ize ivale kunye ne-Excel. Iinguqulelo ezintsha zizifaka ngokwazo emva kokuba kujongwe isignitsha yedijithali."
+      ],
+      [
+        "2007",
+        "ukuya ku-365, yonke i-Excel",
+        "Isebenza kwi-Excel ye-32 ne-64-bit kwi-Windows. Ujongano lulandela ulwimi lwe-Excel ngeelwimi ezili-105, kwaye yonke ikhowudi ivulekile."
+      ]
+    ],
+    "inst_h": "Ifakwe kwimizuzu emibini.",
+    "steps": [
+      [
+        "Khuphela",
+        "I-FocusCell64.xll ye-Office ye-64-bit, i-FocusCell32.xll ye-32-bit."
+      ],
+      [
+        "Yisa kwifolda esisigxina",
+        "I-Excel ilayisha isongezelelo ukusuka apho qho xa iqala."
+      ],
+      [
+        "Susa ukuvimba",
+        "Cofa ngasekunene → Iimpawu → Susa ukuvimba."
+      ],
+      [
+        "Yongeza kwi-Excel",
+        "Ifayile → Ukhetho → Izongezelelo → Yiya… → Khangela."
+      ],
+      [
+        "Ingqwalasela yakho iyahlala.",
+        "Vula nayiphi na incwadi yomsebenzi: umqolo nekholam yakho zihlala zibonakala."
+      ]
+    ],
+    "cta_h": "Akusekho \"bendikumqolo ophi?\"",
+    "cta_b": "Khuphela simahla",
+    "faq_h": "Imibuzo ebuzwa rhoqo",
+    "faq_a": "Umbuzo",
+    "faq_b": "Impendulo",
+    "faq_hint": "Cofa umqolo ukuze ufunde impendulo.",
+    "faq": [
+      [
+        "Ndiwuqaqambisa njani umqolo nekholam esebenzayo kwi-Excel?",
+        "Faka i-FocusCell njengoko kubonisiwe ngasentla. Iqaqambisa umqolo nekholam yeseli ekhethiweyo kuyo yonke incwadi yomsebenzi ngaphandle kokutshintsha ifayile. I-Excel 365 nayo inesixhobo esakhelwe ngaphakathi kwithebhu ethi Jonga; i-FocusCell iyakhawuleza kwaye isebenza nakwi-Excel 2007–2021."
+      ],
+      [
+        "Ingaba isimahla?",
+        "Ewe. I-FocusCell isimahla kwaye ingumthombo ovulekileyo phantsi kwelayisensi ye-MIT."
+      ],
+      [
+        "Ingaba iyayitshintsha incwadi yam yomsebenzi?",
+        "Hayi. Akukho nto ibhalwa kwifayile: akukho fomathi, fomathi enemiqathango, amagama okanye i-VBA. Imbali yoKurhoxisa iyagcinwa."
+      ],
+      [
+        "Zeziphi iinguqulelo ze-Excel ezixhaswayo?",
+        "I-Excel ye-Windows 2007 nangaphezulu, kuquka ne-Microsoft 365, 32 ne-64-bit. I-Excel ye-Mac, i-Excel yewebhu kunye ne-WPS Office azixhaswa."
+      ],
+      [
+        "Ingaba uhlaziyo oluzenzekelayo lukhuselekile?",
+        "Inguqulelo nganye isayinwa ngesitshixo esikwikhompyutha yomphuhlisi kuphela. Ifayile enesignitsha engachanekanga ayisoze ifakwe, kwaye isongezelelo asisoze sibuyele kwinguqulelo endala. Kubuzwa kuphela inombolo yenguqulelo yamva nje kwi-GitHub; akukho nto ngawe ethunyelwayo."
+      ],
+      [
+        "Yintoni enye indlela yasimahla endaweni ye-Reading Layout ye-Kutools okanye i-LocalizeXL?",
+        "I-FocusCell yindlela yasimahla yomthombo ovulekileyo endaweni ye-Reading Layout ye-Kutools for Excel, i-LocalizeXL kunye ne-ZenCel yokuqaqambisa umqolo nekholam yeseli esebenzayo."
+      ],
+      [
+        "Ndiyikhupha njani?",
+        "Ifayile → Ukhetho → Izongezelelo → Izongezelelo ze-Excel → Yiya, susa uphawu ku-FocusCell, uze ucime ifayile."
+      ]
+    ],
+    "foot": [
+      "Ilayisensi ye-MIT, umthombo ovulekileyo",
+      "Ikhowudi yomthombo",
+      "Iinguqulelo",
+      "Xela impazamo"
+    ],
+    "lp_title": "Khetha ulwimi",
+    "lp_search": "Khangela ulwimi…",
+    "lp_close": "Vala",
+    "lp_cols": [
+      "Igama lemveli",
+      "Ulwimi",
+      "Ikhowudi"
+    ],
+    "lp_count": "Iilwimi ezi-{n} kwezi-{total}",
+    "lp_keys": "↑ ↓ hamba · Enter khetha · Esc vala",
+    "lp_none": "Akukho lwimi luhambelana no-\"{q}\".",
+    "sug_text": "Eli phepha likhona nangesiXhosa.",
+    "sug_btn": "Funda ngesiXhosa",
+    "sug_close": "Vala"
+  }
+}

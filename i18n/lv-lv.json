@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Izcelšana",
+    "ToggleLabel": "Izcelt",
+    "ToggleTip": "Izceļ aktīvās šūnas rindu un kolonnu. Noklikšķiniet, lai ieslēgtu vai izslēgtu.",
+    "ColorLabel": "Krāsa",
+    "ColorTip": "Izvēlieties izcelšanas krāsu.",
+    "MoreColors": "Citas krāsas...",
+    "OpacityLabel": "Necaurredzamība",
+    "ModeLabel": "Rādīt",
+    "ShortcutLabel": "Īsinājumtaustiņš (Ctrl+Shift+Q)",
+    "ShortcutTip": "Ja ieslēgts, Ctrl+Shift+Q ieslēdz vai izslēdz izcelšanu. Atstājiet izslēgtu, ja šos taustiņus izmanto cita komanda.",
+    "AutoUpdateLabel": "Atjaunināt automātiski",
+    "AutoUpdateTip": "Ja ieslēgts, reizi dienā GitHub pārbauda, vai ir jauna versija. Versija ar derīgu parakstu tiek lejupielādēta un stājas spēkā nākamajā Excel startēšanas reizē.",
+    "UpdatePending": "Versija v{0} ir instalēta un stāsies spēkā nākamajā Excel startēšanas reizē.",
+    "VersionLine": "Instalētā versija: v{0}",
+    "ResetLabel": "Atiestatīt",
+    "ResetTip": "Atjauno noklusējuma krāsu, necaurredzamību un attēlojumu.",
+    "ModeBoth": "Rinda un kolonna",
+    "ModeRow": "Tikai rinda",
+    "ModeColumn": "Tikai kolonna",
+    "Opacity": [
+      "Viegla",
+      "Parasta (Excel)",
+      "Spēcīga",
+      "Ļoti spēcīga"
+    ],
+    "Color": [
+      "Zaļa (Excel)",
+      "Zila",
+      "Tirkīza",
+      "Violeta",
+      "Rozā",
+      "Sarkana",
+      "Oranža",
+      "Dzeltena"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – bezmaksas Excel pievienojumprogramma, kas izceļ aktīvās šūnas rindu un kolonnu",
+    "description": "FocusCell ir bezmaksas atvērtā pirmkoda Excel pievienojumprogramma, kas izceļ aktīvās šūnas rindu un kolonnu (tēmekli). Ātrāka par Excel iebūvēto funkciju. Excel 2007–365, 32/64 bitu, Windows.",
+    "og_title": "FocusCell – izceliet aktīvo rindu un kolonnu programmā Excel",
+    "og_desc": "Bezmaksas atvērtā pirmkoda Excel pievienojumprogramma. Ātrāka par Excel iebūvēto funkciju. Excel 2007–365, 32/64 bitu.",
+    "ld_desc": "Bezmaksas atvērtā pirmkoda Excel pievienojumprogramma, kas izceļ aktīvās šūnas rindu un kolonnu.",
+    "home": "FocusCell sākumlapa",
+    "sections": "Sadaļas",
+    "nav": [
+      "Salīdzinājums",
+      "Kāpēc",
+      "Instalēšana",
+      "BUJ"
+    ],
+    "lang": "Valoda",
+    "other": "Citas",
+    "theme": "Pārslēgt uz gaišo režīmu",
+    "theme_dark": "Pārslēgt uz tumšo režīmu",
+    "dl": "Lejupielādēt",
+    "chip": "Bezmaksas Excel pievienojumprogramma",
+    "h1": "Nekad vairs nepazaudējiet rindu.",
+    "lead": "FocusCell izceļ atlasītās šūnas rindu un kolonnu. Izmēģiniet lapā: noklikšķiniet uz šūnas vai izmantojiet bulttaustiņus.",
+    "cta": "Lejupielādēt FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 un 64 bitu · MIT licence",
+    "hl": "Izcelšana ieslēgta",
+    "hl_off": "Izcelšana izslēgta",
+    "color": "Krāsa",
+    "colors": [
+      "Zaļa",
+      "Zila",
+      "Oranža",
+      "Rozā",
+      "Violeta"
+    ],
+    "opacity": "Necaurredzamība",
+    "ops": [
+      "Viegla",
+      "Parasta",
+      "Spēcīga"
+    ],
+    "show": "Rādīt",
+    "modes": [
+      "Abas",
+      "Rinda",
+      "Kolonna"
+    ],
+    "sheet": "Parauga lapa: pārvietojieties ar bulttaustiņiem",
+    "note": "Tiešraides demonstrācija. Īstā pievienojumprogramma to pašu dara Excel režģī.",
+    "H": [
+      "Mēnesis",
+      "Reģions",
+      "Produkts",
+      "Gab.",
+      "Cena €",
+      "Pārdošana €",
+      "Mērķis €",
+      "Fakts %"
+    ],
+    "months": [
+      "janv.",
+      "febr.",
+      "marts",
+      "apr.",
+      "maijs",
+      "jūn."
+    ],
+    "regions": {
+      "north": "Ziemeļi",
+      "west": "Rietumi",
+      "south": "Dienvidi",
+      "central": "Centrs",
+      "east": "Austrumi",
+      "northeast": "Ziemeļaustrumi",
+      "southwest": "Dienvidrietumi"
+    },
+    "products": {
+      "notebook": "Burtnīca",
+      "pen": "Pildspalva",
+      "folder": "Mape",
+      "planner": "Plānotājs"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Palēnināti · 10×",
+    "race_h": "Tiek atlasītas tās pašas šūnas. Kura izcelšana parādās pirmā?",
+    "race_p": "FocusCell pa kreisi izceļ 12 ms laikā, Excel iebūvētā funkcija pa labi — 35 ms laikā. Salīdzinājums ir palēnināts 10 reizes, lai atšķirība būtu redzama.",
+    "excel": "Excel iebūvētā funkcija",
+    "race_fine": "Izmērītās mediānas, Excel 365 (64 bitu). Lēnākie 10%: FocusCell 19 ms, Excel 48 ms. Dīkstāvē FocusCell ik pēc 10 sekundēm izmanto aptuveni 16 ms procesora laika.",
+    "why": [
+      [
+        "0",
+        "kārtulu jūsu failā",
+        "Izcelšana tiek zīmēta atsevišķā slānī virs šūnām. Netiek pievienots formatējums, nosacījumformatējums vai makro, un atsaukšanas vēsture paliek neskarta."
+      ],
+      [
+        "1×",
+        "Instalējiet un aizmirstiet",
+        "Startē un aizveras kopā ar Excel. Jaunās versijas instalējas pašas pēc digitālā paraksta pārbaudes."
+      ],
+      [
+        "2007",
+        "līdz 365, jebkurš Excel",
+        "Darbojas 32 un 64 bitu Excel operētājsistēmā Windows. Saskarne seko Excel valodai 105 valodās, un viss kods ir atvērts."
+      ]
+    ],
+    "inst_h": "Instalēts divās minūtēs.",
+    "steps": [
+      [
+        "Lejupielādējiet",
+        "FocusCell64.xll 64 bitu Office, FocusCell32.xll 32 bitu."
+      ],
+      [
+        "Pārvietojiet uz pastāvīgu mapi",
+        "Excel katrā startēšanā ielādē pievienojumprogrammu no turienes."
+      ],
+      [
+        "Atbloķējiet",
+        "Ar peles labo pogu → Rekvizīti → Atbloķēt."
+      ],
+      [
+        "Pievienojiet programmai Excel",
+        "Fails → Opcijas → Pievienojumprogrammas → Aiziet… → Pārlūkot."
+      ],
+      [
+        "Jūs saglabājat fokusu.",
+        "Atveriet jebkuru darbgrāmatu: jūsu rinda un kolonna vienmēr ir redzamas."
+      ]
+    ],
+    "cta_h": "Nekad vairs „kurā rindā es biju?”",
+    "cta_b": "Lejupielādēt bez maksas",
+    "faq_h": "Bieži uzdotie jautājumi",
+    "faq_a": "Jautājums",
+    "faq_b": "Atbilde",
+    "faq_hint": "Noklikšķiniet uz rindas, lai lasītu atbildi.",
+    "faq": [
+      [
+        "Kā programmā Excel izcelt aktīvo rindu un kolonnu?",
+        "Instalējiet FocusCell, kā parādīts augstāk. Tā izceļ atlasītās šūnas rindu un kolonnu visās darbgrāmatās, nemainot failu. Excel 365 cilnē Skats ir arī iebūvēta funkcija; FocusCell ir ātrāka un darbojas arī Excel 2007–2021."
+      ],
+      [
+        "Vai tā ir bezmaksas?",
+        "Jā. FocusCell ir bezmaksas un atvērtā pirmkoda ar MIT licenci."
+      ],
+      [
+        "Vai tā maina manu darbgrāmatu?",
+        "Nē. Failā nekas netiek ierakstīts: ne formatējums, ne nosacījumformatējums, ne nosaukumi, ne VBA. Atsaukšanas vēsture saglabājas."
+      ],
+      [
+        "Kuras Excel versijas tiek atbalstītas?",
+        "Excel operētājsistēmai Windows 2007 un jaunākas, arī Microsoft 365, 32 un 64 bitu. Excel darbam ar Mac, Excel tīmeklim un WPS Office netiek atbalstīti."
+      ],
+      [
+        "Vai automātiskā atjaunināšana ir droša?",
+        "Katra versija tiek parakstīta ar atslēgu, kas glabājas tikai izstrādātāja datorā. Fails ar nepareizu parakstu nekad netiek instalēts, un pievienojumprogramma nekad neatgriežas pie vecākas versijas. No GitHub tiek prasīts tikai jaunākās versijas numurs; nekas par jums netiek sūtīts."
+      ],
+      [
+        "Kāda ir bezmaksas alternatīva Kutools lasīšanas izkārtojumam vai LocalizeXL?",
+        "FocusCell ir bezmaksas atvērtā pirmkoda alternatīva Kutools for Excel lasīšanas izkārtojumam (Reading Layout), LocalizeXL un ZenCel aktīvās šūnas rindas un kolonnas izcelšanai."
+      ],
+      [
+        "Kā to atinstalēt?",
+        "Fails → Opcijas → Pievienojumprogrammas → Excel pievienojumprogrammas → Aiziet, noņemiet atzīmi no FocusCell un pēc tam izdzēsiet failu."
+      ]
+    ],
+    "foot": [
+      "MIT licence, atvērtais pirmkods",
+      "Pirmkods",
+      "Versijas",
+      "Ziņot par kļūdu"
+    ],
+    "lp_title": "Izvēlieties valodu",
+    "lp_search": "Meklēt valodu…",
+    "lp_close": "Aizvērt",
+    "lp_cols": [
+      "Pašnosaukums",
+      "Valoda",
+      "Kods"
+    ],
+    "lp_count": "{n} no {total} valodām",
+    "lp_keys": "↑ ↓ pārvietot · Enter izvēlēties · Esc aizvērt",
+    "lp_none": "Neviena valoda neatbilst „{q}”.",
+    "sug_text": "Šī lapa ir pieejama arī latviešu valodā.",
+    "sug_btn": "Lasīt latviski",
+    "sug_close": "Aizvērt"
+  }
+}

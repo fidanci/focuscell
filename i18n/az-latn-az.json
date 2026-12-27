@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Vurğulama",
+    "ToggleLabel": "Vurğula",
+    "ToggleTip": "Aktiv xananın sətrini və sütununu vurğulayır. Yandırmaq və ya söndürmək üçün klikləyin.",
+    "ColorLabel": "Rəng",
+    "ColorTip": "Vurğulama rəngini seçin.",
+    "MoreColors": "Digər rənglər...",
+    "OpacityLabel": "Qeyri-şəffaflıq",
+    "ModeLabel": "Göstər",
+    "ShortcutLabel": "Qısayol (Ctrl+Shift+Q)",
+    "ShortcutTip": "Aktiv olduqda Ctrl+Shift+Q vurğulamanı yandırır və ya söndürür. Bu düymələrdən başqa əmr istifadə edirsə, onu söndürülmüş saxlayın.",
+    "AutoUpdateLabel": "Avtomatik yenilə",
+    "AutoUpdateTip": "Aktiv olduqda gündə bir dəfə GitHub-da yeni versiya yoxlanılır. İmzası etibarlı olan versiya endirilir və Excel növbəti dəfə açılanda qüvvəyə minir.",
+    "UpdatePending": "v{0} quraşdırıldı və Excel növbəti dəfə açılanda qüvvəyə minəcək.",
+    "VersionLine": "Quraşdırılmış versiya: v{0}",
+    "ResetLabel": "Sıfırla",
+    "ResetTip": "Defolt rəngi, qeyri-şəffaflığı və görünüşü bərpa edir.",
+    "ModeBoth": "Sətir və sütun",
+    "ModeRow": "Yalnız sətir",
+    "ModeColumn": "Yalnız sütun",
+    "Opacity": [
+      "Zəif",
+      "Normal (Excel)",
+      "Güclü",
+      "Çox güclü"
+    ],
+    "Color": [
+      "Yaşıl (Excel)",
+      "Mavi",
+      "Firuzəyi",
+      "Bənövşəyi",
+      "Çəhrayı",
+      "Qırmızı",
+      "Narıncı",
+      "Sarı"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – aktiv xananın sətrini və sütununu vurğulayan pulsuz Excel əlavəsi",
+    "description": "FocusCell aktiv xananın sətrini və sütununu (nişangah) vurğulayan pulsuz, açıq mənbəli Excel əlavəsidir. Excel-in daxili funksiyasından sürətlidir. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – Excel-də aktiv sətri və sütunu vurğulayın",
+    "og_desc": "Pulsuz, açıq mənbəli Excel əlavəsi. Excel-in daxili funksiyasından sürətlidir. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Aktiv xananın sətrini və sütununu vurğulayan pulsuz, açıq mənbəli Excel əlavəsi.",
+    "home": "FocusCell ana səhifə",
+    "sections": "Bölmələr",
+    "nav": [
+      "Müqayisə",
+      "Niyə",
+      "Quraşdırma",
+      "Suallar"
+    ],
+    "lang": "Dil",
+    "other": "Digər",
+    "theme": "Açıq rejimə keç",
+    "theme_dark": "Tünd rejimə keç",
+    "dl": "Endir",
+    "chip": "Excel üçün pulsuz əlavə",
+    "h1": "Sətri bir daha itirməyin.",
+    "lead": "FocusCell seçilmiş xananın sətrini və sütununu vurğulayır. Cədvəldə sınayın: xanaya klikləyin və ya ox düymələrindən istifadə edin.",
+    "cta": "FocusCell-i endir",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 və 64 bit · MIT lisenziyası",
+    "hl": "Vurğu açıq",
+    "hl_off": "Vurğu bağlı",
+    "color": "Rəng",
+    "colors": [
+      "Yaşıl",
+      "Mavi",
+      "Narıncı",
+      "Çəhrayı",
+      "Bənövşəyi"
+    ],
+    "opacity": "Qeyri-şəffaflıq",
+    "ops": [
+      "Yüngül",
+      "Normal",
+      "Güclü"
+    ],
+    "show": "Göstər",
+    "modes": [
+      "Hər ikisi",
+      "Sətir",
+      "Sütun"
+    ],
+    "sheet": "Nümunə cədvəl: ox düymələri ilə hərəkət edin",
+    "note": "Canlı nümayiş. Əsl əlavə Excel şəbəkəsində eyni işi görür.",
+    "H": [
+      "Ay",
+      "Region",
+      "Məhsul",
+      "Say",
+      "Qiymət ₼",
+      "Satış ₼",
+      "Hədəf ₼",
+      "Faktiki %"
+    ],
+    "months": [
+      "yan",
+      "fev",
+      "mar",
+      "apr",
+      "may",
+      "iyn"
+    ],
+    "regions": {
+      "north": "Şimal",
+      "west": "Qərb",
+      "south": "Cənub",
+      "central": "Mərkəz",
+      "east": "Şərq",
+      "northeast": "Şimal-şərq",
+      "southwest": "Cənub-qərb"
+    },
+    "products": {
+      "notebook": "Dəftər",
+      "pen": "Qələm",
+      "folder": "Qovluq",
+      "planner": "Gündəlik"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Yavaş çəkiliş · 10×",
+    "race_h": "Eyni xanalar seçilir. Hansı əvvəl vurğulayır?",
+    "race_p": "Soldakı FocusCell 12 ms-də, sağdakı Excel-in daxili funksiyası 35 ms-də vurğulayır. Fərq görünsün deyə müqayisə 10 dəfə yavaş işləyir.",
+    "excel": "Excel-in daxili funksiyası",
+    "race_fine": "Ölçülmüş median vaxtlar, Excel 365 (64 bit). Ən yavaş 10%: FocusCell 19 ms, Excel 48 ms. Boş qalanda FocusCell hər 10 saniyədə təxminən 16 ms CPU istifadə edir.",
+    "why": [
+      [
+        "0",
+        "qayda faylınızda",
+        "Vurğu xanaların üstündə ayrıca qatda çəkilir. Heç bir format, şərti format və ya makros əlavə olunmur, Geri al tarixçəsi toxunulmaz qalır."
+      ],
+      [
+        "1×",
+        "Quraşdırın və unudun",
+        "Excel ilə birlikdə açılır və bağlanır. Yeni versiyalar rəqəmsal imza yoxlanandan sonra özü quraşdırılır."
+      ],
+      [
+        "2007",
+        "–365, hər Excel",
+        "Windows-da 32 və 64 bitlik Excel-də işləyir. İnterfeys 105 dildə Excel-in dilinə uyğunlaşır, bütün kod açıqdır."
+      ]
+    ],
+    "inst_h": "İki dəqiqəyə quraşdırılır.",
+    "steps": [
+      [
+        "Endirin",
+        "64 bitlik Office üçün FocusCell64.xll, 32 bit üçün FocusCell32.xll."
+      ],
+      [
+        "Daimi qovluğa köçürün",
+        "Excel hər açılışda əlavəni oradan yükləyir."
+      ],
+      [
+        "Blokdan çıxarın",
+        "Sağ klik → Xüsusiyyətlər → Blokdan çıxar."
+      ],
+      [
+        "Excel-ə əlavə edin",
+        "Fayl → Seçimlər → Əlavələr → Keç… → Gözdən keçir."
+      ],
+      [
+        "Diqqətiniz qalır.",
+        "İstənilən iş kitabını açın: sətriniz və sütununuz həmişə görünür."
+      ]
+    ],
+    "cta_h": "Bir daha \"hansı sətirdə idim?\" yox",
+    "cta_b": "Pulsuz endir",
+    "faq_h": "Tez-tez verilən suallar",
+    "faq_a": "Sual",
+    "faq_b": "Cavab",
+    "faq_hint": "Cavabı oxumaq üçün sətrə klikləyin.",
+    "faq": [
+      [
+        "Excel-də aktiv sətri və sütunu necə vurğulamaq olar?",
+        "FocusCell-i yuxarıdakı kimi quraşdırın. O, faylı dəyişmədən hər iş kitabında seçilmiş xananın sətrini və sütununu vurğulayır. Excel 365-in Görünüş tabında daxili funksiya da var; FocusCell daha sürətlidir və Excel 2007–2021-də də işləyir."
+      ],
+      [
+        "Pulsuzdurmu?",
+        "Bəli. FocusCell MIT lisenziyası ilə pulsuz və açıq mənbəlidir."
+      ],
+      [
+        "İş kitabımı dəyişirmi?",
+        "Xeyr. Fayla heç nə yazılmır: nə format, nə şərti format, nə ad, nə VBA. Geri al tarixçəsi qorunur."
+      ],
+      [
+        "Hansı Excel versiyaları dəstəklənir?",
+        "Windows üçün Excel 2007 və sonrakılar, Microsoft 365 daxil, 32 və 64 bit. Mac üçün Excel, veb üçün Excel və WPS Office dəstəklənmir."
+      ],
+      [
+        "Avtomatik yeniləmə təhlükəsizdirmi?",
+        "Hər versiya yalnız tərtibatçının kompüterində olan açarla imzalanır. İmzası səhv olan fayl heç vaxt quraşdırılmır, əlavə heç vaxt köhnə versiyaya qayıtmır. GitHub-dan yalnız ən son versiya nömrəsi soruşulur; sizin haqqınızda heç nə göndərilmir."
+      ],
+      [
+        "Kutools Oxu Düzümü və ya LocalizeXL üçün pulsuz alternativ nədir?",
+        "FocusCell, Kutools for Excel-in Oxu Düzümü (Reading Layout), LocalizeXL və ZenCel üçün aktiv xananın sətrini və sütununu vurğulayan pulsuz, açıq mənbəli alternativdir."
+      ],
+      [
+        "Necə silmək olar?",
+        "Fayl → Seçimlər → Əlavələr → Excel Əlavələri → Keç, FocusCell işarəsini götürün, sonra faylı silin."
+      ]
+    ],
+    "foot": [
+      "MIT lisenziyası, açıq mənbə",
+      "Mənbə kodu",
+      "Versiyalar",
+      "Xəta bildir"
+    ],
+    "lp_title": "Dil seçin",
+    "lp_search": "Dil axtar…",
+    "lp_close": "Bağla",
+    "lp_cols": [
+      "Öz adı",
+      "Dil",
+      "Kod"
+    ],
+    "lp_count": "{total} dildən {n}",
+    "lp_keys": "↑ ↓ hərəkət · Enter seç · Esc bağla",
+    "lp_none": "\"{q}\" ilə uyğun dil yoxdur.",
+    "sug_text": "Bu səhifə Azərbaycan dilində də var.",
+    "sug_btn": "Azərbaycanca oxu",
+    "sug_close": "Bağla"
+  }
+}

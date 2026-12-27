@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Ervirhiewung",
+    "ToggleLabel": "Ervirhiewen",
+    "ToggleTip": "Hieft d'Zeil an d'Kolonn vun der aktiver Zell ervir. Klickt fir se un- oder auszeschalten.",
+    "ColorLabel": "Faarf",
+    "ColorTip": "Wielt d'Faarf vun der Ervirhiewung.",
+    "MoreColors": "Méi Faarwen...",
+    "OpacityLabel": "Deckkraaft",
+    "ModeLabel": "Weisen",
+    "ShortcutLabel": "Ofkiirzung (Ctrl+Shift+Q)",
+    "ShortcutTip": "Wann et ageschalt ass, schalt Ctrl+Shift+Q d'Ervirhiewung un oder aus. Loosst et ausgeschalt, wann en anere Befeel dës Tasten benotzt.",
+    "AutoUpdateLabel": "Automatesch aktualiséieren",
+    "AutoUpdateTip": "Wann et ageschalt ass, gëtt eemol am Dag op GitHub no enger neier Versioun gesicht. Eng Versioun mat gëlteger Ënnerschrëft gëtt erofgelueden a gëllt vum nächste Start vun Excel un.",
+    "UpdatePending": "v{0} ass installéiert a gëllt vum nächste Start vun Excel un.",
+    "VersionLine": "Installéiert Versioun: v{0}",
+    "ResetLabel": "Zrécksetzen",
+    "ResetTip": "Stellt d'Standardfaarf, -deckkraaft an -usiicht erëm hier.",
+    "ModeBoth": "Zeil a Kolonn",
+    "ModeRow": "Just Zeil",
+    "ModeColumn": "Just Kolonn",
+    "Opacity": [
+      "Liicht",
+      "Normal (Excel)",
+      "Staark",
+      "Ganz staark"
+    ],
+    "Color": [
+      "Gréng (Excel)",
+      "Blo",
+      "Türkis",
+      "Mof",
+      "Rosa",
+      "Rout",
+      "Orange",
+      "Giel"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – gratis Excel-Add-in, deen d'Zeil an d'Kolonn vun der aktiver Zell ervirhieft",
+    "description": "FocusCell ass e gratis Open-Source-Add-in fir Excel, deen d'Zeil an d'Kolonn (Fuedekräiz) vun der aktiver Zell ervirhieft. Méi séier wéi déi agebaute Funktioun vun Excel. Excel 2007–365, 32/64 Bit, Windows.",
+    "og_title": "FocusCell – aktiv Zeil a Kolonn an Excel ervirhiewen",
+    "og_desc": "Gratis Open-Source-Add-in fir Excel. Méi séier wéi déi agebaute Funktioun vun Excel. Excel 2007–365, 32/64 Bit.",
+    "ld_desc": "Gratis Open-Source-Add-in fir Excel, deen d'Zeil an d'Kolonn vun der aktiver Zell ervirhieft.",
+    "home": "FocusCell-Haaptsäit",
+    "sections": "Rubriken",
+    "nav": [
+      "Verglach",
+      "Firwat",
+      "Installéieren",
+      "Froen"
+    ],
+    "lang": "Sprooch",
+    "other": "Aner",
+    "theme": "Op hellen Modus wiesselen",
+    "theme_dark": "Op donkele Modus wiesselen",
+    "dl": "Eroflueden",
+    "chip": "Gratis Add-in fir Excel",
+    "h1": "Ni méi d'Zeil verléieren.",
+    "lead": "FocusCell hieft d'Zeil an d'Kolonn vun der gewielter Zell ervir. Probéiert et an der Tabell: klickt op eng Zell oder benotzt d'Feiltasten.",
+    "cta": "FocusCell eroflueden",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 a 64 Bit · MIT-Lizenz",
+    "hl": "Ervirhiewen un",
+    "hl_off": "Ervirhiewen aus",
+    "color": "Faarf",
+    "colors": [
+      "Gréng",
+      "Blo",
+      "Orange",
+      "Rosa",
+      "Mof"
+    ],
+    "opacity": "Deckkraaft",
+    "ops": [
+      "Liicht",
+      "Normal",
+      "Staark"
+    ],
+    "show": "Weisen",
+    "modes": [
+      "Béid",
+      "Zeil",
+      "Kolonn"
+    ],
+    "sheet": "Beispilltabell: mat de Feiltaste beweegen",
+    "note": "Live-Demo. De richtegen Add-in mécht dat selwecht am Excel-Gitter.",
+    "H": [
+      "Mount",
+      "Regioun",
+      "Produit",
+      "Unzuel",
+      "Präis €",
+      "Ëmsaz €",
+      "Zil €",
+      "Ist %"
+    ],
+    "months": [
+      "Jan.",
+      "Feb.",
+      "Mäe.",
+      "Abr.",
+      "Mee",
+      "Juni"
+    ],
+    "regions": {
+      "north": "Norden",
+      "west": "Westen",
+      "south": "Süden",
+      "central": "Zentrum",
+      "east": "Osten",
+      "northeast": "Nordosten",
+      "southwest": "Südwesten"
+    },
+    "products": {
+      "notebook": "Heft",
+      "pen": "Bic",
+      "folder": "Classeur",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Zäitlupp · 10×",
+    "race_h": "Déi selwecht Zelle gi gewielt. Wien hieft als éischt ervir?",
+    "race_p": "Lénks hieft FocusCell an 12 ms ervir, riets déi agebaute Funktioun vun Excel an 35 ms. De Verglach leeft 10 Mol méi lues, fir datt een den Ënnerscheed gesäit.",
+    "excel": "Agebaute Funktioun vun Excel",
+    "race_fine": "Gemoosse Medianzäiten, Excel 365 (64 Bit). Déi lues 10 %: FocusCell 19 ms, Excel 48 ms. Am Leerlaf brauch FocusCell ongeféier 16 ms CPU all 10 Sekonnen.",
+    "why": [
+      [
+        "0",
+        "Reegelen an Ärem Fichier",
+        "D'Ervirhiewung gëtt op enger separater Schicht iwwer den Zelle gezeechent. Et gëtt keng Formatéierung, keng bedéngte Formatéierung a kee Makro derbäi, an d'Réckgängeg-Historique bleift intakt."
+      ],
+      [
+        "1×",
+        "Installéieren a vergiessen",
+        "Start a schléisst mat Excel. Nei Versioune installéiere sech selwer, nodeems d'digital Ënnerschrëft gepréift gouf."
+      ],
+      [
+        "2007",
+        "bis 365, all Excel",
+        "Leeft an 32- a 64-Bit-Excel ënner Windows. D'Interface follegt der Excel-Sprooch an 105 Sproochen, an de ganze Code ass oppen."
+      ]
+    ],
+    "inst_h": "An zwou Minutten installéiert.",
+    "steps": [
+      [
+        "Eroflueden",
+        "FocusCell64.xll fir 64-Bit-Office, FocusCell32.xll fir 32 Bit."
+      ],
+      [
+        "An e feste Dossier réckelen",
+        "Excel luet den Add-in all Kéier vun do, wann et start."
+      ],
+      [
+        "Spär ophiewen",
+        "Rietsklick → Eegenschaften → Zougrëff erlaben."
+      ],
+      [
+        "An Excel derbäisetzen",
+        "Fichier → Optiounen → Add-ins → Lass… → Duerchsichen."
+      ],
+      [
+        "Äre Fokus bleift.",
+        "Maacht eng Aarbechtsmapp op: Är Zeil an Är Kolonn sinn ëmmer ze gesinn."
+      ]
+    ],
+    "cta_h": "Ni méi „a wéi enger Zeil war ech?“",
+    "cta_b": "Gratis eroflueden",
+    "faq_h": "Heefeg Froen",
+    "faq_a": "Fro",
+    "faq_b": "Äntwert",
+    "faq_hint": "Klickt op eng Zeil fir d'Äntwert ze liesen.",
+    "faq": [
+      [
+        "Wéi hiewen ech déi aktiv Zeil a Kolonn an Excel ervir?",
+        "Installéiert FocusCell wéi uewe gewisen. Et hieft d'Zeil an d'Kolonn vun der gewielter Zell an all Aarbechtsmapp ervir, ouni de Fichier ze änneren. Excel 365 huet och eng agebaute Funktioun um Tab Usiicht; FocusCell ass méi séier a leeft och an Excel 2007–2021."
+      ],
+      [
+        "Ass et gratis?",
+        "Jo. FocusCell ass gratis an Open Source ënner der MIT-Lizenz."
+      ],
+      [
+        "Ännert et meng Aarbechtsmapp?",
+        "Nee. Näischt gëtt an de Fichier geschriwwen: keng Formatéierung, keng bedéngte Formatéierung, keng Nimm, kee VBA. D'Réckgängeg-Historique bleift erhalen."
+      ],
+      [
+        "Wéi eng Excel-Versioune ginn ënnerstëtzt?",
+        "Excel fir Windows 2007 a méi nei, inklusiv Microsoft 365, 32 a 64 Bit. Excel fir Mac, Excel fir de Web a WPS Office ginn net ënnerstëtzt."
+      ],
+      [
+        "Ass den automateschen Update sécher?",
+        "All Versioun gëtt mat engem Schlëssel ënnerschriwwen, deen nëmmen um Computer vum Entwéckler ass. E Fichier mat enger falscher Ënnerschrëft gëtt ni installéiert, an den Add-in geet ni op eng méi al Versioun zeréck. Bei GitHub gëtt nëmmen déi lescht Versiounsnummer ugefrot; näischt iwwer Iech gëtt geschéckt."
+      ],
+      [
+        "Wat ass eng gratis Alternativ zum Kutools-Leselayout oder LocalizeXL?",
+        "FocusCell ass eng gratis Open-Source-Alternativ zum Leselayout (Reading Layout) vu Kutools for Excel, LocalizeXL a ZenCel, fir d'Zeil an d'Kolonn vun der aktiver Zell ervirzehiewen."
+      ],
+      [
+        "Wéi deinstalléieren ech et?",
+        "Fichier → Optiounen → Add-ins → Excel-Add-ins → Lass, FocusCell ofhaken, duerno de Fichier läschen."
+      ]
+    ],
+    "foot": [
+      "MIT-Lizenz, Open Source",
+      "Quellcode",
+      "Versiounen",
+      "Feeler mellen"
+    ],
+    "lp_title": "Sprooch wielen",
+    "lp_search": "Sprooch sichen…",
+    "lp_close": "Zoumaachen",
+    "lp_cols": [
+      "Eegenen Numm",
+      "Sprooch",
+      "Code"
+    ],
+    "lp_count": "{n} vun {total} Sproochen",
+    "lp_keys": "↑ ↓ beweegen · Enter wielen · Esc zoumaachen",
+    "lp_none": "Keng Sprooch passt op „{q}“.",
+    "sug_text": "Dës Säit gëtt et och op Lëtzebuergesch.",
+    "sug_btn": "Op Lëtzebuergesch liesen",
+    "sug_close": "Zoumaachen"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Poudarjanje",
+    "ToggleLabel": "Poudari",
+    "ToggleTip": "Poudari vrstico in stolpec aktivne celice. Kliknite, da ga vklopite ali izklopite.",
+    "ColorLabel": "Barva",
+    "ColorTip": "Izberite barvo poudarjanja.",
+    "MoreColors": "Več barv ...",
+    "OpacityLabel": "Neprosojnost",
+    "ModeLabel": "Pokaži",
+    "ShortcutLabel": "Bližnjica (Ctrl+Shift+Q)",
+    "ShortcutTip": "Ko je vklopljeno, Ctrl+Shift+Q vklopi ali izklopi poudarjanje. Pustite izklopljeno, če te tipke uporablja drug ukaz.",
+    "AutoUpdateLabel": "Samodejno posodabljaj",
+    "AutoUpdateTip": "Ko je vklopljeno, enkrat na dan na GitHubu preveri, ali je na voljo nova različica. Različica z veljavnim podpisom se prenese in začne veljati ob naslednjem zagonu Excela.",
+    "UpdatePending": "Različica v{0} je nameščena in začne veljati ob naslednjem zagonu Excela.",
+    "VersionLine": "Nameščena različica: v{0}",
+    "ResetLabel": "Ponastavi",
+    "ResetTip": "Obnovi privzeto barvo, neprosojnost in prikaz.",
+    "ModeBoth": "Vrstica in stolpec",
+    "ModeRow": "Samo vrstica",
+    "ModeColumn": "Samo stolpec",
+    "Opacity": [
+      "Rahlo",
+      "Običajno (Excel)",
+      "Močno",
+      "Zelo močno"
+    ],
+    "Color": [
+      "Zelena (Excel)",
+      "Modra",
+      "Turkizna",
+      "Vijolična",
+      "Rožnata",
+      "Rdeča",
+      "Oranžna",
+      "Rumena"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – brezplačni dodatek za Excel, ki označi vrstico in stolpec aktivne celice",
+    "description": "FocusCell je brezplačni odprtokodni dodatek za Excel, ki označi vrstico in stolpec aktivne celice (merek). Hitrejši od vgrajene funkcije Excela. Excel 2007–365, 32/64-bitni, Windows.",
+    "og_title": "FocusCell – označite aktivno vrstico in stolpec v Excelu",
+    "og_desc": "Brezplačni odprtokodni dodatek za Excel. Hitrejši od vgrajene funkcije Excela. Excel 2007–365, 32/64-bitni.",
+    "ld_desc": "Brezplačni odprtokodni dodatek za Excel, ki označi vrstico in stolpec aktivne celice.",
+    "home": "Domov FocusCell",
+    "sections": "Razdelki",
+    "nav": [
+      "Primerjava",
+      "Zakaj",
+      "Namestitev",
+      "Vprašanja"
+    ],
+    "lang": "Jezik",
+    "other": "Drugi",
+    "theme": "Preklopi na svetli način",
+    "theme_dark": "Preklopi na temni način",
+    "dl": "Prenos",
+    "chip": "Brezplačni dodatek za Excel",
+    "h1": "Nikoli več ne izgubite vrstice.",
+    "lead": "FocusCell označi vrstico in stolpec izbrane celice. Preizkusite v preglednici: kliknite celico ali uporabite puščične tipke.",
+    "cta": "Prenesite FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 in 64 bitov · licenca MIT",
+    "hl": "Označevanje vklopljeno",
+    "hl_off": "Označevanje izklopljeno",
+    "color": "Barva",
+    "colors": [
+      "Zelena",
+      "Modra",
+      "Oranžna",
+      "Rožnata",
+      "Vijolična"
+    ],
+    "opacity": "Prekrivnost",
+    "ops": [
+      "Rahlo",
+      "Običajno",
+      "Močno"
+    ],
+    "show": "Prikaži",
+    "modes": [
+      "Oboje",
+      "Vrstica",
+      "Stolpec"
+    ],
+    "sheet": "Vzorčna preglednica: premikajte se s puščicami",
+    "note": "Predstavitev v živo. Pravi dodatek naredi isto v mreži Excela.",
+    "H": [
+      "Mesec",
+      "Regija",
+      "Izdelek",
+      "Kos",
+      "Cena €",
+      "Prodaja €",
+      "Cilj €",
+      "Dejansko %"
+    ],
+    "months": [
+      "jan.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "maj",
+      "jun."
+    ],
+    "regions": {
+      "north": "Sever",
+      "west": "Zahod",
+      "south": "Jug",
+      "central": "Osrednja",
+      "east": "Vzhod",
+      "northeast": "Severovzhod",
+      "southwest": "Jugozahod"
+    },
+    "products": {
+      "notebook": "Zvezek",
+      "pen": "Pisalo",
+      "folder": "Mapa",
+      "planner": "Rokovnik"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Upočasnjeno · 10×",
+    "race_h": "Izberejo se iste celice. Katero označevanje je prvo?",
+    "race_p": "FocusCell na levi označi v 12 ms, vgrajena funkcija Excela na desni v 35 ms. Primerjava teče 10-krat počasneje, da je razlika vidna.",
+    "excel": "Vgrajena funkcija Excela",
+    "race_fine": "Izmerjene mediane, Excel 365 (64-bitni). Najpočasnejših 10 %: FocusCell 19 ms, Excel 48 ms. V mirovanju FocusCell porabi približno 16 ms procesorja vsakih 10 sekund.",
+    "why": [
+      [
+        "0",
+        "pravil v vaši datoteki",
+        "Označitev se nariše na ločeni plasti nad celicami. Ne doda se nobeno oblikovanje, pogojno oblikovanje ali makro, zgodovina razveljavitev pa ostane nedotaknjena."
+      ],
+      [
+        "1×",
+        "Namestite in pozabite",
+        "Zažene in zapre se skupaj z Excelom. Nove različice se namestijo same, ko je digitalni podpis preverjen."
+      ],
+      [
+        "2007",
+        "do 365, vsak Excel",
+        "Deluje v 32- in 64-bitnem Excelu v sistemu Windows. Vmesnik sledi jeziku Excela v 105 jezikih, vsa koda pa je odprta."
+      ]
+    ],
+    "inst_h": "Nameščeno v dveh minutah.",
+    "steps": [
+      [
+        "Prenesite",
+        "FocusCell64.xll za 64-bitni Office, FocusCell32.xll za 32-bitnega."
+      ],
+      [
+        "Premaknite v stalno mapo",
+        "Excel od tam naloži dodatek ob vsakem zagonu."
+      ],
+      [
+        "Odblokirajte",
+        "Desni klik → Lastnosti → Odblokiraj."
+      ],
+      [
+        "Dodajte v Excel",
+        "Datoteka → Možnosti → Dodatki → Pojdi… → Prebrskaj."
+      ],
+      [
+        "Ostanete osredotočeni.",
+        "Odprite poljuben delovni zvezek: vrstica in stolpec sta vedno na očeh."
+      ]
+    ],
+    "cta_h": "Nikoli več »v kateri vrstici sem bil?«",
+    "cta_b": "Brezplačen prenos",
+    "faq_h": "Pogosta vprašanja",
+    "faq_a": "Vprašanje",
+    "faq_b": "Odgovor",
+    "faq_hint": "Kliknite vrstico, da preberete odgovor.",
+    "faq": [
+      [
+        "Kako v Excelu označim aktivno vrstico in stolpec?",
+        "Namestite FocusCell, kot je prikazano zgoraj. V vseh delovnih zvezkih označi vrstico in stolpec izbrane celice, ne da bi spremenil datoteko. Excel 365 ima tudi vgrajeno funkcijo na zavihku Pogled; FocusCell je hitrejši in deluje tudi v Excelu 2007–2021."
+      ],
+      [
+        "Je brezplačen?",
+        "Da. FocusCell je brezplačen in odprtokoden pod licenco MIT."
+      ],
+      [
+        "Ali spremeni moj delovni zvezek?",
+        "Ne. V datoteko se nič ne zapiše: ne oblikovanje, ne pogojno oblikovanje, ne imena, ne VBA. Zgodovina razveljavitev se ohrani."
+      ],
+      [
+        "Katere različice Excela so podprte?",
+        "Excel za Windows 2007 in novejši, vključno z Microsoft 365, 32- in 64-bitni. Excel za Mac, Excel za splet in WPS Office niso podprti."
+      ],
+      [
+        "Je samodejna posodobitev varna?",
+        "Vsaka različica je podpisana s ključem, ki je samo v računalniku razvijalca. Datoteka z napačnim podpisom se nikoli ne namesti, dodatek pa se nikoli ne vrne na starejšo različico. Od GitHuba se zahteva le številka najnovejše različice; o vas se ne pošlje nič."
+      ],
+      [
+        "Katera je brezplačna alternativa postavitvi za branje v Kutools ali LocalizeXL?",
+        "FocusCell je brezplačna odprtokodna alternativa postavitvi za branje (Reading Layout) iz Kutools for Excel, LocalizeXL in ZenCel za označevanje vrstice in stolpca aktivne celice."
+      ],
+      [
+        "Kako ga odstranim?",
+        "Datoteka → Možnosti → Dodatki → Excelovi dodatki → Pojdi, počistite FocusCell in nato izbrišite datoteko."
+      ]
+    ],
+    "foot": [
+      "Licenca MIT, odprta koda",
+      "Izvorna koda",
+      "Različice",
+      "Prijavi napako"
+    ],
+    "lp_title": "Izberite jezik",
+    "lp_search": "Iskanje jezika…",
+    "lp_close": "Zapri",
+    "lp_cols": [
+      "Izvirno ime",
+      "Jezik",
+      "Koda"
+    ],
+    "lp_count": "{n} od {total} jezikov",
+    "lp_keys": "↑ ↓ premik · Enter izbira · Esc zapri",
+    "lp_none": "Noben jezik se ne ujema z »{q}«.",
+    "sug_text": "Ta stran je na voljo tudi v slovenščini.",
+    "sug_btn": "Beri v slovenščini",
+    "sug_close": "Zapri"
+  }
+}

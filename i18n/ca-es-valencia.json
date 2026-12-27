@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Ressaltat",
+    "ToggleLabel": "Ressalta",
+    "ToggleTip": "Ressalta la fila i la columna de la cel·la activa. Feu clic per a activar-lo o desactivar-lo.",
+    "ColorLabel": "Color",
+    "ColorTip": "Trieu el color del ressaltat.",
+    "MoreColors": "Més colors...",
+    "OpacityLabel": "Opacitat",
+    "ModeLabel": "Mostra",
+    "ShortcutLabel": "Drecera (Ctrl+Maj+Q)",
+    "ShortcutTip": "Quan està activat, Ctrl+Maj+Q activa o desactiva el ressaltat. Deixeu-lo desactivat si una altra ordre utilitza estes tecles.",
+    "AutoUpdateLabel": "Actualitza automàticament",
+    "AutoUpdateTip": "Quan està activat, comprova una vegada al dia si hi ha una versió nova en GitHub. Una versió amb una signatura vàlida es baixa i entra en vigor la pròxima vegada que s'inicia l'Excel.",
+    "UpdatePending": "La v{0} està instal·lada i entrarà en vigor la pròxima vegada que s'inicie l'Excel.",
+    "VersionLine": "Versió instal·lada: v{0}",
+    "ResetLabel": "Restablix",
+    "ResetTip": "Restaura el color, l'opacitat i la visualització per defecte.",
+    "ModeBoth": "Fila i columna",
+    "ModeRow": "Només la fila",
+    "ModeColumn": "Només la columna",
+    "Opacity": [
+      "Suau",
+      "Normal (Excel)",
+      "Intensa",
+      "Molt intensa"
+    ],
+    "Color": [
+      "Verd (Excel)",
+      "Blau",
+      "Turquesa",
+      "Porpra",
+      "Rosa",
+      "Roig",
+      "Taronja",
+      "Groc"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – complement gratuït de l'Excel que ressalta la fila i la columna de la cel·la activa",
+    "description": "FocusCell és un complement gratuït i de codi obert per a l'Excel que ressalta la fila i la columna de la cel·la activa (una creu). Més ràpid que la funció integrada de l'Excel. Excel 2007–365, 32/64 bits, Windows.",
+    "og_title": "FocusCell – ressalta la fila i la columna actives a l'Excel",
+    "og_desc": "Complement gratuït i de codi obert per a l'Excel. Més ràpid que la funció integrada de l'Excel. Excel 2007–365, 32/64 bits.",
+    "ld_desc": "Complement gratuït i de codi obert per a l'Excel que ressalta la fila i la columna de la cel·la activa.",
+    "home": "Inici de FocusCell",
+    "sections": "Seccions",
+    "nav": [
+      "Comparació",
+      "Per què",
+      "Instal·lació",
+      "Preguntes"
+    ],
+    "lang": "Llengua",
+    "other": "Altres",
+    "theme": "Canvia al mode clar",
+    "theme_dark": "Canvia al mode fosc",
+    "dl": "Baixa",
+    "chip": "Complement gratuït per a l'Excel",
+    "h1": "No tornes a perdre mai la fila.",
+    "lead": "FocusCell ressalta la fila i la columna de la cel·la seleccionada. Prova-ho al full: fes clic en una cel·la o utilitza les tecles de fletxa.",
+    "cta": "Baixa FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 i 64 bits · llicència MIT",
+    "hl": "Ressaltat activat",
+    "hl_off": "Ressaltat desactivat",
+    "color": "Color",
+    "colors": [
+      "Verd",
+      "Blau",
+      "Taronja",
+      "Rosa",
+      "Lila"
+    ],
+    "opacity": "Opacitat",
+    "ops": [
+      "Suau",
+      "Normal",
+      "Intensa"
+    ],
+    "show": "Mostra",
+    "modes": [
+      "Totes dues",
+      "Fila",
+      "Columna"
+    ],
+    "sheet": "Full de prova: mou-te amb les tecles de fletxa",
+    "note": "Demostració en directe. El complement real fa el mateix a la quadrícula de l'Excel.",
+    "H": [
+      "Mes",
+      "Regió",
+      "Producte",
+      "Unit.",
+      "Preu €",
+      "Vendes €",
+      "Objectiu €",
+      "Real %"
+    ],
+    "months": [
+      "gen.",
+      "febr.",
+      "març",
+      "abr.",
+      "maig",
+      "juny"
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "Oest",
+      "south": "Sud",
+      "central": "Centre",
+      "east": "Est",
+      "northeast": "Nord-est",
+      "southwest": "Sud-oest"
+    },
+    "products": {
+      "notebook": "Llibreta",
+      "pen": "Bolígraf",
+      "folder": "Carpeta",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Càmera lenta · 10×",
+    "race_h": "Se seleccionen les mateixes cel·les. Quina ressalta primer?",
+    "race_p": "FocusCell, a l'esquerra, ressalta en 12 ms; la funció integrada de l'Excel, a la dreta, en 35 ms. La comparació va 10 vegades més lenta perquè veges la diferència.",
+    "excel": "Funció integrada de l'Excel",
+    "race_fine": "Temps medians mesurats, Excel 365 (64 bits). El 10% més lent: FocusCell 19 ms, Excel 48 ms. En repòs, FocusCell utilitza uns 16 ms de CPU cada 10 segons.",
+    "why": [
+      [
+        "0",
+        "regles afegides al teu fitxer",
+        "El ressaltat es dibuixa en una capa a part, damunt de les cel·les. No s'afegeix cap format, format condicional ni macro, i l'historial de Desfés queda intacte."
+      ],
+      [
+        "1×",
+        "Instal·la'l i oblida-te'n",
+        "S'inicia i es tanca amb l'Excel. Les versions noves s'instal·len soles després de verificar-ne la signatura digital."
+      ],
+      [
+        "2007",
+        "a 365, qualsevol Excel",
+        "Funciona a l'Excel de 32 i 64 bits a Windows. La interfície segueix la llengua de l'Excel en 105 llengües, i tot el codi és obert."
+      ]
+    ],
+    "inst_h": "Instal·lat en dos minuts.",
+    "steps": [
+      [
+        "Baixa'l",
+        "FocusCell64.xll per a l'Office de 64 bits, FocusCell32.xll per al de 32 bits."
+      ],
+      [
+        "Mou-lo a una carpeta fixa",
+        "L'Excel carrega el complement des d'allà cada vegada que s'inicia."
+      ],
+      [
+        "Desbloqueja'l",
+        "Clic dret → Propietats → Desbloqueja."
+      ],
+      [
+        "Afegeix-lo a l'Excel",
+        "Fitxer → Opcions → Complements → Ves… → Navega."
+      ],
+      [
+        "Mantens el focus.",
+        "Obri qualsevol llibre: la teva fila i la teva columna sempre són a la vista."
+      ]
+    ],
+    "cta_h": "No tornes a preguntar «a quina fila era?»",
+    "cta_b": "Baixa'l de franc",
+    "faq_h": "Preguntes freqüents",
+    "faq_a": "Pregunta",
+    "faq_b": "Resposta",
+    "faq_hint": "Fes clic en una fila per a llegir la resposta.",
+    "faq": [
+      [
+        "Com ressalto la fila i la columna actives a l'Excel?",
+        "Instal·la FocusCell com s'indica més amunt. Ressalta la fila i la columna de la cel·la seleccionada en tots els llibres, sense canviar el fitxer. L'Excel 365 també té una funció integrada a la pestanya Visualització; FocusCell és més ràpid i també funciona a l'Excel 2007–2021."
+      ],
+      [
+        "És gratuït?",
+        "Sí. FocusCell és gratuït i de codi obert, amb llicència MIT."
+      ],
+      [
+        "Canvia el meu llibre?",
+        "No. No s'escriu res al fitxer: ni formats, ni formats condicionals, ni noms, ni VBA. L'historial de Desfés es conserva."
+      ],
+      [
+        "Quines versions de l'Excel són compatibles?",
+        "Excel per al Windows 2007 i posteriors, inclòs el Microsoft 365, de 32 i 64 bits. L'Excel per al Mac, l'Excel per al web i el WPS Office no són compatibles."
+      ],
+      [
+        "L'actualització automàtica és segura?",
+        "Cada versió se signa amb una clau que només és a l'ordinador del desenvolupador. Un fitxer amb una signatura que no coincideix no s'instal·la mai, i el complement no torna mai a una versió anterior. Al GitHub només se li demana el número de la darrera versió; no s'envia res sobre tu."
+      ],
+      [
+        "Quina alternativa gratuïta hi ha a la disposició de lectura de Kutools o a LocalizeXL?",
+        "FocusCell és una alternativa gratuïta i de codi obert a la disposició de lectura (Reading Layout) de Kutools for Excel, a LocalizeXL i a ZenCel per ressaltar la fila i la columna de la cel·la activa."
+      ],
+      [
+        "Com el desinstal·lo?",
+        "Fitxer → Opcions → Complements → Complements de l'Excel → Ves, desmarca FocusCell i després suprimeix el fitxer."
+      ]
+    ],
+    "foot": [
+      "Llicència MIT, codi obert",
+      "Codi font",
+      "Versions",
+      "Informa d'un error"
+    ],
+    "lp_title": "Tria la llengua",
+    "lp_search": "Busca una llengua…",
+    "lp_close": "Tanca",
+    "lp_cols": [
+      "Nom propi",
+      "Llengua",
+      "Codi"
+    ],
+    "lp_count": "{n} de {total} llengües",
+    "lp_keys": "↑ ↓ mou · Retorn tria · Esc tanca",
+    "lp_none": "Cap llengua no coincideix amb «{q}».",
+    "sug_text": "Aquesta pàgina també està disponible en valencià.",
+    "sug_btn": "Llig en valencià",
+    "sug_close": "Tanca"
+  }
+}

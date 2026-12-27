@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Evidențiere",
+    "ToggleLabel": "Evidențiere",
+    "ToggleTip": "Evidențiază rândul și coloana celulei active. Faceți clic pentru a o activa sau dezactiva.",
+    "ColorLabel": "Culoare",
+    "ColorTip": "Alegeți culoarea evidențierii.",
+    "MoreColors": "Mai multe culori...",
+    "OpacityLabel": "Opacitate",
+    "ModeLabel": "Afișare",
+    "ShortcutLabel": "Comandă rapidă (Ctrl+Shift+Q)",
+    "ShortcutTip": "Când este activată, Ctrl+Shift+Q activează sau dezactivează evidențierea. Lăsați-o dezactivată dacă o altă comandă folosește aceste taste.",
+    "AutoUpdateLabel": "Actualizare automată",
+    "AutoUpdateTip": "Când este activată, verifică o dată pe zi pe GitHub dacă există o versiune nouă. O versiune cu semnătură validă este descărcată și intră în vigoare la următoarea pornire a Excel.",
+    "UpdatePending": "Versiunea v{0} este instalată și intră în vigoare la următoarea pornire a Excel.",
+    "VersionLine": "Versiune instalată: v{0}",
+    "ResetLabel": "Resetare",
+    "ResetTip": "Restabilește culoarea, opacitatea și afișarea implicite.",
+    "ModeBoth": "Rând și coloană",
+    "ModeRow": "Doar rândul",
+    "ModeColumn": "Doar coloana",
+    "Opacity": [
+      "Slabă",
+      "Normală (Excel)",
+      "Puternică",
+      "Foarte puternică"
+    ],
+    "Color": [
+      "Verde (Excel)",
+      "Albastru",
+      "Turcoaz",
+      "Mov",
+      "Roz",
+      "Roșu",
+      "Portocaliu",
+      "Galben"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – program de completare gratuit pentru Excel care evidențiază rândul și coloana celulei active",
+    "description": "FocusCell este un program de completare gratuit și open source pentru Excel care evidențiază rândul și coloana celulei active (o cruce de ochire). Mai rapid decât funcția încorporată din Excel. Excel 2007–365, 32/64 biți, Windows.",
+    "og_title": "FocusCell – evidențiați rândul și coloana active în Excel",
+    "og_desc": "Program de completare gratuit și open source pentru Excel. Mai rapid decât funcția încorporată din Excel. Excel 2007–365, 32/64 biți.",
+    "ld_desc": "Program de completare gratuit și open source pentru Excel care evidențiază rândul și coloana celulei active.",
+    "home": "Pagina de pornire FocusCell",
+    "sections": "Secțiuni",
+    "nav": [
+      "Comparație",
+      "De ce",
+      "Instalare",
+      "Întrebări"
+    ],
+    "lang": "Limbă",
+    "other": "Altele",
+    "theme": "Comutați la modul luminos",
+    "theme_dark": "Comutați la modul întunecat",
+    "dl": "Descărcare",
+    "chip": "Program de completare gratuit pentru Excel",
+    "h1": "Nu mai pierdeți niciodată rândul.",
+    "lead": "FocusCell evidențiază rândul și coloana celulei selectate. Încercați în foaie: faceți clic pe o celulă sau folosiți tastele săgeată.",
+    "cta": "Descărcați FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 și 64 de biți · licență MIT",
+    "hl": "Evidențiere activă",
+    "hl_off": "Evidențiere inactivă",
+    "color": "Culoare",
+    "colors": [
+      "Verde",
+      "Albastru",
+      "Portocaliu",
+      "Roz",
+      "Mov"
+    ],
+    "opacity": "Opacitate",
+    "ops": [
+      "Ușoară",
+      "Normală",
+      "Puternică"
+    ],
+    "show": "Afișare",
+    "modes": [
+      "Ambele",
+      "Rând",
+      "Coloană"
+    ],
+    "sheet": "Foaie de probă: deplasați-vă cu tastele săgeată",
+    "note": "Demonstrație live. Programul de completare real face același lucru în grila Excel.",
+    "H": [
+      "Luna",
+      "Regiune",
+      "Produs",
+      "Buc.",
+      "Preț lei",
+      "Vânzări lei",
+      "Țintă lei",
+      "Realizat %"
+    ],
+    "months": [
+      "ian.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "mai",
+      "iun."
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "Vest",
+      "south": "Sud",
+      "central": "Centru",
+      "east": "Est",
+      "northeast": "Nord-Est",
+      "southwest": "Sud-Vest"
+    },
+    "products": {
+      "notebook": "Caiet",
+      "pen": "Pix",
+      "folder": "Dosar",
+      "planner": "Agendă"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Încetinit · 10×",
+    "race_h": "Se selectează aceleași celule. Care evidențiază primul?",
+    "race_p": "FocusCell, în stânga, evidențiază în 12 ms; funcția încorporată din Excel, în dreapta, în 35 ms. Comparația rulează de 10 ori mai încet ca să se vadă diferența.",
+    "excel": "Funcția încorporată din Excel",
+    "race_fine": "Timpi mediani măsurați, Excel 365 (64 de biți). Cele mai lente 10%: FocusCell 19 ms, Excel 48 ms. În repaus, FocusCell folosește circa 16 ms de procesor la fiecare 10 secunde.",
+    "why": [
+      [
+        "0",
+        "reguli adăugate în fișier",
+        "Evidențierea se desenează pe un strat separat, deasupra celulelor. Nu se adaugă formatare, formatare condiționată sau macrocomenzi, iar istoricul Anulare rămâne intact."
+      ],
+      [
+        "1×",
+        "Instalați și uitați",
+        "Pornește și se închide odată cu Excel. Versiunile noi se instalează singure după verificarea semnăturii digitale."
+      ],
+      [
+        "2007",
+        "până la 365, orice Excel",
+        "Funcționează în Excel pe 32 și 64 de biți în Windows. Interfața urmează limba Excel în 105 limbi, iar tot codul este deschis."
+      ]
+    ],
+    "inst_h": "Instalat în două minute.",
+    "steps": [
+      [
+        "Descărcați",
+        "FocusCell64.xll pentru Office pe 64 de biți, FocusCell32.xll pentru 32 de biți."
+      ],
+      [
+        "Mutați-l într-un folder permanent",
+        "Excel încarcă programul de completare de acolo la fiecare pornire."
+      ],
+      [
+        "Deblocați-l",
+        "Clic dreapta → Proprietăți → Deblocare."
+      ],
+      [
+        "Adăugați-l în Excel",
+        "Fișier → Opțiuni → Programe de completare → Salt… → Răsfoire."
+      ],
+      [
+        "Rămâneți concentrat.",
+        "Deschideți orice registru de lucru: rândul și coloana sunt mereu la vedere."
+      ]
+    ],
+    "cta_h": "Gata cu „pe ce rând eram?”",
+    "cta_b": "Descărcați gratuit",
+    "faq_h": "Întrebări frecvente",
+    "faq_a": "Întrebare",
+    "faq_b": "Răspuns",
+    "faq_hint": "Faceți clic pe un rând pentru a citi răspunsul.",
+    "faq": [
+      [
+        "Cum evidențiez rândul și coloana active în Excel?",
+        "Instalați FocusCell ca mai sus. Evidențiază rândul și coloana celulei selectate în orice registru de lucru, fără a modifica fișierul. Excel 365 are și o funcție încorporată în fila Vizualizare; FocusCell este mai rapid și funcționează și în Excel 2007–2021."
+      ],
+      [
+        "Este gratuit?",
+        "Da. FocusCell este gratuit și open source, sub licența MIT."
+      ],
+      [
+        "Îmi modifică registrul de lucru?",
+        "Nu. Nu se scrie nimic în fișier: nici formatare, nici formatare condiționată, nici nume, nici VBA. Istoricul Anulare se păstrează."
+      ],
+      [
+        "Ce versiuni de Excel sunt acceptate?",
+        "Excel pentru Windows 2007 și versiunile ulterioare, inclusiv Microsoft 365, pe 32 și 64 de biți. Excel pentru Mac, Excel pentru web și WPS Office nu sunt acceptate."
+      ],
+      [
+        "Actualizarea automată este sigură?",
+        "Fiecare versiune este semnată cu o cheie păstrată doar pe computerul dezvoltatorului. Un fișier cu semnătură greșită nu se instalează niciodată, iar programul nu revine niciodată la o versiune mai veche. De la GitHub se cere doar numărul celei mai noi versiuni; nu se trimite nimic despre dvs."
+      ],
+      [
+        "Care este o alternativă gratuită la Aspectul de citire Kutools sau la LocalizeXL?",
+        "FocusCell este o alternativă gratuită și open source la Aspectul de citire (Reading Layout) din Kutools for Excel, la LocalizeXL și la ZenCel pentru evidențierea rândului și coloanei celulei active."
+      ],
+      [
+        "Cum îl dezinstalez?",
+        "Fișier → Opțiuni → Programe de completare → Programe de completare Excel → Salt, debifați FocusCell, apoi ștergeți fișierul."
+      ]
+    ],
+    "foot": [
+      "Licență MIT, open source",
+      "Cod sursă",
+      "Versiuni",
+      "Raportați o eroare"
+    ],
+    "lp_title": "Alegeți limba",
+    "lp_search": "Căutați o limbă…",
+    "lp_close": "Închidere",
+    "lp_cols": [
+      "Nume propriu",
+      "Limbă",
+      "Cod"
+    ],
+    "lp_count": "{n} din {total} limbi",
+    "lp_keys": "↑ ↓ mutare · Enter alegere · Esc închidere",
+    "lp_none": "Nicio limbă nu se potrivește cu „{q}”.",
+    "sug_text": "Această pagină este disponibilă și în limba română.",
+    "sug_btn": "Citiți în română",
+    "sug_close": "Închidere"
+  }
+}

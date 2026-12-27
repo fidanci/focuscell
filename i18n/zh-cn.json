@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "突出显示",
+    "ToggleLabel": "突出显示",
+    "ToggleTip": "突出显示活动单元格所在的行和列。单击可打开或关闭。",
+    "ColorLabel": "颜色",
+    "ColorTip": "选择突出显示的颜色。",
+    "MoreColors": "其他颜色...",
+    "OpacityLabel": "不透明度",
+    "ModeLabel": "显示",
+    "ShortcutLabel": "快捷键 (Ctrl+Shift+Q)",
+    "ShortcutTip": "启用后，按 Ctrl+Shift+Q 可打开或关闭突出显示。如果其他命令使用这些键，请不要启用。",
+    "AutoUpdateLabel": "自动更新",
+    "AutoUpdateTip": "启用后，每天在 GitHub 上检查一次新版本。签名验证通过的新版本会被下载，并在下次启动 Excel 时生效。",
+    "UpdatePending": "v{0} 已安装，将在下次启动 Excel 时生效。",
+    "VersionLine": "已安装版本: v{0}",
+    "ResetLabel": "重置",
+    "ResetTip": "恢复默认的颜色、不透明度和显示方式。",
+    "ModeBoth": "行和列",
+    "ModeRow": "仅行",
+    "ModeColumn": "仅列",
+    "Opacity": [
+      "浅",
+      "正常 (Excel)",
+      "深",
+      "很深"
+    ],
+    "Color": [
+      "绿色 (Excel)",
+      "蓝色",
+      "青色",
+      "紫色",
+      "粉色",
+      "红色",
+      "橙色",
+      "黄色"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – 免费 Excel 加载项，突出显示活动单元格所在的行和列",
+    "description": "FocusCell 是一款免费开源的 Excel 加载项，可突出显示活动单元格所在的行和列（十字准线）。比 Excel 内置功能更快。支持 Excel 2007–365，32/64 位，Windows。",
+    "og_title": "FocusCell – 在 Excel 中突出显示活动行和列",
+    "og_desc": "免费开源的 Excel 加载项。比 Excel 内置功能更快。Excel 2007–365，32/64 位。",
+    "ld_desc": "免费开源的 Excel 加载项，突出显示活动单元格所在的行和列。",
+    "home": "FocusCell 首页",
+    "sections": "栏目",
+    "nav": [
+      "对比",
+      "优势",
+      "安装",
+      "常见问题"
+    ],
+    "lang": "语言",
+    "other": "更多",
+    "theme": "切换到浅色模式",
+    "theme_dark": "切换到深色模式",
+    "dl": "下载",
+    "chip": "免费 Excel 加载项",
+    "h1": "再也不会看错行。",
+    "lead": "FocusCell 会突出显示所选单元格的行和列。在旁边的表格里试试：单击单元格或使用方向键。",
+    "cta": "下载 FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 位和 64 位 · MIT 许可证",
+    "hl": "突出显示：开",
+    "hl_off": "突出显示：关",
+    "color": "颜色",
+    "colors": [
+      "绿色",
+      "蓝色",
+      "橙色",
+      "粉色",
+      "紫色"
+    ],
+    "opacity": "不透明度",
+    "ops": [
+      "浅",
+      "正常",
+      "深"
+    ],
+    "show": "显示",
+    "modes": [
+      "行和列",
+      "行",
+      "列"
+    ],
+    "sheet": "示例表格：使用方向键移动",
+    "note": "实时演示。真正的加载项在 Excel 网格中效果相同。",
+    "H": [
+      "月份",
+      "地区",
+      "产品",
+      "数量",
+      "单价 ¥",
+      "销售额 ¥",
+      "目标 ¥",
+      "完成 %"
+    ],
+    "months": [
+      "1月",
+      "2月",
+      "3月",
+      "4月",
+      "5月",
+      "6月"
+    ],
+    "regions": {
+      "north": "华北",
+      "west": "西部",
+      "south": "华南",
+      "central": "华中",
+      "east": "华东",
+      "northeast": "东北",
+      "southwest": "西南"
+    },
+    "products": {
+      "notebook": "笔记本",
+      "pen": "钢笔",
+      "folder": "文件夹",
+      "planner": "记事本"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "慢动作 · 10×",
+    "race_h": "选择相同的单元格。哪一边先突出显示？",
+    "race_p": "左侧 FocusCell 用 12 毫秒完成突出显示，右侧 Excel 内置功能用 35 毫秒。对比放慢了 10 倍，让差距清晰可见。",
+    "excel": "Excel 内置功能",
+    "race_fine": "实测中位数，Excel 365（64 位）。最慢的 10%：FocusCell 19 毫秒，Excel 48 毫秒。空闲时 FocusCell 每 10 秒约占用 16 毫秒 CPU 时间。",
+    "why": [
+      [
+        "0",
+        "条规则写入文件",
+        "突出显示绘制在单元格上方的独立图层上。不添加任何格式、条件格式或宏，撤消历史保持不变。"
+      ],
+      [
+        "1×",
+        "装好就不用管",
+        "随 Excel 启动和关闭。新版本在验证数字签名后自动安装。"
+      ],
+      [
+        "2007",
+        "到 365，所有 Excel",
+        "支持 Windows 上的 32 位和 64 位 Excel。界面跟随 Excel 语言，支持 105 种语言，全部代码开源。"
+      ]
+    ],
+    "inst_h": "两分钟完成安装。",
+    "steps": [
+      [
+        "下载",
+        "64 位 Office 用 FocusCell64.xll，32 位用 FocusCell32.xll。"
+      ],
+      [
+        "放到固定文件夹",
+        "Excel 每次启动都会从这里加载加载项。"
+      ],
+      [
+        "解除锁定",
+        "右键 → 属性 → 解除锁定。"
+      ],
+      [
+        "添加到 Excel",
+        "文件 → 选项 → 加载项 → 转到… → 浏览。"
+      ],
+      [
+        "专注不再丢失。",
+        "打开任意工作簿：所在的行和列始终一目了然。"
+      ]
+    ],
+    "cta_h": "再也不用问“我刚才在哪一行？”",
+    "cta_b": "免费下载",
+    "faq_h": "常见问题",
+    "faq_a": "问题",
+    "faq_b": "解答",
+    "faq_hint": "单击一行即可查看解答。",
+    "faq": [
+      [
+        "如何在 Excel 中突出显示活动行和列？",
+        "按上面的步骤安装 FocusCell。它会在所有工作簿中突出显示所选单元格的行和列，且不修改文件。Excel 365 的“视图”选项卡中也有内置功能；FocusCell 更快，并且也支持 Excel 2007–2021。"
+      ],
+      [
+        "免费吗？",
+        "是的。FocusCell 免费且开源，采用 MIT 许可证。"
+      ],
+      [
+        "会修改我的工作簿吗？",
+        "不会。文件中不会写入任何内容：没有格式、条件格式、名称或 VBA。撤消历史会保留。"
+      ],
+      [
+        "支持哪些 Excel 版本？",
+        "Windows 版 Excel 2007 及更高版本，包括 Microsoft 365，32 位和 64 位均可。不支持 Mac 版 Excel、Excel 网页版和 WPS Office。"
+      ],
+      [
+        "自动更新安全吗？",
+        "每个版本都用只保存在开发者电脑上的密钥签名。签名不符的文件绝不会安装，加载项也绝不会退回旧版本。只向 GitHub 查询最新版本号，不会发送任何关于你的信息。"
+      ],
+      [
+        "Kutools 阅读布局或 LocalizeXL 有免费替代品吗？",
+        "FocusCell 是 Kutools for Excel 阅读布局（Reading Layout）、LocalizeXL 和 ZenCel 的免费开源替代品，用于突出显示活动单元格的行和列。"
+      ],
+      [
+        "如何卸载？",
+        "文件 → 选项 → 加载项 → Excel 加载项 → 转到，取消勾选 FocusCell，然后删除文件。"
+      ]
+    ],
+    "foot": [
+      "MIT 许可证，开源",
+      "源代码",
+      "版本",
+      "报告问题"
+    ],
+    "lp_title": "选择语言",
+    "lp_search": "搜索语言…",
+    "lp_close": "关闭",
+    "lp_cols": [
+      "本地名称",
+      "语言",
+      "代码"
+    ],
+    "lp_count": "{total} 种语言中的 {n} 种",
+    "lp_keys": "↑ ↓ 移动 · Enter 选择 · Esc 关闭",
+    "lp_none": "没有与“{q}”匹配的语言。",
+    "sug_text": "本页面也有简体中文版。",
+    "sug_btn": "阅读简体中文版",
+    "sug_close": "关闭"
+  }
+}

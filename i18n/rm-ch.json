@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Accentuaziun",
+    "ToggleLabel": "Accentuar",
+    "ToggleTip": "Accentuescha la lingia e la colonna da la cella activa. Cliccai per l'activar u deactivar.",
+    "ColorLabel": "Colur",
+    "ColorTip": "Tscherni la colur da l'accentuaziun.",
+    "MoreColors": "Ulteriuras colurs...",
+    "OpacityLabel": "Opacitad",
+    "ModeLabel": "Mussar",
+    "ShortcutLabel": "Cumbinaziun da tastas (Ctrl+Shift+Q)",
+    "ShortcutTip": "Sche activà, activescha u deactivescha Ctrl+Shift+Q l'accentuaziun. Laschai deactivà, sch'in auter cumond utilisescha questas tastas.",
+    "AutoUpdateLabel": "Actualisar automaticamain",
+    "AutoUpdateTip": "Sche activà, vegni controllà ina giada al di sin GitHub, sch'i dat ina nova versiun. Ina versiun cun ina signatura valida vegn chargiada giu ed entra en vigur la proxima giada che Excel vegn avià.",
+    "UpdatePending": "La v{0} è installada ed entra en vigur la proxima giada che Excel vegn avià.",
+    "VersionLine": "Versiun installada: v{0}",
+    "ResetLabel": "Reinizialisar",
+    "ResetTip": "Restaurescha la colur, l'opacitad e la vista da standard.",
+    "ModeBoth": "Lingia e colonna",
+    "ModeRow": "Mo lingia",
+    "ModeColumn": "Mo colonna",
+    "Opacity": [
+      "Levs",
+      "Normal (Excel)",
+      "Ferm",
+      "Fitg ferm"
+    ],
+    "Color": [
+      "Verd (Excel)",
+      "Blau",
+      "Turchis",
+      "Violet",
+      "Rosa",
+      "Cotschen",
+      "Oransch",
+      "Mellen"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – add-in gratuit per Excel che marca la lingia e la colonna da la cellula activa",
+    "description": "FocusCell è in add-in gratuit ed open source per Excel che marca la lingia e la colonna (crusch) da la cellula activa. Pli svelt che la funcziun integrada dad Excel. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – marcar la lingia e la colonna activa en Excel",
+    "og_desc": "Add-in gratuit ed open source per Excel. Pli svelt che la funcziun integrada dad Excel. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Add-in gratuit ed open source per Excel che marca la lingia e la colonna da la cellula activa.",
+    "home": "Pagina principala da FocusCell",
+    "sections": "Secziuns",
+    "nav": [
+      "Cumparegliaziun",
+      "Pertge",
+      "Installar",
+      "Dumondas"
+    ],
+    "lang": "Lingua",
+    "other": "Autras",
+    "theme": "Midar al modus cler",
+    "theme_dark": "Midar al modus stgir",
+    "dl": "Telechargiar",
+    "chip": "Add-in gratuit per Excel",
+    "h1": "Mai pli perder la lingia.",
+    "lead": "FocusCell marca la lingia e la colonna da la cellula tschernida. Empruvai sin la tabella: cliccai sin ina cellula u duvrai las tastas da frizza.",
+    "cta": "Telechargiar FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 e 64 bit · Licenza MIT",
+    "hl": "Marcar activà",
+    "hl_off": "Marcar deactivà",
+    "color": "Colur",
+    "colors": [
+      "Verd",
+      "Blau",
+      "Oransch",
+      "Rosa",
+      "Violet"
+    ],
+    "opacity": "Opacitad",
+    "ops": [
+      "Lev",
+      "Normal",
+      "Ferm"
+    ],
+    "show": "Mussar",
+    "modes": [
+      "Omadus",
+      "Lingia",
+      "Colonna"
+    ],
+    "sheet": "Tabella d'exempel: sa mover cun las tastas da frizza",
+    "note": "Demo live. L'add-in vair fa il medem en la rait dad Excel.",
+    "H": [
+      "Mais",
+      "Regiun",
+      "Product",
+      "Dumber",
+      "Pretsch CHF",
+      "Vendita CHF",
+      "Finamira CHF",
+      "Effectiv %"
+    ],
+    "months": [
+      "schan.",
+      "fav.",
+      "mars",
+      "avr.",
+      "matg",
+      "zercl."
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "Vest",
+      "south": "Sid",
+      "central": "Center",
+      "east": "Ost",
+      "northeast": "Nordost",
+      "southwest": "Sidvest"
+    },
+    "products": {
+      "notebook": "Carnet",
+      "pen": "Pigna",
+      "folder": "Mappa",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ".",
+      "grp": "’"
+    },
+    "eyebrow": "Plaun · 10×",
+    "race_h": "Las medemas cellulas vegnan tschernidas. Tgi marca l'emprim?",
+    "race_p": "A sanestra marca FocusCell en 12 ms, a dretga la funcziun integrada dad Excel en 35 ms. La cumparegliaziun va 10 giadas pli plaun, per che la differenza sa vesia.",
+    "excel": "Funcziun integrada dad Excel",
+    "race_fine": "Temps medians mesirads, Excel 365 (64 bit). Ils 10 % ils pli plauns: FocusCell 19 ms, Excel 48 ms. En pausa dovra FocusCell var 16 ms CPU mintga 10 secundas.",
+    "why": [
+      [
+        "0",
+        "reglas en Vossa datoteca",
+        "La marcaziun vegn dissegnada sin in nivel separà sur las cellulas. Nagin format, nagin format cundiziunal e nagin macro na vegn agiuntà, e l'istorgia da Revocar resta intacta."
+      ],
+      [
+        "1×",
+        "Installar ed emblidar",
+        "Cumenza e serra cun Excel. Novas versiuns s'installeschan sezzas suenter la controlla da la suttascripziun digitala."
+      ],
+      [
+        "2007",
+        "fin 365, mintga Excel",
+        "Funcziunescha en Excel da 32 e 64 bit sin Windows. L'interfatscha suonda la lingua dad Excel en 105 linguas, e tut il code è avert."
+      ]
+    ],
+    "inst_h": "Installà en duas minutas.",
+    "steps": [
+      [
+        "Telechargiar",
+        "FocusCell64.xll per Office da 64 bit, FocusCell32.xll per 32 bit."
+      ],
+      [
+        "Spustar en in ordinatur fix",
+        "Excel chargia l'add-in da là mintga giada ch'el cumenza."
+      ],
+      [
+        "Debloccar",
+        "Clic dretg → Proprietads → Debloccar."
+      ],
+      [
+        "Agiuntar ad Excel",
+        "Datoteca → Opziuns → Add-ins → Ir… → Tschertgar."
+      ],
+      [
+        "Vossa concentraziun resta.",
+        "Avri tge cudesch da lavur che Vus vulais: Vossa lingia e Vossa colonna èn adina visiblas."
+      ]
+    ],
+    "cta_h": "Mai pli «en tge lingia era jau?»",
+    "cta_b": "Telechargiar gratuitamain",
+    "faq_h": "Dumondas frequentas",
+    "faq_a": "Dumonda",
+    "faq_b": "Resposta",
+    "faq_hint": "Cliccai sin ina lingia per leger la resposta.",
+    "faq": [
+      [
+        "Co marcar la lingia e la colonna activa en Excel?",
+        "Installai FocusCell sco mussà survart. El marca la lingia e la colonna da la cellula tschernida en mintga cudesch da lavur senza midar la datoteca. Excel 365 ha er ina funcziun integrada sin il register Vista; FocusCell è pli svelt e funcziunescha er en Excel 2007–2021."
+      ],
+      [
+        "È quai gratuit?",
+        "Gea. FocusCell è gratuit ed open source sut la licenza MIT."
+      ],
+      [
+        "Mida quai mes cudesch da lavur?",
+        "Na. Nagut na vegn scrit en la datoteca: nagin format, nagin format cundiziunal, nagins nums, nagin VBA. L'istorgia da Revocar vegn mantegnida."
+      ],
+      [
+        "Tge versiuns dad Excel vegnan sustegnidas?",
+        "Excel per Windows 2007 e pli nov, inclus Microsoft 365, 32 e 64 bit. Excel per Mac, Excel per il web e WPS Office na vegnan betg sustegnids."
+      ],
+      [
+        "È l'actualisaziun automatica segira?",
+        "Mintga versiun vegn suttascritta cun ina clav che sa chatta mo sin il computer dal sviluppader. Ina datoteca cun ina suttascripziun fallada na vegn mai installada, e l'add-in na returna mai ad ina versiun pli veglia. Tar GitHub vegn dumandà mo il numer da l'ultima versiun; nagut davart Vus na vegn tramess."
+      ],
+      [
+        "Tge è in'alternativa gratuita al Reading Layout da Kutools u a LocalizeXL?",
+        "FocusCell è in'alternativa gratuita ed open source al Reading Layout da Kutools for Excel, a LocalizeXL ed a ZenCel per marcar la lingia e la colonna da la cellula activa."
+      ],
+      [
+        "Co deinstallar el?",
+        "Datoteca → Opziuns → Add-ins → Add-ins dad Excel → Ir, allontanar il crutschet da FocusCell, lura stizzar la datoteca."
+      ]
+    ],
+    "foot": [
+      "Licenza MIT, open source",
+      "Code da funtauna",
+      "Versiuns",
+      "Annunziar in sbagl"
+    ],
+    "lp_title": "Tscherner la lingua",
+    "lp_search": "Tschertgar ina lingua…",
+    "lp_close": "Serrar",
+    "lp_cols": [
+      "Num original",
+      "Lingua",
+      "Code"
+    ],
+    "lp_count": "{n} da {total} linguas",
+    "lp_keys": "↑ ↓ mover · Enter tscherner · Esc serrar",
+    "lp_none": "Nagina lingua na correspunda a «{q}».",
+    "sug_text": "Questa pagina è er disponibla en rumantsch.",
+    "sug_btn": "Leger en rumantsch",
+    "sug_close": "Serrar"
+  }
+}

@@ -1,0 +1,227 @@
+{
+ "addin": {
+  "GroupHighlight": "Soillseachadh",
+  "ToggleLabel": "Soillsich",
+  "ToggleTip": "Soillsichidh e sreath is colbh na cealla gnìomhaich. Briog gus a chur air no dheth.",
+  "ColorLabel": "Dath",
+  "ColorTip": "Tagh dath an t-soillseachaidh.",
+  "MoreColors": "Barrachd dhathan...",
+  "OpacityLabel": "Trìd-dhoilleireachd",
+  "ModeLabel": "Seall",
+  "ShortcutLabel": "Ath-ghoirid (Ctrl+Shift+Q)",
+  "ShortcutTip": "Nuair a bhios e air, cuiridh Ctrl+Shift+Q an soillseachadh air no dheth. Fàg dheth e ma chleachdas àithne eile na h-iuchraichean seo.",
+  "AutoUpdateLabel": "Ùraich gu fèin-obrachail",
+  "AutoUpdateTip": "Nuair a bhios e air, thèid sùil a thoirt air GitHub airson tionndadh ùr uair san latha. Thèid tionndadh le soidhneadh dligheach a luchdadh a-nuas agus thig e gu buil an ath-thuras a thòisicheas Excel.",
+  "UpdatePending": "Chaidh v{0} a stàladh agus thig e gu buil an ath-thuras a thòisicheas Excel.",
+  "VersionLine": "Tionndadh stàlaichte: v{0}",
+  "ResetLabel": "Ath-shuidhich",
+  "ResetTip": "Aisigidh e an dath, an trìd-dhoilleireachd agus an sealladh bunaiteach.",
+  "ModeBoth": "Sreath is colbh",
+  "ModeRow": "Sreath a-mhàin",
+  "ModeColumn": "Colbh a-mhàin",
+  "Opacity": [
+   "Aotrom",
+   "Àbhaisteach (Excel)",
+   "Làidir",
+   "Glè làidir"
+  ],
+  "Color": [
+   "Uaine (Excel)",
+   "Gorm",
+   "Gormghlas",
+   "Purpaidh",
+   "Pinc",
+   "Dearg",
+   "Orains",
+   "Buidhe"
+  ]
+ },
+ "site": {
+  "title": "FocusCell – tuilleadan Excel an-asgaidh a nì soilleireachadh air sreath is colbh na cealla gnìomhaich",
+  "description": "'S e tuilleadan Excel le còd fosgailte an-asgaidh a th' ann am FocusCell a nì soilleireachadh air sreath is colbh na cealla gnìomhaich (crois-chuimse). Nas luaithe na an gleus togte ann an Excel. Excel 2007–365, 32/64-biod, Windows.",
+  "og_title": "FocusCell – soilleirich an t-sreath 's an colbh gnìomhach ann an Excel",
+  "og_desc": "Tuilleadan Excel le còd fosgailte an-asgaidh. Nas luaithe na an gleus togte ann an Excel. Excel 2007–365, 32/64-biod.",
+  "ld_desc": "Tuilleadan Excel le còd fosgailte an-asgaidh a nì soilleireachadh air sreath is colbh na cealla gnìomhaich.",
+  "home": "Duilleag-dhachaigh FocusCell",
+  "sections": "Earrannan",
+  "nav": [
+   "Coimeas",
+   "Carson",
+   "Stàladh",
+   "Ceistean"
+  ],
+  "lang": "Cànan",
+  "other": "Feadhainn eile",
+  "theme": "Gearr leum gun mhodh soilleir",
+  "theme_dark": "Gearr leum gun mhodh dorcha",
+  "dl": "Luchdaich a-nuas",
+  "chip": "Tuilleadan an-asgaidh airson Excel",
+  "h1": "Na caill an t-sreath a-chaoidh tuilleadh.",
+  "lead": "Nì FocusCell soilleireachadh air sreath is colbh na cealla a thagh thu. Feuch e air an duilleag: briog air cealla no cleachd na h-iuchraichean saighde.",
+  "cta": "Luchdaich a-nuas FocusCell",
+  "meta1": "Windows · Excel 2007–365",
+  "meta2": "32 is 64-biod · ceadachas MIT",
+  "hl": "Soilleireachadh air",
+  "hl_off": "Soilleireachadh dheth",
+  "color": "Dath",
+  "colors": [
+   "Uaine",
+   "Gorm",
+   "Orains",
+   "Pinc",
+   "Purpaidh"
+  ],
+  "opacity": "Neo-thrìd-shoilleireachd",
+  "ops": [
+   "Aotrom",
+   "Àbhaisteach",
+   "Làidir"
+  ],
+  "show": "Seall",
+  "modes": [
+   "Gach cuid",
+   "Sreath",
+   "Colbh"
+  ],
+  "sheet": "Duilleag eisimpleir: gluais leis na h-iuchraichean saighde",
+  "note": "Taisbeanadh beò. Nì an tuilleadan fhèin an aon rud ann an griod Excel.",
+  "H": [
+   "Mìos",
+   "Roinn",
+   "Bathar",
+   "Àireamh",
+   "Prìs £",
+   "Reic £",
+   "Targaid £",
+   "Fìor %"
+  ],
+  "months": [
+   "Faoi",
+   "Gearr",
+   "Màrt",
+   "Gibl",
+   "Cèit",
+   "Ògmh"
+  ],
+  "regions": {
+   "north": "Tuath",
+   "west": "Iar",
+   "south": "Deas",
+   "central": "Meadhan",
+   "east": "Ear",
+   "northeast": "Ear-thuath",
+   "southwest": "Iar-dheas"
+  },
+  "products": {
+   "notebook": "Leabhar-notaichean",
+   "pen": "Peann",
+   "folder": "Pasgan",
+   "planner": "Leabhar-latha"
+  },
+  "num": {
+   "dec": ".",
+   "grp": ","
+  },
+  "eyebrow": "Gluasad slaodach · 10×",
+  "race_h": "Thèid na h-aon cheallan a thaghadh. Cò am fear a nì soilleireachadh an toiseach?",
+  "race_p": "Nì FocusCell air an taobh chlì soilleireachadh ann an 12 ms, an gleus togte aig Excel air an taobh deas ann an 35 ms. Tha an coimeas 10 tursan nas slaodaiche ach am faic thu an diofar.",
+  "excel": "Gleus togte Excel",
+  "race_fine": "Amannan meadhanach a chaidh a thomhas, Excel 365 (64-biod). An 10% as slaodaiche: FocusCell 19 ms, Excel 48 ms. Nuair a bhios e na thàmh, cleachdaidh FocusCell mu 16 ms den phròiseasar gach 10 diogan.",
+  "why": [
+   [
+    "0",
+    "riaghailtean san fhaidhle agad",
+    "Thèid an soilleireachadh a tharraing air sreath fa leth os cionn nan ceallan. Cha tèid fòrmatadh, fòrmatadh cumhach no macro a chur ris, agus mairidh an eachdraidh Neo-dhèan slàn."
+   ],
+   [
+    "1×",
+    "Stàlaich is dìochuimhnich",
+    "Tòisichidh is dùinidh e còmhla ri Excel. Stàlaichidh tionndaidhean ùra iad fhèin às dèidh sgrùdadh air an soidhneadh digiteach."
+   ],
+   [
+    "2007",
+    "gu 365, Excel sam bith",
+    "Obraichidh e ann an Excel 32 is 64-biod air Windows. Leanaidh an eadar-aghaidh cànan Excel ann an 105 cànain, agus tha an còd gu lèir fosgailte."
+   ]
+  ],
+  "inst_h": "Stàlaichte ann an dà mhionaid.",
+  "steps": [
+   [
+    "Luchdaich a-nuas",
+    "FocusCell64.xll airson Office 64-biod, FocusCell32.xll airson 32-biod."
+   ],
+   [
+    "Gluais gu pasgan buan",
+    "Luchdaichidh Excel an tuilleadan às a sin gach turas a thòisicheas e."
+   ],
+   [
+    "Thoir am bacadh dheth",
+    "Briog deas → Feartan → Thoir am bacadh dheth."
+   ],
+   [
+    "Cuir ri Excel",
+    "Faidhle → Roghainnean → Tuilleadain → Rach… → Brabhsaich."
+   ],
+   [
+    "Cumaidh tu d' aire.",
+    "Fosgail leabhar-obrach sam bith: bidh an t-sreath 's an colbh agad ri am faicinn an-còmhnaidh."
+   ]
+  ],
+  "cta_h": "Gun „dè an t-sreath air an robh mi?” tuilleadh",
+  "cta_b": "Luchdaich a-nuas an-asgaidh",
+  "faq_h": "Ceistean cumanta",
+  "faq_a": "Ceist",
+  "faq_b": "Freagairt",
+  "faq_hint": "Briog air sreath gus an fhreagairt a leughadh.",
+  "faq": [
+   [
+    "Ciamar a nì mi soilleireachadh air an t-sreath 's an colbh ghnìomhach ann an Excel?",
+    "Stàlaich FocusCell mar a chithear gu h-àrd. Nì e soilleireachadh air sreath is colbh na cealla a thagh thu anns gach leabhar-obrach gun am faidhle atharrachadh. Tha gleus togte aig Excel 365 air an taba Sealladh cuideachd; tha FocusCell nas luaithe agus obraichidh e ann an Excel 2007–2021 cuideachd."
+   ],
+   [
+    "A bheil e an-asgaidh?",
+    "Tha. Tha FocusCell an-asgaidh 's le còd fosgailte fo cheadachas MIT."
+   ],
+   [
+    "An atharraich e an leabhar-obrach agam?",
+    "Cha atharraich. Cha tèid càil a sgrìobhadh dhan fhaidhle: gun fhòrmatadh, fòrmatadh cumhach, ainmean no VBA. Glèidhear an eachdraidh Neo-dhèan."
+   ],
+   [
+    "Dè na tionndaidhean de dh'Excel ris a bheil taic?",
+    "Excel airson Windows 2007 is nas ùire, Microsoft 365 na bhroinn, 32 is 64-biod. Chan eil taic ri Excel airson Mac, Excel airson an lìn no WPS Office."
+   ],
+   [
+    "A bheil an t-ùrachadh fèin-obrachail sàbhailte?",
+    "Thèid gach tionndadh a shoidhneadh le iuchair nach eil ach air coimpiutair an luchd-leasachaidh. Cha tèid faidhle le soidhneadh ceàrr a stàladh a-chaoidh, agus cha till an tuilleadan gu tionndadh nas sine a-chaoidh. Chan iarrar air GitHub ach àireamh an tionndaidh as ùire; cha tèid càil mud dheidhinn a chur."
+   ],
+   [
+    "Dè an roghainn eile an-asgaidh an àite Co-dhealbhachd Leughaidh Kutools no LocalizeXL?",
+    "'S e roghainn eile le còd fosgailte an-asgaidh a th' ann am FocusCell an àite Co-dhealbhachd Leughaidh (Reading Layout) Kutools for Excel, LocalizeXL agus ZenCel airson sreath is colbh na cealla gnìomhaich a shoilleireachadh."
+   ],
+   [
+    "Ciamar a dhì-stàlaicheas mi e?",
+    "Faidhle → Roghainnean → Tuilleadain → Tuilleadain Excel → Rach, thoir a' chromag far FocusCell agus sguab às am faidhle an uairsin."
+   ]
+  ],
+  "foot": [
+   "Ceadachas MIT, còd fosgailte",
+   "Còd tùsail",
+   "Tionndaidhean",
+   "Dèan aithris air buga"
+  ],
+  "lp_title": "Tagh cànan",
+  "lp_search": "Lorg cànan…",
+  "lp_close": "Dùin",
+  "lp_cols": [
+   "Ainm dùthchasach",
+   "Cànan",
+   "Còd"
+  ],
+  "lp_count": "{n} à {total} cànan",
+  "lp_keys": "↑ ↓ gluais · Enter tagh · Esc dùin",
+  "lp_none": "Chan eil cànan sam bith a' freagairt ri „{q}”.",
+  "sug_text": "Tha an duilleag seo ri fhaighinn sa Ghàidhlig cuideachd.",
+  "sug_btn": "Leugh sa Ghàidhlig",
+  "sug_close": "Dùin"
+ }
+}

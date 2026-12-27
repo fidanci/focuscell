@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Aibhsiú",
+    "ToggleLabel": "Aibhsigh",
+    "ToggleTip": "Aibhsíonn sé ró agus colún na cille gníomhaí. Cliceáil chun é a chasadh air nó as.",
+    "ColorLabel": "Dath",
+    "ColorTip": "Roghnaigh dath an aibhsithe.",
+    "MoreColors": "Tuilleadh Dathanna...",
+    "OpacityLabel": "Teimhneacht",
+    "ModeLabel": "Taispeáin",
+    "ShortcutLabel": "Aicearra (Ctrl+Shift+Q)",
+    "ShortcutTip": "Nuair atá sé air, casann Ctrl+Shift+Q an t-aibhsiú air nó as. Fág as é má úsáideann ordú eile na heochracha seo.",
+    "AutoUpdateLabel": "Nuashonraigh go huathoibríoch",
+    "AutoUpdateTip": "Nuair atá sé air, seiceáiltear GitHub uair sa lá le haghaidh leagan nua. Íoslódáiltear leagan a bhfuil síniú bailí air agus tagann sé i bhfeidhm an chéad uair eile a thosaíonn Excel.",
+    "UpdatePending": "Tá v{0} suiteáilte agus tiocfaidh sé i bhfeidhm an chéad uair eile a thosaíonn Excel.",
+    "VersionLine": "Leagan suiteáilte: v{0}",
+    "ResetLabel": "Athshocraigh",
+    "ResetTip": "Athchóiríonn sé an dath, an teimhneacht agus an taispeáint réamhshocraithe.",
+    "ModeBoth": "Ró agus colún",
+    "ModeRow": "Ró amháin",
+    "ModeColumn": "Colún amháin",
+    "Opacity": [
+      "Éadrom",
+      "Gnáth (Excel)",
+      "Láidir",
+      "An-láidir"
+    ],
+    "Color": [
+      "Glas (Excel)",
+      "Gorm",
+      "Turcaid",
+      "Corcra",
+      "Bándearg",
+      "Dearg",
+      "Oráiste",
+      "Buí"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – breiseán saor in aisce do Excel a aibhsíonn ró agus colún na cille gníomhaí",
+    "description": "Is breiseán foinse oscailte saor in aisce do Excel é FocusCell a aibhsíonn ró agus colún na cille gníomhaí (crosghaoth). Níos tapúla ná an ghné ionsuite in Excel. Excel 2007–365, 32/64 giotán, Windows.",
+    "og_title": "FocusCell – aibhsigh an ró agus an colún gníomhach in Excel",
+    "og_desc": "Breiseán foinse oscailte saor in aisce do Excel. Níos tapúla ná an ghné ionsuite in Excel. Excel 2007–365, 32/64 giotán.",
+    "ld_desc": "Breiseán foinse oscailte saor in aisce do Excel a aibhsíonn ró agus colún na cille gníomhaí.",
+    "home": "Baile FocusCell",
+    "sections": "Ranna",
+    "nav": [
+      "Comparáid",
+      "Cén fáth",
+      "Suiteáil",
+      "Ceisteanna"
+    ],
+    "lang": "Teanga",
+    "other": "Eile",
+    "theme": "Athraigh go mód geal",
+    "theme_dark": "Athraigh go mód dorcha",
+    "dl": "Íoslódáil",
+    "chip": "Breiseán saor in aisce do Excel",
+    "h1": "Ná caill an ró arís go deo.",
+    "lead": "Aibhsíonn FocusCell ró agus colún na cille roghnaithe. Bain triail as sa bhileog: cliceáil ar chill nó úsáid na saigheadeochracha.",
+    "cta": "Íoslódáil FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 agus 64 giotán · ceadúnas MIT",
+    "hl": "Aibhsiú ann",
+    "hl_off": "Aibhsiú as",
+    "color": "Dath",
+    "colors": [
+      "Glas",
+      "Gorm",
+      "Oráiste",
+      "Bándearg",
+      "Corcra"
+    ],
+    "opacity": "Teimhneacht",
+    "ops": [
+      "Éadrom",
+      "Gnáth",
+      "Láidir"
+    ],
+    "show": "Taispeáin",
+    "modes": [
+      "An dá cheann",
+      "Ró",
+      "Colún"
+    ],
+    "sheet": "Bileog shamplach: bog leis na saigheadeochracha",
+    "note": "Taispeántas beo. Déanann an fíorbhreiseán an rud céanna i ngreille Excel.",
+    "H": [
+      "Mí",
+      "Réigiún",
+      "Táirge",
+      "Líon",
+      "Praghas €",
+      "Díolachán €",
+      "Sprioc €",
+      "Iarbhír %"
+    ],
+    "months": [
+      "Ean",
+      "Feabh",
+      "Márta",
+      "Aib",
+      "Beal",
+      "Meith"
+    ],
+    "regions": {
+      "north": "Tuaisceart",
+      "west": "Iarthar",
+      "south": "Deisceart",
+      "central": "Lár",
+      "east": "Oirthear",
+      "northeast": "Oirthuaisceart",
+      "southwest": "Iardheisceart"
+    },
+    "products": {
+      "notebook": "Leabhar nótaí",
+      "pen": "Peann",
+      "folder": "Fillteán",
+      "planner": "Dialann"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Mallghluaiseacht · 10×",
+    "race_h": "Roghnaítear na cealla céanna. Cé acu a aibhsíonn ar dtús?",
+    "race_p": "Aibhsíonn FocusCell ar chlé in 12 ms, an ghné ionsuite in Excel ar dheis in 35 ms. Tá an chomparáid 10 n-uaire níos moille ionas go bhfeicfidh tú an difríocht.",
+    "excel": "Gné ionsuite Excel",
+    "race_fine": "Amanna airmheánacha tomhaiste, Excel 365 (64 giotán). An 10% is moille: FocusCell 19 ms, Excel 48 ms. Agus é díomhaoin, úsáideann FocusCell thart ar 16 ms LAP gach 10 soicind.",
+    "why": [
+      [
+        "0",
+        "rialacha i do chomhad",
+        "Tarraingítear an t-aibhsiú ar shraith ar leith os cionn na gcealla. Ní chuirtear formáidiú, formáidiú coinníollach ná macraí leis, agus fanann stair Cealaigh slán."
+      ],
+      [
+        "1×",
+        "Suiteáil agus déan dearmad",
+        "Tosaíonn agus dúnann sé le Excel. Suiteálann leaganacha nua iad féin tar éis a síniú digiteach a sheiceáil."
+      ],
+      [
+        "2007",
+        "go 365, gach Excel",
+        "Oibríonn sé in Excel 32 agus 64 giotán ar Windows. Leanann an comhéadan teanga Excel i 105 teanga, agus tá an cód ar fad oscailte."
+      ]
+    ],
+    "inst_h": "Suiteáilte i gceann dhá nóiméad.",
+    "steps": [
+      [
+        "Íoslódáil",
+        "FocusCell64.xll do Office 64 giotán, FocusCell32.xll do 32 giotán."
+      ],
+      [
+        "Bog go fillteán buan",
+        "Lódálann Excel an breiseán as sin gach uair a thosaíonn sé."
+      ],
+      [
+        "Díbhlocáil",
+        "Deaschliceáil → Airíonna → Díbhlocáil."
+      ],
+      [
+        "Cuir le Excel",
+        "Comhad → Roghanna → Breiseáin → Téigh… → Brabhsáil."
+      ],
+      [
+        "Fanann tú dírithe.",
+        "Oscail leabhar oibre ar bith: bíonn do ró agus do cholún le feiceáil i gcónaí."
+      ]
+    ],
+    "cta_h": "Ná fiafraigh arís „cén ró a raibh mé air?”",
+    "cta_b": "Íoslódáil saor in aisce",
+    "faq_h": "Ceisteanna coitianta",
+    "faq_a": "Ceist",
+    "faq_b": "Freagra",
+    "faq_hint": "Cliceáil ar ró chun an freagra a léamh.",
+    "faq": [
+      [
+        "Conas an ró agus an colún gníomhach a aibhsiú in Excel?",
+        "Suiteáil FocusCell mar a thaispeántar thuas. Aibhsíonn sé ró agus colún na cille roghnaithe i ngach leabhar oibre gan an comhad a athrú. Tá gné ionsuite ag Excel 365 ar an táb Amharc freisin; tá FocusCell níos tapúla agus oibríonn sé in Excel 2007–2021 freisin."
+      ],
+      [
+        "An bhfuil sé saor in aisce?",
+        "Tá. Tá FocusCell saor in aisce agus foinse oscailte faoi cheadúnas MIT."
+      ],
+      [
+        "An athraíonn sé mo leabhar oibre?",
+        "Ní athraíonn. Ní scríobhtar aon rud sa chomhad: gan formáidiú, formáidiú coinníollach, ainmneacha ná VBA. Coinnítear stair Cealaigh."
+      ],
+      [
+        "Cé na leaganacha Excel a dtacaítear leo?",
+        "Excel do Windows 2007 agus níos déanaí, Microsoft 365 san áireamh, 32 agus 64 giotán. Ní thacaítear le Excel do Mac, Excel don ghréasán ná WPS Office."
+      ],
+      [
+        "An bhfuil an nuashonrú uathoibríoch slán?",
+        "Sínítear gach leagan le heochair nach bhfuil ach ar ríomhaire an fhorbróra. Ní shuiteáiltear comhad le síniú mícheart riamh, agus ní théann an breiseán siar go leagan níos sine riamh. Ní iarrtar ar GitHub ach uimhir an leagain is déanaí; ní sheoltar aon rud fút."
+      ],
+      [
+        "Cad é rogha saor in aisce ar Leagan Amach Léitheoireachta Kutools nó LocalizeXL?",
+        "Is rogha foinse oscailte saor in aisce é FocusCell ar Leagan Amach Léitheoireachta (Reading Layout) Kutools for Excel, LocalizeXL agus ZenCel chun ró agus colún na cille gníomhaí a aibhsiú."
+      ],
+      [
+        "Conas é a dhíshuiteáil?",
+        "Comhad → Roghanna → Breiseáin → Breiseáin Excel → Téigh, bain an tic de FocusCell agus ansin scrios an comhad."
+      ]
+    ],
+    "foot": [
+      "Ceadúnas MIT, foinse oscailte",
+      "Cód foinseach",
+      "Leaganacha",
+      "Tuairiscigh fabht"
+    ],
+    "lp_title": "Roghnaigh teanga",
+    "lp_search": "Cuardaigh teanga…",
+    "lp_close": "Dún",
+    "lp_cols": [
+      "Ainm dúchais",
+      "Teanga",
+      "Cód"
+    ],
+    "lp_count": "{n} as {total} teanga",
+    "lp_keys": "↑ ↓ bog · Enter roghnaigh · Esc dún",
+    "lp_none": "Níl teanga ar bith a mheaitseálann „{q}”.",
+    "sug_text": "Tá an leathanach seo ar fáil i nGaeilge freisin.",
+    "sug_btn": "Léigh i nGaeilge",
+    "sug_close": "Dún"
+  }
+}

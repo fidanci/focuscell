@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Sorotan",
+    "ToggleLabel": "Sorot",
+    "ToggleTip": "Menyorot baris dan kolom sel aktif. Klik untuk mengaktifkan atau menonaktifkan.",
+    "ColorLabel": "Warna",
+    "ColorTip": "Pilih warna sorotan.",
+    "MoreColors": "Warna Lainnya...",
+    "OpacityLabel": "Opasitas",
+    "ModeLabel": "Tampilkan",
+    "ShortcutLabel": "Pintasan (Ctrl+Shift+Q)",
+    "ShortcutTip": "Jika aktif, Ctrl+Shift+Q mengaktifkan atau menonaktifkan sorotan. Biarkan nonaktif jika perintah lain menggunakan tombol ini.",
+    "AutoUpdateLabel": "Perbarui secara otomatis",
+    "AutoUpdateTip": "Jika aktif, memeriksa versi baru di GitHub sekali sehari. Versi dengan tanda tangan yang valid akan diunduh dan berlaku saat Excel dijalankan berikutnya.",
+    "UpdatePending": "v{0} sudah terinstal dan berlaku saat Excel dijalankan berikutnya.",
+    "VersionLine": "Versi terinstal: v{0}",
+    "ResetLabel": "Atur Ulang",
+    "ResetTip": "Mengembalikan warna, opasitas, dan tampilan default.",
+    "ModeBoth": "Baris dan kolom",
+    "ModeRow": "Baris saja",
+    "ModeColumn": "Kolom saja",
+    "Opacity": [
+      "Ringan",
+      "Normal (Excel)",
+      "Kuat",
+      "Sangat kuat"
+    ],
+    "Color": [
+      "Hijau (Excel)",
+      "Biru",
+      "Hijau Kebiruan",
+      "Ungu",
+      "Merah Muda",
+      "Merah",
+      "Oranye",
+      "Kuning"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Add-in Excel gratis yang menyorot baris dan kolom sel aktif",
+    "description": "FocusCell adalah add-in Excel gratis dan sumber terbuka yang menyorot baris dan kolom sel aktif (garis bidik). Lebih cepat daripada fitur bawaan Excel. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – sorot baris dan kolom aktif di Excel",
+    "og_desc": "Add-in Excel gratis dan sumber terbuka. Lebih cepat daripada fitur bawaan Excel. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Add-in Excel gratis dan sumber terbuka yang menyorot baris dan kolom sel aktif.",
+    "home": "Beranda FocusCell",
+    "sections": "Bagian",
+    "nav": [
+      "Perbandingan",
+      "Mengapa",
+      "Instalasi",
+      "Tanya jawab"
+    ],
+    "lang": "Bahasa",
+    "other": "Lainnya",
+    "theme": "Beralih ke mode terang",
+    "theme_dark": "Beralih ke mode gelap",
+    "dl": "Unduh",
+    "chip": "Add-in gratis untuk Excel",
+    "h1": "Jangan pernah kehilangan baris lagi.",
+    "lead": "FocusCell menyorot baris dan kolom sel yang dipilih. Coba di lembar ini: klik sel atau gunakan tombol panah.",
+    "cta": "Unduh FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 dan 64 bit · lisensi MIT",
+    "hl": "Sorotan aktif",
+    "hl_off": "Sorotan nonaktif",
+    "color": "Warna",
+    "colors": [
+      "Hijau",
+      "Biru",
+      "Oranye",
+      "Merah muda",
+      "Ungu"
+    ],
+    "opacity": "Opasitas",
+    "ops": [
+      "Tipis",
+      "Normal",
+      "Tebal"
+    ],
+    "show": "Tampilkan",
+    "modes": [
+      "Keduanya",
+      "Baris",
+      "Kolom"
+    ],
+    "sheet": "Lembar contoh: bergerak dengan tombol panah",
+    "note": "Demo langsung. Add-in sebenarnya melakukan hal yang sama di kisi Excel.",
+    "H": [
+      "Bulan",
+      "Wilayah",
+      "Produk",
+      "Jml",
+      "Harga Rp",
+      "Penjualan Rp",
+      "Target Rp",
+      "Capaian %"
+    ],
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "Mei",
+      "Jun"
+    ],
+    "regions": {
+      "north": "Utara",
+      "west": "Barat",
+      "south": "Selatan",
+      "central": "Tengah",
+      "east": "Timur",
+      "northeast": "Timur Laut",
+      "southwest": "Barat Daya"
+    },
+    "products": {
+      "notebook": "Buku tulis",
+      "pen": "Pulpen",
+      "folder": "Map",
+      "planner": "Agenda"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Gerak lambat · 10×",
+    "race_h": "Sel yang sama dipilih. Mana yang menyorot lebih dulu?",
+    "race_p": "FocusCell di kiri menyorot dalam 12 md, fitur bawaan Excel di kanan dalam 35 md. Perbandingan diperlambat 10 kali agar perbedaannya terlihat.",
+    "excel": "Fitur bawaan Excel",
+    "race_fine": "Waktu median terukur, Excel 365 (64 bit). 10% paling lambat: FocusCell 19 md, Excel 48 md. Saat diam, FocusCell memakai sekitar 16 md waktu CPU setiap 10 detik.",
+    "why": [
+      [
+        "0",
+        "aturan di file Anda",
+        "Sorotan digambar di lapisan terpisah di atas sel. Tidak ada format, format bersyarat, atau makro yang ditambahkan, dan riwayat Urungkan tetap utuh."
+      ],
+      [
+        "1×",
+        "Pasang lalu lupakan",
+        "Mulai dan tutup bersama Excel. Versi baru terpasang sendiri setelah tanda tangan digitalnya diperiksa."
+      ],
+      [
+        "2007",
+        "hingga 365, semua Excel",
+        "Berjalan di Excel 32 dan 64 bit di Windows. Antarmuka mengikuti bahasa Excel dalam 105 bahasa, dan semua kodenya terbuka."
+      ]
+    ],
+    "inst_h": "Terpasang dalam dua menit.",
+    "steps": [
+      [
+        "Unduh",
+        "FocusCell64.xll untuk Office 64 bit, FocusCell32.xll untuk 32 bit."
+      ],
+      [
+        "Pindahkan ke folder tetap",
+        "Excel memuat add-in dari sana setiap kali dimulai."
+      ],
+      [
+        "Buka blokir",
+        "Klik kanan → Properti → Buka blokir."
+      ],
+      [
+        "Tambahkan ke Excel",
+        "File → Opsi → Add-in → Buka… → Telusuri."
+      ],
+      [
+        "Fokus Anda terjaga.",
+        "Buka buku kerja apa pun: baris dan kolom Anda selalu terlihat."
+      ]
+    ],
+    "cta_h": "Tak perlu lagi bertanya \"tadi di baris berapa?\"",
+    "cta_b": "Unduh gratis",
+    "faq_h": "Pertanyaan umum",
+    "faq_a": "Pertanyaan",
+    "faq_b": "Jawaban",
+    "faq_hint": "Klik baris untuk membaca jawabannya.",
+    "faq": [
+      [
+        "Bagaimana cara menyorot baris dan kolom aktif di Excel?",
+        "Pasang FocusCell seperti di atas. Add-in ini menyorot baris dan kolom sel yang dipilih di setiap buku kerja tanpa mengubah file. Excel 365 juga punya fitur bawaan di tab Tampilan; FocusCell lebih cepat dan juga berjalan di Excel 2007–2021."
+      ],
+      [
+        "Apakah gratis?",
+        "Ya. FocusCell gratis dan sumber terbuka dengan lisensi MIT."
+      ],
+      [
+        "Apakah buku kerja saya diubah?",
+        "Tidak. Tidak ada yang ditulis ke file: tidak ada format, format bersyarat, nama, atau VBA. Riwayat Urungkan tetap tersimpan."
+      ],
+      [
+        "Versi Excel mana yang didukung?",
+        "Excel untuk Windows 2007 dan yang lebih baru, termasuk Microsoft 365, 32 dan 64 bit. Excel untuk Mac, Excel untuk web, dan WPS Office tidak didukung."
+      ],
+      [
+        "Apakah pembaruan otomatis aman?",
+        "Setiap versi ditandatangani dengan kunci yang hanya ada di komputer pengembang. File dengan tanda tangan yang salah tidak pernah dipasang, dan add-in tidak pernah kembali ke versi lama. Hanya nomor versi terbaru yang diminta dari GitHub; tidak ada data tentang Anda yang dikirim."
+      ],
+      [
+        "Apa alternatif gratis untuk Tata Letak Baca Kutools atau LocalizeXL?",
+        "FocusCell adalah alternatif gratis dan sumber terbuka untuk Tata Letak Baca (Reading Layout) Kutools for Excel, LocalizeXL, dan ZenCel untuk menyorot baris dan kolom sel aktif."
+      ],
+      [
+        "Bagaimana cara menghapusnya?",
+        "File → Opsi → Add-in → Add-in Excel → Buka, hapus centang FocusCell, lalu hapus file-nya."
+      ]
+    ],
+    "foot": [
+      "Lisensi MIT, sumber terbuka",
+      "Kode sumber",
+      "Rilis",
+      "Laporkan bug"
+    ],
+    "lp_title": "Pilih bahasa",
+    "lp_search": "Cari bahasa…",
+    "lp_close": "Tutup",
+    "lp_cols": [
+      "Nama asli",
+      "Bahasa",
+      "Kode"
+    ],
+    "lp_count": "{n} dari {total} bahasa",
+    "lp_keys": "↑ ↓ pindah · Enter pilih · Esc tutup",
+    "lp_none": "Tidak ada bahasa yang cocok dengan \"{q}\".",
+    "sug_text": "Halaman ini juga tersedia dalam bahasa Indonesia.",
+    "sug_btn": "Baca dalam bahasa Indonesia",
+    "sug_close": "Tutup"
+  }
+}

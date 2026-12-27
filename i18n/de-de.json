@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Hervorhebung",
+    "ToggleLabel": "Hervorheben",
+    "ToggleTip": "Hebt die Zeile und Spalte der aktiven Zelle hervor. Zum Ein- oder Ausschalten klicken.",
+    "ColorLabel": "Farbe",
+    "ColorTip": "Wählen Sie die Farbe der Hervorhebung.",
+    "MoreColors": "Weitere Farben...",
+    "OpacityLabel": "Deckkraft",
+    "ModeLabel": "Anzeigen",
+    "ShortcutLabel": "Tastenkombination (Strg+Umschalt+Q)",
+    "ShortcutTip": "Wenn aktiviert, schaltet Strg+Umschalt+Q die Hervorhebung ein oder aus. Lassen Sie diese Option deaktiviert, wenn ein anderer Befehl diese Tasten verwendet.",
+    "AutoUpdateLabel": "Automatisch aktualisieren",
+    "AutoUpdateTip": "Wenn aktiviert, wird einmal täglich auf GitHub nach einer neuen Version gesucht. Eine Version mit gültiger Signatur wird heruntergeladen und beim nächsten Start von Excel wirksam.",
+    "UpdatePending": "v{0} ist installiert und wird beim nächsten Start von Excel wirksam.",
+    "VersionLine": "Installierte Version: v{0}",
+    "ResetLabel": "Zurücksetzen",
+    "ResetTip": "Stellt Standardfarbe, Deckkraft und Anzeige wieder her.",
+    "ModeBoth": "Zeile und Spalte",
+    "ModeRow": "Nur Zeile",
+    "ModeColumn": "Nur Spalte",
+    "Opacity": [
+      "Leicht",
+      "Normal (Excel)",
+      "Kräftig",
+      "Sehr kräftig"
+    ],
+    "Color": [
+      "Grün (Excel)",
+      "Blau",
+      "Türkis",
+      "Lila",
+      "Rosa",
+      "Rot",
+      "Orange",
+      "Gelb"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – Kostenloses Excel-Add-In, das Zeile und Spalte der aktiven Zelle hervorhebt",
+    "description": "FocusCell ist ein kostenloses Open-Source-Add-In für Excel, das Zeile und Spalte der aktiven Zelle hervorhebt (ein Fadenkreuz). Schneller als die Fokuszelle von Excel. Excel 2007–365, 32/64 Bit, Windows.",
+    "og_title": "FocusCell – aktive Zeile und Spalte in Excel hervorheben",
+    "og_desc": "Kostenloses Open-Source-Add-In für Excel. Schneller als die Fokuszelle von Excel. Excel 2007–365, 32/64 Bit.",
+    "ld_desc": "Kostenloses Open-Source-Add-In für Excel, das Zeile und Spalte der aktiven Zelle hervorhebt.",
+    "home": "FocusCell Startseite",
+    "sections": "Abschnitte",
+    "nav": [
+      "Vergleich",
+      "Warum",
+      "Installation",
+      "FAQ"
+    ],
+    "lang": "Sprache",
+    "other": "Weitere",
+    "theme": "Zum hellen Modus wechseln",
+    "theme_dark": "Zum dunklen Modus wechseln",
+    "dl": "Download",
+    "chip": "Kostenloses Add-In für Excel",
+    "h1": "Nie wieder die Zeile verlieren.",
+    "lead": "FocusCell hebt Zeile und Spalte der ausgewählten Zelle hervor. Probieren Sie es in der Tabelle aus: Klicken Sie auf eine Zelle oder verwenden Sie die Pfeiltasten.",
+    "cta": "FocusCell herunterladen",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 und 64 Bit · MIT-Lizenz",
+    "hl": "Hervorhebung an",
+    "hl_off": "Hervorhebung aus",
+    "color": "Farbe",
+    "colors": [
+      "Grün",
+      "Blau",
+      "Orange",
+      "Rosa",
+      "Lila"
+    ],
+    "opacity": "Deckkraft",
+    "ops": [
+      "Leicht",
+      "Normal",
+      "Kräftig"
+    ],
+    "show": "Anzeigen",
+    "modes": [
+      "Beides",
+      "Zeile",
+      "Spalte"
+    ],
+    "sheet": "Beispieltabelle: mit den Pfeiltasten bewegen",
+    "note": "Live-Demo. Das echte Add-In macht dasselbe im Raster von Excel.",
+    "H": [
+      "Monat",
+      "Region",
+      "Produkt",
+      "Menge",
+      "Preis €",
+      "Umsatz €",
+      "Ziel €",
+      "Ist %"
+    ],
+    "months": [
+      "Jan.",
+      "Feb.",
+      "März",
+      "Apr.",
+      "Mai",
+      "Juni"
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "West",
+      "south": "Süd",
+      "central": "Mitte",
+      "east": "Ost",
+      "northeast": "Nordost",
+      "southwest": "Südwest"
+    },
+    "products": {
+      "notebook": "Heft",
+      "pen": "Stift",
+      "folder": "Mappe",
+      "planner": "Kalender"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Zeitlupe · 10×",
+    "race_h": "Dieselben Zellen werden ausgewählt. Welche Hervorhebung ist zuerst da?",
+    "race_p": "FocusCell links hebt nach 12 ms hervor, die Fokuszelle von Excel rechts nach 35 ms. Der Vergleich läuft 10-mal langsamer, damit Sie den Unterschied sehen.",
+    "excel": "Excel-Fokuszelle",
+    "race_fine": "Gemessene Medianzeiten, Excel 365 (64 Bit). Langsamste 10 %: FocusCell 19 ms, Excel 48 ms. Im Leerlauf verbraucht FocusCell etwa 16 ms CPU-Zeit alle 10 Sekunden.",
+    "why": [
+      [
+        "0",
+        "Regeln in Ihrer Datei",
+        "Die Hervorhebung wird auf einer eigenen Ebene über den Zellen gezeichnet. Es werden keine Formatierungen, bedingten Formatierungen oder Makros hinzugefügt, und Ihr Rückgängig-Verlauf bleibt erhalten."
+      ],
+      [
+        "1×",
+        "Installieren und vergessen",
+        "Es startet und beendet sich mit Excel. Neue Versionen installieren sich selbst, nachdem ihre digitale Signatur geprüft wurde."
+      ],
+      [
+        "2007",
+        "bis 365, jedes Excel",
+        "Funktioniert in 32- und 64-Bit-Excel unter Windows. Die Oberfläche folgt der Sprache von Excel in 105 Sprachen, und der gesamte Code ist offen."
+      ]
+    ],
+    "inst_h": "In zwei Minuten installiert.",
+    "steps": [
+      [
+        "Herunterladen",
+        "FocusCell64.xll für 64-Bit-Office, FocusCell32.xll für 32-Bit."
+      ],
+      [
+        "In einen festen Ordner verschieben",
+        "Excel lädt das Add-In bei jedem Start von dort."
+      ],
+      [
+        "Blockierung aufheben",
+        "Rechtsklick → Eigenschaften → Zulassen."
+      ],
+      [
+        "Zu Excel hinzufügen",
+        "Datei → Optionen → Add-Ins → Gehe zu… → Durchsuchen."
+      ],
+      [
+        "Sie bleiben im Fokus.",
+        "Öffnen Sie eine beliebige Arbeitsmappe: Ihre Zeile und Spalte sind immer im Blick."
+      ]
+    ],
+    "cta_h": "Nie wieder fragen: „In welcher Zeile war ich?“",
+    "cta_b": "Kostenlos herunterladen",
+    "faq_h": "Häufig gestellte Fragen",
+    "faq_a": "Frage",
+    "faq_b": "Antwort",
+    "faq_hint": "Klicken Sie auf eine Zeile, um die Antwort zu lesen.",
+    "faq": [
+      [
+        "Wie hebe ich in Excel die aktive Zeile und Spalte hervor?",
+        "Installieren Sie FocusCell wie oben gezeigt. Es hebt in jeder Arbeitsmappe Zeile und Spalte der ausgewählten Zelle hervor, ohne die Datei zu ändern. Excel 365 hat auf der Registerkarte „Ansicht“ auch eine eingebaute Fokuszelle; FocusCell ist schneller und funktioniert auch in Excel 2007–2021."
+      ],
+      [
+        "Ist es kostenlos?",
+        "Ja. FocusCell ist kostenlos und Open Source unter der MIT-Lizenz."
+      ],
+      [
+        "Ändert es meine Arbeitsmappe?",
+        "Nein. In die Datei wird nichts geschrieben: keine Formatierungen, bedingten Formatierungen, Namen oder VBA. Der Rückgängig-Verlauf bleibt erhalten."
+      ],
+      [
+        "Welche Excel-Versionen werden unterstützt?",
+        "Excel für Windows 2007 und neuer, einschließlich Microsoft 365, in 32 und 64 Bit. Excel für Mac, Excel für das Web und WPS Office werden nicht unterstützt."
+      ],
+      [
+        "Ist die automatische Aktualisierung sicher?",
+        "Jede Version wird mit einem Schlüssel signiert, der nur auf dem Computer des Entwicklers liegt. Eine Datei mit ungültiger Signatur wird nie installiert, und das Add-In kehrt nie zu einer älteren Version zurück. Von GitHub wird nur die neueste Versionsnummer abgefragt; über Sie wird nichts gesendet."
+      ],
+      [
+        "Was ist eine kostenlose Alternative zu Kutools Leselayout oder LocalizeXL?",
+        "FocusCell ist eine kostenlose Open-Source-Alternative zum Leselayout (Reading Layout) von Kutools for Excel, zu LocalizeXL und zu ZenCel, um Zeile und Spalte der aktiven Zelle hervorzuheben."
+      ],
+      [
+        "Wie deinstalliere ich es?",
+        "Datei → Optionen → Add-Ins → Excel-Add-Ins → Gehe zu, Häkchen bei FocusCell entfernen und dann die Datei löschen."
+      ]
+    ],
+    "foot": [
+      "MIT-lizenziert, Open Source",
+      "Quellcode",
+      "Versionen",
+      "Fehler melden"
+    ],
+    "lp_title": "Sprache wählen",
+    "lp_search": "Sprache suchen…",
+    "lp_close": "Schließen",
+    "lp_cols": [
+      "Eigener Name",
+      "Sprache",
+      "Code"
+    ],
+    "lp_count": "{n} von {total} Sprachen",
+    "lp_keys": "↑ ↓ bewegen · Enter wählen · Esc schließen",
+    "lp_none": "Keine Sprache passt zu „{q}“.",
+    "sug_text": "Diese Seite gibt es auch auf Deutsch.",
+    "sug_btn": "Auf Deutsch lesen",
+    "sug_close": "Schließen"
+  }
+}

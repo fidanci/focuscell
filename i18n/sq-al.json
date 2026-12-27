@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Theksimi",
+    "ToggleLabel": "Thekso",
+    "ToggleTip": "Thekson rreshtin dhe kolonën e qelizës aktive. Kliko për ta aktivizuar ose çaktivizuar.",
+    "ColorLabel": "Ngjyra",
+    "ColorTip": "Zgjidh ngjyrën e theksimit.",
+    "MoreColors": "Më shumë ngjyra...",
+    "OpacityLabel": "Opaciteti",
+    "ModeLabel": "Shfaq",
+    "ShortcutLabel": "Shkurtore (Ctrl+Shift+Q)",
+    "ShortcutTip": "Kur është aktive, Ctrl+Shift+Q aktivizon ose çaktivizon theksimin. Lëre joaktive nëse këta tastë i përdor një komandë tjetër.",
+    "AutoUpdateLabel": "Përditëso automatikisht",
+    "AutoUpdateTip": "Kur është aktive, kontrollon një herë në ditë në GitHub për një version të ri. Versioni me nënshkrim të vlefshëm shkarkohet dhe hyn në fuqi herën tjetër që niset Excel.",
+    "UpdatePending": "Versioni v{0} u instalua dhe hyn në fuqi herën tjetër që niset Excel.",
+    "VersionLine": "Versioni i instaluar: v{0}",
+    "ResetLabel": "Rivendos",
+    "ResetTip": "Rikthen ngjyrën, opacitetin dhe shfaqjen e parazgjedhur.",
+    "ModeBoth": "Rreshti dhe kolona",
+    "ModeRow": "Vetëm rreshti",
+    "ModeColumn": "Vetëm kolona",
+    "Opacity": [
+      "I lehtë",
+      "Normal (Excel)",
+      "I fortë",
+      "Shumë i fortë"
+    ],
+    "Color": [
+      "E gjelbër (Excel)",
+      "Blu",
+      "Bruz",
+      "Vjollcë",
+      "Rozë",
+      "E kuqe",
+      "Portokalli",
+      "E verdhë"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – shtojcë falas për Excel që thekson rreshtin dhe shtyllën e qelizës aktive",
+    "description": "FocusCell është një shtojcë falas me burim të hapur për Excel që thekson rreshtin dhe shtyllën e qelizës aktive (një kryq shënjestre). Më e shpejtë se funksioni i integruar i Excel. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – theksoni rreshtin dhe shtyllën aktive në Excel",
+    "og_desc": "Shtojcë falas me burim të hapur për Excel. Më e shpejtë se funksioni i integruar i Excel. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Shtojcë falas me burim të hapur për Excel që thekson rreshtin dhe shtyllën e qelizës aktive.",
+    "home": "Faqja kryesore e FocusCell",
+    "sections": "Seksionet",
+    "nav": [
+      "Krahasimi",
+      "Pse",
+      "Instalimi",
+      "Pyetje"
+    ],
+    "lang": "Gjuha",
+    "other": "Të tjera",
+    "theme": "Kalo në modalitetin e çelët",
+    "theme_dark": "Kalo në modalitetin e errët",
+    "dl": "Shkarko",
+    "chip": "Shtojcë falas për Excel",
+    "h1": "Mos e humbni më kurrë rreshtin.",
+    "lead": "FocusCell thekson rreshtin dhe shtyllën e qelizës së përzgjedhur. Provojeni në fletë: klikoni një qelizë ose përdorni tastet me shigjeta.",
+    "cta": "Shkarko FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 dhe 64 bit · licenca MIT",
+    "hl": "Theksimi aktiv",
+    "hl_off": "Theksimi joaktiv",
+    "color": "Ngjyra",
+    "colors": [
+      "E gjelbër",
+      "Blu",
+      "Portokalli",
+      "Rozë",
+      "Vjollcë"
+    ],
+    "opacity": "Patejdukshmëria",
+    "ops": [
+      "E lehtë",
+      "Normale",
+      "E fortë"
+    ],
+    "show": "Shfaq",
+    "modes": [
+      "Të dyja",
+      "Rreshti",
+      "Shtylla"
+    ],
+    "sheet": "Fletë prove: lëvizni me tastet me shigjeta",
+    "note": "Demonstrim i drejtpërdrejtë. Shtojca e vërtetë bën të njëjtën gjë në rrjetën e Excel.",
+    "H": [
+      "Muaji",
+      "Rajoni",
+      "Produkti",
+      "Copë",
+      "Çmimi L",
+      "Shitjet L",
+      "Objektivi L",
+      "Realizimi %"
+    ],
+    "months": [
+      "jan",
+      "shk",
+      "mar",
+      "pri",
+      "maj",
+      "qer"
+    ],
+    "regions": {
+      "north": "Veri",
+      "west": "Perëndim",
+      "south": "Jug",
+      "central": "Qendër",
+      "east": "Lindje",
+      "northeast": "Verilindje",
+      "southwest": "Jugperëndim"
+    },
+    "products": {
+      "notebook": "Fletore",
+      "pen": "Stilolaps",
+      "folder": "Dosje",
+      "planner": "Agjendë"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Lëvizje e ngadaltë · 10×",
+    "race_h": "Përzgjidhen të njëjtat qeliza. Cila thekson e para?",
+    "race_p": "FocusCell majtas thekson për 12 ms, funksioni i integruar i Excel djathtas për 35 ms. Krahasimi është 10 herë më i ngadaltë që ta shihni dallimin.",
+    "excel": "Funksioni i integruar i Excel",
+    "race_fine": "Mesatare të matura, Excel 365 (64 bit). 10% më të ngadaltat: FocusCell 19 ms, Excel 48 ms. Në pushim FocusCell përdor rreth 16 ms procesor çdo 10 sekonda.",
+    "why": [
+      [
+        "0",
+        "rregulla në skedarin tuaj",
+        "Theksimi vizatohet në një shtresë më vete mbi qelizat. Nuk shtohet asnjë formatim, formatim i kushtëzuar apo makro, dhe historiku i Zhbëj mbetet i paprekur."
+      ],
+      [
+        "1×",
+        "Instaloni dhe harroni",
+        "Niset dhe mbyllet bashkë me Excel. Versionet e reja instalohen vetë pasi kontrollohet nënshkrimi dixhital."
+      ],
+      [
+        "2007",
+        "deri në 365, çdo Excel",
+        "Punon në Excel 32 dhe 64 bit në Windows. Ndërfaqja ndjek gjuhën e Excel në 105 gjuhë dhe i gjithë kodi është i hapur."
+      ]
+    ],
+    "inst_h": "Instaluar për dy minuta.",
+    "steps": [
+      [
+        "Shkarkoni",
+        "FocusCell64.xll për Office 64 bit, FocusCell32.xll për 32 bit."
+      ],
+      [
+        "Zhvendoseni në një dosje të përhershme",
+        "Excel e ngarkon shtojcën prej andej sa herë niset."
+      ],
+      [
+        "Zhbllokojeni",
+        "Kliko djathtas → Vetitë → Zhblloko."
+      ],
+      [
+        "Shtojeni në Excel",
+        "Skedari → Opsionet → Shtojcat → Shko… → Shfleto."
+      ],
+      [
+        "Mbeteni të përqendruar.",
+        "Hapni çdo libër pune: rreshti dhe shtylla juaj duken gjithmonë."
+      ]
+    ],
+    "cta_h": "Mos pyesni më kurrë «në cilin rresht isha?»",
+    "cta_b": "Shkarko falas",
+    "faq_h": "Pyetje të shpeshta",
+    "faq_a": "Pyetja",
+    "faq_b": "Përgjigjja",
+    "faq_hint": "Klikoni një rresht për të lexuar përgjigjen.",
+    "faq": [
+      [
+        "Si ta theksoj rreshtin dhe shtyllën aktive në Excel?",
+        "Instaloni FocusCell si më sipër. Thekson rreshtin dhe shtyllën e qelizës së përzgjedhur në çdo libër pune, pa e ndryshuar skedarin. Excel 365 ka edhe një funksion të integruar në skedën Pamja; FocusCell është më i shpejtë dhe punon edhe në Excel 2007–2021."
+      ],
+      [
+        "A është falas?",
+        "Po. FocusCell është falas dhe me burim të hapur, me licencën MIT."
+      ],
+      [
+        "A e ndryshon librin tim të punës?",
+        "Jo. Asgjë nuk shkruhet në skedar: as formatim, as formatim i kushtëzuar, as emra, as VBA. Historiku i Zhbëj ruhet."
+      ],
+      [
+        "Cilat versione të Excel mbështeten?",
+        "Excel për Windows 2007 e më të rinjtë, përfshirë Microsoft 365, në 32 dhe 64 bit. Excel për Mac, Excel për ueb dhe WPS Office nuk mbështeten."
+      ],
+      [
+        "A është i sigurt përditësimi automatik?",
+        "Çdo version nënshkruhet me një çelës që ndodhet vetëm në kompjuterin e zhvilluesit. Një skedar me nënshkrim të gabuar nuk instalohet kurrë dhe shtojca nuk kthehet kurrë në një version më të vjetër. Nga GitHub kërkohet vetëm numri i versionit më të ri; asgjë për ju nuk dërgohet."
+      ],
+      [
+        "Cila është një alternativë falas për Paraqitjen e leximit të Kutools ose LocalizeXL?",
+        "FocusCell është alternativë falas me burim të hapur për Paraqitjen e leximit (Reading Layout) të Kutools for Excel, LocalizeXL dhe ZenCel për theksimin e rreshtit dhe shtyllës së qelizës aktive."
+      ],
+      [
+        "Si ta çinstaloj?",
+        "Skedari → Opsionet → Shtojcat → Shtojcat e Excel → Shko, hiqni shenjën nga FocusCell dhe pastaj fshini skedarin."
+      ]
+    ],
+    "foot": [
+      "Licencë MIT, burim i hapur",
+      "Kodi burimor",
+      "Versionet",
+      "Raporto një gabim"
+    ],
+    "lp_title": "Zgjidhni gjuhën",
+    "lp_search": "Kërko gjuhë…",
+    "lp_close": "Mbyll",
+    "lp_cols": [
+      "Emri vendas",
+      "Gjuha",
+      "Kodi"
+    ],
+    "lp_count": "{n} nga {total} gjuhë",
+    "lp_keys": "↑ ↓ lëviz · Enter zgjidh · Esc mbyll",
+    "lp_none": "Asnjë gjuhë nuk përputhet me «{q}».",
+    "sug_text": "Kjo faqe është edhe në shqip.",
+    "sug_btn": "Lexo në shqip",
+    "sug_close": "Mbyll"
+  }
+}

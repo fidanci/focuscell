@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Leeral",
+    "ToggleLabel": "Leeral",
+    "ToggleTip": "Day leeral rëdd ak kolon bu seel bi nekk ci liggéey. Bësal ngir ko taal walla fey ko.",
+    "ColorLabel": "Kulóor",
+    "ColorTip": "Tànnal kulóoru leeral bi.",
+    "MoreColors": "Yeneen kulóor...",
+    "OpacityLabel": "Leer-leer",
+    "ModeLabel": "Wone",
+    "ShortcutLabel": "Yoonu gàtt (Ctrl+Shift+Q)",
+    "ShortcutTip": "Bu taalee, Ctrl+Shift+Q day taal walla fey leeral bi. Bàyyi ko mu fey su beneen ndigal di jëfandikoo butoŋ yii.",
+    "AutoUpdateLabel": "Yeesal ci boppam",
+    "AutoUpdateTip": "Bu taalee, day seet ci GitHub benn yoon ci bés bu am sumb bu bees. Sumb bi am xaatim bu wóor dañu koy yebbi te dina tàmbali liggéey bu Excel tàmbalee ci kanam.",
+    "UpdatePending": "v{0} sampees na te dina tàmbali liggéey bu Excel tàmbalee ci kanam.",
+    "VersionLine": "Sumb bi sampees: v{0}",
+    "ResetLabel": "Delloo ko ni mu meloon",
+    "ResetTip": "Day delloo kulóor, leer-leer ak wone bu jëkk.",
+    "ModeBoth": "Rëdd ak kolon",
+    "ModeRow": "Rëdd rekk",
+    "ModeColumn": "Kolon rekk",
+    "Opacity": [
+      "Woyof",
+      "Bu baax (Excel)",
+      "Dëgër",
+      "Dëgër lool"
+    ],
+    "Color": [
+      "Wert (Excel)",
+      "Bulo",
+      "Wert-bulo",
+      "Wiolet",
+      "Rose",
+      "Xonq",
+      "Oraas",
+      "Mboq"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – yokk Excel bu amul fay buy leeral rëdd ak kolon bu kaaraange bi dox",
+    "description": "FocusCell mooy yokk Excel bu amul fay, bu kood bi ubbeeku, buy leeral rëdd ak kolon (bant yu jaxasoo) bu kaaraange bi dox. Moo gën a gaaw jumtukaay bi ñu def ci biir Excel. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – leeral rëdd ak kolon bi dox ci Excel",
+    "og_desc": "Yokk Excel bu amul fay, bu kood bi ubbeeku. Moo gën a gaaw jumtukaay bi ñu def ci biir Excel. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Yokk Excel bu amul fay buy leeral rëdd ak kolon bu kaaraange bi dox.",
+    "home": "Xët wu njëkk wu FocusCell",
+    "sections": "Xaaj yi",
+    "nav": [
+      "Méngale",
+      "Lu tax",
+      "Samp",
+      "Laaj yi"
+    ],
+    "lang": "Làkk",
+    "other": "Yeneen",
+    "theme": "Dem ci anam bu leer",
+    "theme_dark": "Dem ci anam bu lëndëm",
+    "dl": "Yeb",
+    "chip": "Yokk bu amul fay ngir Excel",
+    "h1": "Doo réeral sa rëdd ba fàww.",
+    "lead": "FocusCell dafay leeral rëdd ak kolon bu kaaraange bi nga tànn. Jéemal ko ci xët wi: bësal ci kaaraange walla jëfandikoo butoŋ yu fett yi.",
+    "cta": "Yeb FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 ak 64 bit · Lisãs MIT",
+    "hl": "Leeral bi taal na",
+    "hl_off": "Leeral bi fey na",
+    "color": "Melo",
+    "colors": [
+      "Wert",
+      "Bulo",
+      "Oraas",
+      "Roos",
+      "Wiyole"
+    ],
+    "opacity": "Dëgër",
+    "ops": [
+      "Woyof",
+      "Bu baax",
+      "Bu dëgër"
+    ],
+    "show": "Wone",
+    "modes": [
+      "Ñoom ñaar",
+      "Rëdd",
+      "Kolon"
+    ],
+    "sheet": "Xët wu misaal: dawal ak butoŋ yu fett yi",
+    "note": "Wone bu dund. Yokk bu dëgg bi dafay def lii ci ndaw-ndawi Excel.",
+    "H": [
+      "Weer",
+      "Diiwaan",
+      "Njaay",
+      "Lim",
+      "Njëg CFA",
+      "Jaay CFA",
+      "Jubluwaay CFA",
+      "Dëgg %"
+    ],
+    "months": [
+      "Sam",
+      "Few",
+      "Mar",
+      "Awr",
+      "Me",
+      "Suw"
+    ],
+    "regions": {
+      "north": "Bëj-gànnaar",
+      "west": "Sowwu",
+      "south": "Bëj-saalum",
+      "central": "Digg",
+      "east": "Penku",
+      "northeast": "Bëj-gànnaar-penku",
+      "southwest": "Bëj-saalum-sowwu"
+    },
+    "products": {
+      "notebook": "Kayit",
+      "pen": "Bindukaay",
+      "folder": "Kaxtu",
+      "planner": "Téere bés"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Ndànk · 10×",
+    "race_h": "Ñu ngi tànn kaaraange yu bokk. Kan mooy jëkk a leeral?",
+    "race_p": "Ci càmmooñ, FocusCell dafay leeral ci 12 ms; ci ndijoor, jumtukaay bi ñu def ci biir Excel ci 35 ms. Méngale bi dafay dox ndànk 10 yoon ngir wuute bi feeñ.",
+    "excel": "Jumtukaay bi ñu def ci biir Excel",
+    "race_fine": "Diir yu digg yi ñu natt, Excel 365 (64 bit). 10% yi gën a yàgg: FocusCell 19 ms, Excel 48 ms. Bu dul liggéey, FocusCell dafay jëfandikoo lu tollu ci 16 ms CPU ci 10 saa yu nekk.",
+    "why": [
+      [
+        "0",
+        "sàrt ci sa fisie",
+        "Leeral bi ñu ngi koy rëdd ci kaw xaaj bu wàcc ci kaw kaaraange yi. Amul benn melokaan, melokaan bu sàrt walla makro bu ñu yokk, te dencukaay bu Delloo ginnaaw du soppiku."
+      ],
+      [
+        "1×",
+        "Sampal te fàtte",
+        "Dafay tàmbali ak tëju ak Excel. Sumb yu bees yi dañuy samp seen bopp ginnaaw bu ñu saytoo xaatim dijitaal bi."
+      ],
+      [
+        "2007",
+        "ba 365, Excel yépp",
+        "Dafay dox ci Excel 32 ak 64 bit ci Windows. Jëmmalin bi dafay topp làkku Excel ci 105 làkk, te kood bi yépp ubbeeku na."
+      ]
+    ],
+    "inst_h": "Ñu ngi koy samp ci ñaari simili.",
+    "steps": [
+      [
+        "Yeb",
+        "FocusCell64.xll ngir Office 64 bit, FocusCell32.xll ngir 32 bit."
+      ],
+      [
+        "Yóbbu ko ci kaxtu bu sax",
+        "Excel dafay yeb yokk bi fa saa yu tàmbalee."
+      ],
+      [
+        "Dindi tëj bi",
+        "Bës ndijoor → Melokaan → Dindi tëj bi."
+      ],
+      [
+        "Yokk ko ci Excel",
+        "Fisie → Tànneef → Yokk yi → Dem… → Wut."
+      ],
+      [
+        "Sa xel dafay des.",
+        "Ubbil benn téereb liggéey: sa rëdd ak sa kolon dañuy feeñ saa su nekk."
+      ]
+    ],
+    "cta_h": "Amatul \"ci ban rëdd laa nekkoon?\"",
+    "cta_b": "Yeb ko ci dara",
+    "faq_h": "Laaj yi ñuy faral di laaj",
+    "faq_a": "Laaj",
+    "faq_b": "Tontu",
+    "faq_hint": "Bësal ci rëdd ngir jàng tontu bi.",
+    "faq": [
+      [
+        "Naka laay leeral rëdd ak kolon bi dox ci Excel?",
+        "Sampal FocusCell ni ñu ko wone ci kaw. Dafay leeral rëdd ak kolon bu kaaraange bi ñu tànn ci téereb liggéey bu nekk te du soppi fisie bi. Excel 365 am na itam jumtukaay ci biir ci onglet Xool; FocusCell moo gën a gaaw te dafay dox itam ci Excel 2007–2021."
+      ],
+      [
+        "Ndax amul fay?",
+        "Waaw. FocusCell amul fay te kood bi ubbeeku na ci lisãs MIT."
+      ],
+      [
+        "Ndax dafay soppi sama téereb liggéey?",
+        "Déedéet. Duñu bind dara ci fisie bi: amul melokaan, melokaan bu sàrt, tur walla VBA. Dencukaay bu Delloo ginnaaw dafay des."
+      ],
+      [
+        "Ban sumbi Excel lañu jàppale?",
+        "Excel ngir Windows 2007 ak li ko topp, boole ci Microsoft 365, 32 ak 64 bit. Excel ngir Mac, Excel ngir web ak WPS Office jàppalewuñu leen."
+      ],
+      [
+        "Ndax yeesal bu boppam am na kaarange?",
+        "Sumb bu nekk ñu ngi koy xaatim ak caabi bu nekk rekk ci ordinaatëru ki ko defar. Fisie bu xaatim bi baaxul duñu ko mës a samp, te yokk bi du mës a dellu ci sumb bu màggat. Limu sumb bi gën a bees rekk lañuy laaj GitHub; duñu yónnee dara ci sa mbir."
+      ],
+      [
+        "Lan mooy wuutu bu amul fay ngir Reading Layout bu Kutools walla LocalizeXL?",
+        "FocusCell mooy wuutu bu amul fay, bu kood bi ubbeeku, ngir Reading Layout bu Kutools for Excel, LocalizeXL ak ZenCel ngir leeral rëdd ak kolon bu kaaraange bi dox."
+      ],
+      [
+        "Naka laay dindi?",
+        "Fisie → Tànneef → Yokk yi → Yokki Excel → Dem, dindi màndarga ci FocusCell, ginnaaw ga far fisie bi."
+      ]
+    ],
+    "foot": [
+      "Lisãs MIT, kood bu ubbeeku",
+      "Kood bu cosaan",
+      "Sumb yi",
+      "Yégle njumte"
+    ],
+    "lp_title": "Tànnal làkk",
+    "lp_search": "Wutal làkk…",
+    "lp_close": "Tëj",
+    "lp_cols": [
+      "Tur wu cosaan",
+      "Làkk",
+      "Kood"
+    ],
+    "lp_count": "{n} ci {total} làkk",
+    "lp_keys": "↑ ↓ dox · Enter tànn · Esc tëj",
+    "lp_none": "Amul làkk bu dëppoo ak \"{q}\".",
+    "sug_text": "Xët wii am na itam ci wolof.",
+    "sug_btn": "Jàng ko ci wolof",
+    "sug_close": "Tëj"
+  }
+}

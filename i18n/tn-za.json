@@ -1,0 +1,227 @@
+{
+ "addin": {
+  "GroupHighlight": "Go gatelela",
+  "ToggleLabel": "Gatelela",
+  "ToggleTip": "E gatelela mola le kholomo ya sele e e dirang. Tobetsa go e tshuba kgotsa go e tima.",
+  "ColorLabel": "Mmala",
+  "ColorTip": "Tlhopha mmala wa go gatelela.",
+  "MoreColors": "Mebala e Mentsi...",
+  "OpacityLabel": "Go sa bonale",
+  "ModeLabel": "Bontsha",
+  "ShortcutLabel": "Khutshwafatso (Ctrl+Shift+Q)",
+  "ShortcutTip": "Fa e tshubilwe, Ctrl+Shift+Q e tshuba kgotsa e tima go gatelela. E tlogele e timilwe fa taelo e nngwe e dirisa dikonopo tseno.",
+  "AutoUpdateLabel": "Ntšhafatsa ka bowona",
+  "AutoUpdateTip": "Fa e tshubilwe, e tlhola GitHub gangwe ka letsatsi go bona thanolo e ntšha. Thanolo e e nang le monwana o o nepagetseng e a folosiwa mme e simolola go dira fa Excel e simolola gape.",
+  "UpdatePending": "v{0} e tsentswe mme e tla simolola go dira fa Excel e simolola gape.",
+  "VersionLine": "Thanolo e e tsentsweng: v{0}",
+  "ResetLabel": "Baakanya gape",
+  "ResetTip": "E busetsa mmala, go sa bonale le pontsho tsa tlwaelo.",
+  "ModeBoth": "Mola le kholomo",
+  "ModeRow": "Mola fela",
+  "ModeColumn": "Kholomo fela",
+  "Opacity": [
+   "Bonolo",
+   "Tlwaelegileng (Excel)",
+   "Thata",
+   "Thata thata"
+  ],
+  "Color": [
+   "Tala (Excel)",
+   "Botala jwa legodimo",
+   "Tala-botala jwa legodimo",
+   "Bopherese",
+   "Pinki",
+   "Khibidu",
+   "Namune",
+   "Serolwana"
+  ]
+ },
+ "site": {
+  "title": "FocusCell – tlaleletso ya mahala ya Excel e e gatelelang mola le kholomo ya sele e e dirang",
+  "description": "FocusCell ke tlaleletso ya mahala ya Excel ya motswedi o o bulegileng e e gatelelang mola le kholomo (sefapano) ya sele e e dirang. E bonako go feta sedirisiwa se se agilweng mo teng ga Excel. Excel 2007–365, 32/64-bit, Windows.",
+  "og_title": "FocusCell – gatelela mola le kholomo tse di dirang mo Excel",
+  "og_desc": "Tlaleletso ya mahala ya Excel ya motswedi o o bulegileng. E bonako go feta sedirisiwa se se agilweng mo teng ga Excel. Excel 2007–365, 32/64-bit.",
+  "ld_desc": "Tlaleletso ya mahala ya Excel ya motswedi o o bulegileng e e gatelelang mola le kholomo ya sele e e dirang.",
+  "home": "Tsebe ya gae ya FocusCell",
+  "sections": "Dikarolo",
+  "nav": [
+   "Papiso",
+   "Goreng",
+   "Tsenya",
+   "Dipotso"
+  ],
+  "lang": "Puo",
+  "other": "Tse dingwe",
+  "theme": "Fetolela mo mokgweng wa lesedi",
+  "theme_dark": "Fetolela mo mokgweng wa lefifi",
+  "dl": "Kopolola",
+  "chip": "Tlaleletso ya mahala ya Excel",
+  "h1": "O ka se tlhole o latlhegelwa ke mola.",
+  "lead": "FocusCell e gatelela mola le kholomo ya sele e o e tlhophileng. Leka mo letlhareng: tobetsa sele kgotsa o dirise dikonopo tsa metsu.",
+  "cta": "Kopolola FocusCell",
+  "meta1": "Windows · Excel 2007–365",
+  "meta2": "32 le 64-bit · Laesense ya MIT",
+  "hl": "Kgatelelo e butswe",
+  "hl_off": "Kgatelelo e tswetswe",
+  "color": "Mmala",
+  "colors": [
+   "Tala",
+   "Tala e e lefifi",
+   "Namune",
+   "Pinki",
+   "Phepole"
+  ],
+  "opacity": "Bontsi",
+  "ops": [
+   "Bonolo",
+   "Tlwaelo",
+   "Thata"
+  ],
+  "show": "Bontsha",
+  "modes": [
+   "Tsoopedi",
+   "Mola",
+   "Kholomo"
+  ],
+  "sheet": "Letlhare la sekai: tsamaya ka dikonopo tsa metsu",
+  "note": "Pontsho e e tshelang. Tlaleletso ya mmatota e dira se se tshwanang mo kgoreng ya Excel.",
+  "H": [
+   "Kgwedi",
+   "Kgaolo",
+   "Setlhagiswa",
+   "Palo",
+   "Tlhwatlhwa R",
+   "Thekiso R",
+   "Maikaelelo R",
+   "Mmatota %"
+  ],
+  "months": [
+   "Fer",
+   "Tlh",
+   "Mop",
+   "Mor",
+   "Mot",
+   "See"
+  ],
+  "regions": {
+   "north": "Bokone",
+   "west": "Bophirima",
+   "south": "Borwa",
+   "central": "Bogare",
+   "east": "Botlhaba",
+   "northeast": "Bokone-botlhaba",
+   "southwest": "Borwa-bophirima"
+  },
+  "products": {
+   "notebook": "Buka ya go kwala",
+   "pen": "Pene",
+   "folder": "Foloto",
+   "planner": "Taeri"
+  },
+  "num": {
+   "dec": ".",
+   "grp": ","
+  },
+  "eyebrow": "Ka iketlo · 10×",
+  "race_h": "Go tlhophiwa disele tse di tshwanang. Ke efe e e gatelelang pele?",
+  "race_p": "Ka fa molemeng, FocusCell e gatelela ka 12 ms; ka fa mojeng, sedirisiwa se se agilweng mo teng ga Excel ka 35 ms. Papiso e tsamaya ka iketlo ga 10 gore pharologano e bonale.",
+  "excel": "Sedirisiwa se se agilweng mo teng ga Excel",
+  "race_fine": "Dinako tsa magareng tse di lekantsweng, Excel 365 (64-bit). 10% e e iketlileng thata: FocusCell 19 ms, Excel 48 ms. Fa e sa dire, FocusCell e dirisa ka 16 ms ya CPU metsotswana e nngwe le e nngwe e le 10.",
+  "why": [
+   [
+    "0",
+    "melao mo faeleng ya gago",
+    "Kgatelelo e thalwa mo legatong le le kgaoganeng kwa godimo ga disele. Ga go sebopego, sebopego sa maemo kgotsa macro e e okelediwang, mme hisitori ya Go Phimola e nna jalo."
+   ],
+   [
+    "1×",
+    "Tsenya o lebale",
+    "E simolola le go tswala le Excel. Dithanolo tse dintšha di itsenya morago ga go tlhatlhoba monwana wa dijitale."
+   ],
+   [
+    "2007",
+    "go fitlha 365, Excel yotlhe",
+    "E dira mo Excel ya 32 le 64-bit mo Windows. Sebopego se latela puo ya Excel ka dipuo di le 105, mme khoutu yotlhe e bulegile."
+   ]
+  ],
+  "inst_h": "E tsenngwa ka metsotso e mebedi.",
+  "steps": [
+   [
+    "Kopolola",
+    "FocusCell64.xll ya Office ya 64-bit, FocusCell32.xll ya 32-bit."
+   ],
+   [
+    "E isa mo foloteng e e sa fetogeng",
+    "Excel e laisa tlaleletso go tswa koo nako nngwe le nngwe fa e simolola."
+   ],
+   [
+    "Tlosa thibelo",
+    "Tobetsa ka fa mojeng → Diponagalo → Tlosa thibelo."
+   ],
+   [
+    "Oketsa mo Excel",
+    "Faele → Ditlhopho → Ditlaleletso → Ya… → Batla."
+   ],
+   [
+    "O nna o tlhomile mogopolo.",
+    "Bula buka epe ya tiro: mola le kholomo ya gago di nna di bonala ka metlha."
+   ]
+  ],
+  "cta_h": "Ga go tlhole go na le \"ke ne ke le mo moleng ofe?\"",
+  "cta_b": "Kopolola mahala",
+  "faq_h": "Dipotso tse di bodiwang gantsi",
+  "faq_a": "Potso",
+  "faq_b": "Karabo",
+  "faq_hint": "Tobetsa mola go bala karabo.",
+  "faq": [
+   [
+    "Ke gatelela jang mola le kholomo tse di dirang mo Excel?",
+    "Tsenya FocusCell jaaka go bontshitswe fa godimo. E gatelela mola le kholomo ya sele e e tlhophilweng mo bukeng nngwe le nngwe ya tiro kwa ntle ga go fetola faele. Excel 365 le yone e na le sedirisiwa se se agilweng mo teng mo thebeng ya Pono; FocusCell e bonako mme e dira gape mo Excel 2007–2021."
+   ],
+   [
+    "A ke ya mahala?",
+    "Ee. FocusCell ke ya mahala e bile ke motswedi o o bulegileng ka fa tlase ga laesense ya MIT."
+   ],
+   [
+    "A e fetola buka ya me ya tiro?",
+    "Nnyaa. Ga go sepe se se kwalwang mo faeleng: ga go sebopego, sebopego sa maemo, maina kgotsa VBA. Hisitori ya go busetsa morago e a bolokwa."
+   ],
+   [
+    "Ke dithanolo dife tsa Excel tse di tshegediwang?",
+    "Excel ya Windows 2007 le tse di latelang, go akaretsa Microsoft 365, 32 le 64-bit. Excel ya Mac, Excel ya webo le WPS Office ga di tshegediwe."
+   ],
+   [
+    "A tokafatso e e itirisang e babalesegile?",
+    "Thanolo nngwe le nngwe e saenwa ka senotlolo se se leng mo khomputareng ya modiri fela. Faele e e nang le monwana o o phoso e ka se ke ya tsenngwa, mme tlaleletso e ka se ke ya boela kwa thanolong ya bogologolo. Go botswa fela nomoro ya thanolo ya bosheng go GitHub; ga go sepe ka ga gago se se romelwang."
+   ],
+   [
+    "Ke eng se sengwe sa mahala sa go emela Reading Layout ya Kutools kgotsa LocalizeXL?",
+    "FocusCell ke se sengwe sa mahala sa motswedi o o bulegileng sa go emela Reading Layout ya Kutools for Excel, LocalizeXL le ZenCel go gatelela mola le kholomo ya sele e e dirang."
+   ],
+   [
+    "Ke e tlosa jang?",
+    "Faele → Ditlhopho → Ditlaleletso → Ditlaleletso tsa Excel → Ya, tlosa letshwao mo go FocusCell, morago o phimole faele."
+   ]
+  ],
+  "foot": [
+   "Laesense ya MIT, motswedi o o bulegileng",
+   "Khoutu ya motswedi",
+   "Dithanolo",
+   "Bega phoso"
+  ],
+  "lp_title": "Tlhopha puo",
+  "lp_search": "Batla puo…",
+  "lp_close": "Tswala",
+  "lp_cols": [
+   "Leina la setso",
+   "Puo",
+   "Khoutu"
+  ],
+  "lp_count": "Dipuo di le {n} mo go di le {total}",
+  "lp_keys": "↑ ↓ tsamaya · Enter tlhopha · Esc tswala",
+  "lp_none": "Ga go puo e e tsamaelanang le \"{q}\".",
+  "sug_text": "Tsebe e e bonala gape ka Setswana.",
+  "sug_btn": "Bala ka Setswana",
+  "sug_close": "Tswala"
+ }
+}

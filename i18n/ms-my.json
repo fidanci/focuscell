@@ -1,0 +1,227 @@
+{
+ "addin": {
+  "GroupHighlight": "Serlahan",
+  "ToggleLabel": "Serlahkan",
+  "ToggleTip": "Menyerlahkan baris dan lajur sel aktif. Klik untuk menghidupkan atau mematikannya.",
+  "ColorLabel": "Warna",
+  "ColorTip": "Pilih warna serlahan.",
+  "MoreColors": "Lebih Banyak Warna...",
+  "OpacityLabel": "Kelegapan",
+  "ModeLabel": "Tunjukkan",
+  "ShortcutLabel": "Pintasan (Ctrl+Shift+Q)",
+  "ShortcutTip": "Apabila dihidupkan, Ctrl+Shift+Q menghidupkan atau mematikan serlahan. Biarkan dimatikan jika arahan lain menggunakan kekunci ini.",
+  "AutoUpdateLabel": "Kemas kini secara automatik",
+  "AutoUpdateTip": "Apabila dihidupkan, menyemak versi baharu di GitHub sekali sehari. Versi dengan tandatangan yang sah dimuat turun dan berkuat kuasa apabila Excel dimulakan seterusnya.",
+  "UpdatePending": "v{0} telah dipasang dan berkuat kuasa apabila Excel dimulakan seterusnya.",
+  "VersionLine": "Versi yang dipasang: v{0}",
+  "ResetLabel": "Set Semula",
+  "ResetTip": "Memulihkan warna, kelegapan dan paparan lalai.",
+  "ModeBoth": "Baris dan lajur",
+  "ModeRow": "Baris sahaja",
+  "ModeColumn": "Lajur sahaja",
+  "Opacity": [
+   "Ringan",
+   "Biasa (Excel)",
+   "Kuat",
+   "Sangat kuat"
+  ],
+  "Color": [
+   "Hijau (Excel)",
+   "Biru",
+   "Hijau Kebiruan",
+   "Ungu",
+   "Merah Jambu",
+   "Merah",
+   "Oren",
+   "Kuning"
+  ]
+ },
+ "site": {
+  "title": "FocusCell – Tambahan Excel percuma yang menyerlahkan baris dan lajur sel aktif",
+  "description": "FocusCell adalah tambahan Excel percuma dan sumber terbuka yang menyerlahkan baris dan lajur sel aktif (garis bidik). Lebih pantas daripada ciri terbina dalam Excel. Excel 2007–365, 32/64 bit, Windows.",
+  "og_title": "FocusCell – serlahkan baris dan lajur aktif di Excel",
+  "og_desc": "Tambahan Excel percuma dan sumber terbuka. Lebih pantas daripada ciri terbina dalam Excel. Excel 2007–365, 32/64 bit.",
+  "ld_desc": "Tambahan Excel percuma dan sumber terbuka yang menyerlahkan baris dan lajur sel aktif.",
+  "home": "Laman utama FocusCell",
+  "sections": "Bahagian",
+  "nav": [
+   "Perbandingan",
+   "Mengapa",
+   "Pemasangan",
+   "Soalan"
+  ],
+  "lang": "Bahasa",
+  "other": "Lain-lain",
+  "theme": "Tukar ke mod cerah",
+  "theme_dark": "Tukar ke mod gelap",
+  "dl": "Muat turun",
+  "chip": "Tambahan percuma untuk Excel",
+  "h1": "Jangan pernah kehilangan baris lagi.",
+  "lead": "FocusCell menyerlahkan baris dan lajur sel yang dipilih. Cuba di lembaran ini: klik sel atau gunakan kekunci anak panah.",
+  "cta": "Muat turun FocusCell",
+  "meta1": "Windows · Excel 2007–365",
+  "meta2": "32 dan 64 bit · lesen MIT",
+  "hl": "Serlahan aktif",
+  "hl_off": "Serlahan dimatikan",
+  "color": "Warna",
+  "colors": [
+   "Hijau",
+   "Biru",
+   "Oren",
+   "Merah jambu",
+   "Ungu"
+  ],
+  "opacity": "Kelegapan",
+  "ops": [
+   "Tipis",
+   "Normal",
+   "Tebal"
+  ],
+  "show": "Tunjukkan",
+  "modes": [
+   "Kedua-dua",
+   "Baris",
+   "Lajur"
+  ],
+  "sheet": "Lembaran contoh: bergerak dengan kekunci anak panah",
+  "note": "Demo langsung. Tambahan sebenar melakukan hal yang sama di kisi Excel.",
+  "H": [
+   "Bulan",
+   "Wilayah",
+   "Produk",
+   "Unit",
+   "Harga RM",
+   "Jualan RM",
+   "Sasaran RM",
+   "Sebenar %"
+  ],
+  "months": [
+   "Jan",
+   "Feb",
+   "Mac",
+   "Apr",
+   "Mei",
+   "Jun"
+  ],
+  "regions": {
+   "north": "Utara",
+   "west": "Barat",
+   "south": "Selatan",
+   "central": "Tengah",
+   "east": "Timur",
+   "northeast": "Timur Laut",
+   "southwest": "Barat Daya"
+  },
+  "products": {
+   "notebook": "Buku nota",
+   "pen": "Pen",
+   "folder": "Fail",
+   "planner": "Diari"
+  },
+  "num": {
+   "dec": ".",
+   "grp": ","
+  },
+  "eyebrow": "Gerak perlahan · 10×",
+  "race_h": "Sel yang sama dipilih. Mana yang menyerlahkan dahulu?",
+  "race_p": "FocusCell di kiri menyerlahkan dalam 12 ms, ciri terbina dalam Excel di kanan dalam 35 ms. Perbandingan diperlahankan 10 kali supaya perbezaannya kelihatan.",
+  "excel": "Ciri terbina dalam Excel",
+  "race_fine": "Masa median diukur, Excel 365 (64 bit). 10% paling perlahan: FocusCell 19 ms, Excel 48 ms. Semasa melahu, FocusCell menggunakan sekitar 16 ms masa CPU setiap 10 saat.",
+  "why": [
+   [
+    "0",
+    "peraturan di fail anda",
+    "Serlahan dilukis pada lapisan berasingan di atas sel. Tiada format, format bersyarat, atau makro yang ditambahkan, dan sejarah Buat asal kekal utuh."
+   ],
+   [
+    "1×",
+    "Pasang dan lupakan",
+    "Bermula dan ditutup bersama Excel. Versi baru dipasang sendiri setelah tandatangan digitalnya diperiksa."
+   ],
+   [
+    "2007",
+    "hingga 365, semua Excel",
+    "Berfungsi di Excel 32 dan 64 bit di Windows. Antara muka mengikuti bahasa Excel dalam 105 bahasa, dan semua kodenya terbuka."
+   ]
+  ],
+  "inst_h": "Dipasang dalam dua minit.",
+  "steps": [
+   [
+    "Muat turun",
+    "FocusCell64.xll untuk Office 64 bit, FocusCell32.xll untuk 32 bit."
+   ],
+   [
+    "Alihkan ke folder tetap",
+    "Excel memuatkan tambahan dari situ setiap kali dimulakan."
+   ],
+   [
+    "Nyahsekat",
+    "Klik kanan → Sifat → Nyahsekat."
+   ],
+   [
+    "Tambahkan ke Excel",
+    "Fail → Pilihan → Tambahan → Pergi… → Semak imbas."
+   ],
+   [
+    "Fokus anda kekal.",
+    "Buka buku kerja apa sahaja: baris dan lajur anda sentiasa kelihatan."
+   ]
+  ],
+  "cta_h": "Tak perlu lagi bertanya \"tadi di baris mana?\"",
+  "cta_b": "Muat turun percuma",
+  "faq_h": "Soalan lazim",
+  "faq_a": "Soalan",
+  "faq_b": "Jawapan",
+  "faq_hint": "Klik baris untuk membaca jawapan.",
+  "faq": [
+   [
+    "Bagaimanakah cara menyerlahkan baris dan lajur aktif di Excel?",
+    "Pasang FocusCell seperti di atas. Tambahan ini menyerlahkan baris dan lajur sel yang dipilih di setiap buku kerja tanpa mengubah fail. Excel 365 juga mempunyai ciri terbina dalam di tab Paparan; FocusCell lebih pantas dan juga berfungsi di Excel 2007–2021."
+   ],
+   [
+    "Adakah percuma?",
+    "Ya. FocusCell percuma dan sumber terbuka dengan lesen MIT."
+   ],
+   [
+    "Adakah buku kerja saya diubah?",
+    "Tidak. Tiada yang ditulis ke dalam fail: tiada format, format bersyarat, nama, atau VBA. Sejarah Buat asal kekal tersimpan."
+   ],
+   [
+    "Versi Excel manakah yang disokong?",
+    "Excel untuk Windows 2007 dan yang lebih baharu, termasuk Microsoft 365, 32 dan 64 bit. Excel untuk Mac, Excel untuk web, dan WPS Office tidak disokong."
+   ],
+   [
+    "Adakah kemas kini automatik aman?",
+    "Setiap versi ditandatangani dengan kunci yang hanya ada pada komputer pembangun. Fail yang mempunyai tandatangan yang salah tidak akan dipasang, dan tambahan tidak akan kembali ke versi lama. Hanya nombor versi terkini yang diminta daripada GitHub; tiada data tentang anda yang dihantar."
+   ],
+   [
+    "Apa alternatif percuma untuk Reka Letak Bacaan Kutools atau LocalizeXL?",
+    "FocusCell adalah alternatif percuma dan sumber terbuka untuk Reka Letak Bacaan (Reading Layout) Kutools for Excel, LocalizeXL, dan ZenCel untuk menyerlahkan baris dan lajur sel aktif."
+   ],
+   [
+    "Bagaimanakah cara menyahpasangnya?",
+    "Fail → Pilihan → Tambahan → Tambahan Excel → Buka, nyahtanda FocusCell, kemudian padam fail-nya."
+   ]
+  ],
+  "foot": [
+   "Lesen MIT, sumber terbuka",
+   "Kode sumber",
+   "Keluaran",
+   "Laporkan pepijat"
+  ],
+  "lp_title": "Pilih bahasa",
+  "lp_search": "Cari bahasa…",
+  "lp_close": "Tutup",
+  "lp_cols": [
+   "Nama asal",
+   "Bahasa",
+   "Kod"
+  ],
+  "lp_count": "{n} dari {total} bahasa",
+  "lp_keys": "↑ ↓ pindah · Enter pilih · Esc tutup",
+  "lp_none": "Tiada bahasa yang sepadan dengan \"{q}\".",
+  "sug_text": "Halaman ini juga tersedia dalam bahasa Melayu.",
+  "sug_btn": "Baca dalam bahasa Melayu",
+  "sug_close": "Tutup"
+ }
+}

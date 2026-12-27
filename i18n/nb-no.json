@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Utheving",
+    "ToggleLabel": "Uthev",
+    "ToggleTip": "Uthever raden og kolonnen til den aktive cellen. Klikk for å slå den av eller på.",
+    "ColorLabel": "Farge",
+    "ColorTip": "Velg farge på uthevingen.",
+    "MoreColors": "Flere farger...",
+    "OpacityLabel": "Gjennomsiktighet",
+    "ModeLabel": "Vis",
+    "ShortcutLabel": "Hurtigtast (Ctrl+Skift+Q)",
+    "ShortcutTip": "Når den er på, slår Ctrl+Skift+Q uthevingen av eller på. La den være av hvis en annen kommando bruker disse tastene.",
+    "AutoUpdateLabel": "Oppdater automatisk",
+    "AutoUpdateTip": "Når den er på, sjekkes GitHub én gang om dagen for en ny versjon. En versjon med gyldig signatur lastes ned og tas i bruk neste gang Excel starter.",
+    "UpdatePending": "v{0} er installert og tas i bruk neste gang Excel starter.",
+    "VersionLine": "Installert versjon: v{0}",
+    "ResetLabel": "Tilbakestill",
+    "ResetTip": "Gjenoppretter standard farge, gjennomsiktighet og visning.",
+    "ModeBoth": "Rad og kolonne",
+    "ModeRow": "Bare rad",
+    "ModeColumn": "Bare kolonne",
+    "Opacity": [
+      "Lett",
+      "Normal (Excel)",
+      "Sterk",
+      "Veldig sterk"
+    ],
+    "Color": [
+      "Grønn (Excel)",
+      "Blå",
+      "Turkis",
+      "Lilla",
+      "Rosa",
+      "Rød",
+      "Oransje",
+      "Gul"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – gratis Excel-tillegg som uthever raden og kolonnen til den aktive cellen",
+    "description": "FocusCell er et gratis Excel-tillegg med åpen kildekode som uthever raden og kolonnen til den aktive cellen (et trådkors). Raskere enn den innebygde funksjonen i Excel. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – uthev den aktive raden og kolonnen i Excel",
+    "og_desc": "Gratis Excel-tillegg med åpen kildekode. Raskere enn den innebygde funksjonen i Excel. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Gratis Excel-tillegg med åpen kildekode som uthever raden og kolonnen til den aktive cellen.",
+    "home": "FocusCell forside",
+    "sections": "Deler",
+    "nav": [
+      "Sammenligning",
+      "Hvorfor",
+      "Installering",
+      "Spørsmål"
+    ],
+    "lang": "Språk",
+    "other": "Flere",
+    "theme": "Bytt til lys modus",
+    "theme_dark": "Bytt til mørk modus",
+    "dl": "Last ned",
+    "chip": "Gratis tillegg for Excel",
+    "h1": "Mist aldri raden igjen.",
+    "lead": "FocusCell uthever raden og kolonnen til den merkede cellen. Prøv i arket: klikk på en celle eller bruk piltastene.",
+    "cta": "Last ned FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 og 64 bit · MIT-lisens",
+    "hl": "Utheving på",
+    "hl_off": "Utheving av",
+    "color": "Farge",
+    "colors": [
+      "Grønn",
+      "Blå",
+      "Oransje",
+      "Rosa",
+      "Lilla"
+    ],
+    "opacity": "Dekkevne",
+    "ops": [
+      "Lett",
+      "Normal",
+      "Sterk"
+    ],
+    "show": "Vis",
+    "modes": [
+      "Begge",
+      "Rad",
+      "Kolonne"
+    ],
+    "sheet": "Eksempelark: flytt med piltastene",
+    "note": "Live-demo. Det ekte tillegget gjør det samme i rutenettet i Excel.",
+    "H": [
+      "Måned",
+      "Region",
+      "Produkt",
+      "Antall",
+      "Pris kr",
+      "Salg kr",
+      "Mål kr",
+      "Faktisk %"
+    ],
+    "months": [
+      "jan.",
+      "feb.",
+      "mars",
+      "apr.",
+      "mai",
+      "juni"
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "Vest",
+      "south": "Sør",
+      "central": "Midt",
+      "east": "Øst",
+      "northeast": "Nordøst",
+      "southwest": "Sørvest"
+    },
+    "products": {
+      "notebook": "Skrivebok",
+      "pen": "Penn",
+      "folder": "Mappe",
+      "planner": "Kalender"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Sakte film · 10×",
+    "race_h": "De samme cellene merkes. Hvilken utheving kommer først?",
+    "race_p": "FocusCell til venstre uthever på 12 ms, den innebygde funksjonen i Excel til høyre på 35 ms. Sammenligningen går 10 ganger saktere, slik at du ser forskjellen.",
+    "excel": "Innebygd funksjon i Excel",
+    "race_fine": "Målte mediantider, Excel 365 (64 bit). De tregeste 10 %: FocusCell 19 ms, Excel 48 ms. I hvile bruker FocusCell omtrent 16 ms prosessortid hvert 10. sekund.",
+    "why": [
+      [
+        "0",
+        "regler i filen din",
+        "Uthevingen tegnes på et eget lag over cellene. Det legges ikke til formatering, betinget formatering eller makroer, og Angre-historikken forblir urørt."
+      ],
+      [
+        "1×",
+        "Installer og glem",
+        "Starter og lukkes sammen med Excel. Nye versjoner installerer seg selv etter at den digitale signaturen er kontrollert."
+      ],
+      [
+        "2007",
+        "til 365, alle Excel",
+        "Fungerer i 32- og 64-bits Excel på Windows. Grensesnittet følger språket i Excel på 105 språk, og all koden er åpen."
+      ]
+    ],
+    "inst_h": "Installert på to minutter.",
+    "steps": [
+      [
+        "Last ned",
+        "FocusCell64.xll for 64-bits Office, FocusCell32.xll for 32-bits."
+      ],
+      [
+        "Flytt til en fast mappe",
+        "Excel laster inn tillegget derfra ved hver oppstart."
+      ],
+      [
+        "Opphev blokkering",
+        "Høyreklikk → Egenskaper → Opphev blokkering."
+      ],
+      [
+        "Legg til i Excel",
+        "Fil → Alternativer → Tillegg → Utfør… → Bla gjennom."
+      ],
+      [
+        "Du holder fokus.",
+        "Åpne hvilken som helst arbeidsbok: raden og kolonnen din er alltid synlige."
+      ]
+    ],
+    "cta_h": "Aldri mer «hvilken rad var jeg på?»",
+    "cta_b": "Last ned gratis",
+    "faq_h": "Vanlige spørsmål",
+    "faq_a": "Spørsmål",
+    "faq_b": "Svar",
+    "faq_hint": "Klikk på en rad for å lese svaret.",
+    "faq": [
+      [
+        "Hvordan uthever jeg den aktive raden og kolonnen i Excel?",
+        "Installer FocusCell som vist ovenfor. Det uthever raden og kolonnen til den merkede cellen i alle arbeidsbøker, uten å endre filen. Excel 365 har også en innebygd funksjon på fanen Vis; FocusCell er raskere og fungerer også i Excel 2007–2021."
+      ],
+      [
+        "Er det gratis?",
+        "Ja. FocusCell er gratis og har åpen kildekode under MIT-lisensen."
+      ],
+      [
+        "Endrer det arbeidsboken min?",
+        "Nei. Ingenting skrives til filen: ingen formatering, betinget formatering, navn eller VBA. Angre-historikken beholdes."
+      ],
+      [
+        "Hvilke Excel-versjoner støttes?",
+        "Excel for Windows 2007 og nyere, inkludert Microsoft 365, i 32 og 64 bit. Excel for Mac, Excel for nettet og WPS Office støttes ikke."
+      ],
+      [
+        "Er den automatiske oppdateringen trygg?",
+        "Hver versjon signeres med en nøkkel som bare ligger på utviklerens datamaskin. En fil med feil signatur installeres aldri, og tillegget går aldri tilbake til en eldre versjon. Bare det nyeste versjonsnummeret hentes fra GitHub; ingenting om deg sendes."
+      ],
+      [
+        "Hva er et gratis alternativ til leseoppsettet i Kutools eller LocalizeXL?",
+        "FocusCell er et gratis alternativ med åpen kildekode til leseoppsettet (Reading Layout) i Kutools for Excel, LocalizeXL og ZenCel for å utheve raden og kolonnen til den aktive cellen."
+      ],
+      [
+        "Hvordan avinstallerer jeg det?",
+        "Fil → Alternativer → Tillegg → Excel-tillegg → Utfør, fjern merket for FocusCell, og slett deretter filen."
+      ]
+    ],
+    "foot": [
+      "MIT-lisens, åpen kildekode",
+      "Kildekode",
+      "Versjoner",
+      "Rapporter feil"
+    ],
+    "lp_title": "Velg språk",
+    "lp_search": "Søk etter språk…",
+    "lp_close": "Lukk",
+    "lp_cols": [
+      "Eget navn",
+      "Språk",
+      "Kode"
+    ],
+    "lp_count": "{n} av {total} språk",
+    "lp_keys": "↑ ↓ flytt · Enter velg · Esc lukk",
+    "lp_none": "Ingen språk samsvarer med «{q}».",
+    "sug_text": "Denne siden finnes også på norsk bokmål.",
+    "sug_btn": "Les på norsk",
+    "sug_close": "Lukk"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Isticanje",
+    "ToggleLabel": "Istakni",
+    "ToggleTip": "Ističe red i kolonu aktivne ćelije. Kliknite da biste ga uključili ili isključili.",
+    "ColorLabel": "Boja",
+    "ColorTip": "Izaberite boju isticanja.",
+    "MoreColors": "Još boja...",
+    "OpacityLabel": "Neprozirnost",
+    "ModeLabel": "Prikaži",
+    "ShortcutLabel": "Prečica (Ctrl+Shift+Q)",
+    "ShortcutTip": "Kada je uključeno, Ctrl+Shift+Q uključuje ili isključuje isticanje. Ostavite isključeno ako ove tastere koristi neka druga komanda.",
+    "AutoUpdateLabel": "Automatski ažuriraj",
+    "AutoUpdateTip": "Kada je uključeno, jednom dnevno na GitHub-u proverava da li postoji nova verzija. Verzija sa važećim potpisom se preuzima i počinje da važi pri sledećem pokretanju Excel-a.",
+    "UpdatePending": "Verzija v{0} je instalirana i počinje da važi pri sledećem pokretanju Excel-a.",
+    "VersionLine": "Instalirana verzija: v{0}",
+    "ResetLabel": "Vrati podrazumevano",
+    "ResetTip": "Vraća podrazumevanu boju, neprozirnost i prikaz.",
+    "ModeBoth": "Red i kolona",
+    "ModeRow": "Samo red",
+    "ModeColumn": "Samo kolona",
+    "Opacity": [
+      "Blago",
+      "Normalno (Excel)",
+      "Jako",
+      "Veoma jako"
+    ],
+    "Color": [
+      "Zelena (Excel)",
+      "Plava",
+      "Tirkizna",
+      "Ljubičasta",
+      "Roze",
+      "Crvena",
+      "Narandžasta",
+      "Žuta"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – besplatan Excel dodatak koji ističe red i kolonu aktivne ćelije",
+    "description": "FocusCell je besplatan Excel dodatak otvorenog koda koji ističe red i kolonu aktivne ćelije (nišan). Brži od ugrađene funkcije programa Excel. Excel 2007–365, 32/64-bitni, Windows.",
+    "og_title": "FocusCell – istaknite aktivni red i kolonu u Excelu",
+    "og_desc": "Besplatan Excel dodatak otvorenog koda. Brži od ugrađene funkcije programa Excel. Excel 2007–365, 32/64-bitni.",
+    "ld_desc": "Besplatan Excel dodatak otvorenog koda koji ističe red i kolonu aktivne ćelije.",
+    "home": "FocusCell početna",
+    "sections": "Odeljci",
+    "nav": [
+      "Poređenje",
+      "Zašto",
+      "Instalacija",
+      "Pitanja"
+    ],
+    "lang": "Jezik",
+    "other": "Ostali",
+    "theme": "Pređi na svetli režim",
+    "theme_dark": "Pređi na tamni režim",
+    "dl": "Preuzmi",
+    "chip": "Besplatan dodatak za Excel",
+    "h1": "Nikad više ne izgubite red.",
+    "lead": "FocusCell ističe red i kolonu izabrane ćelije. Isprobajte u tabeli: kliknite na ćeliju ili koristite tastere sa strelicama.",
+    "cta": "Preuzmi FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 i 64 bita · MIT licenca",
+    "hl": "Isticanje uključeno",
+    "hl_off": "Isticanje isključeno",
+    "color": "Boja",
+    "colors": [
+      "Zelena",
+      "Plava",
+      "Narandžasta",
+      "Roze",
+      "Ljubičasta"
+    ],
+    "opacity": "Neprozirnost",
+    "ops": [
+      "Blago",
+      "Normalno",
+      "Jako"
+    ],
+    "show": "Prikaži",
+    "modes": [
+      "Oba",
+      "Red",
+      "Kolona"
+    ],
+    "sheet": "Probna tabela: krećite se strelicama",
+    "note": "Demonstracija uživo. Pravi dodatak radi isto u Excelovoj mreži.",
+    "H": [
+      "Mesec",
+      "Region",
+      "Proizvod",
+      "Kom.",
+      "Cena RSD",
+      "Prodaja RSD",
+      "Cilj RSD",
+      "Ostvar. %"
+    ],
+    "months": [
+      "jan",
+      "feb",
+      "mar",
+      "apr",
+      "maj",
+      "jun"
+    ],
+    "regions": {
+      "north": "Sever",
+      "west": "Zapad",
+      "south": "Jug",
+      "central": "Centar",
+      "east": "Istok",
+      "northeast": "Severoistok",
+      "southwest": "Jugozapad"
+    },
+    "products": {
+      "notebook": "Sveska",
+      "pen": "Olovka",
+      "folder": "Fascikla",
+      "planner": "Rokovnik"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Usporeno · 10×",
+    "race_h": "Biraju se iste ćelije. Koje isticanje stiže prvo?",
+    "race_p": "FocusCell levo ističe za 12 ms, ugrađena funkcija Excela desno za 35 ms. Poređenje je usporeno 10 puta da bi se videla razlika.",
+    "excel": "Ugrađena funkcija Excela",
+    "race_fine": "Izmerene medijane, Excel 365 (64-bitni). Najsporijih 10%: FocusCell 19 ms, Excel 48 ms. U mirovanju FocusCell troši oko 16 ms procesorskog vremena svakih 10 sekundi.",
+    "why": [
+      [
+        "0",
+        "pravila u vašoj datoteci",
+        "Isticanje se crta na posebnom sloju iznad ćelija. Ne dodaju se formati, uslovno formatiranje ni makroi, a istorija opozivanja ostaje netaknuta."
+      ],
+      [
+        "1×",
+        "Instalirajte i zaboravite",
+        "Pokreće se i zatvara zajedno sa Excelom. Nove verzije se same instaliraju posle provere digitalnog potpisa."
+      ],
+      [
+        "2007",
+        "do 365, svaki Excel",
+        "Radi u 32-bitnom i 64-bitnom Excelu na Windowsu. Interfejs prati jezik Excela na 105 jezika, a sav kod je otvoren."
+      ]
+    ],
+    "inst_h": "Instalirano za dva minuta.",
+    "steps": [
+      [
+        "Preuzmite",
+        "FocusCell64.xll za 64-bitni Office, FocusCell32.xll za 32-bitni."
+      ],
+      [
+        "Premestite u stalnu fasciklu",
+        "Excel odatle učitava dodatak pri svakom pokretanju."
+      ],
+      [
+        "Deblokirajte",
+        "Desni klik → Svojstva → Deblokiraj."
+      ],
+      [
+        "Dodajte u Excel",
+        "Datoteka → Opcije → Programski dodaci → Idi… → Potraži."
+      ],
+      [
+        "Ostajete fokusirani.",
+        "Otvorite bilo koju radnu svesku: vaš red i kolona su uvek na vidiku."
+      ]
+    ],
+    "cta_h": "Nikad više „u kom sam redu bio?”",
+    "cta_b": "Preuzmi besplatno",
+    "faq_h": "Česta pitanja",
+    "faq_a": "Pitanje",
+    "faq_b": "Odgovor",
+    "faq_hint": "Kliknite na red da biste pročitali odgovor.",
+    "faq": [
+      [
+        "Kako da istaknem aktivni red i kolonu u Excelu?",
+        "Instalirajte FocusCell kao što je prikazano gore. Ističe red i kolonu izabrane ćelije u svim radnim sveskama, bez menjanja datoteke. Excel 365 ima i ugrađenu funkciju na kartici Prikaz; FocusCell je brži i radi i u Excelu 2007–2021."
+      ],
+      [
+        "Da li je besplatan?",
+        "Da. FocusCell je besplatan i otvorenog koda pod MIT licencom."
+      ],
+      [
+        "Da li menja moju radnu svesku?",
+        "Ne. U datoteku se ništa ne upisuje: ni formati, ni uslovno formatiranje, ni imena, ni VBA. Istorija opozivanja se čuva."
+      ],
+      [
+        "Koje verzije Excela su podržane?",
+        "Excel za Windows 2007 i novije, uključujući Microsoft 365, 32-bitni i 64-bitni. Excel za Mac, Excel za veb i WPS Office nisu podržani."
+      ],
+      [
+        "Da li je automatsko ažuriranje bezbedno?",
+        "Svaka verzija je potpisana ključem koji postoji samo na računaru autora. Datoteka sa pogrešnim potpisom se nikad ne instalira, a dodatak se nikad ne vraća na stariju verziju. Od GitHuba se traži samo broj najnovije verzije; ništa o vama se ne šalje."
+      ],
+      [
+        "Koja je besplatna zamena za Kutools raspored za čitanje ili LocalizeXL?",
+        "FocusCell je besplatna zamena otvorenog koda za raspored za čitanje (Reading Layout) iz Kutools for Excel, LocalizeXL i ZenCel za isticanje reda i kolone aktivne ćelije."
+      ],
+      [
+        "Kako da ga deinstaliram?",
+        "Datoteka → Opcije → Programski dodaci → Excel programski dodaci → Idi, uklonite oznaku sa FocusCell, a zatim izbrišite datoteku."
+      ]
+    ],
+    "foot": [
+      "MIT licenca, otvoreni kod",
+      "Izvorni kod",
+      "Verzije",
+      "Prijavi grešku"
+    ],
+    "lp_title": "Izaberite jezik",
+    "lp_search": "Pretraži jezik…",
+    "lp_close": "Zatvori",
+    "lp_cols": [
+      "Izvorni naziv",
+      "Jezik",
+      "Kod"
+    ],
+    "lp_count": "{n} od {total} jezika",
+    "lp_keys": "↑ ↓ pomeranje · Enter izbor · Esc zatvori",
+    "lp_none": "Nijedan jezik ne odgovara „{q}”.",
+    "sug_text": "Ova stranica postoji i na srpskom (latinica).",
+    "sug_btn": "Čitaj na srpskom",
+    "sug_close": "Zatvori"
+  }
+}

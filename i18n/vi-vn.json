@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Tô sáng",
+    "ToggleLabel": "Tô sáng",
+    "ToggleTip": "Tô sáng hàng và cột của ô hiện hoạt. Bấm để bật hoặc tắt.",
+    "ColorLabel": "Màu",
+    "ColorTip": "Chọn màu tô sáng.",
+    "MoreColors": "Màu Khác...",
+    "OpacityLabel": "Độ mờ đục",
+    "ModeLabel": "Hiển thị",
+    "ShortcutLabel": "Phím tắt (Ctrl+Shift+Q)",
+    "ShortcutTip": "Khi bật, Ctrl+Shift+Q sẽ bật hoặc tắt tô sáng. Hãy để tắt nếu một lệnh khác dùng các phím này.",
+    "AutoUpdateLabel": "Tự động cập nhật",
+    "AutoUpdateTip": "Khi bật, kiểm tra phiên bản mới trên GitHub mỗi ngày một lần. Phiên bản có chữ ký hợp lệ sẽ được tải xuống và có hiệu lực vào lần khởi động Excel tiếp theo.",
+    "UpdatePending": "Đã cài đặt v{0}, phiên bản này có hiệu lực vào lần khởi động Excel tiếp theo.",
+    "VersionLine": "Phiên bản đã cài đặt: v{0}",
+    "ResetLabel": "Đặt lại",
+    "ResetTip": "Khôi phục màu, độ mờ đục và cách hiển thị mặc định.",
+    "ModeBoth": "Hàng và cột",
+    "ModeRow": "Chỉ hàng",
+    "ModeColumn": "Chỉ cột",
+    "Opacity": [
+      "Nhạt",
+      "Bình thường (Excel)",
+      "Đậm",
+      "Rất đậm"
+    ],
+    "Color": [
+      "Xanh lá (Excel)",
+      "Xanh dương",
+      "Xanh mòng két",
+      "Tím",
+      "Hồng",
+      "Đỏ",
+      "Cam",
+      "Vàng"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – phần bổ trợ Excel miễn phí tô sáng hàng và cột của ô hiện hoạt",
+    "description": "FocusCell là phần bổ trợ Excel miễn phí, mã nguồn mở, tô sáng hàng và cột (đường chữ thập) của ô hiện hoạt. Nhanh hơn tính năng tích hợp của Excel. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – tô sáng hàng và cột hiện hoạt trong Excel",
+    "og_desc": "Phần bổ trợ Excel miễn phí, mã nguồn mở. Nhanh hơn tính năng tích hợp của Excel. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Phần bổ trợ Excel miễn phí, mã nguồn mở, tô sáng hàng và cột của ô hiện hoạt.",
+    "home": "Trang chủ FocusCell",
+    "sections": "Mục",
+    "nav": [
+      "So sánh",
+      "Vì sao",
+      "Cài đặt",
+      "Hỏi đáp"
+    ],
+    "lang": "Ngôn ngữ",
+    "other": "Khác",
+    "theme": "Chuyển sang chế độ sáng",
+    "theme_dark": "Chuyển sang chế độ tối",
+    "dl": "Tải xuống",
+    "chip": "Phần bổ trợ miễn phí cho Excel",
+    "h1": "Không bao giờ lạc hàng nữa.",
+    "lead": "FocusCell tô sáng hàng và cột của ô đã chọn. Hãy thử trên trang tính: bấm vào một ô hoặc dùng phím mũi tên.",
+    "cta": "Tải FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 và 64 bit · Giấy phép MIT",
+    "hl": "Bật tô sáng",
+    "hl_off": "Tắt tô sáng",
+    "color": "Màu",
+    "colors": [
+      "Xanh lá",
+      "Xanh dương",
+      "Cam",
+      "Hồng",
+      "Tím"
+    ],
+    "opacity": "Độ đậm",
+    "ops": [
+      "Nhạt",
+      "Bình thường",
+      "Đậm"
+    ],
+    "show": "Hiển thị",
+    "modes": [
+      "Cả hai",
+      "Hàng",
+      "Cột"
+    ],
+    "sheet": "Trang tính mẫu: di chuyển bằng phím mũi tên",
+    "note": "Bản chạy thử trực tiếp. Phần bổ trợ thật làm đúng như vậy trên lưới Excel.",
+    "H": [
+      "Tháng",
+      "Vùng",
+      "Sản phẩm",
+      "Số lượng",
+      "Giá ₫",
+      "Doanh số ₫",
+      "Mục tiêu ₫",
+      "Thực tế %"
+    ],
+    "months": [
+      "Th1",
+      "Th2",
+      "Th3",
+      "Th4",
+      "Th5",
+      "Th6"
+    ],
+    "regions": {
+      "north": "Bắc",
+      "west": "Tây",
+      "south": "Nam",
+      "central": "Trung",
+      "east": "Đông",
+      "northeast": "Đông Bắc",
+      "southwest": "Tây Nam"
+    },
+    "products": {
+      "notebook": "Vở",
+      "pen": "Bút",
+      "folder": "Bìa hồ sơ",
+      "planner": "Sổ tay"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Quay chậm · 10×",
+    "race_h": "Chọn cùng các ô. Bên nào tô sáng trước?",
+    "race_p": "Bên trái, FocusCell tô sáng trong 12 ms; bên phải, tính năng tích hợp của Excel trong 35 ms. Phần so sánh chạy chậm 10 lần để thấy rõ chênh lệch.",
+    "excel": "Tính năng tích hợp của Excel",
+    "race_fine": "Thời gian trung vị đã đo, Excel 365 (64 bit). 10% chậm nhất: FocusCell 19 ms, Excel 48 ms. Khi rảnh, FocusCell dùng khoảng 16 ms CPU mỗi 10 giây.",
+    "why": [
+      [
+        "0",
+        "quy tắc trong tệp của bạn",
+        "Phần tô sáng được vẽ trên một lớp riêng phía trên các ô. Không thêm định dạng, định dạng có điều kiện hay macro nào, và lịch sử Hoàn tác vẫn nguyên vẹn."
+      ],
+      [
+        "1×",
+        "Cài một lần rồi quên",
+        "Khởi động và đóng cùng Excel. Phiên bản mới tự cài sau khi kiểm tra chữ ký số."
+      ],
+      [
+        "2007",
+        "đến 365, mọi Excel",
+        "Chạy trên Excel 32 và 64 bit trong Windows. Giao diện theo ngôn ngữ của Excel với 105 ngôn ngữ, toàn bộ mã nguồn công khai."
+      ]
+    ],
+    "inst_h": "Cài đặt trong hai phút.",
+    "steps": [
+      [
+        "Tải xuống",
+        "FocusCell64.xll cho Office 64 bit, FocusCell32.xll cho 32 bit."
+      ],
+      [
+        "Chuyển vào thư mục cố định",
+        "Excel tải phần bổ trợ từ đó mỗi lần khởi động."
+      ],
+      [
+        "Bỏ chặn",
+        "Bấm chuột phải → Thuộc tính → Bỏ chặn."
+      ],
+      [
+        "Thêm vào Excel",
+        "Tệp → Tùy chọn → Phần bổ trợ → Đi… → Duyệt."
+      ],
+      [
+        "Bạn luôn tập trung.",
+        "Mở sổ làm việc bất kỳ: hàng và cột của bạn luôn hiện rõ."
+      ]
+    ],
+    "cta_h": "Không còn \"mình đang ở hàng nào nhỉ?\"",
+    "cta_b": "Tải miễn phí",
+    "faq_h": "Câu hỏi thường gặp",
+    "faq_a": "Câu hỏi",
+    "faq_b": "Trả lời",
+    "faq_hint": "Bấm vào một hàng để đọc câu trả lời.",
+    "faq": [
+      [
+        "Làm sao tô sáng hàng và cột hiện hoạt trong Excel?",
+        "Cài FocusCell như hướng dẫn ở trên. Nó tô sáng hàng và cột của ô đã chọn trong mọi sổ làm việc mà không thay đổi tệp. Excel 365 cũng có tính năng tích hợp trên tab Dạng xem; FocusCell nhanh hơn và chạy được cả trên Excel 2007–2021."
+      ],
+      [
+        "Có miễn phí không?",
+        "Có. FocusCell miễn phí và mã nguồn mở theo giấy phép MIT."
+      ],
+      [
+        "Nó có thay đổi sổ làm việc của tôi không?",
+        "Không. Không có gì được ghi vào tệp: không định dạng, định dạng có điều kiện, tên hay VBA. Lịch sử Hoàn tác được giữ nguyên."
+      ],
+      [
+        "Hỗ trợ những phiên bản Excel nào?",
+        "Excel cho Windows 2007 trở lên, gồm cả Microsoft 365, 32 và 64 bit. Không hỗ trợ Excel cho Mac, Excel cho web và WPS Office."
+      ],
+      [
+        "Cập nhật tự động có an toàn không?",
+        "Mỗi phiên bản được ký bằng khóa chỉ có trên máy của nhà phát triển. Tệp có chữ ký sai không bao giờ được cài, và phần bổ trợ không bao giờ quay về phiên bản cũ. Chỉ số phiên bản mới nhất được hỏi từ GitHub; không gửi gì về bạn."
+      ],
+      [
+        "Có lựa chọn miễn phí nào thay cho Bố cục đọc của Kutools hay LocalizeXL?",
+        "FocusCell là lựa chọn miễn phí, mã nguồn mở thay cho Bố cục đọc (Reading Layout) của Kutools for Excel, LocalizeXL và ZenCel để tô sáng hàng và cột của ô hiện hoạt."
+      ],
+      [
+        "Gỡ cài đặt thế nào?",
+        "Tệp → Tùy chọn → Phần bổ trợ → Phần bổ trợ Excel → Đi, bỏ chọn FocusCell, rồi xóa tệp."
+      ]
+    ],
+    "foot": [
+      "Giấy phép MIT, mã nguồn mở",
+      "Mã nguồn",
+      "Phiên bản",
+      "Báo lỗi"
+    ],
+    "lp_title": "Chọn ngôn ngữ",
+    "lp_search": "Tìm ngôn ngữ…",
+    "lp_close": "Đóng",
+    "lp_cols": [
+      "Tên gốc",
+      "Ngôn ngữ",
+      "Mã"
+    ],
+    "lp_count": "{n} trên {total} ngôn ngữ",
+    "lp_keys": "↑ ↓ di chuyển · Enter chọn · Esc đóng",
+    "lp_none": "Không có ngôn ngữ nào khớp với \"{q}\".",
+    "sug_text": "Trang này cũng có bằng tiếng Việt.",
+    "sug_btn": "Đọc bằng tiếng Việt",
+    "sug_close": "Đóng"
+  }
+}

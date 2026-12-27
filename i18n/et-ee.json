@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Esiletõst",
+    "ToggleLabel": "Tõsta esile",
+    "ToggleTip": "Tõstab esile aktiivse lahtri rea ja veeru. Klõpsake sisse- või väljalülitamiseks.",
+    "ColorLabel": "Värv",
+    "ColorTip": "Valige esiletõstu värv.",
+    "MoreColors": "Rohkem värve...",
+    "OpacityLabel": "Läbipaistmatus",
+    "ModeLabel": "Kuva",
+    "ShortcutLabel": "Kiirklahv (Ctrl+Shift+Q)",
+    "ShortcutTip": "Kui see on sees, lülitab Ctrl+Shift+Q esiletõstu sisse või välja. Jätke see välja, kui neid klahve kasutab mõni muu käsk.",
+    "AutoUpdateLabel": "Värskenda automaatselt",
+    "AutoUpdateTip": "Kui see on sees, kontrollitakse kord päevas GitHubist, kas on uus versioon. Kehtiva allkirjaga versioon laaditakse alla ja hakkab kehtima Exceli järgmisel käivitamisel.",
+    "UpdatePending": "Versioon v{0} on installitud ja hakkab kehtima Exceli järgmisel käivitamisel.",
+    "VersionLine": "Installitud versioon: v{0}",
+    "ResetLabel": "Lähtesta",
+    "ResetTip": "Taastab vaikimisi värvi, läbipaistmatuse ja kuva.",
+    "ModeBoth": "Rida ja veerg",
+    "ModeRow": "Ainult rida",
+    "ModeColumn": "Ainult veerg",
+    "Opacity": [
+      "Kerge",
+      "Tavaline (Excel)",
+      "Tugev",
+      "Väga tugev"
+    ],
+    "Color": [
+      "Roheline (Excel)",
+      "Sinine",
+      "Türkiis",
+      "Lilla",
+      "Roosa",
+      "Punane",
+      "Oranž",
+      "Kollane"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – tasuta Exceli lisandmoodul, mis tõstab esile aktiivse lahtri rea ja veeru",
+    "description": "FocusCell on tasuta avatud lähtekoodiga Exceli lisandmoodul, mis tõstab esile aktiivse lahtri rea ja veeru (sihtrist). Kiirem kui Exceli sisseehitatud funktsioon. Excel 2007–365, 32/64-bitine, Windows.",
+    "og_title": "FocusCell – tõstke Excelis esile aktiivne rida ja veerg",
+    "og_desc": "Tasuta avatud lähtekoodiga Exceli lisandmoodul. Kiirem kui Exceli sisseehitatud funktsioon. Excel 2007–365, 32/64-bitine.",
+    "ld_desc": "Tasuta avatud lähtekoodiga Exceli lisandmoodul, mis tõstab esile aktiivse lahtri rea ja veeru.",
+    "home": "FocusCelli avaleht",
+    "sections": "Jaotised",
+    "nav": [
+      "Võrdlus",
+      "Miks",
+      "Paigaldus",
+      "KKK"
+    ],
+    "lang": "Keel",
+    "other": "Muud",
+    "theme": "Lülitu heledale režiimile",
+    "theme_dark": "Lülitu tumedale režiimile",
+    "dl": "Laadi alla",
+    "chip": "Tasuta lisandmoodul Excelile",
+    "h1": "Ära kaota enam kunagi rida.",
+    "lead": "FocusCell tõstab esile valitud lahtri rea ja veeru. Proovi tabelis: klõpsa lahtril või kasuta nooleklahve.",
+    "cta": "Laadi FocusCell alla",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32- ja 64-bitine · MIT-litsents",
+    "hl": "Esiletõst sees",
+    "hl_off": "Esiletõst väljas",
+    "color": "Värv",
+    "colors": [
+      "Roheline",
+      "Sinine",
+      "Oranž",
+      "Roosa",
+      "Lilla"
+    ],
+    "opacity": "Läbipaistmatus",
+    "ops": [
+      "Kerge",
+      "Tavaline",
+      "Tugev"
+    ],
+    "show": "Näita",
+    "modes": [
+      "Mõlemad",
+      "Rida",
+      "Veerg"
+    ],
+    "sheet": "Näidistabel: liigu nooleklahvidega",
+    "note": "Otsedemo. Päris lisandmoodul teeb sama Exceli ruudustikus.",
+    "H": [
+      "Kuu",
+      "Piirkond",
+      "Toode",
+      "Tk",
+      "Hind €",
+      "Müük €",
+      "Siht €",
+      "Tegelik %"
+    ],
+    "months": [
+      "jaan",
+      "veebr",
+      "märts",
+      "apr",
+      "mai",
+      "juuni"
+    ],
+    "regions": {
+      "north": "Põhi",
+      "west": "Lääs",
+      "south": "Lõuna",
+      "central": "Kesk",
+      "east": "Ida",
+      "northeast": "Kirde",
+      "southwest": "Edela"
+    },
+    "products": {
+      "notebook": "Vihik",
+      "pen": "Pastakas",
+      "folder": "Kaust",
+      "planner": "Märkmik"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Aegluubis · 10×",
+    "race_h": "Valitakse samad lahtrid. Kumb tõstab esile esimesena?",
+    "race_p": "Vasakul FocusCell tõstab esile 12 ms-ga, paremal Exceli sisseehitatud funktsioon 35 ms-ga. Võrdlus on 10 korda aeglustatud, et vahe oleks näha.",
+    "excel": "Exceli sisseehitatud funktsioon",
+    "race_fine": "Mõõdetud mediaanid, Excel 365 (64-bitine). Aeglaseimad 10%: FocusCell 19 ms, Excel 48 ms. Jõudeolekus kasutab FocusCell iga 10 sekundi järel umbes 16 ms protsessoriaega.",
+    "why": [
+      [
+        "0",
+        "reeglit sinu failis",
+        "Esiletõst joonistatakse lahtrite kohale eraldi kihile. Vorminguid, tingimusvorminguid ega makrosid ei lisata ning tagasivõtmise ajalugu jääb puutumata."
+      ],
+      [
+        "1×",
+        "Paigalda ja unusta",
+        "Käivitub ja sulgub koos Exceliga. Uued versioonid paigalduvad ise pärast digiallkirja kontrolli."
+      ],
+      [
+        "2007",
+        "kuni 365, iga Excel",
+        "Töötab Windowsi 32- ja 64-bitises Excelis. Liides järgib Exceli keelt 105 keeles ning kogu kood on avatud."
+      ]
+    ],
+    "inst_h": "Paigaldatud kahe minutiga.",
+    "steps": [
+      [
+        "Laadi alla",
+        "64-bitise Office'i jaoks FocusCell64.xll, 32-bitise jaoks FocusCell32.xll."
+      ],
+      [
+        "Tõsta püsivasse kausta",
+        "Excel laadib lisandmooduli sealt igal käivitusel."
+      ],
+      [
+        "Eemalda blokeering",
+        "Paremklõps → Atribuudid → Eemalda blokeering."
+      ],
+      [
+        "Lisa Excelisse",
+        "Fail → Suvandid → Lisandmoodulid → Mine… → Sirvi."
+      ],
+      [
+        "Fookus jääb sinuga.",
+        "Ava ükskõik milline töövihik: sinu rida ja veerg on alati näha."
+      ]
+    ],
+    "cta_h": "Ei iialgi enam „mis real ma olin?”",
+    "cta_b": "Laadi tasuta alla",
+    "faq_h": "Korduma kippuvad küsimused",
+    "faq_a": "Küsimus",
+    "faq_b": "Vastus",
+    "faq_hint": "Vastuse lugemiseks klõpsa real.",
+    "faq": [
+      [
+        "Kuidas Excelis aktiivset rida ja veergu esile tõsta?",
+        "Paigalda FocusCell, nagu ülal näidatud. See tõstab kõigis töövihikutes esile valitud lahtri rea ja veeru, faili muutmata. Excel 365-l on ka sisseehitatud funktsioon vahekaardil Vaade; FocusCell on kiirem ja töötab ka Excel 2007–2021-s."
+      ],
+      [
+        "Kas see on tasuta?",
+        "Jah. FocusCell on tasuta ja avatud lähtekoodiga MIT-litsentsi all."
+      ],
+      [
+        "Kas see muudab mu töövihikut?",
+        "Ei. Faili ei kirjutata midagi: ei vorminguid, tingimusvorminguid, nimesid ega VBA-d. Tagasivõtmise ajalugu säilib."
+      ],
+      [
+        "Milliseid Exceli versioone toetatakse?",
+        "Windowsi Excel 2007 ja uuemad, sh Microsoft 365, 32- ja 64-bitisena. Maci Excelit, veebi-Excelit ja WPS Office'it ei toetata."
+      ],
+      [
+        "Kas automaatne värskendus on turvaline?",
+        "Iga versioon allkirjastatakse võtmega, mis on ainult arendaja arvutis. Vale allkirjaga faili ei paigaldata kunagi ja lisandmoodul ei lähe kunagi tagasi vanemale versioonile. GitHubilt küsitakse ainult uusima versiooni numbrit; sinu kohta ei saadeta midagi."
+      ],
+      [
+        "Mis on tasuta alternatiiv Kutoolsi lugemispaigutusele või LocalizeXL-ile?",
+        "FocusCell on tasuta avatud lähtekoodiga alternatiiv Kutools for Exceli lugemispaigutusele (Reading Layout), LocalizeXL-ile ja ZenCelile aktiivse lahtri rea ja veeru esiletõstmiseks."
+      ],
+      [
+        "Kuidas seda desinstallida?",
+        "Fail → Suvandid → Lisandmoodulid → Exceli lisandmoodulid → Mine, tühjenda FocusCelli märkeruut ja kustuta seejärel fail."
+      ]
+    ],
+    "foot": [
+      "MIT-litsents, avatud lähtekood",
+      "Lähtekood",
+      "Versioonid",
+      "Teata veast"
+    ],
+    "lp_title": "Vali keel",
+    "lp_search": "Otsi keelt…",
+    "lp_close": "Sulge",
+    "lp_cols": [
+      "Omakeelne nimi",
+      "Keel",
+      "Kood"
+    ],
+    "lp_count": "{n}/{total} keelt",
+    "lp_keys": "↑ ↓ liigu · Enter vali · Esc sulge",
+    "lp_none": "Ükski keel ei vasta päringule „{q}”.",
+    "sug_text": "See leht on saadaval ka eesti keeles.",
+    "sug_btn": "Loe eesti keeles",
+    "sug_close": "Sulge"
+  }
+}

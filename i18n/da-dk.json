@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Fremhævning",
+    "ToggleLabel": "Fremhæv",
+    "ToggleTip": "Fremhæver rækken og kolonnen for den aktive celle. Klik for at slå den til eller fra.",
+    "ColorLabel": "Farve",
+    "ColorTip": "Vælg farven på fremhævningen.",
+    "MoreColors": "Flere farver...",
+    "OpacityLabel": "Uigennemsigtighed",
+    "ModeLabel": "Vis",
+    "ShortcutLabel": "Genvejstast (Ctrl+Skift+Q)",
+    "ShortcutTip": "Når den er slået til, slår Ctrl+Skift+Q fremhævningen til eller fra. Lad den være slået fra, hvis en anden kommando bruger disse taster.",
+    "AutoUpdateLabel": "Opdater automatisk",
+    "AutoUpdateTip": "Når den er slået til, tjekkes GitHub én gang om dagen for en ny version. En version med gyldig signatur hentes og træder i kraft, næste gang Excel starter.",
+    "UpdatePending": "v{0} er installeret og træder i kraft, næste gang Excel starter.",
+    "VersionLine": "Installeret version: v{0}",
+    "ResetLabel": "Nulstil",
+    "ResetTip": "Gendanner standardfarve, -uigennemsigtighed og -visning.",
+    "ModeBoth": "Række og kolonne",
+    "ModeRow": "Kun række",
+    "ModeColumn": "Kun kolonne",
+    "Opacity": [
+      "Let",
+      "Normal (Excel)",
+      "Kraftig",
+      "Meget kraftig"
+    ],
+    "Color": [
+      "Grøn (Excel)",
+      "Blå",
+      "Turkis",
+      "Lilla",
+      "Lyserød",
+      "Rød",
+      "Orange",
+      "Gul"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – gratis Excel-tilføjelsesprogram, der fremhæver den aktive celles række og kolonne",
+    "description": "FocusCell er et gratis open source-tilføjelsesprogram til Excel, der fremhæver den aktive celles række og kolonne (et trådkors). Hurtigere end Excels indbyggede funktion. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – fremhæv den aktive række og kolonne i Excel",
+    "og_desc": "Gratis open source-tilføjelsesprogram til Excel. Hurtigere end Excels indbyggede funktion. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Gratis open source-tilføjelsesprogram til Excel, der fremhæver den aktive celles række og kolonne.",
+    "home": "FocusCell forside",
+    "sections": "Afsnit",
+    "nav": [
+      "Sammenligning",
+      "Hvorfor",
+      "Installation",
+      "Spørgsmål"
+    ],
+    "lang": "Sprog",
+    "other": "Flere",
+    "theme": "Skift til lys tilstand",
+    "theme_dark": "Skift til mørk tilstand",
+    "dl": "Download",
+    "chip": "Gratis tilføjelsesprogram til Excel",
+    "h1": "Mist aldrig rækken igen.",
+    "lead": "FocusCell fremhæver rækken og kolonnen for den markerede celle. Prøv det i arket: klik på en celle, eller brug piletasterne.",
+    "cta": "Download FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 og 64 bit · MIT-licens",
+    "hl": "Fremhævning til",
+    "hl_off": "Fremhævning fra",
+    "color": "Farve",
+    "colors": [
+      "Grøn",
+      "Blå",
+      "Orange",
+      "Pink",
+      "Lilla"
+    ],
+    "opacity": "Uigennemsigtighed",
+    "ops": [
+      "Let",
+      "Normal",
+      "Kraftig"
+    ],
+    "show": "Vis",
+    "modes": [
+      "Begge",
+      "Række",
+      "Kolonne"
+    ],
+    "sheet": "Eksempelark: flyt med piletasterne",
+    "note": "Live-demo. Det rigtige tilføjelsesprogram gør det samme i Excels gitter.",
+    "H": [
+      "Måned",
+      "Region",
+      "Produkt",
+      "Antal",
+      "Pris kr.",
+      "Salg kr.",
+      "Mål kr.",
+      "Faktisk %"
+    ],
+    "months": [
+      "jan.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "maj",
+      "jun."
+    ],
+    "regions": {
+      "north": "Nord",
+      "west": "Vest",
+      "south": "Syd",
+      "central": "Midt",
+      "east": "Øst",
+      "northeast": "Nordøst",
+      "southwest": "Sydvest"
+    },
+    "products": {
+      "notebook": "Hæfte",
+      "pen": "Kuglepen",
+      "folder": "Mappe",
+      "planner": "Kalender"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Slowmotion · 10×",
+    "race_h": "De samme celler markeres. Hvilken fremhævning kommer først?",
+    "race_p": "FocusCell til venstre fremhæver på 12 ms, Excels indbyggede funktion til højre på 35 ms. Sammenligningen kører 10 gange langsommere, så du kan se forskellen.",
+    "excel": "Excels indbyggede funktion",
+    "race_fine": "Målte mediantider, Excel 365 (64 bit). Langsomste 10 %: FocusCell 19 ms, Excel 48 ms. I tomgang bruger FocusCell ca. 16 ms CPU-tid hvert 10. sekund.",
+    "why": [
+      [
+        "0",
+        "regler i din fil",
+        "Fremhævningen tegnes på et separat lag oven over cellerne. Der tilføjes ingen formatering, betinget formatering eller makroer, og din Fortryd-historik forbliver intakt."
+      ],
+      [
+        "1×",
+        "Installer og glem",
+        "Starter og lukker sammen med Excel. Nye versioner installerer sig selv, når den digitale signatur er kontrolleret."
+      ],
+      [
+        "2007",
+        "til 365, alle Excel",
+        "Virker i 32- og 64-bit Excel på Windows. Brugerfladen følger Excels sprog på 105 sprog, og al koden er åben."
+      ]
+    ],
+    "inst_h": "Installeret på to minutter.",
+    "steps": [
+      [
+        "Download",
+        "FocusCell64.xll til 64-bit Office, FocusCell32.xll til 32-bit."
+      ],
+      [
+        "Flyt til en fast mappe",
+        "Excel indlæser tilføjelsesprogrammet derfra ved hver start."
+      ],
+      [
+        "Fjern blokering",
+        "Højreklik → Egenskaber → Fjern blokering."
+      ],
+      [
+        "Føj til Excel",
+        "Filer → Indstillinger → Tilføjelsesprogrammer → Udfør… → Gennemse."
+      ],
+      [
+        "Du bevarer fokus.",
+        "Åbn en hvilken som helst projektmappe: din række og kolonne er altid i syne."
+      ]
+    ],
+    "cta_h": "Spørg aldrig igen: „hvilken række var jeg i?“",
+    "cta_b": "Download gratis",
+    "faq_h": "Ofte stillede spørgsmål",
+    "faq_a": "Spørgsmål",
+    "faq_b": "Svar",
+    "faq_hint": "Klik på en række for at læse svaret.",
+    "faq": [
+      [
+        "Hvordan fremhæver jeg den aktive række og kolonne i Excel?",
+        "Installer FocusCell som vist ovenfor. Det fremhæver rækken og kolonnen for den markerede celle i alle projektmapper uden at ændre filen. Excel 365 har også en indbygget funktion under fanen Vis; FocusCell er hurtigere og virker også i Excel 2007–2021."
+      ],
+      [
+        "Er det gratis?",
+        "Ja. FocusCell er gratis og open source under MIT-licensen."
+      ],
+      [
+        "Ændrer det min projektmappe?",
+        "Nej. Der skrives intet til filen: ingen formatering, betinget formatering, navne eller VBA. Fortryd-historikken bevares."
+      ],
+      [
+        "Hvilke Excel-versioner understøttes?",
+        "Excel til Windows 2007 og nyere, herunder Microsoft 365, i 32 og 64 bit. Excel til Mac, Excel på internettet og WPS Office understøttes ikke."
+      ],
+      [
+        "Er den automatiske opdatering sikker?",
+        "Hver version signeres med en nøgle, der kun findes på udviklerens computer. En fil med forkert signatur installeres aldrig, og tilføjelsesprogrammet går aldrig tilbage til en ældre version. Der spørges kun GitHub om det nyeste versionsnummer; der sendes intet om dig."
+      ],
+      [
+        "Hvad er et gratis alternativ til Kutools' læselayout eller LocalizeXL?",
+        "FocusCell er et gratis open source-alternativ til læselayoutet (Reading Layout) i Kutools for Excel, LocalizeXL og ZenCel til at fremhæve den aktive celles række og kolonne."
+      ],
+      [
+        "Hvordan afinstallerer jeg det?",
+        "Filer → Indstillinger → Tilføjelsesprogrammer → Excel-tilføjelsesprogrammer → Udfør, fjern markeringen ved FocusCell, og slet derefter filen."
+      ]
+    ],
+    "foot": [
+      "MIT-licens, open source",
+      "Kildekode",
+      "Versioner",
+      "Rapportér en fejl"
+    ],
+    "lp_title": "Vælg sprog",
+    "lp_search": "Søg efter sprog…",
+    "lp_close": "Luk",
+    "lp_cols": [
+      "Eget navn",
+      "Sprog",
+      "Kode"
+    ],
+    "lp_count": "{n} af {total} sprog",
+    "lp_keys": "↑ ↓ flyt · Enter vælg · Esc luk",
+    "lp_none": "Intet sprog matcher „{q}“.",
+    "sug_text": "Denne side findes også på dansk.",
+    "sug_btn": "Læs på dansk",
+    "sug_close": "Luk"
+  }
+}

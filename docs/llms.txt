@@ -1,6 +1,6 @@
 # FocusCell
 
-> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. Interface in English and Turkish.
+> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. The interface follows Excel's display language (105 languages, every full and partial Excel language).
 
 Key facts:
 
@@ -16,6 +16,7 @@ Key facts:
 
 - [Website (English)](https://fidanci.github.io/focuscell/)
 - [Website (Turkish)](https://fidanci.github.io/focuscell/tr/)
+- Website in other languages: https://fidanci.github.io/focuscell/<code>/ (for example /de/, /fr-fr/, /ja/, /zh-cn/, /ar/); the full list is in https://fidanci.github.io/focuscell/sitemap.xml
 - [Download the latest release](https://github.com/fidanci/focuscell/releases/latest)
 - [Source code and README](https://github.com/fidanci/focuscell)
 - [Report a problem](https://github.com/fidanci/focuscell/issues)

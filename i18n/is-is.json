@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Áhersla",
+    "ToggleLabel": "Auðkenna",
+    "ToggleTip": "Auðkennir línu og dálk virka reitsins. Smelltu til að kveikja eða slökkva.",
+    "ColorLabel": "Litur",
+    "ColorTip": "Veldu lit áherslunnar.",
+    "MoreColors": "Fleiri litir...",
+    "OpacityLabel": "Ógegnsæi",
+    "ModeLabel": "Sýna",
+    "ShortcutLabel": "Flýtilykill (Ctrl+Shift+Q)",
+    "ShortcutTip": "Þegar kveikt er á þessu kveikir eða slekkur Ctrl+Shift+Q á áherslunni. Hafðu slökkt á þessu ef önnur skipun notar þessa lykla.",
+    "AutoUpdateLabel": "Uppfæra sjálfkrafa",
+    "AutoUpdateTip": "Þegar kveikt er á þessu er leitað að nýrri útgáfu á GitHub einu sinni á dag. Útgáfa með gildri undirskrift er sótt og tekur gildi næst þegar Excel er ræst.",
+    "UpdatePending": "Útgáfa v{0} er uppsett og tekur gildi næst þegar Excel er ræst.",
+    "VersionLine": "Uppsett útgáfa: v{0}",
+    "ResetLabel": "Endurstilla",
+    "ResetTip": "Endurheimtir sjálfgefinn lit, ógegnsæi og birtingu.",
+    "ModeBoth": "Lína og dálkur",
+    "ModeRow": "Aðeins lína",
+    "ModeColumn": "Aðeins dálkur",
+    "Opacity": [
+      "Létt",
+      "Venjulegt (Excel)",
+      "Sterkt",
+      "Mjög sterkt"
+    ],
+    "Color": [
+      "Grænn (Excel)",
+      "Blár",
+      "Grænblár",
+      "Fjólublár",
+      "Bleikur",
+      "Rauður",
+      "Appelsínugulur",
+      "Gulur"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – ókeypis Excel-viðbót sem auðkennir línu og dálk virka hólfsins",
+    "description": "FocusCell er ókeypis Excel-viðbót með opnum hugbúnaði sem auðkennir línu og dálk virka hólfsins (krossmark). Hraðvirkari en innbyggði eiginleikinn í Excel. Excel 2007–365, 32/64 bita, Windows.",
+    "og_title": "FocusCell – auðkenndu virka línu og dálk í Excel",
+    "og_desc": "Ókeypis Excel-viðbót með opnum hugbúnaði. Hraðvirkari en innbyggði eiginleikinn í Excel. Excel 2007–365, 32/64 bita.",
+    "ld_desc": "Ókeypis Excel-viðbót með opnum hugbúnaði sem auðkennir línu og dálk virka hólfsins.",
+    "home": "Forsíða FocusCell",
+    "sections": "Hlutar",
+    "nav": [
+      "Samanburður",
+      "Af hverju",
+      "Uppsetning",
+      "Spurningar"
+    ],
+    "lang": "Tungumál",
+    "other": "Fleiri",
+    "theme": "Skipta í ljósa stillingu",
+    "theme_dark": "Skipta í dökka stillingu",
+    "dl": "Sækja",
+    "chip": "Ókeypis viðbót fyrir Excel",
+    "h1": "Aldrei aftur týna línunni.",
+    "lead": "FocusCell auðkennir línu og dálk valda hólfsins. Prófaðu í blaðinu: smelltu á hólf eða notaðu örvalyklana.",
+    "cta": "Sækja FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 og 64 bita · MIT-leyfi",
+    "hl": "Auðkenning á",
+    "hl_off": "Auðkenning af",
+    "color": "Litur",
+    "colors": [
+      "Grænn",
+      "Blár",
+      "Appelsínugulur",
+      "Bleikur",
+      "Fjólublár"
+    ],
+    "opacity": "Ógegnsæi",
+    "ops": [
+      "Létt",
+      "Venjulegt",
+      "Sterkt"
+    ],
+    "show": "Sýna",
+    "modes": [
+      "Hvort tveggja",
+      "Lína",
+      "Dálkur"
+    ],
+    "sheet": "Sýnisblað: færðu þig með örvalyklunum",
+    "note": "Lifandi sýnidæmi. Raunverulega viðbótin gerir það sama í töflu Excel.",
+    "H": [
+      "Mánuður",
+      "Svæði",
+      "Vara",
+      "Magn",
+      "Verð kr.",
+      "Sala kr.",
+      "Markmið kr.",
+      "Raun %"
+    ],
+    "months": [
+      "jan.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "maí",
+      "jún."
+    ],
+    "regions": {
+      "north": "Norður",
+      "west": "Vestur",
+      "south": "Suður",
+      "central": "Miðja",
+      "east": "Austur",
+      "northeast": "Norðaustur",
+      "southwest": "Suðvestur"
+    },
+    "products": {
+      "notebook": "Stílabók",
+      "pen": "Penni",
+      "folder": "Mappa",
+      "planner": "Dagbók"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Hægt · 10×",
+    "race_h": "Sömu hólf eru valin. Hvor auðkennir fyrst?",
+    "race_p": "FocusCell vinstra megin auðkennir á 12 ms, innbyggði eiginleiki Excel hægra megin á 35 ms. Samanburðurinn er 10 sinnum hægari svo munurinn sjáist.",
+    "excel": "Innbyggður eiginleiki Excel",
+    "race_fine": "Mældir miðgildistímar, Excel 365 (64 bita). Hægustu 10%: FocusCell 19 ms, Excel 48 ms. Í hvíld notar FocusCell um 16 ms af örgjörvatíma á 10 sekúndna fresti.",
+    "why": [
+      [
+        "0",
+        "reglur í skránni þinni",
+        "Auðkenningin er teiknuð á sérstakt lag ofan á hólfunum. Engu sniði, skilyrtu sniði eða fjölvum er bætt við og afturköllunarsagan helst óbreytt."
+      ],
+      [
+        "1×",
+        "Settu upp og gleymdu",
+        "Ræsist og lokast með Excel. Nýjar útgáfur setja sig upp sjálfar eftir að stafræn undirskrift þeirra hefur verið staðfest."
+      ],
+      [
+        "2007",
+        "til 365, allt Excel",
+        "Virkar í 32 og 64 bita Excel í Windows. Viðmótið fylgir tungumáli Excel á 105 tungumálum og allur kóðinn er opinn."
+      ]
+    ],
+    "inst_h": "Uppsett á tveimur mínútum.",
+    "steps": [
+      [
+        "Sæktu",
+        "FocusCell64.xll fyrir 64 bita Office, FocusCell32.xll fyrir 32 bita."
+      ],
+      [
+        "Færðu í fasta möppu",
+        "Excel hleður viðbótinni þaðan við hverja ræsingu."
+      ],
+      [
+        "Opnaðu fyrir",
+        "Hægrismelltu → Eiginleikar → Opna fyrir."
+      ],
+      [
+        "Bættu við Excel",
+        "Skrá → Valkostir → Viðbætur → Áfram… → Fletta."
+      ],
+      [
+        "Þú heldur einbeitingunni.",
+        "Opnaðu hvaða vinnubók sem er: línan og dálkurinn þinn sjást alltaf."
+      ]
+    ],
+    "cta_h": "Aldrei aftur „í hvaða línu var ég?“",
+    "cta_b": "Sækja ókeypis",
+    "faq_h": "Algengar spurningar",
+    "faq_a": "Spurning",
+    "faq_b": "Svar",
+    "faq_hint": "Smelltu á línu til að lesa svarið.",
+    "faq": [
+      [
+        "Hvernig auðkenni ég virka línu og dálk í Excel?",
+        "Settu FocusCell upp eins og sýnt er hér að ofan. Það auðkennir línu og dálk valda hólfsins í öllum vinnubókum án þess að breyta skránni. Excel 365 hefur líka innbyggðan eiginleika á flipanum Skoða; FocusCell er hraðvirkara og virkar líka í Excel 2007–2021."
+      ],
+      [
+        "Er það ókeypis?",
+        "Já. FocusCell er ókeypis og opinn hugbúnaður með MIT-leyfi."
+      ],
+      [
+        "Breytir það vinnubókinni minni?",
+        "Nei. Ekkert er skrifað í skrána: ekkert snið, skilyrt snið, heiti eða VBA. Afturköllunarsagan helst."
+      ],
+      [
+        "Hvaða útgáfur Excel eru studdar?",
+        "Excel fyrir Windows 2007 og nýrri, þar á meðal Microsoft 365, í 32 og 64 bita. Excel fyrir Mac, Excel á vefnum og WPS Office eru ekki studd."
+      ],
+      [
+        "Er sjálfvirka uppfærslan örugg?",
+        "Hver útgáfa er undirrituð með lykli sem er aðeins á tölvu höfundarins. Skrá með ranga undirskrift er aldrei sett upp og viðbótin fer aldrei aftur í eldri útgáfu. Aðeins nýjasta útgáfunúmerið er sótt frá GitHub; ekkert um þig er sent."
+      ],
+      [
+        "Hvað er ókeypis staðgengill fyrir lestrarútlit Kutools eða LocalizeXL?",
+        "FocusCell er ókeypis staðgengill með opnum hugbúnaði fyrir lestrarútlit (Reading Layout) í Kutools for Excel, LocalizeXL og ZenCel til að auðkenna línu og dálk virka hólfsins."
+      ],
+      [
+        "Hvernig fjarlægi ég það?",
+        "Skrá → Valkostir → Viðbætur → Excel-viðbætur → Áfram, hakaðu úr FocusCell og eyddu svo skránni."
+      ]
+    ],
+    "foot": [
+      "MIT-leyfi, opinn hugbúnaður",
+      "Frumkóði",
+      "Útgáfur",
+      "Tilkynna villu"
+    ],
+    "lp_title": "Veldu tungumál",
+    "lp_search": "Leita að tungumáli…",
+    "lp_close": "Loka",
+    "lp_cols": [
+      "Eigið heiti",
+      "Tungumál",
+      "Kóði"
+    ],
+    "lp_count": "{n} af {total} tungumálum",
+    "lp_keys": "↑ ↓ færa · Enter velja · Esc loka",
+    "lp_none": "Ekkert tungumál passar við „{q}“.",
+    "sug_text": "Þessi síða er líka til á íslensku.",
+    "sug_btn": "Lesa á íslensku",
+    "sug_close": "Loka"
+  }
+}

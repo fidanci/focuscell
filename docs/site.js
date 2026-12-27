@@ -1,14 +1,13 @@
 {
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  const tr = root.lang === 'tr';
   const store = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 
   // Theme: dark by default, the visitor's choice is remembered.
   const themeBtn = document.getElementById('theme');
   const setThemeLabel = () => {
     const dark = root.dataset.theme !== 'light';
-    themeBtn.setAttribute('aria-label', tr ? (dark ? 'Açık moda geç' : 'Koyu moda geç') : (dark ? 'Switch to light mode' : 'Switch to dark mode'));
+    themeBtn.setAttribute('aria-label', dark ? themeBtn.dataset.light : themeBtn.dataset.dark);
     themeBtn.title = themeBtn.getAttribute('aria-label');
   };
   themeBtn.addEventListener('click', () => {
@@ -20,7 +19,8 @@
   setThemeLabel();
 
   // Language links remember the choice.
-  for (const a of document.querySelectorAll('.lang a')) a.addEventListener('click', () => store('fc-lang', a.hreflang));
+  const choose = code => store('fc-lang', code);
+  for (const a of document.querySelectorAll('.lang a')) a.addEventListener('click', () => choose(a.hreflang === 'tr' ? 'tr-tr' : 'en-us'));
 
   // Live demo sheet.
   const grid = document.getElementById('grid');
@@ -81,7 +81,7 @@
   toggle.addEventListener('click', () => {
     st.on = !st.on; st.touched = true;
     toggle.setAttribute('aria-pressed', st.on);
-    toggleLabel.textContent = tr ? (st.on ? 'Vurgu açık' : 'Vurgu kapalı') : (st.on ? 'Highlight on' : 'Highlight off');
+    toggleLabel.textContent = st.on ? toggle.dataset.on : toggle.dataset.off;
     paint();
   });
   const group = (sel, apply) => {
@@ -128,4 +128,116 @@
     });
   });
   pickFaq(0);
+
+  // Language list laid out as a sheet: the search box is the formula bar.
+  const lp = document.getElementById('lp');
+  const lpBtn = document.getElementById('lp-btn');
+  const lpIn = document.getElementById('lp-in');
+  const lpRef = document.getElementById('lp-ref');
+  const lpCount = document.getElementById('lp-count');
+  const lpEmpty = document.getElementById('lp-empty');
+  const lpRows = [...lp.querySelectorAll('.lp-body .lp-row')];
+  const fold = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').toLowerCase();
+  let shown = lpRows, hi = 0, named = false;
+  // Column B: each language's name in this page's language, from the browser.
+  function nameLanguages() {
+    if (named) return;
+    named = true;
+    let dn = null;
+    try { dn = new Intl.DisplayNames([root.lang], { type: 'language' }); } catch (e) {}
+    for (const row of lpRows) {
+      let name = null;
+      try { name = dn && dn.of(row.getAttribute('hreflang')); } catch (e) {}
+      if (name && name !== row.getAttribute('hreflang')) {
+        const loc = row.querySelector('.loc');
+        loc.textContent = name.charAt(0).toLocaleUpperCase(root.lang) + name.slice(1);
+        row.dataset.s += ' ' + name;
+      }
+    }
+  }
+  function lpHi(i, scroll) {
+    if (!shown.length) { lpRef.textContent = '#N/A'; lpIn.removeAttribute('aria-activedescendant'); return; }
+    hi = Math.max(0, Math.min(shown.length - 1, i));
+    shown.forEach((r, j) => r.classList.toggle('hi', j === hi));
+    lpRef.textContent = 'A' + (hi + 2);
+    lpIn.setAttribute('aria-activedescendant', shown[hi].id);
+    if (scroll) shown[hi].scrollIntoView({ block: 'nearest' });
+  }
+  function lpFilter() {
+    const q = fold(lpIn.value.trim());
+    shown = [];
+    for (const row of lpRows) {
+      const ok = !q || fold(row.dataset.s).includes(q);
+      row.hidden = !ok;
+      row.classList.remove('hi');
+      if (ok) { shown.push(row); row.firstElementChild.textContent = shown.length + 1; }
+    }
+    lpCount.textContent = lp.dataset.count.replace('{n}', shown.length).replace('{total}', lp.dataset.total);
+    lpEmpty.hidden = shown.length > 0;
+    lpEmpty.textContent = lp.dataset.none.replace('{q}', lpIn.value.trim());
+    const cur = shown.findIndex(r => r.classList.contains('cur'));
+    lpHi(q || cur < 0 ? 0 : cur, true);
+  }
+  function lpOpen(open) {
+    lp.hidden = !open;
+    lpBtn.setAttribute('aria-expanded', open);
+    if (open) { nameLanguages(); lpIn.value = ''; lpFilter(); lpIn.focus(); }
+  }
+  lpBtn.addEventListener('click', () => lpOpen(lp.hidden));
+  document.getElementById('lp-x').addEventListener('click', () => { lpOpen(false); lpBtn.focus(); });
+  lpIn.addEventListener('input', lpFilter);
+  lpIn.addEventListener('keydown', e => {
+    const step = { ArrowDown: 1, ArrowUp: -1, PageDown: 8, PageUp: -8 }[e.key];
+    if (step) { e.preventDefault(); lpHi(hi + step, true); }
+    else if (e.key === 'Enter' && shown[hi]) { e.preventDefault(); shown[hi].click(); }
+  });
+  lp.addEventListener('keydown', e => { if (e.key === 'Escape') { lpOpen(false); lpBtn.focus(); } });
+  lpRows.forEach(row => row.addEventListener('click', () => choose(row.dataset.c)));
+  document.addEventListener('pointerdown', e => { if (!lp.hidden && !lp.contains(e.target) && !lpBtn.contains(e.target)) lpOpen(false); });
+
+  // Suggestion banner: offer the page in the browser's language, once, without redirecting.
+  function suggest() {
+    const list = window.FC_LANGS;
+    const here = document.body.dataset.lang;
+    let saved = null;
+    try { saved = localStorage.getItem('fc-lang') || localStorage.getItem('fc-sug-off'); } catch (e) {}
+    if (!list || saved) return;
+    const codes = list.map(x => x[0]);
+    const prefer = { en: 'en-us', es: 'es-es', fr: 'fr-fr', pt: 'pt-br', zh: 'zh-cn', bn: 'bn-in', ca: 'ca-es', sr: 'sr-latn-rs', no: 'nb-no', nb: 'nb-no', tl: 'fil-ph', iw: 'he-il' };
+    const script = { 'zh-hant': 'zh-tw', 'zh-hk': 'zh-tw', 'zh-mo': 'zh-tw', 'zh-hans': 'zh-cn', 'zh-sg': 'zh-cn', 'sr-cyrl': 'sr-cyrl-rs', 'sr-latn': 'sr-latn-rs' };
+    let want = null;
+    for (const raw of navigator.languages || [navigator.language || '']) {
+      const l = raw.toLowerCase();
+      want = codes.includes(l) ? l : script[l] || script[l.split('-').slice(0, 2).join('-')] || null;
+      if (!want) {
+        const base = l.split('-')[0];
+        const same = codes.filter(c => c.split('-')[0] === base);
+        want = same.length ? (prefer[base] && codes.includes(prefer[base]) ? prefer[base] : same[0]) : (prefer[base] || null);
+      }
+      if (want) break;
+    }
+    if (!want || want === here) return;
+    const hit = list.find(x => x[0] === want);
+    if (!hit) return;
+    const href = document.body.dataset.root + (hit[1] ? hit[1] + '/' : '');
+    const bar = document.createElement('div');
+    bar.className = 'sug';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', hit[2]);
+    bar.lang = hit[0];
+    bar.dir = ['ar', 'he', 'fa', 'ur', 'ps', 'prs', 'ug', 'sd'].includes(want.split('-')[0]) ? 'rtl' : 'ltr';
+    bar.innerHTML = '<div class="wrap sug-in"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span></span><a class="sug-go"></a><button type="button" class="sug-x">×</button></div>';
+    bar.querySelector('span').textContent = hit[2];
+    const go = bar.querySelector('.sug-go');
+    go.textContent = hit[3];
+    go.href = href;
+    go.hreflang = hit[0];
+    go.addEventListener('click', () => choose(want));
+    const x = bar.querySelector('.sug-x');
+    x.setAttribute('aria-label', hit[4]);
+    x.title = hit[4];
+    x.addEventListener('click', () => { store('fc-sug-off', '1'); bar.remove(); });
+    document.body.prepend(bar);
+  }
+  if (document.readyState === 'complete') suggest(); else addEventListener('load', suggest);
 }

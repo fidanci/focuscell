@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Miramira",
+    "ToggleLabel": "Miramira",
+    "ToggleTip": "Ka miramira i te rārangi me te tīwae o te pūtau hohe. Pāwhiritia kia whakakā, kia whakawetohia rānei.",
+    "ColorLabel": "Tae",
+    "ColorTip": "Kōwhiria te tae miramira.",
+    "MoreColors": "Ētahi atu Tae...",
+    "OpacityLabel": "Pūataata-kore",
+    "ModeLabel": "Whakaatu",
+    "ShortcutLabel": "Pokatata (Ctrl+Shift+Q)",
+    "ShortcutTip": "Ina whakakāngia, ka whakakā, ka whakaweto rānei a Ctrl+Shift+Q i te miramira. Waiho kia weto mēnā ka whakamahia ēnei pātuhi e tētahi atu tono.",
+    "AutoUpdateLabel": "Whakahou aunoa",
+    "AutoUpdateTip": "Ina whakakāngia, ka tirohia a GitHub kotahi ia rā mō tētahi putanga hou. Ka tikiake te putanga he waitohu tika tōna, ā, ka whai mana ā te wā ka tīmata anō a Excel.",
+    "UpdatePending": "Kua tāutaina a v{0}, ā, ka whai mana ā te wā ka tīmata anō a Excel.",
+    "VersionLine": "Putanga kua tāutaina: v{0}",
+    "ResetLabel": "Tautuhi anō",
+    "ResetTip": "Ka whakahoki i te tae, te pūataata-kore me te whakaaturanga taunoa.",
+    "ModeBoth": "Rārangi me te tīwae",
+    "ModeRow": "Rārangi anake",
+    "ModeColumn": "Tīwae anake",
+    "Opacity": [
+      "Māmā",
+      "Noa (Excel)",
+      "Kaha",
+      "Tino kaha"
+    ],
+    "Color": [
+      "Kākāriki (Excel)",
+      "Kahurangi",
+      "Kahurangi-kākāriki",
+      "Waiporoporo",
+      "Māwhero",
+      "Whero",
+      "Karaka",
+      "Kōwhai"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – he tāpiri Excel kore utu e miramira ana i te rārangi me te tīwae o te pūtau hohe",
+    "description": "Ko FocusCell he tāpiri Excel kore utu, puna tuwhera, e miramira ana i te rārangi me te tīwae (rīpeka) o te pūtau hohe. He tere ake i te āhuatanga o roto i a Excel. Excel 2007–365, 32/64-moka, Windows.",
+    "og_title": "FocusCell – miramiratia te rārangi me te tīwae hohe i Excel",
+    "og_desc": "He tāpiri Excel kore utu, puna tuwhera. He tere ake i te āhuatanga o roto i a Excel. Excel 2007–365, 32/64-moka.",
+    "ld_desc": "He tāpiri Excel kore utu, puna tuwhera, e miramira ana i te rārangi me te tīwae o te pūtau hohe.",
+    "home": "Whārangi matua o FocusCell",
+    "sections": "Ngā wāhanga",
+    "nav": [
+      "Whakatairite",
+      "He aha ai",
+      "Tāuta",
+      "Ngā pātai"
+    ],
+    "lang": "Reo",
+    "other": "Ētahi atu",
+    "theme": "Huri ki te aratau mārama",
+    "theme_dark": "Huri ki te aratau pōuri",
+    "dl": "Tikiake",
+    "chip": "He tāpiri kore utu mō Excel",
+    "h1": "Kei ngaro anō tō rārangi.",
+    "lead": "Ka miramira a FocusCell i te rārangi me te tīwae o te pūtau i tīpakohia. Whakamātauria i te rau: pāwhiria tētahi pūtau, whakamahia rānei ngā pātuhi pere.",
+    "cta": "Tikiake i a FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 me 64-moka · Raihana MIT",
+    "hl": "Kua kā te miramira",
+    "hl_off": "Kua weto te miramira",
+    "color": "Tae",
+    "colors": [
+      "Kākāriki",
+      "Kahurangi",
+      "Karaka",
+      "Māwhero",
+      "Waiporoporo"
+    ],
+    "opacity": "Pātaotao",
+    "ops": [
+      "Māmā",
+      "Noa",
+      "Kaha"
+    ],
+    "show": "Whakaatu",
+    "modes": [
+      "Ērā e rua",
+      "Rārangi",
+      "Tīwae"
+    ],
+    "sheet": "Rau tauira: nekehia mā ngā pātuhi pere",
+    "note": "Whakaaturanga ora. Ka pērā anō te tāpiri tūturu i te mātiti o Excel.",
+    "H": [
+      "Marama",
+      "Rohe",
+      "Hua",
+      "Rahinga",
+      "Utu $",
+      "Hokonga $",
+      "Whāinga $",
+      "Tūturu %"
+    ],
+    "months": [
+      "Kohi",
+      "Hui",
+      "Pou",
+      "Paen",
+      "Hara",
+      "Pipi"
+    ],
+    "regions": {
+      "north": "Raki",
+      "west": "Uru",
+      "south": "Tonga",
+      "central": "Pokapū",
+      "east": "Rāwhiti",
+      "northeast": "Raki-mā-rāwhiti",
+      "southwest": "Tonga-mā-uru"
+    },
+    "products": {
+      "notebook": "Pukapuka tuhi",
+      "pen": "Pene",
+      "folder": "Kōpaki",
+      "planner": "Rātaka"
+    },
+    "num": {
+      "dec": ".",
+      "grp": ","
+    },
+    "eyebrow": "Pōturi · 10×",
+    "race_h": "Ka tīpakohia ngā pūtau ōrite. Ko tēhea ka miramira tuatahi?",
+    "race_p": "Ki mauī, ka miramira a FocusCell i roto i te 12 ms; ki matau, te āhuatanga o roto i a Excel i roto i te 35 ms. He 10 whakareanga te pōturi o te whakatairite kia kitea ai te rerekētanga.",
+    "excel": "Te āhuatanga o roto i a Excel",
+    "race_fine": "Ngā wā waenga i inea, Excel 365 (64-moka). Te 10% pōturi rawa: FocusCell 19 ms, Excel 48 ms. Ina noho mangere, ka whakamahi a FocusCell i te 16 ms pea o te CPU ia 10 hēkona.",
+    "why": [
+      [
+        "0",
+        "ture i tō kōnae",
+        "Ka tuhia te miramira ki tētahi paparanga motuhake i runga ake i ngā pūtau. Kāore he hōputu, hōputu herenga, mākoro rānei e tāpirihia ana, ā, ka mau tonu te hītori Wetekia."
+      ],
+      [
+        "1×",
+        "Tāutahia ka wareware ai",
+        "Ka tīmata, ka kati hoki i te taha o Excel. Ka tāuta noa ngā putanga hou i muri i te arowhaia o te waitohu matihiko."
+      ],
+      [
+        "2007",
+        "ki 365, ia Excel",
+        "Ka mahi i Excel 32 me 64-moka i runga Windows. Ka whai te atanga i te reo o Excel i ngā reo 105, ā, he tuwhera te waehere katoa."
+      ]
+    ],
+    "inst_h": "Ka tāutahia i roto i ngā meneti e rua.",
+    "steps": [
+      [
+        "Tikiake",
+        "FocusCell64.xll mō Office 64-moka, FocusCell32.xll mō 32-moka."
+      ],
+      [
+        "Nekehia ki tētahi kōpaki pūmau",
+        "Ka utaina e Excel te tāpiri i reira i ia tīmatanga."
+      ],
+      [
+        "Wetekia te aukati",
+        "Pāwhiri matau → Āhuatanga → Wetekia te aukati."
+      ],
+      [
+        "Tāpiritia ki Excel",
+        "Kōnae → Kōwhiringa → Ngā tāpiri → Haere… → Pōkaitia."
+      ],
+      [
+        "Ka mau tonu tō arotahi.",
+        "Huakina tētahi pukamahi: ka kitea tonutia tō rārangi me tō tīwae."
+      ]
+    ],
+    "cta_h": "Kāore he \"i tēhea rārangi au?\" anō",
+    "cta_b": "Tikiake kore utu",
+    "faq_h": "Ngā pātai auau",
+    "faq_a": "Pātai",
+    "faq_b": "Whakautu",
+    "faq_hint": "Pāwhiria tētahi rārangi hei pānui i te whakautu.",
+    "faq": [
+      [
+        "Me pēhea taku miramira i te rārangi me te tīwae hohe i Excel?",
+        "Tāutahia a FocusCell pērā i te mea kua whakaaturia i runga. Ka miramira i te rārangi me te tīwae o te pūtau i tīpakohia i ia pukamahi me te kore e huri i te kōnae. He āhuatanga hoki o roto i a Excel 365 i te ripa Tirohanga; he tere ake a FocusCell, ā, ka mahi hoki i Excel 2007–2021."
+      ],
+      [
+        "He kore utu?",
+        "Āe. He kore utu, he puna tuwhera hoki a FocusCell i raro i te raihana MIT."
+      ],
+      [
+        "Ka hurihia e ia taku pukamahi?",
+        "Kāo. Kāore he mea e tuhia ana ki te kōnae: kāore he hōputu, hōputu herenga, ingoa, VBA rānei. Ka puritia te hītori Wetekia."
+      ],
+      [
+        "Ko ēhea putanga Excel e tautokona ana?",
+        "Excel mō Windows 2007 me ō muri mai, tae atu ki Microsoft 365, 32 me 64-moka. Kāore e tautokona a Excel mō Mac, Excel mō te tukutuku me WPS Office."
+      ],
+      [
+        "He haumaru te whakahou aunoa?",
+        "Ka hainatia ia putanga ki tētahi kī kei te rorohiko anake o te kaiwhakawhanake. Kāore rawa e tāutahia he kōnae he hē tōna waitohu, ā, kāore rawa te tāpiri e hoki ki tētahi putanga tawhito. Ko te nama putanga hou anake e tonoa ana i GitHub; kāore he kōrero mōu e tukuna ana."
+      ],
+      [
+        "He aha te whakakapi kore utu mō te Reading Layout a Kutools, mō LocalizeXL rānei?",
+        "Ko FocusCell te whakakapi kore utu, puna tuwhera, mō te Reading Layout a Kutools for Excel, LocalizeXL me ZenCel hei miramira i te rārangi me te tīwae o te pūtau hohe."
+      ],
+      [
+        "Me pēhea taku tango i a ia?",
+        "Kōnae → Kōwhiringa → Ngā tāpiri → Ngā tāpiri Excel → Haere, tangohia te tohu i FocusCell, kātahi ka mukua te kōnae."
+      ]
+    ],
+    "foot": [
+      "Raihana MIT, puna tuwhera",
+      "Waehere pūtake",
+      "Ngā putanga",
+      "Pūrongo hapa"
+    ],
+    "lp_title": "Tīpakohia te reo",
+    "lp_search": "Rapua he reo…",
+    "lp_close": "Kati",
+    "lp_cols": [
+      "Ingoa taketake",
+      "Reo",
+      "Waehere"
+    ],
+    "lp_count": "{n} o ngā reo {total}",
+    "lp_keys": "↑ ↓ neke · Enter tīpako · Esc kati",
+    "lp_none": "Kāore he reo e ōrite ana ki \"{q}\".",
+    "sug_text": "Kei te wātea hoki tēnei whārangi i te reo Māori.",
+    "sug_btn": "Pānuitia i te reo Māori",
+    "sug_close": "Kati"
+  }
+}

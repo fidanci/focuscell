@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Kiemelés",
+    "ToggleLabel": "Kiemelés",
+    "ToggleTip": "Kiemeli az aktív cella sorát és oszlopát. Kattintással be- vagy kikapcsolhatja.",
+    "ColorLabel": "Szín",
+    "ColorTip": "Válassza ki a kiemelés színét.",
+    "MoreColors": "További színek...",
+    "OpacityLabel": "Átlátszatlanság",
+    "ModeLabel": "Megjelenítés",
+    "ShortcutLabel": "Billentyűparancs (Ctrl+Shift+Q)",
+    "ShortcutTip": "Ha be van kapcsolva, a Ctrl+Shift+Q be- és kikapcsolja a kiemelést. Hagyja kikapcsolva, ha ezeket a billentyűket egy másik parancs használja.",
+    "AutoUpdateLabel": "Automatikus frissítés",
+    "AutoUpdateTip": "Ha be van kapcsolva, naponta egyszer megnézi a GitHubon, van-e új verzió. Az érvényes aláírású verziót letölti, és az az Excel következő indításakor lép életbe.",
+    "UpdatePending": "A(z) v{0} verzió telepítve van, és az Excel következő indításakor lép életbe.",
+    "VersionLine": "Telepített verzió: v{0}",
+    "ResetLabel": "Alaphelyzet",
+    "ResetTip": "Visszaállítja az alapértelmezett színt, átlátszatlanságot és megjelenítést.",
+    "ModeBoth": "Sor és oszlop",
+    "ModeRow": "Csak sor",
+    "ModeColumn": "Csak oszlop",
+    "Opacity": [
+      "Halvány",
+      "Normál (Excel)",
+      "Erős",
+      "Nagyon erős"
+    ],
+    "Color": [
+      "Zöld (Excel)",
+      "Kék",
+      "Türkiz",
+      "Lila",
+      "Rózsaszín",
+      "Piros",
+      "Narancs",
+      "Sárga"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – ingyenes Excel-bővítmény, amely kiemeli az aktív cella sorát és oszlopát",
+    "description": "A FocusCell ingyenes, nyílt forráskódú Excel-bővítmény, amely kiemeli az aktív cella sorát és oszlopát (célkereszt). Gyorsabb az Excel beépített funkciójánál. Excel 2007–365, 32/64 bit, Windows.",
+    "og_title": "FocusCell – az aktív sor és oszlop kiemelése az Excelben",
+    "og_desc": "Ingyenes, nyílt forráskódú Excel-bővítmény. Gyorsabb az Excel beépített funkciójánál. Excel 2007–365, 32/64 bit.",
+    "ld_desc": "Ingyenes, nyílt forráskódú Excel-bővítmény, amely kiemeli az aktív cella sorát és oszlopát.",
+    "home": "FocusCell kezdőlap",
+    "sections": "Részek",
+    "nav": [
+      "Összehasonlítás",
+      "Miért",
+      "Telepítés",
+      "GYIK"
+    ],
+    "lang": "Nyelv",
+    "other": "Egyéb",
+    "theme": "Váltás világos módra",
+    "theme_dark": "Váltás sötét módra",
+    "dl": "Letöltés",
+    "chip": "Ingyenes bővítmény Excelhez",
+    "h1": "Soha többé ne vesszen el a sor.",
+    "lead": "A FocusCell kiemeli a kijelölt cella sorát és oszlopát. Próbálja ki a táblázatban: kattintson egy cellára, vagy használja a nyílbillentyűket.",
+    "cta": "A FocusCell letöltése",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 és 64 bit · MIT-licenc",
+    "hl": "Kiemelés be",
+    "hl_off": "Kiemelés ki",
+    "color": "Szín",
+    "colors": [
+      "Zöld",
+      "Kék",
+      "Narancs",
+      "Rózsaszín",
+      "Lila"
+    ],
+    "opacity": "Átlátszatlanság",
+    "ops": [
+      "Halvány",
+      "Normál",
+      "Erős"
+    ],
+    "show": "Megjelenítés",
+    "modes": [
+      "Mindkettő",
+      "Sor",
+      "Oszlop"
+    ],
+    "sheet": "Mintatáblázat: mozogjon a nyílbillentyűkkel",
+    "note": "Élő bemutató. A valódi bővítmény ugyanezt teszi az Excel rácsában.",
+    "H": [
+      "Hónap",
+      "Régió",
+      "Termék",
+      "Db",
+      "Ár Ft",
+      "Bevétel Ft",
+      "Cél Ft",
+      "Tény %"
+    ],
+    "months": [
+      "jan.",
+      "febr.",
+      "márc.",
+      "ápr.",
+      "máj.",
+      "jún."
+    ],
+    "regions": {
+      "north": "Észak",
+      "west": "Nyugat",
+      "south": "Dél",
+      "central": "Közép",
+      "east": "Kelet",
+      "northeast": "Északkelet",
+      "southwest": "Délnyugat"
+    },
+    "products": {
+      "notebook": "Füzet",
+      "pen": "Toll",
+      "folder": "Mappa",
+      "planner": "Határidőnapló"
+    },
+    "num": {
+      "dec": ",",
+      "grp": " "
+    },
+    "eyebrow": "Lassítva · 10×",
+    "race_h": "Ugyanazok a cellák lesznek kijelölve. Melyik emel ki előbb?",
+    "race_p": "A bal oldali FocusCell 12 ms alatt emel ki, a jobb oldali beépített Excel-funkció 35 ms alatt. Az összehasonlítás tízszer lassabban fut, hogy látható legyen a különbség.",
+    "excel": "Az Excel beépített funkciója",
+    "race_fine": "Mért mediánidők, Excel 365 (64 bit). A leglassabb 10%: FocusCell 19 ms, Excel 48 ms. Tétlenül a FocusCell 10 másodpercenként kb. 16 ms processzoridőt használ.",
+    "why": [
+      [
+        "0",
+        "szabály kerül a fájlba",
+        "A kiemelés a cellák fölötti külön rétegen jelenik meg. Nem kerül a fájlba formázás, feltételes formázás vagy makró, és a Visszavonás előzményei megmaradnak."
+      ],
+      [
+        "1×",
+        "Telepítse és felejtse el",
+        "Az Excellel együtt indul és áll le. Az új verziók maguktól települnek, miután a digitális aláírásuk ellenőrzése sikerült."
+      ],
+      [
+        "2007",
+        "és 365 között minden Excel",
+        "Működik a 32 és 64 bites Excelben Windowson. A felület 105 nyelven követi az Excel nyelvét, és a teljes kód nyílt."
+      ]
+    ],
+    "inst_h": "Két perc alatt telepíthető.",
+    "steps": [
+      [
+        "Töltse le",
+        "64 bites Office-hoz FocusCell64.xll, 32 biteshez FocusCell32.xll."
+      ],
+      [
+        "Tegye állandó mappába",
+        "Az Excel minden indításkor onnan tölti be a bővítményt."
+      ],
+      [
+        "Oldja fel a tiltást",
+        "Jobb gomb → Tulajdonságok → Tiltás feloldása."
+      ],
+      [
+        "Adja hozzá az Excelhez",
+        "Fájl → Beállítások → Bővítmények → Ugrás… → Tallózás."
+      ],
+      [
+        "Ön a fókuszban marad.",
+        "Nyisson meg bármilyen munkafüzetet: a sora és az oszlopa mindig szem előtt van."
+      ]
+    ],
+    "cta_h": "Soha többé: „melyik sorban is voltam?”",
+    "cta_b": "Ingyenes letöltés",
+    "faq_h": "Gyakori kérdések",
+    "faq_a": "Kérdés",
+    "faq_b": "Válasz",
+    "faq_hint": "Kattintson egy sorra a válasz elolvasásához.",
+    "faq": [
+      [
+        "Hogyan emelhetem ki az aktív sort és oszlopot az Excelben?",
+        "Telepítse a FocusCellt a fenti módon. Minden munkafüzetben kiemeli a kijelölt cella sorát és oszlopát, a fájl módosítása nélkül. Az Excel 365 Nézet lapján beépített funkció is van; a FocusCell gyorsabb, és az Excel 2007–2021-ben is működik."
+      ],
+      [
+        "Ingyenes?",
+        "Igen. A FocusCell ingyenes és nyílt forráskódú, MIT-licenccel."
+      ],
+      [
+        "Módosítja a munkafüzetemet?",
+        "Nem. A fájlba semmi sem kerül: se formázás, se feltételes formázás, se név, se VBA. A Visszavonás előzményei megmaradnak."
+      ],
+      [
+        "Mely Excel-verziók támogatottak?",
+        "A Windowsos Excel 2007 és újabb, a Microsoft 365-öt is beleértve, 32 és 64 bites kiadásban. A Mac Excel, a webes Excel és a WPS Office nem támogatott."
+      ],
+      [
+        "Biztonságos az automatikus frissítés?",
+        "Minden kiadást olyan kulccsal írunk alá, amely csak a fejlesztő számítógépén van meg. Hibás aláírású fájl soha nem települ, és a bővítmény soha nem tér vissza régebbi verzióra. A GitHubtól csak a legújabb verziószámot kéri le; önről semmilyen adatot nem küld."
+      ],
+      [
+        "Mi a Kutools Olvasási elrendezés vagy a LocalizeXL ingyenes alternatívája?",
+        "A FocusCell a Kutools for Excel Olvasási elrendezésének (Reading Layout), a LocalizeXL-nek és a ZenCelnek ingyenes, nyílt forráskódú alternatívája az aktív cella sorának és oszlopának kiemelésére."
+      ],
+      [
+        "Hogyan távolíthatom el?",
+        "Fájl → Beállítások → Bővítmények → Excel-bővítmények → Ugrás, vegye ki a pipát a FocusCell elől, majd törölje a fájlt."
+      ]
+    ],
+    "foot": [
+      "MIT-licenc, nyílt forráskód",
+      "Forráskód",
+      "Kiadások",
+      "Hiba bejelentése"
+    ],
+    "lp_title": "Nyelv kiválasztása",
+    "lp_search": "Nyelv keresése…",
+    "lp_close": "Bezárás",
+    "lp_cols": [
+      "Saját név",
+      "Nyelv",
+      "Kód"
+    ],
+    "lp_count": "{total} nyelvből {n}",
+    "lp_keys": "↑ ↓ mozgás · Enter kiválasztás · Esc bezárás",
+    "lp_none": "Egyetlen nyelv sem egyezik ezzel: „{q}”.",
+    "sug_text": "Ez az oldal magyarul is elérhető.",
+    "sug_btn": "Olvasás magyarul",
+    "sug_close": "Bezárás"
+  }
+}

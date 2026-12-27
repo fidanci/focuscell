@@ -1,0 +1,227 @@
+{
+ "addin": {
+  "GroupHighlight": "Kugaragaza",
+  "ToggleLabel": "Garagaza",
+  "ToggleTip": "Igaragaza umurongo n'inkingi by'akazu gakoreshwa. Kanda kugira ngo uyifungure cyangwa uyizimye.",
+  "ColorLabel": "Ibara",
+  "ColorTip": "Hitamo ibara ryo kugaragaza.",
+  "MoreColors": "Andi mabara...",
+  "OpacityLabel": "Kudakorera mu mucyo",
+  "ModeLabel": "Erekana",
+  "ShortcutLabel": "Inzira ngufi (Ctrl+Shift+Q)",
+  "ShortcutTip": "Iyo ifunguye, Ctrl+Shift+Q ifungura cyangwa izimya kugaragaza. Yireke izimye niba irindi tegeko rikoresha izi buto.",
+  "AutoUpdateLabel": "Vugurura mu buryo bwikora",
+  "AutoUpdateTip": "Iyo ifunguye, igenzura verisiyo nshya kuri GitHub rimwe ku munsi. Verisiyo ifite umukono wemewe iramanurwa kandi igatangira gukora ubutaha Excel itangiye.",
+  "UpdatePending": "v{0} yashyizwemo kandi izatangira gukora ubutaha Excel itangiye.",
+  "VersionLine": "Verisiyo yashyizwemo: v{0}",
+  "ResetLabel": "Subiza uko byari bimeze",
+  "ResetTip": "Isubizaho ibara, kudakorera mu mucyo n'imigaragarire bisanzwe.",
+  "ModeBoth": "Umurongo n'inkingi",
+  "ModeRow": "Umurongo gusa",
+  "ModeColumn": "Inkingi gusa",
+  "Opacity": [
+   "Byoroheje",
+   "Bisanzwe (Excel)",
+   "Bikomeye",
+   "Bikomeye cyane"
+  ],
+  "Color": [
+   "Icyatsi (Excel)",
+   "Ubururu",
+   "Ubururu bw'icyatsi",
+   "Isine",
+   "Iroza",
+   "Umutuku",
+   "Icunga",
+   "Umuhondo"
+  ]
+ },
+ "site": {
+  "title": "FocusCell – inyongera ya Excel y'ubuntu igaragaza umurongo n'inkingi by'akazu gakora",
+  "description": "FocusCell ni inyongera ya Excel y'ubuntu ifite kode ifunguye, igaragaza umurongo n'inkingi (umusaraba) by'akazu gakora. Irihuta kuruta igikoresho cyubatswe muri Excel. Excel 2007–365, biti 32/64, Windows.",
+  "og_title": "FocusCell – garagaza umurongo n'inkingi bikora muri Excel",
+  "og_desc": "Inyongera ya Excel y'ubuntu ifite kode ifunguye. Irihuta kuruta igikoresho cyubatswe muri Excel. Excel 2007–365, biti 32/64.",
+  "ld_desc": "Inyongera ya Excel y'ubuntu ifite kode ifunguye, igaragaza umurongo n'inkingi by'akazu gakora.",
+  "home": "Ahabanza ha FocusCell",
+  "sections": "Ibice",
+  "nav": [
+   "Igereranya",
+   "Kubera iki",
+   "Kwinjiza",
+   "Ibibazo"
+  ],
+  "lang": "Ururimi",
+  "other": "Izindi",
+  "theme": "Hindura ujye ku mucyo",
+  "theme_dark": "Hindura ujye ku mwijima",
+  "dl": "Kuramo",
+  "chip": "Inyongera y'ubuntu ya Excel",
+  "h1": "Ntuzongera kubura umurongo wawe.",
+  "lead": "FocusCell igaragaza umurongo n'inkingi by'akazu wahisemo. Gerageza ku rupapuro: kanda ku kazu cyangwa ukoreshe utubuto tw'imyambi.",
+  "cta": "Kuramo FocusCell",
+  "meta1": "Windows · Excel 2007–365",
+  "meta2": "Biti 32 na 64 · Uruhushya rwa MIT",
+  "hl": "Kugaragaza kuriho",
+  "hl_off": "Kugaragaza kuzimye",
+  "color": "Ibara",
+  "colors": [
+   "Icyatsi",
+   "Ubururu",
+   "Icunga",
+   "Iroza",
+   "Isine"
+  ],
+  "opacity": "Ubwijime",
+  "ops": [
+   "Byoroheje",
+   "Bisanzwe",
+   "Bikomeye"
+  ],
+  "show": "Erekana",
+  "modes": [
+   "Byombi",
+   "Umurongo",
+   "Inkingi"
+  ],
+  "sheet": "Urupapuro rw'icyitegererezo: genda ukoresheje imyambi",
+  "note": "Igerageza rizima. Inyongera nyayo ikora ibyo kimwe mu mbonerahamwe ya Excel.",
+  "H": [
+   "Ukwezi",
+   "Akarere",
+   "Igicuruzwa",
+   "Umubare",
+   "Igiciro RF",
+   "Igurisha RF",
+   "Intego RF",
+   "Nyabyo %"
+  ],
+  "months": [
+   "Mut",
+   "Gas",
+   "Wer",
+   "Mat",
+   "Gic",
+   "Kam"
+  ],
+  "regions": {
+   "north": "Amajyaruguru",
+   "west": "Iburengerazuba",
+   "south": "Amajyepfo",
+   "central": "Hagati",
+   "east": "Iburasirazuba",
+   "northeast": "Amajyaruguru y'uburasirazuba",
+   "southwest": "Amajyepfo y'uburengerazuba"
+  },
+  "products": {
+   "notebook": "Ikayi",
+   "pen": "Ikaramu",
+   "folder": "Ububiko",
+   "planner": "Ikayi y'umunsi"
+  },
+  "num": {
+   "dec": ",",
+   "grp": "."
+  },
+  "eyebrow": "Buhoro · 10×",
+  "race_h": "Hatoranywa uduzu tumwe. Ni iyihe ibanza kugaragaza?",
+  "race_p": "Ibumoso, FocusCell igaragaza mu ms 12; iburyo, igikoresho cyubatswe muri Excel mu ms 35. Igereranya rigenda buhoro inshuro 10 kugira ngo itandukaniro rigaragare.",
+  "excel": "Igikoresho cyubatswe muri Excel",
+  "race_fine": "Ibihe byo hagati byapimwe, Excel 365 (biti 64). 10% bitinda cyane: FocusCell ms 19, Excel ms 48. Iyo idakora, FocusCell ikoresha hafi ms 16 za CPU buri masegonda 10.",
+  "why": [
+   [
+    "0",
+    "amategeko muri dosiye yawe",
+    "Kugaragaza gushushanywa ku rwego rwihariye hejuru y'uduzu. Nta miterere, imiterere ifite ibisabwa cyangwa macro byongerwamo, kandi amateka yo Gusubiza inyuma aguma uko ari."
+   ],
+   [
+    "1×",
+    "Yinjize maze uyibagirwe",
+    "Itangira kandi igafunga hamwe na Excel. Verisiyo nshya zinjira ubwazo nyuma yo kugenzura umukono w'ikoranabuhanga."
+   ],
+   [
+    "2007",
+    "kugeza 365, Excel yose",
+    "Ikora muri Excel ya biti 32 na 64 kuri Windows. Imigaragarire ikurikira ururimi rwa Excel mu ndimi 105, kandi kode yose irafunguye."
+   ]
+  ],
+  "inst_h": "Yinjizwa mu minota ibiri.",
+  "steps": [
+   [
+    "Kuramo",
+    "FocusCell64.xll ya Office ya biti 64, FocusCell32.xll ya biti 32."
+   ],
+   [
+    "Yimurire mu bubiko buhoraho",
+    "Excel ifungura inyongera iturutse aho buri gihe itangiye."
+   ],
+   [
+    "Kuraho inzitizi",
+    "Kanda iburyo → Imiterere → Kuraho inzitizi."
+   ],
+   [
+    "Yongere muri Excel",
+    "Dosiye → Amahitamo → Inyongera → Jya… → Shakisha."
+   ],
+   [
+    "Ukomeza kwibanda.",
+    "Fungura igitabo cy'akazi icyo ari cyo cyose: umurongo n'inkingi byawe bihora bigaragara."
+   ]
+  ],
+  "cta_h": "Nta \"nari ku murongo uwuhe?\" ukundi",
+  "cta_b": "Kuramo ku buntu",
+  "faq_h": "Ibibazo bikunze kubazwa",
+  "faq_a": "Ikibazo",
+  "faq_b": "Igisubizo",
+  "faq_hint": "Kanda ku murongo usome igisubizo.",
+  "faq": [
+   [
+    "Nagaragaza nte umurongo n'inkingi bikora muri Excel?",
+    "Injiza FocusCell nk'uko byerekanywe haruguru. Igaragaza umurongo n'inkingi by'akazu katoranyijwe muri buri gitabo cy'akazi idahinduye dosiye. Excel 365 nayo ifite igikoresho cyubatswe kuri tabu ya Kureba; FocusCell irihuta kandi ikora no muri Excel 2007–2021."
+   ],
+   [
+    "Ni ubuntu?",
+    "Yego. FocusCell ni ubuntu kandi ifite kode ifunguye munsi y'uruhushya rwa MIT."
+   ],
+   [
+    "Ihindura igitabo cyanjye cy'akazi?",
+    "Oya. Nta kintu cyandikwa muri dosiye: nta miterere, imiterere ifite ibisabwa, amazina cyangwa VBA. Amateka yo Gusubiza inyuma arabikwa."
+   ],
+   [
+    "Ni izihe verisiyo za Excel zishyigikiwe?",
+    "Excel ya Windows 2007 n'izikurikira, harimo Microsoft 365, biti 32 na 64. Excel ya Mac, Excel yo kuri murandasi na WPS Office ntizishyigikiwe."
+   ],
+   [
+    "Kuvugurura byikora birizewe?",
+    "Buri verisiyo isinywa n'urufunguzo ruri kuri mudasobwa y'uwayikoze gusa. Dosiye ifite umukono utari wo ntizigera yinjizwa, kandi inyongera ntizigera isubira kuri verisiyo ishaje. Hasabwa GitHub nimero ya verisiyo iheruka gusa; nta kintu kikwerekeyeho cyoherezwa."
+   ],
+   [
+    "Ni ikihe gisimbura cy'ubuntu cya Reading Layout ya Kutools cyangwa LocalizeXL?",
+    "FocusCell ni igisimbura cy'ubuntu gifite kode ifunguye cya Reading Layout ya Kutools for Excel, LocalizeXL na ZenCel cyo kugaragaza umurongo n'inkingi by'akazu gakora."
+   ],
+   [
+    "Nayikuramo nte?",
+    "Dosiye → Amahitamo → Inyongera → Inyongera za Excel → Jya, kuraho akamenyetso kuri FocusCell, hanyuma usibe dosiye."
+   ]
+  ],
+  "foot": [
+   "Uruhushya rwa MIT, kode ifunguye",
+   "Kode y'inkomoko",
+   "Verisiyo",
+   "Menyesha ikosa"
+  ],
+  "lp_title": "Hitamo ururimi",
+  "lp_search": "Shakisha ururimi…",
+  "lp_close": "Funga",
+  "lp_cols": [
+   "Izina kavukire",
+   "Ururimi",
+   "Kode"
+  ],
+  "lp_count": "Indimi {n} kuri {total}",
+  "lp_keys": "↑ ↓ genda · Enter hitamo · Esc funga",
+  "lp_none": "Nta rurimi ruhuye na \"{q}\".",
+  "sug_text": "Uru rupapuro ruraboneka no mu Kinyarwanda.",
+  "sug_btn": "Soma mu Kinyarwanda",
+  "sug_close": "Funga"
+ }
+}

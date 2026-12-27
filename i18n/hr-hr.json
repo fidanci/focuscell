@@ -1,0 +1,227 @@
+{
+  "addin": {
+    "GroupHighlight": "Isticanje",
+    "ToggleLabel": "Istakni",
+    "ToggleTip": "Ističe redak i stupac aktivne ćelije. Kliknite da biste ga uključili ili isključili.",
+    "ColorLabel": "Boja",
+    "ColorTip": "Odaberite boju isticanja.",
+    "MoreColors": "Više boja...",
+    "OpacityLabel": "Neprozirnost",
+    "ModeLabel": "Prikaži",
+    "ShortcutLabel": "Tipkovni prečac (Ctrl+Shift+Q)",
+    "ShortcutTip": "Kada je uključeno, Ctrl+Shift+Q uključuje ili isključuje isticanje. Ostavite isključeno ako te tipke koristi neka druga naredba.",
+    "AutoUpdateLabel": "Automatski ažuriraj",
+    "AutoUpdateTip": "Kada je uključeno, jednom dnevno na GitHubu provjerava ima li nove verzije. Verzija s valjanim potpisom preuzima se i počinje vrijediti pri sljedećem pokretanju Excela.",
+    "UpdatePending": "Verzija v{0} je instalirana i počinje vrijediti pri sljedećem pokretanju Excela.",
+    "VersionLine": "Instalirana verzija: v{0}",
+    "ResetLabel": "Vrati zadano",
+    "ResetTip": "Vraća zadanu boju, neprozirnost i prikaz.",
+    "ModeBoth": "Redak i stupac",
+    "ModeRow": "Samo redak",
+    "ModeColumn": "Samo stupac",
+    "Opacity": [
+      "Blago",
+      "Normalno (Excel)",
+      "Jako",
+      "Vrlo jako"
+    ],
+    "Color": [
+      "Zelena (Excel)",
+      "Plava",
+      "Tirkizna",
+      "Ljubičasta",
+      "Ružičasta",
+      "Crvena",
+      "Narančasta",
+      "Žuta"
+    ]
+  },
+  "site": {
+    "title": "FocusCell – besplatni dodatak za Excel koji ističe redak i stupac aktivne ćelije",
+    "description": "FocusCell je besplatni dodatak otvorenog koda za Excel koji ističe redak i stupac aktivne ćelije (nišan). Brži od ugrađene značajke programa Excel. Excel 2007–365, 32/64-bitni, Windows.",
+    "og_title": "FocusCell – istaknite aktivni redak i stupac u Excelu",
+    "og_desc": "Besplatni dodatak otvorenog koda za Excel. Brži od ugrađene značajke programa Excel. Excel 2007–365, 32/64-bitni.",
+    "ld_desc": "Besplatni dodatak otvorenog koda za Excel koji ističe redak i stupac aktivne ćelije.",
+    "home": "Početna FocusCell",
+    "sections": "Odjeljci",
+    "nav": [
+      "Usporedba",
+      "Zašto",
+      "Instalacija",
+      "Pitanja"
+    ],
+    "lang": "Jezik",
+    "other": "Ostali",
+    "theme": "Prebaci na svijetli način",
+    "theme_dark": "Prebaci na tamni način",
+    "dl": "Preuzmi",
+    "chip": "Besplatni dodatak za Excel",
+    "h1": "Nikad više ne izgubite redak.",
+    "lead": "FocusCell ističe redak i stupac odabrane ćelije. Isprobajte u tablici: kliknite ćeliju ili koristite tipke sa strelicama.",
+    "cta": "Preuzmi FocusCell",
+    "meta1": "Windows · Excel 2007–365",
+    "meta2": "32 i 64 bita · licenca MIT",
+    "hl": "Isticanje uključeno",
+    "hl_off": "Isticanje isključeno",
+    "color": "Boja",
+    "colors": [
+      "Zelena",
+      "Plava",
+      "Narančasta",
+      "Ružičasta",
+      "Ljubičasta"
+    ],
+    "opacity": "Neprozirnost",
+    "ops": [
+      "Blago",
+      "Normalno",
+      "Jako"
+    ],
+    "show": "Prikaži",
+    "modes": [
+      "Oboje",
+      "Redak",
+      "Stupac"
+    ],
+    "sheet": "Ogledna tablica: krećite se strelicama",
+    "note": "Demonstracija uživo. Pravi dodatak radi isto u Excelovoj rešetki.",
+    "H": [
+      "Mjesec",
+      "Regija",
+      "Proizvod",
+      "Kom.",
+      "Cijena €",
+      "Prodaja €",
+      "Cilj €",
+      "Ostvar. %"
+    ],
+    "months": [
+      "sij",
+      "velj",
+      "ožu",
+      "tra",
+      "svi",
+      "lip"
+    ],
+    "regions": {
+      "north": "Sjever",
+      "west": "Zapad",
+      "south": "Jug",
+      "central": "Središte",
+      "east": "Istok",
+      "northeast": "Sjeveroistok",
+      "southwest": "Jugozapad"
+    },
+    "products": {
+      "notebook": "Bilježnica",
+      "pen": "Kemijska",
+      "folder": "Mapa",
+      "planner": "Rokovnik"
+    },
+    "num": {
+      "dec": ",",
+      "grp": "."
+    },
+    "eyebrow": "Usporeno · 10×",
+    "race_h": "Odabiru se iste ćelije. Koje isticanje stiže prvo?",
+    "race_p": "FocusCell lijevo ističe za 12 ms, ugrađena značajka Excela desno za 35 ms. Usporedba je usporena 10 puta da se vidi razlika.",
+    "excel": "Ugrađena značajka Excela",
+    "race_fine": "Izmjereni medijani, Excel 365 (64-bitni). Najsporijih 10 %: FocusCell 19 ms, Excel 48 ms. U mirovanju FocusCell troši oko 16 ms procesorskog vremena svakih 10 sekundi.",
+    "why": [
+      [
+        "0",
+        "pravila u vašoj datoteci",
+        "Isticanje se crta na zasebnom sloju iznad ćelija. Ne dodaje se oblikovanje, uvjetno oblikovanje ni makronaredbe, a povijest poništavanja ostaje netaknuta."
+      ],
+      [
+        "1×",
+        "Instalirajte i zaboravite",
+        "Pokreće se i zatvara zajedno s Excelom. Nove verzije instaliraju se same nakon provjere digitalnog potpisa."
+      ],
+      [
+        "2007",
+        "do 365, svaki Excel",
+        "Radi u 32-bitnom i 64-bitnom Excelu u sustavu Windows. Sučelje prati jezik Excela na 105 jezika, a sav je kod otvoren."
+      ]
+    ],
+    "inst_h": "Instalirano za dvije minute.",
+    "steps": [
+      [
+        "Preuzmite",
+        "FocusCell64.xll za 64-bitni Office, FocusCell32.xll za 32-bitni."
+      ],
+      [
+        "Premjestite u stalnu mapu",
+        "Excel odatle učitava dodatak pri svakom pokretanju."
+      ],
+      [
+        "Deblokirajte",
+        "Desni klik → Svojstva → Deblokiraj."
+      ],
+      [
+        "Dodajte u Excel",
+        "Datoteka → Mogućnosti → Dodaci → Idi… → Pregledaj."
+      ],
+      [
+        "Ostajete usredotočeni.",
+        "Otvorite bilo koju radnu knjigu: vaš redak i stupac uvijek su na vidiku."
+      ]
+    ],
+    "cta_h": "Nikad više „u kojem sam retku bio?”",
+    "cta_b": "Preuzmi besplatno",
+    "faq_h": "Česta pitanja",
+    "faq_a": "Pitanje",
+    "faq_b": "Odgovor",
+    "faq_hint": "Kliknite redak da biste pročitali odgovor.",
+    "faq": [
+      [
+        "Kako istaknuti aktivni redak i stupac u Excelu?",
+        "Instalirajte FocusCell kako je prikazano gore. Ističe redak i stupac odabrane ćelije u svim radnim knjigama, bez mijenjanja datoteke. Excel 365 ima i ugrađenu značajku na kartici Prikaz; FocusCell je brži i radi i u Excelu 2007–2021."
+      ],
+      [
+        "Je li besplatan?",
+        "Da. FocusCell je besplatan i otvorenog koda pod licencom MIT."
+      ],
+      [
+        "Mijenja li moju radnu knjigu?",
+        "Ne. U datoteku se ništa ne zapisuje: ni oblikovanje, ni uvjetno oblikovanje, ni nazivi, ni VBA. Povijest poništavanja ostaje sačuvana."
+      ],
+      [
+        "Koje su verzije Excela podržane?",
+        "Excel za Windows 2007 i novije, uključujući Microsoft 365, 32-bitni i 64-bitni. Excel za Mac, Excel za web i WPS Office nisu podržani."
+      ],
+      [
+        "Je li automatsko ažuriranje sigurno?",
+        "Svaka je verzija potpisana ključem koji postoji samo na računalu autora. Datoteka s pogrešnim potpisom nikad se ne instalira, a dodatak se nikad ne vraća na stariju verziju. Od GitHuba se traži samo broj najnovije verzije; ništa o vama ne šalje se."
+      ],
+      [
+        "Koja je besplatna zamjena za Kutools prikaz za čitanje ili LocalizeXL?",
+        "FocusCell je besplatna zamjena otvorenog koda za prikaz za čitanje (Reading Layout) iz Kutools for Excel, LocalizeXL i ZenCel za isticanje retka i stupca aktivne ćelije."
+      ],
+      [
+        "Kako ga deinstalirati?",
+        "Datoteka → Mogućnosti → Dodaci → Dodaci programa Excel → Idi, uklonite kvačicu s FocusCell, a zatim izbrišite datoteku."
+      ]
+    ],
+    "foot": [
+      "Licenca MIT, otvoreni kod",
+      "Izvorni kod",
+      "Verzije",
+      "Prijavi pogrešku"
+    ],
+    "lp_title": "Odaberite jezik",
+    "lp_search": "Traži jezik…",
+    "lp_close": "Zatvori",
+    "lp_cols": [
+      "Izvorni naziv",
+      "Jezik",
+      "Kôd"
+    ],
+    "lp_count": "{n} od {total} jezika",
+    "lp_keys": "↑ ↓ pomak · Enter odabir · Esc zatvori",
+    "lp_none": "Nijedan jezik ne odgovara „{q}”.",
+    "sug_text": "Ova je stranica dostupna i na hrvatskom.",
+    "sug_btn": "Čitaj na hrvatskom",
+    "sug_close": "Zatvori"
+  }
+}
