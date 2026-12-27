@@ -206,6 +206,10 @@
         "Ne. V datoteko se nič ne zapiše: ne oblikovanje, ne pogojno oblikovanje, ne imena, ne VBA. Zgodovina razveljavitev se ohrani."
       ],
       [
+        "Ali lahko prilagodim poudarek?",
+        "Da. Na zavihku FocusCell lahko vrstici in stolpcu dodelite različni barvi, namesto polnila uporabite tanke črte, dodate obrobo okrog aktivne celice in poudarite glave. Poudarek lahko tudi izklopite na enem listu ali v eni datoteki ali ga prikažete samo, dokler je odprto Iskanje in zamenjava."
+      ],
+      [
         "Katere različice Excela so podprte?",
         "Excel za Windows 2007 in novejši, vključno z Microsoft 365, 32- in 64-bitni. Excel za Mac, Excel za splet in WPS Office niso podprti."
       ],

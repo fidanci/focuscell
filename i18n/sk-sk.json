@@ -206,6 +206,10 @@
         "Nie. Do súboru sa nič nezapisuje: žiadne formáty, podmienené formátovanie, názvy ani VBA. História Späť zostáva zachovaná."
       ],
       [
+        "Môžem si zvýraznenie prispôsobiť?",
+        "Áno. Na karte FocusCell môžete riadku a stĺpcu dať rôzne farby, namiesto výplne použiť tenké čiary, pridať orámovanie okolo aktívnej bunky a zvýrazniť hlavičky. Zvýraznenie môžete tiež vypnúť na jednom hárku alebo v jednom súbore, alebo ho zobrazovať iba pri otvorenom dialógovom okne Hľadať a nahradiť."
+      ],
+      [
         "Ktoré verzie Excelu sú podporované?",
         "Excel pre Windows 2007 a novší vrátane Microsoft 365, 32-bitový aj 64-bitový. Excel pre Mac, Excel pre web a WPS Office podporované nie sú."
       ],

@@ -206,6 +206,10 @@
         "Nee. Er wordt niets in het bestand geschreven: geen opmaak, voorwaardelijke opmaak, namen of VBA. De geschiedenis van Ongedaan maken blijft behouden."
       ],
       [
+        "Kan ik de markering aanpassen?",
+        "Ja. Op het tabblad FocusCell kunt u de rij en de kolom elk een eigen kleur geven, dunne lijnen gebruiken in plaats van een opvulling, een rand om de actieve cel zetten en de koppen markeren. U kunt de markering ook uitzetten op één blad of in één bestand, of alleen tonen zolang Zoeken en vervangen open is."
+      ],
+      [
         "Welke Excel-versies worden ondersteund?",
         "Excel voor Windows 2007 en later, inclusief Microsoft 365, in 32- en 64-bits. Excel voor Mac, Excel voor het web en WPS Office worden niet ondersteund."
       ],

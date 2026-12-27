@@ -206,6 +206,10 @@
         "Nu. Nu se scrie nimic în fișier: nici formatare, nici formatare condiționată, nici nume, nici VBA. Istoricul Anulare se păstrează."
       ],
       [
+        "Pot personaliza evidențierea?",
+        "Da. În fila FocusCell puteți da culori diferite rândului și coloanei, puteți folosi linii subțiri în loc de umplere, puteți adăuga o bordură în jurul celulei active și puteți evidenția titlurile. De asemenea, puteți dezactiva evidențierea într-o foaie sau într-un fișier ori o puteți afișa doar cât timp Găsire și înlocuire este deschisă."
+      ],
+      [
         "Ce versiuni de Excel sunt acceptate?",
         "Excel pentru Windows 2007 și versiunile ulterioare, inclusiv Microsoft 365, pe 32 și 64 de biți. Excel pentru Mac, Excel pentru web și WPS Office nu sunt acceptate."
       ],

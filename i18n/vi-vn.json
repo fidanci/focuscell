@@ -206,6 +206,10 @@
         "Không. Không có gì được ghi vào tệp: không định dạng, định dạng có điều kiện, tên hay VBA. Lịch sử Hoàn tác được giữ nguyên."
       ],
       [
+        "Tôi có thể tùy chỉnh tô sáng không?",
+        "Có. Trên tab FocusCell, bạn có thể đặt màu riêng cho hàng và cột, dùng đường mảnh thay cho tô màu, thêm viền quanh ô hiện hoạt và tô sáng đầu đề. Bạn cũng có thể tắt tô sáng trên một trang tính hoặc trong một tệp, hoặc chỉ hiện khi Tìm và Thay thế đang mở."
+      ],
+      [
         "Hỗ trợ những phiên bản Excel nào?",
         "Excel cho Windows 2007 trở lên, gồm cả Microsoft 365, 32 và 64 bit. Không hỗ trợ Excel cho Mac, Excel cho web và WPS Office."
       ],

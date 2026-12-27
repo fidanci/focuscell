@@ -206,6 +206,10 @@
         "Yo‘q. Faylga hech narsa yozilmaydi: na format, na shartli formatlash, na nomlar, na VBA. Bekor qilish tarixi saqlanadi."
       ],
       [
+        "Ajratishni sozlay olamanmi?",
+        "Ha. FocusCell varagʻida satr va ustunga turli ranglar berish, toʻldirish oʻrniga ingichka chiziqlardan foydalanish, faol katak atrofiga chegara qoʻshish va sarlavhalarni ajratish mumkin. Shuningdek, ajratishni bitta varaqda yoki bitta faylda oʻchirish yoki uni faqat Topish va almashtirish ochiq boʻlganda koʻrsatish mumkin."
+      ],
+      [
         "Excel’ning qaysi versiyalari qo‘llab-quvvatlanadi?",
         "Windows uchun Excel 2007 va keyingilari, Microsoft 365 bilan birga, 32 va 64 bit. Mac uchun Excel, veb uchun Excel va WPS Office qo‘llab-quvvatlanmaydi."
       ],

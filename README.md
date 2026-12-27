@@ -41,7 +41,7 @@ araçların yerine kullanılabilir.
 - **Dosyanızı değiştirmez:** Vurgu, hücrelerin üzerinde ayrı bir katman olarak çizilir.
   Dosyaya biçimlendirme, ad ya da kural eklenmez ve Geri Al (Ctrl+Z) geçmişiniz bozulmaz.
 - **Kendiliğinden çalışır:** Excel'i açtığınızda başlar, kapattığınızda kapanır.
-- **Kendi sekmesi vardır:** Üstteki "FocusCell" sekmesinden vurguyu açıp kapatabilir ve rengini değiştirebilirsiniz.
+- **Size uyar:** Üstteki "FocusCell" sekmesinden satıra ve sütuna ayrı renk verebilir, dolgu yerine ince çizgi seçebilir, vurguyu istediğiniz sayfada ya da dosyada kapatabilir veya yalnızca arama yaparken gösterebilirsiniz.
 - **Kendini günceller:** Yeni sürümler, imzaları doğrulandıktan sonra kendiliğinden kurulur.
 - **Excel'in dilini konuşur:** Şerit ve pencereler, Excel hangi dildeyse o dilde görünür (105 dil).
 - **Rengi Excel'le aynıdır:** Varsayılan renk, Excel 365'in Odak Hücresi rengiyle birebir aynıdır.
@@ -100,12 +100,19 @@ Bundan sonra Excel'i her açtığınızda FocusCell kendiliğinden yüklenir; bi
 
 | Düğme | Ne işe yarar |
 |---|---|
-| **Vurgula** | Vurguyu açar ya da kapatır. |
+| **Vurgula** | Vurguyu açar ya da kapatır. Düğmenin altındaki okla açılan menüden **Her zaman** ya da **Yalnızca aramada** seçilir. **Yalnızca aramada** seçiliyse vurgu yalnızca Bul ve Değiştir penceresi (Ctrl+F, Ctrl+H) açıkken görünür; böylece bulunan her hücre hemen göze çarpar. |
 | **Renk** | Vurgunun rengini seçer. Listede olmayan bir renk için **Diğer Renkler...**'i kullanın. |
+| **Sütun Rengi** | Sütuna satırdan farklı bir renk verir. **Satırla aynı** seçiliyse ikisi aynı renktedir. |
 | **Opaklık** | Vurgunun ne kadar koyu görüneceğini seçer: Hafif, Normal (Excel), Belirgin ya da Çok belirgin. |
 | **Göster** | Satırın ve sütunun ikisini birden, yalnızca satırı ya da yalnızca sütunu vurgular. |
+| **Stil** | **Dolgu** satırı ve sütunu boyar. **Çizgiler** yalnızca kenarlarına ince çizgi çeker; hücrelerin rengi değişmez. |
+| **Bu sayfada kapalı** | Vurguyu yalnızca bu sayfada kapatır. Dosya kayıtlıysa ayar, Excel kapanıp açılsa da hatırlanır. |
+| **Bu çalışma kitabında kapalı** | Vurguyu bu dosyanın bütün sayfalarında kapatır. Diğer dosyalarda vurgu çalışmaya devam eder. |
+| **Seçimin tamamı** | Birden çok hücre seçtiğinizde seçimin bütün satırlarını ve sütunlarını vurgular. |
+| **Başlıkları vurgula** | Etkin hücrenin üstteki sütun harfini ve soldaki satır numarasını da vurgular. |
+| **Hücre çerçevesi** | Etkin hücrenin çevresine renkli bir çerçeve çizer. |
 | **Kısayol (Ctrl+Shift+Q)** | İşaretlenirse Ctrl+Shift+Q tuşlarıyla vurguyu açıp kapatabilirsiniz. Başlangıçta işaretli değildir. |
-| **Varsayılana Dön** | Rengi, opaklığı ve gösterimi ilk ayarlarına döndürür. |
+| **Varsayılana Dön** | Vurgunun görünümüyle ilgili bütün ayarları ilk hâline döndürür. Kapattığınız sayfalar ve dosyalar kapalı kalır. |
 | **Otomatik güncelle** | Yeni sürümlerin kendiliğinden kurulmasını sağlar (ayrıntılar aşağıda). Başlangıçta işaretlidir. |
 
 Ayarlarınız Windows kayıt defterinde, `HKEY_CURRENT_USER\Software\FocusCell` anahtarında saklanır.
@@ -205,7 +212,7 @@ It is free and open source: an alternative to LocalizeXL, ZenCel and the Reading
 - **Leaves your files alone:** The highlight is drawn on a separate layer above the cells.
   No formatting, names or rules are added, and your Undo (Ctrl+Z) history is kept.
 - **Always on:** Starts with Excel and stops when Excel closes.
-- **Its own tab:** Turn it on or off and change its color from the "FocusCell" ribbon tab.
+- **Yours to adjust:** From the "FocusCell" ribbon tab, give the row and the column their own colors, use thin lines instead of a fill, turn the highlight off on a sheet or in a file, or show it only while you search.
 - **Updates itself:** New versions install automatically after their signature is checked.
 - **Speaks Excel's language:** The ribbon and dialogs appear in whatever language Excel uses (105 languages).
 - **Matches Excel:** The default color is the same as Excel 365's Focus Cell color.
@@ -262,12 +269,19 @@ On the **FocusCell** tab:
 
 | Button | What it does |
 |---|---|
-| **Highlight** | Turns the highlight on or off. |
+| **Highlight** | Turns the highlight on or off. The arrow under it opens a menu: **Always** or **Only while searching**. With **Only while searching**, the highlight shows only while Find and Replace (Ctrl+F, Ctrl+H) is open, so each cell it finds stands out. |
 | **Color** | The highlight color. **More Colors...** lets you pick any color. |
+| **Column Color** | Gives the column a different color from the row. **Same as row** uses one color for both. |
 | **Opacity** | Light, Normal (Excel), Strong, Very strong. |
 | **Show** | Row and column, row only, or column only. |
+| **Style** | **Fill** tints the row and the column. **Lines** draws thin lines along their edges and leaves the cells' colors alone. |
+| **Off on this sheet** | Turns the highlight off on this sheet only. For a saved file this is remembered after Excel restarts. |
+| **Off in this workbook** | Turns the highlight off on every sheet of this file. Other files keep it. |
+| **Whole selection** | When you select several cells, highlights all their rows and columns. |
+| **Highlight headings** | Also highlights the active cell's column letter and row number in the headings. |
+| **Cell border** | Draws a colored border around the active cell. |
 | **Shortcut (Ctrl+Shift+Q)** | When checked, Ctrl+Shift+Q turns the highlight on or off. Off by default. |
-| **Reset** | Restores the default color, opacity and display. |
+| **Reset** | Restores every look setting to its default. Sheets and files you turned off stay off. |
 | **Update automatically** | Installs new versions automatically (see below). On by default. |
 
 Settings are stored under `HKEY_CURRENT_USER\Software\FocusCell`.

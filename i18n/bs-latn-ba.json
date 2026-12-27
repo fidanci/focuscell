@@ -206,6 +206,10 @@
         "Ne. U datoteku se ništa ne upisuje: ni formati, ni uslovno formatiranje, ni imena, ni VBA. Istorija opozivanja se čuva."
       ],
       [
+        "Mogu li prilagoditi isticanje?",
+        "Da. Na kartici FocusCell možete redu i koloni dati različite boje, koristiti tanke linije umjesto ispune, dodati okvir oko aktivne ćelije i istaknuti zaglavlja. Isticanje možete i isključiti na jednom listu ili u jednoj datoteci, ili ga prikazivati samo dok je otvoreno Pronađi i zamijeni."
+      ],
+      [
         "Koje verzije Excela su podržane?",
         "Excel za Windows 2007 i novije, uključujući Microsoft 365, 32-bitni i 64-bitni. Excel za Mac, Excel za web i WPS Office nisu podržani."
       ],

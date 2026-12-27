@@ -206,6 +206,10 @@
         "Nē. Failā nekas netiek ierakstīts: ne formatējums, ne nosacījumformatējums, ne nosaukumi, ne VBA. Atsaukšanas vēsture saglabājas."
       ],
       [
+        "Vai varu pielāgot izcēlumu?",
+        "Jā. Cilnē FocusCell varat rindai un kolonnai piešķirt dažādas krāsas, aizpildījuma vietā izmantot plānas līnijas, pievienot apmali ap aktīvo šūnu un izcelt virsrakstus. Izcēlumu var arī izslēgt vienā lapā vai vienā failā vai rādīt tikai tad, kad ir atvērts logs “Atrast un aizstāt”."
+      ],
+      [
         "Kuras Excel versijas tiek atbalstītas?",
         "Excel operētājsistēmai Windows 2007 un jaunākas, arī Microsoft 365, 32 un 64 bitu. Excel darbam ar Mac, Excel tīmeklim un WPS Office netiek atbalstīti."
       ],

@@ -206,6 +206,10 @@
         "Nee. Näischt gëtt an de Fichier geschriwwen: keng Formatéierung, keng bedéngte Formatéierung, keng Nimm, kee VBA. D'Réckgängeg-Historique bleift erhalen."
       ],
       [
+        "Kann ech d'Markéierung upassen?",
+        "Jo. Um Tab FocusCell kënnt Dir der Zeil an der Kolonn verschidde Faarwe ginn, dënn Linnen amplaz vun enger Fëllung benotzen, e Rahmen ëm déi aktiv Zell setzen an d'Iwwerschrëfte markéieren. Dir kënnt d'Markéierung och op engem Blat oder an engem Fichier ausschalten, oder se just weisen, soulaang „Sichen an Ersetzen“ op ass."
+      ],
+      [
         "Wéi eng Excel-Versioune ginn ënnerstëtzt?",
         "Excel fir Windows 2007 a méi nei, inklusiv Microsoft 365, 32 a 64 Bit. Excel fir Mac, Excel fir de Web a WPS Office ginn net ënnerstëtzt."
       ],

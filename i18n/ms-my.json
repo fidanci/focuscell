@@ -206,6 +206,10 @@
     "Tidak. Tiada yang ditulis ke dalam fail: tiada format, format bersyarat, nama, atau VBA. Sejarah Buat asal kekal tersimpan."
    ],
    [
+    "Bolehkah saya menyesuaikan serlahan?",
+    "Boleh. Dalam tab FocusCell anda boleh memberi warna berbeza kepada baris dan lajur, menggunakan garisan nipis sebagai ganti isian, menambah sempadan di sekeliling sel aktif dan menyerlahkan tajuk. Anda juga boleh mematikan serlahan pada satu helaian atau dalam satu fail, atau menunjukkannya hanya semasa Cari dan Ganti dibuka."
+   ],
+   [
     "Versi Excel manakah yang disokong?",
     "Excel untuk Windows 2007 dan yang lebih baharu, termasuk Microsoft 365, 32 dan 64 bit. Excel untuk Mac, Excel untuk web, dan WPS Office tidak disokong."
    ],

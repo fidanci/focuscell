@@ -206,6 +206,10 @@
         "No. No s'escriu res al fitxer: ni formats, ni formats condicionals, ni noms, ni VBA. L'historial de Desfés es conserva."
       ],
       [
+        "Puc personalitzar el ressaltat?",
+        "Sí. A la pestanya FocusCell pots donar colors diferents a la fila i a la columna, fer servir línies fines en lloc d'emplenament, afegir una vora a la cel·la activa i ressaltar els encapçalaments. També pots desactivar el ressaltat en un full o en un fitxer, o mostrar-lo només mentre Cerca i substitueix està obert."
+      ],
+      [
         "Quines versions de l'Excel són compatibles?",
         "Excel per al Windows 2007 i posteriors, inclòs el Microsoft 365, de 32 i 64 bits. L'Excel per al Mac, l'Excel per al web i el WPS Office no són compatibles."
       ],

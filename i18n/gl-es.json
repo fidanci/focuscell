@@ -206,6 +206,10 @@
         "Non. Non se escribe nada no ficheiro: nin formatos, nin formatos condicionais, nin nomes, nin VBA. O historial de Desfacer consérvase."
       ],
       [
+        "Podo personalizar o realce?",
+        "Si. Na lapela FocusCell podes darlles cores distintas á fila e á columna, usar liñas finas en vez de recheo, engadir un bordo á cela activa e realzar os encabezados. Tamén podes desactivar o realce nunha folla ou nun ficheiro, ou mostralo só mentres Buscar e substituír está aberto."
+      ],
+      [
         "Que versións de Excel son compatibles?",
         "Excel para Windows 2007 e posteriores, incluído Microsoft 365, de 32 e 64 bits. Excel para Mac, Excel para a web e WPS Office non son compatibles."
       ],

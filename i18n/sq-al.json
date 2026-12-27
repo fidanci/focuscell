@@ -206,6 +206,10 @@
         "Jo. Asgjë nuk shkruhet në skedar: as formatim, as formatim i kushtëzuar, as emra, as VBA. Historiku i Zhbëj ruhet."
       ],
       [
+        "A mund ta përshtat theksimin?",
+        "Po. Në skedën FocusCell mund t'u jepni ngjyra të ndryshme rreshtit dhe kolonës, të përdorni vija të holla në vend të mbushjes, të shtoni një kufi rreth qelizës aktive dhe të theksoni titujt. Mund ta çaktivizoni theksimin në një fletë ose në një skedar, ose ta shfaqni vetëm kur Gjej dhe zëvendëso është i hapur."
+      ],
+      [
         "Cilat versione të Excel mbështeten?",
         "Excel për Windows 2007 e më të rinjtë, përfshirë Microsoft 365, në 32 dhe 64 bit. Excel për Mac, Excel për ueb dhe WPS Office nuk mbështeten."
       ],

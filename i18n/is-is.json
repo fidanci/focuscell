@@ -206,6 +206,10 @@
         "Nei. Ekkert er skrifað í skrána: ekkert snið, skilyrt snið, heiti eða VBA. Afturköllunarsagan helst."
       ],
       [
+        "Get ég sérsniðið áhersluna?",
+        "Já. Á flipanum FocusCell geturðu gefið línunni og dálkinum ólíka liti, notað grannar línur í stað fyllingar, bætt ramma utan um virka hólfið og auðkennt fyrirsagnirnar. Þú getur líka slökkt á áherslunni á einni síðu eða í einni skrá, eða aðeins sýnt hana á meðan Leita og skipta út er opið."
+      ],
+      [
         "Hvaða útgáfur Excel eru studdar?",
         "Excel fyrir Windows 2007 og nýrri, þar á meðal Microsoft 365, í 32 og 64 bita. Excel fyrir Mac, Excel á vefnum og WPS Office eru ekki studd."
       ],

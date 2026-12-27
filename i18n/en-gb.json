@@ -206,6 +206,10 @@
         "No. Nothing is written to the file: no formatting, conditional formatting, names or VBA. Undo history is kept."
       ],
       [
+        "Can I customise the highlight?",
+        "Yes. On the FocusCell tab you can give the row and the column their own colours, use thin lines instead of a fill, add a border around the active cell and highlight the headings. You can also turn the highlight off on one sheet or in one file, or show it only while Find and Replace is open."
+      ],
+      [
         "Which Excel versions are supported?",
         "Excel for Windows 2007 and later, including Microsoft 365, in 32-bit and 64-bit. Excel for Mac, Excel for the web and WPS Office are not supported."
       ],

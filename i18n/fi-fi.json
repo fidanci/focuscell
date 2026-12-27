@@ -206,6 +206,10 @@
         "Ei. Tiedostoon ei kirjoiteta mitään: ei muotoiluja, ehdollisia muotoiluja, nimiä eikä VBA:ta. Kumoa-historia säilyy."
       ],
       [
+        "Voinko muokata korostusta?",
+        "Kyllä. FocusCell-välilehdellä voit antaa riville ja sarakkeelle eri värit, käyttää täytön sijaan ohuita viivoja, lisätä aktiivisen solun ympärille reunan ja korostaa otsikot. Voit myös poistaa korostuksen käytöstä yhdessä taulukossa tai yhdessä tiedostossa tai näyttää sen vain, kun Etsi ja korvaa on auki."
+      ],
+      [
         "Mitä Excel-versioita tuetaan?",
         "Windowsin Excel 2007 ja uudemmat, myös Microsoft 365, 32- ja 64-bittisinä. Macin Exceliä, Excelin verkkoversiota ja WPS Officea ei tueta."
       ],

@@ -206,6 +206,10 @@
         "Não. Nada é escrito no ficheiro: nenhuma formatação, formatação condicional, nome ou VBA. O histórico de Anular é mantido."
       ],
       [
+        "Posso personalizar o realce?",
+        "Sim. No separador FocusCell pode dar cores diferentes à linha e à coluna, usar linhas finas em vez de preenchimento, adicionar um limite à volta da célula ativa e realçar os cabeçalhos. Também pode desativar o realce numa folha ou num ficheiro, ou mostrá-lo apenas enquanto Localizar e Substituir estiver aberto."
+      ],
+      [
         "Quais versões do Excel são compatíveis?",
         "Excel para Windows 2007 ou posterior, incluindo o Microsoft 365, de 32 e 64 bits. Excel para Mac, Excel para a Web e WPS Office não são compatíveis."
       ],

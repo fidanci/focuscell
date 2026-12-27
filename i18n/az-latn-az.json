@@ -206,6 +206,10 @@
         "Xeyr. Fayla heç nə yazılmır: nə format, nə şərti format, nə ad, nə VBA. Geri al tarixçəsi qorunur."
       ],
       [
+        "Vurğunu fərdiləşdirə bilərəmmi?",
+        "Bəli. FocusCell tabında sətirə və sütuna ayrı rəng verə, doldurma əvəzinə nazik xətlər seçə, aktiv xananın ətrafına haşiyə əlavə edə və başlıqları vurğulaya bilərsiniz. Vurğunu bir vərəqdə və ya bir faylda söndürə, yaxud yalnız Tap və Əvəz et açıq olanda göstərə bilərsiniz."
+      ],
+      [
         "Hansı Excel versiyaları dəstəklənir?",
         "Windows üçün Excel 2007 və sonrakılar, Microsoft 365 daxil, 32 və 64 bit. Mac üçün Excel, veb üçün Excel və WPS Office dəstəklənmir."
       ],

@@ -206,6 +206,10 @@
         "Nee. Niks word in die lêer geskryf nie: geen formatering, voorwaardelike formatering, name of VBA nie. Die Ontdoen-geskiedenis bly behoue."
       ],
       [
+        "Kan ek die uitlig aanpas?",
+        "Ja. Op die FocusCell-oortjie kan jy die ry en die kolom elk hul eie kleur gee, dun lyne in plaas van 'n vulling gebruik, 'n rand om die aktiewe sel voeg en die opskrifte uitlig. Jy kan die uitlig ook op een blad of in een lêer afskakel, of dit net wys terwyl Soek en Vervang oop is."
+      ],
+      [
         "Watter Excel-weergawes word ondersteun?",
         "Excel vir Windows 2007 en later, insluitend Microsoft 365, 32 en 64-bis. Excel vir Mac, Excel vir die web en WPS Office word nie ondersteun nie."
       ],

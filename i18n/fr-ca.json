@@ -206,6 +206,10 @@
         "Non. Rien n'est écrit dans le fichier : aucune mise en forme, mise en forme conditionnelle, aucun nom ni VBA. L'historique d'annulation est conservé."
       ],
       [
+        "Puis-je personnaliser la surbrillance?",
+        "Oui. Dans l'onglet FocusCell, vous pouvez donner des couleurs différentes à la ligne et à la colonne, utiliser de fines lignes au lieu d'un remplissage, ajouter une bordure autour de la cellule active et mettre en surbrillance les en-têtes. Vous pouvez aussi désactiver la surbrillance dans une feuille ou un fichier, ou l'afficher seulement lorsque Rechercher et remplacer est ouvert."
+      ],
+      [
         "Quelles versions d'Excel sont prises en charge?",
         "Excel pour Windows 2007 et versions ultérieures, y compris Microsoft 365, en 32 et 64 bits. Excel pour Mac, Excel pour le Web et WPS Office ne sont pas pris en charge."
       ],

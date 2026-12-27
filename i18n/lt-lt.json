@@ -206,6 +206,10 @@
         "Ne. Į failą nieko nerašoma: jokio formatavimo, sąlyginio formatavimo, pavadinimų ar VBA. Anuliavimo istorija išsaugoma."
       ],
       [
+        "Ar galiu pritaikyti paryškinimą?",
+        "Taip. Skirtuke FocusCell galite eilutei ir stulpeliui suteikti skirtingas spalvas, vietoj užpildo naudoti plonas linijas, pridėti kraštinę aplink aktyvųjį langelį ir paryškinti antraštes. Taip pat galite išjungti paryškinimą viename lape ar viename faile arba rodyti jį tik tada, kai atidarytas langas „Ieškoti ir pakeisti“."
+      ],
+      [
         "Kurios „Excel“ versijos palaikomos?",
         "„Excel“, skirta „Windows“, 2007 ir naujesnės, įskaitant „Microsoft 365“, 32 ir 64 bitų. „Excel“, skirta „Mac“, „Excel“ žiniatinkliui ir WPS Office nepalaikomi."
       ],

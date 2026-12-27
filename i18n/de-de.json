@@ -206,6 +206,10 @@
         "Nein. In die Datei wird nichts geschrieben: keine Formatierungen, bedingten Formatierungen, Namen oder VBA. Der Rückgängig-Verlauf bleibt erhalten."
       ],
       [
+        "Kann ich die Hervorhebung anpassen?",
+        "Ja. Auf der Registerkarte FocusCell können Sie Zeile und Spalte unterschiedliche Farben geben, dünne Linien statt einer Füllung verwenden, einen Rahmen um die aktive Zelle ziehen und die Überschriften hervorheben. Außerdem können Sie die Hervorhebung auf einem Blatt oder in einer Datei ausschalten oder sie nur anzeigen, solange „Suchen und Ersetzen“ geöffnet ist."
+      ],
+      [
         "Welche Excel-Versionen werden unterstützt?",
         "Excel für Windows 2007 und neuer, einschließlich Microsoft 365, in 32 und 64 Bit. Excel für Mac, Excel für das Web und WPS Office werden nicht unterstützt."
       ],

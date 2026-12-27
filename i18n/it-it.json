@@ -206,6 +206,10 @@
         "No. Nel file non viene scritto nulla: niente formati, formattazione condizionale, nomi o VBA. La cronologia di Annulla viene mantenuta."
       ],
       [
+        "Posso personalizzare l'evidenziazione?",
+        "Sì. Nella scheda FocusCell puoi dare colori diversi alla riga e alla colonna, usare linee sottili invece del riempimento, aggiungere un bordo intorno alla cella attiva ed evidenziare le intestazioni. Puoi anche disattivare l'evidenziazione in un foglio o in un file, oppure mostrarla solo quando Trova e sostituisci è aperto."
+      ],
+      [
         "Quali versioni di Excel sono supportate?",
         "Excel per Windows 2007 e successive, incluso Microsoft 365, a 32 e 64 bit. Excel per Mac, Excel per il Web e WPS Office non sono supportati."
       ],

@@ -206,6 +206,10 @@
         "Nem. A fájlba semmi sem kerül: se formázás, se feltételes formázás, se név, se VBA. A Visszavonás előzményei megmaradnak."
       ],
       [
+        "Testre szabhatom a kiemelést?",
+        "Igen. A FocusCell lapon a sornak és az oszlopnak külön színt adhat, kitöltés helyett vékony vonalakat használhat, szegélyt tehet az aktív cella köré, és kiemelheti a fejléceket. A kiemelést egy munkalapon vagy egy fájlban ki is kapcsolhatja, vagy csak akkor jelenítheti meg, amikor a Keresés és csere nyitva van."
+      ],
+      [
         "Mely Excel-verziók támogatottak?",
         "A Windowsos Excel 2007 és újabb, a Microsoft 365-öt is beleértve, 32 és 64 bites kiadásban. A Mac Excel, a webes Excel és a WPS Office nem támogatott."
       ],

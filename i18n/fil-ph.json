@@ -206,6 +206,10 @@
         "Hindi. Walang isinusulat sa file: walang formatting, conditional formatting, pangalan, o VBA. Nananatili ang Undo history."
       ],
       [
+        "Puwede ko bang i-customize ang highlight?",
+        "Oo. Sa tab na FocusCell, puwede mong bigyan ng magkaibang kulay ang row at column, gumamit ng manipis na linya sa halip na fill, magdagdag ng border sa aktibong cell, at i-highlight ang mga heading. Puwede mo ring patayin ang highlight sa isang sheet o sa isang file, o ipakita lang ito habang nakabukas ang Hanapin at Palitan."
+      ],
+      [
         "Aling mga bersiyon ng Excel ang suportado?",
         "Excel para sa Windows 2007 pataas, kasama ang Microsoft 365, sa 32 at 64-bit. Hindi suportado ang Excel para sa Mac, Excel para sa web, at WPS Office."
       ],

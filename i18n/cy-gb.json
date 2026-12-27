@@ -206,6 +206,10 @@
         "Nac ydy. Does dim yn cael ei ysgrifennu i'r ffeil: dim fformatio, fformatio amodol, enwau na VBA. Mae'r hanes Dadwneud yn cael ei gadw."
       ],
       [
+        "Alla i addasu'r amlygu?",
+        "Gallwch. Ar y tab FocusCell gallwch roi lliwiau gwahanol i'r rhes a'r golofn, defnyddio llinellau tenau yn lle llenwad, ychwanegu ffin o amgylch y gell weithredol ac amlygu'r penawdau. Gallwch hefyd ddiffodd yr amlygu ar un ddalen neu mewn un ffeil, neu ei ddangos dim ond tra bo Canfod a Disodli ar agor."
+      ],
+      [
         "Pa fersiynau o Excel sy'n cael eu cefnogi?",
         "Excel ar gyfer Windows 2007 ac yn ddiweddarach, gan gynnwys Microsoft 365, 32 a 64 did. Nid yw Excel ar gyfer Mac, Excel ar gyfer y we na WPS Office yn cael eu cefnogi."
       ],

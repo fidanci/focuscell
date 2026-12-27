@@ -206,6 +206,10 @@
         "Nej. Der skrives intet til filen: ingen formatering, betinget formatering, navne eller VBA. Fortryd-historikken bevares."
       ],
       [
+        "Kan jeg tilpasse fremhævningen?",
+        "Ja. På fanen FocusCell kan du give rækken og kolonnen hver sin farve, bruge tynde linjer i stedet for udfyldning, tilføje en kant om den aktive celle og fremhæve overskrifterne. Du kan også slå fremhævningen fra på ét ark eller i én fil eller kun vise den, mens Søg og erstat er åben."
+      ],
+      [
         "Hvilke Excel-versioner understøttes?",
         "Excel til Windows 2007 og nyere, herunder Microsoft 365, i 32 og 64 bit. Excel til Mac, Excel på internettet og WPS Office understøttes ikke."
       ],

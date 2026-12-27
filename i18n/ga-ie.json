@@ -206,6 +206,10 @@
         "Ní athraíonn. Ní scríobhtar aon rud sa chomhad: gan formáidiú, formáidiú coinníollach, ainmneacha ná VBA. Coinnítear stair Cealaigh."
       ],
       [
+        "An féidir liom an t-aibhsiú a shaincheapadh?",
+        "Is féidir. Ar an táb FocusCell is féidir dathanna éagsúla a thabhairt don ró agus don cholún, línte tanaí a úsáid in ionad líonta, imlíne a chur timpeall na cille gníomhaí agus na ceannteidil a aibhsiú. Is féidir an t-aibhsiú a mhúchadh ar bhileog amháin nó i gcomhad amháin freisin, nó é a thaispeáint ach amháin nuair atá Aimsigh agus Ionadaigh oscailte."
+      ],
+      [
         "Cé na leaganacha Excel a dtacaítear leo?",
         "Excel do Windows 2007 agus níos déanaí, Microsoft 365 san áireamh, 32 agus 64 giotán. Ní thacaítear le Excel do Mac, Excel don ghréasán ná WPS Office."
       ],

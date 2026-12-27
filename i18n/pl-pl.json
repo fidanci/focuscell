@@ -206,6 +206,10 @@
         "Nie. Do pliku nic nie jest zapisywane: żadnych formatów, formatowania warunkowego, nazw ani VBA. Historia cofania zostaje zachowana."
       ],
       [
+        "Czy mogę dostosować wyróżnienie?",
+        "Tak. Na karcie FocusCell możesz nadać wierszowi i kolumnie różne kolory, użyć cienkich linii zamiast wypełnienia, dodać obramowanie wokół aktywnej komórki i wyróżnić nagłówki. Możesz też wyłączyć wyróżnienie w jednym arkuszu lub w jednym pliku albo pokazywać je tylko wtedy, gdy okno Znajdowanie i zamienianie jest otwarte."
+      ],
+      [
         "Które wersje Excela są obsługiwane?",
         "Excel dla Windows 2007 i nowsze, w tym Microsoft 365, w wersjach 32- i 64-bitowych. Excel dla komputerów Mac, Excel dla sieci Web i WPS Office nie są obsługiwane."
       ],

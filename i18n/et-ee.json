@@ -206,6 +206,10 @@
         "Ei. Faili ei kirjutata midagi: ei vorminguid, tingimusvorminguid, nimesid ega VBA-d. Tagasivõtmise ajalugu säilib."
       ],
       [
+        "Kas saan esiletõstu kohandada?",
+        "Jah. Vahekaardil FocusCell saate anda reale ja veerule eri värvid, kasutada täite asemel õhukesi jooni, lisada aktiivse lahtri ümber äärise ja tõsta esile päised. Esiletõstu saab välja lülitada ka ühel lehel või ühes failis või näidata seda ainult siis, kui Otsing ja asendus on avatud."
+      ],
+      [
         "Milliseid Exceli versioone toetatakse?",
         "Windowsi Excel 2007 ja uuemad, sh Microsoft 365, 32- ja 64-bitisena. Maci Excelit, veebi-Excelit ja WPS Office'it ei toetata."
       ],

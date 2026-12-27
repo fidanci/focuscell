@@ -206,6 +206,10 @@
         "No. No se escribe nada en el archivo: ni formatos, ni formatos condicionales, ni nombres, ni VBA. El historial de Deshacer se conserva."
       ],
       [
+        "¿Puedo personalizar el resaltado?",
+        "Sí. En la pestaña FocusCell puedes dar colores distintos a la fila y a la columna, usar líneas finas en lugar de relleno, añadir un borde a la celda activa y resaltar los encabezados. También puedes desactivar el resaltado en una hoja o en un archivo, o mostrarlo solo mientras Buscar y reemplazar está abierto."
+      ],
+      [
         "¿Qué versiones de Excel son compatibles?",
         "Excel para Windows 2007 y posteriores, incluido Microsoft 365, de 32 y 64 bits. Excel para Mac, Excel para la Web y WPS Office no son compatibles."
       ],

@@ -206,6 +206,10 @@
         "Nei. Ingenting blir skrive til fila: ingen formatering, betinga formatering, namn eller VBA. Angre-historikken blir teken vare på."
       ],
       [
+        "Kan eg tilpasse uthevinga?",
+        "Ja. På fana FocusCell kan du gje rada og kolonnen kvar sin farge, bruke tynne linjer i staden for fyll, leggje ei kantlinje rundt den aktive cella og utheve overskriftene. Du kan òg slå av uthevinga på eitt ark eller i éi fil, eller vise ho berre medan Søk og erstatt er open."
+      ],
+      [
         "Kva for Excel-versjonar er støtta?",
         "Excel for Windows 2007 og nyare, medrekna Microsoft 365, i 32 og 64 bit. Excel for Mac, Excel for nettet og WPS Office er ikkje støtta."
       ],

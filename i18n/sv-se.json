@@ -206,6 +206,10 @@
         "Nej. Ingenting skrivs till filen: ingen formatering, villkorsstyrd formatering, namn eller VBA. Historiken för Ångra behålls."
       ],
       [
+        "Kan jag anpassa markeringen?",
+        "Ja. På fliken FocusCell kan du ge raden och kolumnen olika färger, använda tunna linjer i stället för fyllning, lägga en kantlinje runt den aktiva cellen och markera rubrikerna. Du kan också stänga av markeringen på ett blad eller i en fil, eller bara visa den medan Sök och ersätt är öppet."
+      ],
+      [
         "Vilka Excel-versioner stöds?",
         "Excel för Windows 2007 och senare, inklusive Microsoft 365, i 32 och 64 bitar. Excel för Mac, Excel för webben och WPS Office stöds inte."
       ],

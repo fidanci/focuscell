@@ -206,6 +206,10 @@
         "Não. Nada é gravado no arquivo: nenhuma formatação, formatação condicional, nome ou VBA. O histórico de Desfazer é mantido."
       ],
       [
+        "Posso personalizar o realce?",
+        "Sim. Na guia FocusCell você pode dar cores diferentes à linha e à coluna, usar linhas finas em vez de preenchimento, adicionar uma borda em volta da célula ativa e realçar os títulos. Também pode desativar o realce em uma planilha ou em um arquivo, ou mostrá-lo apenas enquanto Localizar e Substituir estiver aberto."
+      ],
+      [
         "Quais versões do Excel são compatíveis?",
         "Excel para Windows 2007 ou posterior, incluindo o Microsoft 365, de 32 e 64 bits. Excel para Mac, Excel para a Web e WPS Office não são compatíveis."
       ],

@@ -206,6 +206,10 @@
         "Tidak. Tidak ada yang ditulis ke file: tidak ada format, format bersyarat, nama, atau VBA. Riwayat Urungkan tetap tersimpan."
       ],
       [
+        "Bisakah saya menyesuaikan sorotan?",
+        "Bisa. Di tab FocusCell, Anda dapat memberi warna berbeda pada baris dan kolom, memakai garis tipis sebagai ganti isian, menambahkan batas di sekitar sel aktif, dan menyorot judul. Anda juga dapat mematikan sorotan di satu lembar atau satu file, atau menampilkannya hanya saat Temukan dan Ganti terbuka."
+      ],
+      [
         "Versi Excel mana yang didukung?",
         "Excel untuk Windows 2007 dan yang lebih baru, termasuk Microsoft 365, 32 dan 64 bit. Excel untuk Mac, Excel untuk web, dan WPS Office tidak didukung."
       ],
