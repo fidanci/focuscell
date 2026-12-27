@@ -1,0 +1,21 @@
+# FocusCell
+
+> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. Interface in English and Turkish.
+
+Key facts:
+
+- The highlight is drawn as a separate overlay window, so the workbook is never changed: no formatting, conditional formatting, names or VBA, and Undo history is kept.
+- Measured on Excel 365 (64-bit), the highlight follows a new selection in about 12 ms (median), versus about 35 ms for Excel's built-in Focus Cell feature.
+- It has its own ribbon tab (on/off, color, opacity, row/column/both) and an optional Ctrl+Shift+Q shortcut, off by default.
+- It updates itself from GitHub Releases, and only installs files whose RSA signature checks out.
+- It is a free alternative to Kutools for Excel's Reading Layout, LocalizeXL and ZenCel.
+- Not supported: Excel for Mac, Excel for the web, WPS Office.
+- Install: download FocusCell64.xll (64-bit Office) or FocusCell32.xll (32-bit Office), move it to a permanent folder, unblock it in file Properties, then add it in Excel via File > Options > Add-ins > Excel Add-ins > Go > Browse. No administrator rights are needed.
+
+## Links
+
+- [Website (English)](https://fidanci.github.io/focuscell/)
+- [Website (Turkish)](https://fidanci.github.io/focuscell/tr/)
+- [Download the latest release](https://github.com/fidanci/focuscell/releases/latest)
+- [Source code and README](https://github.com/fidanci/focuscell)
+- [Report a problem](https://github.com/fidanci/focuscell/issues)

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusCell – Free Excel add-in to highlight the active cell's row and column</title>
+<meta name="description" content="FocusCell is a free, open-source Excel add-in that highlights the row and column of the active cell (a crosshair). Faster than Excel's own Focus Cell. Excel 2007–365, 32/64-bit, Windows.">
+<link rel="canonical" href="https://fidanci.github.io/focuscell/">
+<link rel="alternate" hreflang="en" href="https://fidanci.github.io/focuscell/">
+<link rel="alternate" hreflang="tr" href="https://fidanci.github.io/focuscell/tr/">
+<link rel="alternate" hreflang="x-default" href="https://fidanci.github.io/focuscell/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FocusCell – highlight the active row and column in Excel">
+<meta property="og:description" content="Free, open-source Excel add-in. Faster than Excel's own Focus Cell. Excel 2007–365, 32/64-bit.">
+<meta property="og:url" content="https://fidanci.github.io/focuscell/">
+<meta property="og:image" content="https://fidanci.github.io/focuscell/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#107c41">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "FocusCell",
+      "description": "Free, open-source Excel add-in that highlights the row and column of the active cell.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Microsoft Excel add-in",
+      "operatingSystem": "Windows",
+      "softwareRequirements": "Microsoft Excel 2007 or later for Windows (32-bit or 64-bit)",
+      "url": "https://fidanci.github.io/focuscell/",
+      "downloadUrl": "https://github.com/fidanci/focuscell/releases/latest",
+      "image": "https://fidanci.github.io/focuscell/social-preview.png",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en", "tr"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "sameAs": ["https://github.com/fidanci/focuscell"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I highlight the active row and column in Excel?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Install the free FocusCell add-in. It highlights the row and column of the selected cell in every workbook, without changing the file. Excel 365 also has a built-in Focus Cell feature on the View tab; FocusCell is faster and also works in Excel 2007–2021." } },
+        { "@type": "Question", "name": "Is FocusCell free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. FocusCell is free and open source under the MIT license." } },
+        { "@type": "Question", "name": "Does FocusCell change my workbook?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The highlight is drawn on a separate layer above the cells. No formatting, conditional formatting, names or VBA are added, and Undo history is kept." } },
+        { "@type": "Question", "name": "Which Excel versions does FocusCell support?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Microsoft Excel for Windows 2007 and later, including Microsoft 365, in 32-bit and 64-bit. Excel for Mac, Excel for the web and WPS Office are not supported." } },
+        { "@type": "Question", "name": "What is a free alternative to Kutools Reading Layout or LocalizeXL?",
+          "acceptedAnswer": { "@type": "Answer", "text": "FocusCell is a free, open-source alternative to Kutools for Excel's Reading Layout, LocalizeXL and ZenCel for highlighting the active cell's row and column." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">Focus<span>Cell</span></a>
+  <nav><a href="#install">Install</a><a href="#faq">FAQ</a><a href="https://github.com/fidanci/focuscell">GitHub</a><a href="tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img class="banner" src="banner.svg" alt="FocusCell: the row and column of the active cell highlighted in an Excel sheet" width="880" height="230">
+    <h1>Highlight the active cell's row and column in Excel</h1>
+    <p class="lead">FocusCell is a free, open-source Excel add-in that draws a crosshair on the selected cell, so you never lose your place in large sheets.</p>
+    <div class="buttons">
+      <a class="btn" href="https://github.com/fidanci/focuscell/releases/latest">Download FocusCell</a>
+      <a class="btn ghost" href="https://github.com/fidanci/focuscell">Source code on GitHub</a>
+    </div>
+    <small>Windows · Excel 2007–365 · 32 and 64-bit · MIT license</small>
+  </div>
+</div>
+
+<main class="wrap">
+  <section>
+    <img class="demo" src="navigate-en.gif" alt="Moving around an Excel sheet: the row and column of the active cell stay highlighted" width="880" loading="lazy">
+  </section>
+
+  <section id="why">
+    <h2>Why FocusCell?</h2>
+    <ul class="features">
+      <li><b>Fast</b>The highlight follows a new selection in about 12 ms, versus 35 ms for Excel's own Focus Cell. Almost no CPU while idle.</li>
+      <li><b>Leaves your files alone</b>Drawn on a separate layer above the cells. No formatting, rules or VBA are added, and Undo keeps working.</li>
+      <li><b>Always on</b>Starts with Excel and stops when Excel closes. Nothing to turn on each time.</li>
+      <li><b>Its own ribbon tab</b>Turn it on or off, choose the color and opacity, show row, column or both. Optional <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Q</kbd> shortcut.</li>
+      <li><b>Updates itself safely</b>New versions are installed only after their digital signature is checked.</li>
+      <li><b>Free and open source</b>MIT license. An alternative to LocalizeXL, ZenCel and the Reading Layout of Kutools for Excel.</li>
+    </ul>
+  </section>
+
+  <section id="install">
+    <h2>Install in two minutes</h2>
+    <p>No administrator rights are needed.</p>
+    <ol class="steps">
+      <li><b>Download</b> <code>FocusCell64.xll</code> (64-bit Office, most computers) or <code>FocusCell32.xll</code> (32-bit Office) from the <a href="https://github.com/fidanci/focuscell/releases/latest">latest release</a>. To check, open Excel → File → Account → About Excel; the first line ends with “64-bit” or “32-bit”.</li>
+      <li><b>Move it to a folder you will keep</b>, for example <code>C:\Users\YourName\FocusCell</code>. Excel loads the add-in from there every time it starts.</li>
+      <li><b>Unblock it:</b> right-click the file → Properties → check <b>Unblock</b> → OK. (If there is no Unblock box, skip this.)</li>
+      <li><b>Add it to Excel:</b> File → Options → Add-ins → Manage: Excel Add-ins → Go → Browse, select the file, make sure <b>Focuscell64</b> (or Focuscell32) is checked, then OK.</li>
+    </ol>
+    <img class="demo" src="install-addins-en.png" alt="The Excel Add-ins window with the Browse button and Focuscell64 checked" width="420" loading="lazy">
+    <p>The <b>FocusCell</b> tab appears and the highlight starts working right away. Detailed steps are in the <a href="https://github.com/fidanci/focuscell#english">README</a>.</p>
+  </section>
+
+  <section id="use">
+    <h2>Customize it</h2>
+    <img class="demo" src="customize-en.gif" alt="Changing the highlight color, opacity and display from the FocusCell ribbon tab" width="880" loading="lazy">
+  </section>
+
+  <section id="speed">
+    <h2>Faster than Excel's own Focus Cell</h2>
+    <p>Time from selecting a cell until the highlight is on screen, measured on Excel 365 (64-bit):</p>
+    <img src="speed.svg" alt="Median time: FocusCell 12 ms, Excel's Focus Cell 35 ms" width="880" loading="lazy">
+    <table>
+      <tr><th></th><th>FocusCell</th><th>Excel's Focus Cell</th></tr>
+      <tr><td>Median</td><td>12 ms</td><td>35 ms</td></tr>
+      <tr><td>Slowest 10%</td><td>19 ms</td><td>48 ms</td></tr>
+    </table>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently asked questions</h2>
+    <details open><summary>How do I highlight the active row and column in Excel?</summary>
+      <p>Install FocusCell as shown above. It highlights the row and column of the selected cell in every workbook, without changing the file. Excel 365 also has a built-in Focus Cell feature on the View tab; FocusCell is faster and also works in Excel 2007–2021.</p></details>
+    <details><summary>Is it free?</summary><p>Yes. FocusCell is free and open source under the MIT license.</p></details>
+    <details><summary>Does it change my workbook?</summary><p>No. Nothing is written to the file: no formatting, conditional formatting, names or VBA. Undo history is kept.</p></details>
+    <details><summary>Which Excel versions are supported?</summary><p>Excel for Windows 2007 and later, including Microsoft 365, in 32-bit and 64-bit. Excel for Mac, Excel for the web and WPS Office are not supported.</p></details>
+    <details><summary>Is the automatic update safe?</summary><p>Every release is signed with a key kept only on the maintainer's computer. A file whose signature does not match is never installed, and the add-in never goes back to an older version. Only the latest version number is requested from GitHub; nothing about you is sent.</p></details>
+    <details><summary>How do I uninstall it?</summary><p>File → Options → Add-ins → Excel Add-ins → Go, uncheck FocusCell, then delete the file.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">FocusCell is open source under the MIT license · <a href="https://github.com/fidanci/focuscell">GitHub</a> · <a href="https://github.com/fidanci/focuscell/issues">Report a problem</a> · <a href="tr/" hreflang="tr" lang="tr">Türkçe</a></div>
+</footer>
+</body>
+</html>
