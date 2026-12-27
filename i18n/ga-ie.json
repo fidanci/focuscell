@@ -22,6 +22,11 @@
     "ModeBoth": "Ró agus colún",
     "ModeRow": "Ró amháin",
     "ModeColumn": "Colún amháin",
+    "StyleLabel": "Stíl",
+    "StyleFill": "Líonadh",
+    "StyleLines": "Línte",
+    "CellBorderLabel": "Imlíne an chill",
+    "CellBorderTip": "Tarraingíonn sé líne timpeall ar an gcill ghníomhach i ndathanna na haibhsithe.",
     "Opacity": [
       "Éadrom",
       "Gnáth (Excel)",

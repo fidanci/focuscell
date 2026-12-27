@@ -22,6 +22,11 @@
     "ModeBoth": "سطر و ستون",
     "ModeRow": "فقط سطر",
     "ModeColumn": "فقط ستون",
+    "StyleLabel": "سبک",
+    "StyleFill": "پرکردن",
+    "StyleLines": "خطوط",
+    "CellBorderLabel": "حاشیه سلول",
+    "CellBorderTip": "خطی به رنگ‌های برجسته‌سازی دور سلول فعال می‌کشد.",
     "Opacity": [
       "کم",
       "عادی (Excel)",

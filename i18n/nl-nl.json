@@ -22,6 +22,11 @@
     "ModeBoth": "Rij en kolom",
     "ModeRow": "Alleen rij",
     "ModeColumn": "Alleen kolom",
+    "StyleLabel": "Stijl",
+    "StyleFill": "Opvulling",
+    "StyleLines": "Lijnen",
+    "CellBorderLabel": "Celrand",
+    "CellBorderTip": "Tekent een lijn rond de actieve cel in de markeringskleuren.",
     "Opacity": [
       "Licht",
       "Normaal (Excel)",

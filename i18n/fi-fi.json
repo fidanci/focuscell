@@ -22,6 +22,11 @@
     "ModeBoth": "Rivi ja sarake",
     "ModeRow": "Vain rivi",
     "ModeColumn": "Vain sarake",
+    "StyleLabel": "Tyyli",
+    "StyleFill": "Täyttö",
+    "StyleLines": "Viivat",
+    "CellBorderLabel": "Solun reuna",
+    "CellBorderTip": "Piirtää aktiivisen solun ympärille viivan korostusväreillä.",
     "Opacity": [
       "Kevyt",
       "Normaali (Excel)",

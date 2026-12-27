@@ -22,6 +22,11 @@
     "ModeBoth": "पंक्ति और स्तंभ",
     "ModeRow": "केवल पंक्ति",
     "ModeColumn": "केवल स्तंभ",
+    "StyleLabel": "शैली",
+    "StyleFill": "भरण",
+    "StyleLines": "रेखाएँ",
+    "CellBorderLabel": "कक्ष बॉर्डर",
+    "CellBorderTip": "सक्रिय कक्ष के चारों ओर हाइलाइट के रंगों में एक रेखा बनाता है।",
     "Opacity": [
       "हल्का",
       "सामान्य (Excel)",

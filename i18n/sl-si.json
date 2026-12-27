@@ -22,6 +22,11 @@
     "ModeBoth": "Vrstica in stolpec",
     "ModeRow": "Samo vrstica",
     "ModeColumn": "Samo stolpec",
+    "StyleLabel": "Slog",
+    "StyleFill": "Polnilo",
+    "StyleLines": "Črte",
+    "CellBorderLabel": "Obroba celice",
+    "CellBorderTip": "Nariše črto okoli aktivne celice v barvah poudarka.",
     "Opacity": [
       "Rahlo",
       "Običajno (Excel)",

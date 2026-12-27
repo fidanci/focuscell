@@ -22,6 +22,11 @@
     "ModeBoth": "Satr va ustun",
     "ModeRow": "Faqat satr",
     "ModeColumn": "Faqat ustun",
+    "StyleLabel": "Uslub",
+    "StyleFill": "Toʻldirish",
+    "StyleLines": "Chiziqlar",
+    "CellBorderLabel": "Katak chegarasi",
+    "CellBorderTip": "Faol katak atrofida ajratish ranglarida chiziq chizadi.",
     "Opacity": [
       "Yengil",
       "Oddiy (Excel)",

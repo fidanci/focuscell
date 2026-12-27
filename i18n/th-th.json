@@ -22,6 +22,11 @@
     "ModeBoth": "แถวและคอลัมน์",
     "ModeRow": "แถวเท่านั้น",
     "ModeColumn": "คอลัมน์เท่านั้น",
+    "StyleLabel": "สไตล์",
+    "StyleFill": "เติม",
+    "StyleLines": "เส้น",
+    "CellBorderLabel": "เส้นขอบเซลล์",
+    "CellBorderTip": "วาดเส้นรอบเซลล์ที่ใช้งานอยู่ด้วยสีของการเน้น",
     "Opacity": [
       "อ่อน",
       "ปกติ (Excel)",

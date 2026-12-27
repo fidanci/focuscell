@@ -22,6 +22,11 @@
     "ModeBoth": "पंक्ती आणि स्तंभ",
     "ModeRow": "फक्त पंक्ती",
     "ModeColumn": "फक्त स्तंभ",
+    "StyleLabel": "शैली",
+    "StyleFill": "भरण",
+    "StyleLines": "रेषा",
+    "CellBorderLabel": "सेलची किनार",
+    "CellBorderTip": "सक्रिय सेलभोवती हायलाइटच्या रंगांत रेषा काढते.",
     "Opacity": [
       "हलका",
       "सामान्य (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "Red i kolona",
     "ModeRow": "Samo red",
     "ModeColumn": "Samo kolona",
+    "StyleLabel": "Stil",
+    "StyleFill": "Ispuna",
+    "StyleLines": "Linije",
+    "CellBorderLabel": "Ivica ćelije",
+    "CellBorderTip": "Crta liniju oko aktivne ćelije u bojama isticanja.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

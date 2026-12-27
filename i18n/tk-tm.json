@@ -22,6 +22,11 @@
     "ModeBoth": "Setir we sütün",
     "ModeRow": "Diňe setir",
     "ModeColumn": "Diňe sütün",
+    "StyleLabel": "Stil",
+    "StyleFill": "Doldurma",
+    "StyleLines": "Çyzyklar",
+    "CellBorderLabel": "Öýjügiň serhedi",
+    "CellBorderTip": "Işjeň öýjügiň töweregine bellemäniň reňklerinde çyzyk çekýär.",
     "Opacity": [
       "Ýeňil",
       "Adaty (Excel)",

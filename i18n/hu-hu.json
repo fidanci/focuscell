@@ -22,6 +22,11 @@
     "ModeBoth": "Sor és oszlop",
     "ModeRow": "Csak sor",
     "ModeColumn": "Csak oszlop",
+    "StyleLabel": "Stílus",
+    "StyleFill": "Kitöltés",
+    "StyleLines": "Vonalak",
+    "CellBorderLabel": "Cellaszegély",
+    "CellBorderTip": "Vonalat rajzol az aktív cella köré a kiemelés színeivel.",
     "Opacity": [
       "Halvány",
       "Normál (Excel)",

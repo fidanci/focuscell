@@ -127,5 +127,75 @@ namespace FocusCell.Tests
         {
             Assert.IsTrue(new RECT(0, 0, 10, 10).Intersect(new RECT(20, 20, 30, 30)).IsEmpty);
         }
+
+        [TestMethod]
+        public void Split_CellOnScreen_RowColumnAndCell()
+        {
+            var b = Layout.Split(Area, 282, 346, true, 489, 509, true);
+            AreEqual(new RECT(26, 489, 2560, 509), b.Row);
+            AreEqual(new RECT(282, 269, 346, 1378), b.Column);
+            AreEqual(new RECT(282, 489, 346, 509), b.Cell);
+        }
+
+        [TestMethod]
+        public void Split_ColumnScrolledAway_NoCell()
+        {
+            var b = Layout.Split(Area, 0, 0, false, 489, 509, true);
+            AreEqual(new RECT(26, 489, 2560, 509), b.Row);
+            Assert.IsTrue(b.Column.IsEmpty);
+            Assert.IsTrue(b.Cell.IsEmpty);
+        }
+
+        [TestMethod]
+        public void Place_RightToLeft_MirrorsTheCell()
+        {
+            var b = Layout.Split(Area, 282, 346, true, 489, 509, true);
+            int axis = Client.Left + Client.Right;
+            var placed = Layout.Place(b, true, axis, Layout.Mirror(Area, axis));
+            AreEqual(new RECT(2214, 489, 2278, 509), placed.Cell);
+            AreEqual(new RECT(0, 489, 2534, 509), placed.Row);
+        }
+
+        [TestMethod]
+        public void Lines_RowAndColumn_TwoStripsEachInsideTheEdges()
+        {
+            var l = Layout.Lines(new RECT(26, 489, 2560, 509), new RECT(282, 269, 346, 1378), 2);
+            AreEqual(new RECT(26, 489, 2560, 491), l[0]);
+            AreEqual(new RECT(26, 507, 2560, 509), l[1]);
+            AreEqual(new RECT(282, 269, 284, 1378), l[2]);
+            AreEqual(new RECT(344, 269, 346, 1378), l[3]);
+        }
+
+        [TestMethod]
+        public void Lines_OnlyRow_NoColumnLines()
+        {
+            var l = Layout.Lines(new RECT(26, 489, 2560, 509), default, 2);
+            Assert.IsFalse(l[0].IsEmpty);
+            Assert.IsTrue(l[2].IsEmpty && l[3].IsEmpty);
+        }
+
+        [TestMethod]
+        public void Lines_ThinRow_StripsDoNotOverlap()
+        {
+            var l = Layout.Lines(new RECT(0, 100, 50, 103), default, 2);
+            AreEqual(new RECT(0, 100, 50, 101), l[0]);
+            AreEqual(new RECT(0, 102, 50, 103), l[1]);
+        }
+
+        [TestMethod]
+        public void Edges_Cell_FourStripsInsideWithoutOverlap()
+        {
+            var e = Layout.Edges(new RECT(282, 489, 346, 509), 2);
+            AreEqual(new RECT(282, 489, 346, 491), e[0]);
+            AreEqual(new RECT(282, 507, 346, 509), e[1]);
+            AreEqual(new RECT(282, 491, 284, 507), e[2]);
+            AreEqual(new RECT(344, 491, 346, 507), e[3]);
+        }
+
+        [TestMethod]
+        public void Edges_EmptyCell_NothingDrawn()
+        {
+            foreach (var r in Layout.Edges(default, 2)) Assert.IsTrue(r.IsEmpty);
+        }
     }
 }

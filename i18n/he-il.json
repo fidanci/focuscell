@@ -22,6 +22,11 @@
     "ModeBoth": "שורה ועמודה",
     "ModeRow": "שורה בלבד",
     "ModeColumn": "עמודה בלבד",
+    "StyleLabel": "סגנון",
+    "StyleFill": "מילוי",
+    "StyleLines": "קווים",
+    "CellBorderLabel": "גבול תא",
+    "CellBorderTip": "מצייר קו מסביב לתא הפעיל בצבעי ההדגשה.",
     "Opacity": [
       "קלה",
       "רגילה (Excel)",

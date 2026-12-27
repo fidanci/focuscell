@@ -22,6 +22,11 @@
     "ModeBoth": "行和列",
     "ModeRow": "仅行",
     "ModeColumn": "仅列",
+    "StyleLabel": "样式",
+    "StyleFill": "填充",
+    "StyleLines": "线条",
+    "CellBorderLabel": "单元格边框",
+    "CellBorderTip": "用突出显示颜色在活动单元格周围绘制一条线。",
     "Opacity": [
       "浅",
       "正常 (Excel)",

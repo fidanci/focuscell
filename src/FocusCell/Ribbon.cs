@@ -13,6 +13,7 @@ namespace FocusCell
         private static readonly int[] Colors = { Settings.DefaultColor, 0x0078D4, 0x00B7C3, 0x8764B8, 0xE3008C, 0xE81123, 0xFF8C00, 0xFFC000 };
         private static readonly byte[] Opacities = { 38, Settings.DefaultAlpha, 80, 110 };
         private static readonly HighlightMode[] Modes = { HighlightMode.Both, HighlightMode.Row, HighlightMode.Column };
+        private static readonly HighlightStyle[] Styles = { HighlightStyle.Fill, HighlightStyle.Lines };
 
         public override string GetCustomUI(string ribbonId) => @"
 <customUI xmlns='http://schemas.microsoft.com/office/2006/01/customui' onLoad='OnLoad'>
@@ -41,6 +42,11 @@ namespace FocusCell
           <dropDown id='ModeDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
                     getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
                     getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <dropDown id='StyleDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
+                    getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
+                    getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <checkBox id='CellBorderCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
           <checkBox id='ShortcutCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
           <button id='ResetLook' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
@@ -92,6 +98,8 @@ namespace FocusCell
                 case "ColumnColorGallery": return Strings.ColumnColorLabel;
                 case "OpacityDropDown": return Strings.OpacityLabel;
                 case "ModeDropDown": return Strings.ModeLabel;
+                case "StyleDropDown": return Strings.StyleLabel;
+                case "CellBorderCheck": return Strings.CellBorderLabel;
                 case "ResetLook": return Strings.ResetLabel;
                 case "ShortcutCheck": return Strings.ShortcutLabel;
                 case "AutoUpdateCheck": return Strings.AutoUpdateLabel;
@@ -107,6 +115,7 @@ namespace FocusCell
                 case "ColorGallery": return Strings.ColorTip;
                 case "ColumnColorGallery": return Strings.ColumnColorTip;
                 case "ResetLook": return Strings.ResetTip;
+                case "CellBorderCheck": return Strings.CellBorderTip;
                 case "ShortcutCheck": return Strings.ShortcutTip;
                 case "AutoUpdateCheck": return AutoUpdateTip();
                 default: return string.Empty;
@@ -129,6 +138,7 @@ namespace FocusCell
             {
                 case "ShortcutCheck": return Settings.Shortcut;
                 case "AutoUpdateCheck": return Settings.AutoUpdate;
+                case "CellBorderCheck": return Settings.CellBorder;
                 default: return Settings.Enabled;
             }
         }
@@ -148,6 +158,7 @@ namespace FocusCell
                 case "ColorGallery": return Colors.Length;
                 case "ColumnColorGallery": return Colors.Length + 1; // "Same as row" first
                 case "OpacityDropDown": return Opacities.Length;
+                case "StyleDropDown": return Styles.Length;
                 default: return Modes.Length;
             }
         }
@@ -161,6 +172,7 @@ namespace FocusCell
                 case "ColorGallery": return Strings.Color(index);
                 case "ColumnColorGallery": return index == 0 ? Strings.SameAsRow : Strings.Color(index - 1);
                 case "OpacityDropDown": return Strings.Opacity(index);
+                case "StyleDropDown": return Strings.Style(Styles[index]);
                 default: return Strings.Mode(Modes[index]);
             }
         }
@@ -181,6 +193,7 @@ namespace FocusCell
                     int i = Array.IndexOf(Colors, Settings.ColumnColor);
                     return i < 0 ? -1 : i + 1;
                 case "OpacityDropDown": return Math.Max(0, Array.IndexOf(Opacities, Settings.Alpha));
+                case "StyleDropDown": return Math.Max(0, Array.IndexOf(Styles, Settings.Style));
                 default: return Math.Max(0, Array.IndexOf(Modes, Settings.Mode));
             }
         }
@@ -191,6 +204,7 @@ namespace FocusCell
             {
                 case "ShortcutCheck": Settings.SetShortcut(pressed); break;
                 case "AutoUpdateCheck": Settings.SetAutoUpdate(pressed); break;
+                case "CellBorderCheck": Settings.SetCellBorder(pressed); break;
                 default: Settings.SetEnabled(pressed); break;
             }
             Changed();
@@ -203,6 +217,7 @@ namespace FocusCell
                 case "ColorGallery": Settings.SetColor(Colors[index]); break;
                 case "ColumnColorGallery": Settings.SetColumnColor(index == 0 ? Settings.SameAsRow : Colors[index - 1]); break;
                 case "OpacityDropDown": Settings.SetAlpha(Opacities[index]); break;
+                case "StyleDropDown": Settings.SetStyle(Styles[index]); break;
                 default: Settings.SetMode(Modes[index]); break;
             }
             Changed();

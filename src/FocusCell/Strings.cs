@@ -94,6 +94,11 @@ namespace FocusCell
             }
         }
 
+        public static string StyleLabel => T(KStyleLabel);
+        public static string Style(HighlightStyle style) => T(style == HighlightStyle.Lines ? KStyleLines : KStyleFill);
+        public static string CellBorderLabel => T(KCellBorderLabel);
+        public static string CellBorderTip => T(KCellBorderTip);
+
         public static string Opacity(int index) => T(KOpacity0 + index);
 
         public static string Color(int index) => T(KColor0 + index);

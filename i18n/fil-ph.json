@@ -22,6 +22,11 @@
     "ModeBoth": "Row at column",
     "ModeRow": "Row lang",
     "ModeColumn": "Column lang",
+    "StyleLabel": "Estilo",
+    "StyleFill": "Fill",
+    "StyleLines": "Mga linya",
+    "CellBorderLabel": "Border ng cell",
+    "CellBorderTip": "Gumuguhit ng linya sa paligid ng aktibong cell sa mga kulay ng highlight.",
     "Opacity": [
       "Mahina",
       "Normal (Excel)",

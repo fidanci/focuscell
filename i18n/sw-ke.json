@@ -22,6 +22,11 @@
     "ModeBoth": "Safu mlalo na wima",
     "ModeRow": "Safu mlalo pekee",
     "ModeColumn": "Safu wima pekee",
+    "StyleLabel": "Mtindo",
+    "StyleFill": "Kujaza",
+    "StyleLines": "Mistari",
+    "CellBorderLabel": "Mpaka wa kisanduku",
+    "CellBorderTip": "Huchora mstari kuzunguka kisanduku amilifu kwa rangi za kuangazia.",
     "Opacity": [
       "Hafifu",
       "Kawaida (Excel)",

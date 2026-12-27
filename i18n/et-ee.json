@@ -22,6 +22,11 @@
     "ModeBoth": "Rida ja veerg",
     "ModeRow": "Ainult rida",
     "ModeColumn": "Ainult veerg",
+    "StyleLabel": "Laad",
+    "StyleFill": "Täide",
+    "StyleLines": "Jooned",
+    "CellBorderLabel": "Lahtri ääris",
+    "CellBorderTip": "Joonistab aktiivse lahtri ümber joone esiletõstu värvides.",
     "Opacity": [
       "Kerge",
       "Tavaline (Excel)",

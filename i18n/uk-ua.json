@@ -22,6 +22,11 @@
     "ModeBoth": "Рядок і стовпець",
     "ModeRow": "Лише рядок",
     "ModeColumn": "Лише стовпець",
+    "StyleLabel": "Стиль",
+    "StyleFill": "Заливка",
+    "StyleLines": "Лінії",
+    "CellBorderLabel": "Межа клітинки",
+    "CellBorderTip": "Малює лінію навколо активної клітинки кольорами виділення.",
     "Opacity": [
       "Слабке",
       "Звичайне (Excel)",

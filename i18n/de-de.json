@@ -22,6 +22,11 @@
     "ModeBoth": "Zeile und Spalte",
     "ModeRow": "Nur Zeile",
     "ModeColumn": "Nur Spalte",
+    "StyleLabel": "Stil",
+    "StyleFill": "Füllung",
+    "StyleLines": "Linien",
+    "CellBorderLabel": "Zellrahmen",
+    "CellBorderTip": "Zeichnet eine Linie um die aktive Zelle in den Hervorhebungsfarben.",
     "Opacity": [
       "Leicht",
       "Normal (Excel)",

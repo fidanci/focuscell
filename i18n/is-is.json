@@ -22,6 +22,11 @@
     "ModeBoth": "Lína og dálkur",
     "ModeRow": "Aðeins lína",
     "ModeColumn": "Aðeins dálkur",
+    "StyleLabel": "Stíll",
+    "StyleFill": "Fylling",
+    "StyleLines": "Línur",
+    "CellBorderLabel": "Hólfsjaðar",
+    "CellBorderTip": "Teiknar línu umhverfis virka hólfið í áherslulitunum.",
     "Opacity": [
       "Létt",
       "Venjulegt (Excel)",

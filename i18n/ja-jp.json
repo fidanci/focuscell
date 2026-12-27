@@ -22,6 +22,11 @@
     "ModeBoth": "行と列",
     "ModeRow": "行のみ",
     "ModeColumn": "列のみ",
+    "StyleLabel": "スタイル",
+    "StyleFill": "塗りつぶし",
+    "StyleLines": "線",
+    "CellBorderLabel": "セルの枠線",
+    "CellBorderTip": "アクティブ セルの周りに強調表示の色で線を描きます。",
     "Opacity": [
       "薄い",
       "標準 (Excel)",

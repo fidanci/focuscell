@@ -22,6 +22,11 @@
     "ModeBoth": "Baris dan kolom",
     "ModeRow": "Baris saja",
     "ModeColumn": "Kolom saja",
+    "StyleLabel": "Gaya",
+    "StyleFill": "Isian",
+    "StyleLines": "Garis",
+    "CellBorderLabel": "Batas sel",
+    "CellBorderTip": "Menggambar garis di sekitar sel aktif dengan warna sorotan.",
     "Opacity": [
       "Ringan",
       "Normal (Excel)",

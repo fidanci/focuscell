@@ -22,6 +22,11 @@
     "ModeBoth": "Siq'i, sayaq siq'iwan",
     "ModeRow": "Siq'illa",
     "ModeColumn": "Sayaq siq'illa",
+    "StyleLabel": "Rikch'ay",
+    "StyleFill": "Hunt'achiy",
+    "StyleLines": "Siq'ikuna",
+    "CellBorderLabel": "Celdap patan",
+    "CellBorderTip": "Llamk'achkaq celdap muyuriqninpi riqsichiq llimpikunawan huk siq'ita siq'in.",
     "Opacity": [
       "Llamp'u",
       "Sapan (Excel)",

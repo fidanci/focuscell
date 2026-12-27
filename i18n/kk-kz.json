@@ -22,6 +22,11 @@
     "ModeBoth": "Жол және баған",
     "ModeRow": "Тек жол",
     "ModeColumn": "Тек баған",
+    "StyleLabel": "Мәнер",
+    "StyleFill": "Толтыру",
+    "StyleLines": "Сызықтар",
+    "CellBorderLabel": "Ұяшық жиегі",
+    "CellBorderTip": "Белсенді ұяшықтың айналасына ерекшелеу түстерімен сызық сызады.",
     "Opacity": [
       "Әлсіз",
       "Қалыпты (Excel)",

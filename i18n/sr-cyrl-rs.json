@@ -22,6 +22,11 @@
     "ModeBoth": "Ред и колона",
     "ModeRow": "Само ред",
     "ModeColumn": "Само колона",
+    "StyleLabel": "Стил",
+    "StyleFill": "Испуна",
+    "StyleLines": "Линије",
+    "CellBorderLabel": "Ивица ћелије",
+    "CellBorderTip": "Црта линију око активне ћелије у бојама истицања.",
     "Opacity": [
       "Благо",
       "Нормално (Excel)",

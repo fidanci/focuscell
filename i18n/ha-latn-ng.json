@@ -22,6 +22,11 @@
     "ModeBoth": "Layi da shafi",
     "ModeRow": "Layi kawai",
     "ModeColumn": "Shafi kawai",
+    "StyleLabel": "Salo",
+    "StyleFill": "Cikawa",
+    "StyleLines": "Layuka",
+    "CellBorderLabel": "Iyakar sel",
+    "CellBorderTip": "Yana zana layi kewaye da sel mai aiki a launukan haskakawa.",
     "Opacity": [
       "Mara ƙarfi",
       "Na al'ada (Excel)",

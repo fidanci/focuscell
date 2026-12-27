@@ -22,6 +22,11 @@
     "ModeBoth": "Rhes a cholofn",
     "ModeRow": "Rhes yn unig",
     "ModeColumn": "Colofn yn unig",
+    "StyleLabel": "Arddull",
+    "StyleFill": "Llenwi",
+    "StyleLines": "Llinellau",
+    "CellBorderLabel": "Ffin y gell",
+    "CellBorderTip": "Yn tynnu llinell o amgylch y gell weithredol yn lliwiau'r amlygu.",
     "Opacity": [
       "Ysgafn",
       "Arferol (Excel)",

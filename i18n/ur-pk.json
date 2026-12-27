@@ -22,6 +22,11 @@
     "ModeBoth": "قطار اور کالم",
     "ModeRow": "صرف قطار",
     "ModeColumn": "صرف کالم",
+    "StyleLabel": "طرز",
+    "StyleFill": "بھرائی",
+    "StyleLines": "لکیریں",
+    "CellBorderLabel": "سیل کا بارڈر",
+    "CellBorderTip": "فعال سیل کے گرد نمایاں کرنے کے رنگوں میں ایک لکیر کھینچتا ہے۔",
     "Opacity": [
       "ہلکا",
       "عام (Excel)",

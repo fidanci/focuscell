@@ -18,7 +18,7 @@ namespace FocusCell
         {
             _app = app;
             _watcher = new WindowWatcher(Refresh, Poll);
-            _overlay.SetColor(Settings.Color, Settings.EffectiveColumnColor, Settings.Alpha);
+            ApplyColors();
             _app.SheetSelectionChange += OnSelectionChange;
             _app.SheetActivate += OnSheetEvent;
             _app.WindowActivate += OnWindowEvent;
@@ -71,10 +71,31 @@ namespace FocusCell
             }
         }
 
+        // Overlay windows: 0-3 the filled bands (left, right, above, below), 4-7 the lines (row top,
+        // row bottom, column left, column right), 8-11 the cell border (top, bottom, left, right).
+        private const int FillWindows = 0, LineWindows = 4, BorderWindows = 8;
+
+        /// <summary>
+        /// The row is drawn in the highlight color, the column in the column color. Lines and the cell
+        /// border are only 2 pixels wide, so they get at least 160/255 opacity to stay visible.
+        /// The border's top and bottom follow the row, its sides the column, unless only one is shown.
+        /// </summary>
+        private void ApplyColors()
+        {
+            int row = Settings.Color, column = Settings.EffectiveColumnColor;
+            byte fill = Settings.Alpha;
+            byte line = (byte)Math.Min(255, Math.Max(fill * 3, 160));
+            int borderH = Settings.Mode == HighlightMode.Column ? column : row;
+            int borderV = Settings.Mode == HighlightMode.Row ? row : column;
+            int[] colors = { row, row, column, column, row, row, column, column, borderH, borderH, borderV, borderV };
+            for (int i = 0; i < Overlay.Count; i++)
+                _overlay.SetColor(i, colors[i], i < LineWindows ? fill : line);
+        }
+
         /// <summary>Applies changed settings (color, opacity, mode, on/off) to the overlay.</summary>
         public void ApplySettings()
         {
-            _overlay.SetColor(Settings.Color, Settings.EffectiveColumnColor, Settings.Alpha);
+            ApplyColors();
             ApplyShortcut();
             Refresh();
         }
@@ -98,11 +119,7 @@ namespace FocusCell
                 if (ok)
                 {
                     _watcher.Watch(c.Owner, c.Grid);
-                    bool row = Settings.Mode != HighlightMode.Column;
-                    bool column = Settings.Mode != HighlightMode.Row;
-                    _overlay.Show(c.Owner,
-                        row ? c.Left : default, row ? c.Right : default,
-                        column ? c.Top : default, column ? c.Bottom : default);
+                    _overlay.Show(c.Owner, Rectangles(c.Bands));
                 }
                 else
                     _overlay.Hide();
@@ -115,6 +132,27 @@ namespace FocusCell
                 Log.Write("refresh COMException " + e.Message);
                 // Excel is busy (a dialog, a macro): the cell has not moved, so leave the crosshair as it is.
             }
+        }
+
+        /// <summary>One rectangle per overlay window for the current style, mode and cell border.</summary>
+        private static RECT[] Rectangles(Bands b)
+        {
+            bool row = Settings.Mode != HighlightMode.Column;
+            bool column = Settings.Mode != HighlightMode.Row;
+            var rects = new RECT[Overlay.Count];
+            if (Settings.Style == HighlightStyle.Fill)
+            {
+                if (row) { rects[FillWindows] = b.Left; rects[FillWindows + 1] = b.Right; }
+                if (column) { rects[FillWindows + 2] = b.Top; rects[FillWindows + 3] = b.Bottom; }
+            }
+            else
+            {
+                RECT[] lines = Layout.Lines(row ? b.Row : default, column ? b.Column : default, Geometry.LineWidth);
+                Array.Copy(lines, 0, rects, LineWindows, 4);
+            }
+            if (Settings.CellBorder)
+                Array.Copy(Layout.Edges(b.Cell, Geometry.LineWidth), 0, rects, BorderWindows, 4);
+            return rects;
         }
 
         private int _scrollRow, _scrollColumn;

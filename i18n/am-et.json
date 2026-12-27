@@ -22,6 +22,11 @@
     "ModeBoth": "ረድፍ እና ዓምድ",
     "ModeRow": "ረድፍ ብቻ",
     "ModeColumn": "ዓምድ ብቻ",
+    "StyleLabel": "ቅጥ",
+    "StyleFill": "ሙሌት",
+    "StyleLines": "መስመሮች",
+    "CellBorderLabel": "የሕዋስ ድንበር",
+    "CellBorderTip": "በንቁው ሕዋስ ዙሪያ በማድመቂያ ቀለሞች መስመር ይሥላል።",
     "Opacity": [
       "ቀላል",
       "መደበኛ (Excel)",

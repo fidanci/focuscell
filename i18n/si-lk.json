@@ -22,6 +22,11 @@
     "ModeBoth": "පේළිය සහ තීරුව",
     "ModeRow": "පේළිය පමණි",
     "ModeColumn": "තීරුව පමණි",
+    "StyleLabel": "විලාසය",
+    "StyleFill": "පිරවුම",
+    "StyleLines": "රේඛා",
+    "CellBorderLabel": "කෝෂ මායිම",
+    "CellBorderTip": "සක්‍රිය කෝෂය වටා උද්දීපන වර්ණවලින් රේඛාවක් අඳියි.",
     "Opacity": [
       "ලා",
       "සාමාන්‍ය (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "Ред и колона",
     "ModeRow": "Само ред",
     "ModeColumn": "Само колона",
+    "StyleLabel": "Стил",
+    "StyleFill": "Пополнување",
+    "StyleLines": "Линии",
+    "CellBorderLabel": "Раб на ќелијата",
+    "CellBorderTip": "Исцртува линија околу активната ќелија во боите на истакнувањето.",
     "Opacity": [
       "Благо",
       "Нормално (Excel)",

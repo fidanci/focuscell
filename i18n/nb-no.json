@@ -22,6 +22,11 @@
     "ModeBoth": "Rad og kolonne",
     "ModeRow": "Bare rad",
     "ModeColumn": "Bare kolonne",
+    "StyleLabel": "Stil",
+    "StyleFill": "Fyll",
+    "StyleLines": "Linjer",
+    "CellBorderLabel": "Cellekantlinje",
+    "CellBorderTip": "Tegner en linje rundt den aktive cellen i uthevingsfargene.",
     "Opacity": [
       "Lett",
       "Normal (Excel)",

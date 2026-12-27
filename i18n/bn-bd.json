@@ -22,6 +22,11 @@
     "ModeBoth": "সারি ও কলাম",
     "ModeRow": "শুধু সারি",
     "ModeColumn": "শুধু কলাম",
+    "StyleLabel": "শৈলী",
+    "StyleFill": "পূরণ",
+    "StyleLines": "রেখা",
+    "CellBorderLabel": "সেলের সীমানা",
+    "CellBorderTip": "সক্রিয় সেলের চারপাশে হাইলাইটের রঙে একটি রেখা আঁকে।",
     "Opacity": [
       "হালকা",
       "সাধারণ (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "Riadok a stĺpec",
     "ModeRow": "Len riadok",
     "ModeColumn": "Len stĺpec",
+    "StyleLabel": "Štýl",
+    "StyleFill": "Výplň",
+    "StyleLines": "Čiary",
+    "CellBorderLabel": "Orámovanie bunky",
+    "CellBorderTip": "Nakreslí okolo aktívnej bunky čiaru vo farbách zvýraznenia.",
     "Opacity": [
       "Slabé",
       "Normálne (Excel)",

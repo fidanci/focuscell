@@ -22,6 +22,11 @@
     "ModeBoth": "Rreshti dhe kolona",
     "ModeRow": "Vetëm rreshti",
     "ModeColumn": "Vetëm kolona",
+    "StyleLabel": "Stili",
+    "StyleFill": "Mbushja",
+    "StyleLines": "Vija",
+    "CellBorderLabel": "Kufiri i qelizës",
+    "CellBorderTip": "Vizaton një vijë rreth qelizës aktive me ngjyrat e theksimit.",
     "Opacity": [
       "I lehtë",
       "Normal (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "Rārangi me te tīwae",
     "ModeRow": "Rārangi anake",
     "ModeColumn": "Tīwae anake",
+    "StyleLabel": "Kāhua",
+    "StyleFill": "Whakakī",
+    "StyleLines": "Rārangi",
+    "CellBorderLabel": "Taitapa pūtau",
+    "CellBorderTip": "Ka tuhi i tētahi rārangi huri noa i te pūtau hohe ki ngā tae miramira.",
     "Opacity": [
       "Māmā",
       "Noa (Excel)",

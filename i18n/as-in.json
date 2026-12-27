@@ -22,6 +22,11 @@
     "ModeBoth": "শাৰী আৰু স্তম্ভ",
     "ModeRow": "কেৱল শাৰী",
     "ModeColumn": "কেৱল স্তম্ভ",
+    "StyleLabel": "শৈলী",
+    "StyleFill": "পূৰণ",
+    "StyleLines": "ৰেখা",
+    "CellBorderLabel": "কোষৰ সীমা",
+    "CellBorderTip": "সক্ৰিয় কোষৰ চাৰিওফালে হাইলাইটৰ ৰঙত এডাল ৰেখা আঁকে।",
     "Opacity": [
       "পাতল",
       "সাধাৰণ (Excel)",

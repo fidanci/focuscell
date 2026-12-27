@@ -22,6 +22,11 @@
     "ModeBoth": "Hàng và cột",
     "ModeRow": "Chỉ hàng",
     "ModeColumn": "Chỉ cột",
+    "StyleLabel": "Kiểu",
+    "StyleFill": "Tô màu",
+    "StyleLines": "Đường kẻ",
+    "CellBorderLabel": "Viền ô",
+    "CellBorderTip": "Vẽ một đường quanh ô hiện hoạt bằng màu tô sáng.",
     "Opacity": [
       "Nhạt",
       "Bình thường (Excel)",

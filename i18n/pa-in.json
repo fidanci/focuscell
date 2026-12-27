@@ -22,6 +22,11 @@
     "ModeBoth": "ਕਤਾਰ ਅਤੇ ਕਾਲਮ",
     "ModeRow": "ਸਿਰਫ਼ ਕਤਾਰ",
     "ModeColumn": "ਸਿਰਫ਼ ਕਾਲਮ",
+    "StyleLabel": "ਸ਼ੈਲੀ",
+    "StyleFill": "ਭਰਾਈ",
+    "StyleLines": "ਲਕੀਰਾਂ",
+    "CellBorderLabel": "ਸੈੱਲ ਬਾਰਡਰ",
+    "CellBorderTip": "ਸਰਗਰਮ ਸੈੱਲ ਦੇ ਦੁਆਲੇ ਹਾਈਲਾਈਟ ਦੇ ਰੰਗਾਂ ਵਿੱਚ ਲਕੀਰ ਖਿੱਚਦਾ ਹੈ।",
     "Opacity": [
       "ਹਲਕਾ",
       "ਸਧਾਰਨ (Excel)",

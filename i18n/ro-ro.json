@@ -22,6 +22,11 @@
     "ModeBoth": "Rând și coloană",
     "ModeRow": "Doar rândul",
     "ModeColumn": "Doar coloana",
+    "StyleLabel": "Stil",
+    "StyleFill": "Umplere",
+    "StyleLines": "Linii",
+    "CellBorderLabel": "Bordura celulei",
+    "CellBorderTip": "Desenează o linie în jurul celulei active în culorile evidențierii.",
     "Opacity": [
       "Slabă",
       "Normală (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "Fila e columna",
     "ModeRow": "Só fila",
     "ModeColumn": "Só columna",
+    "StyleLabel": "Estilo",
+    "StyleFill": "Recheo",
+    "StyleLines": "Liñas",
+    "CellBorderLabel": "Bordo da cela",
+    "CellBorderTip": "Debuxa unha liña arredor da cela activa coas cores do realce.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

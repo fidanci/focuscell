@@ -22,6 +22,11 @@
   "ModeBoth": "Baris dan lajur",
   "ModeRow": "Baris sahaja",
   "ModeColumn": "Lajur sahaja",
+  "StyleLabel": "Gaya",
+  "StyleFill": "Isian",
+  "StyleLines": "Garisan",
+  "CellBorderLabel": "Sempadan sel",
+  "CellBorderTip": "Melukis garisan di sekeliling sel aktif dalam warna serlahan.",
   "Opacity": [
    "Ringan",
    "Biasa (Excel)",

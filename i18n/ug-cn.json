@@ -22,6 +22,11 @@
     "ModeBoth": "قۇر ۋە ستون",
     "ModeRow": "پەقەت قۇر",
     "ModeColumn": "پەقەت ستون",
+    "StyleLabel": "ئۇسلۇب",
+    "StyleFill": "تولدۇرۇش",
+    "StyleLines": "سىزىقلار",
+    "CellBorderLabel": "كاتەكچە گىرۋىكى",
+    "CellBorderTip": "ئاكتىپ كاتەكچىنىڭ ئەتراپىغا گەۋدىلەندۈرۈش رەڭلىرىدە سىزىق سىزىدۇ.",
     "Opacity": [
       "يېنىك",
       "نورمال (Excel)",

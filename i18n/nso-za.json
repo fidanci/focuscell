@@ -22,6 +22,11 @@
   "ModeBoth": "Mothaladi le kholomo",
   "ModeRow": "Mothaladi fela",
   "ModeColumn": "Kholomo fela",
+  "StyleLabel": "Setaele",
+  "StyleFill": "Tlatša",
+  "StyleLines": "Methaladi",
+  "CellBorderLabel": "Molokwane wa sele",
+  "CellBorderTip": "E thala mothaladi go dikologa sele ye e šomago ka mebala ya go gatelela.",
   "Opacity": [
    "Bonolo",
    "Tlwaelegilego (Excel)",

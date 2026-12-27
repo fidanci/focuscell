@@ -22,6 +22,11 @@
     "ModeBoth": "પંક્તિ અને કૉલમ",
     "ModeRow": "ફક્ત પંક્તિ",
     "ModeColumn": "ફક્ત કૉલમ",
+    "StyleLabel": "શૈલી",
+    "StyleFill": "ભરણ",
+    "StyleLines": "રેખાઓ",
+    "CellBorderLabel": "કોષની કિનારી",
+    "CellBorderTip": "સક્રિય કોષની આસપાસ હાઇલાઇટના રંગોમાં રેખા દોરે છે.",
     "Opacity": [
       "હળવો",
       "સામાન્ય (Excel)",

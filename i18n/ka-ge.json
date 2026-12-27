@@ -22,6 +22,11 @@
     "ModeBoth": "სტრიქონი და სვეტი",
     "ModeRow": "მხოლოდ სტრიქონი",
     "ModeColumn": "მხოლოდ სვეტი",
+    "StyleLabel": "სტილი",
+    "StyleFill": "შევსება",
+    "StyleLines": "ხაზები",
+    "CellBorderLabel": "უჯრის საზღვარი",
+    "CellBorderTip": "აქტიური უჯრის გარშემო მონიშვნის ფერებით ხაზს ხატავს.",
     "Opacity": [
       "მსუბუქი",
       "ჩვეულებრივი (Excel)",

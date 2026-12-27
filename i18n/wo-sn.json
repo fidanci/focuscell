@@ -22,6 +22,11 @@
     "ModeBoth": "Rëdd ak kolon",
     "ModeRow": "Rëdd rekk",
     "ModeColumn": "Kolon rekk",
+    "StyleLabel": "Melo",
+    "StyleFill": "Fees",
+    "StyleLines": "Rëdd yi",
+    "CellBorderLabel": "Digu xaana",
+    "CellBorderTip": "Dafay rëdd ab rëdd ci wetu xaana bu dox bi ak melokaani leeral yi.",
     "Opacity": [
       "Woyof",
       "Bu baax (Excel)",

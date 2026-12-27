@@ -22,6 +22,11 @@
     "ModeBoth": "Eilutė ir stulpelis",
     "ModeRow": "Tik eilutė",
     "ModeColumn": "Tik stulpelis",
+    "StyleLabel": "Stilius",
+    "StyleFill": "Užpildas",
+    "StyleLines": "Linijos",
+    "CellBorderLabel": "Langelio kraštinė",
+    "CellBorderTip": "Nubrėžia liniją aplink aktyvųjį langelį paryškinimo spalvomis.",
     "Opacity": [
       "Silpnas",
       "Įprastas (Excel)",

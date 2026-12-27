@@ -22,6 +22,11 @@
     "ModeBoth": "Радок і слупок",
     "ModeRow": "Толькі радок",
     "ModeColumn": "Толькі слупок",
+    "StyleLabel": "Стыль",
+    "StyleFill": "Заліўка",
+    "StyleLines": "Лініі",
+    "CellBorderLabel": "Мяжа ячэйкі",
+    "CellBorderTip": "Малюе лінію вакол актыўнай ячэйкі колерамі вылучэння.",
     "Opacity": [
       "Слабае",
       "Звычайнае (Excel)",

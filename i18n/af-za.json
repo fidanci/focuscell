@@ -22,6 +22,11 @@
     "ModeBoth": "Ry en kolom",
     "ModeRow": "Slegs ry",
     "ModeColumn": "Slegs kolom",
+    "StyleLabel": "Styl",
+    "StyleFill": "Vul",
+    "StyleLines": "Lyne",
+    "CellBorderLabel": "Selrand",
+    "CellBorderTip": "Trek 'n lyn om die aktiewe sel in die uitligkleure.",
     "Opacity": [
       "Lig",
       "Normaal (Excel)",

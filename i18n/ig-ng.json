@@ -22,6 +22,11 @@
     "ModeBoth": "Ahịrị na kọlụm",
     "ModeRow": "Naanị ahịrị",
     "ModeColumn": "Naanị kọlụm",
+    "StyleLabel": "Ụdị",
+    "StyleFill": "Mejupụta",
+    "StyleLines": "Ahịrị",
+    "CellBorderLabel": "Ókè sel",
+    "CellBorderTip": "Na-ese ahịrị gburugburu sel na-arụ ọrụ n'agba nkọwapụta.",
     "Opacity": [
       "Dị nro",
       "Nkịtị (Excel)",

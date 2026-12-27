@@ -22,6 +22,11 @@
     "ModeBoth": "Мөр ба багана",
     "ModeRow": "Зөвхөн мөр",
     "ModeColumn": "Зөвхөн багана",
+    "StyleLabel": "Загвар",
+    "StyleFill": "Дүүргэлт",
+    "StyleLines": "Шугамууд",
+    "CellBorderLabel": "Нүдний хүрээ",
+    "CellBorderTip": "Идэвхтэй нүдний эргэн тойронд тодруулгын өнгөөр шугам зурна.",
     "Opacity": [
       "Сул",
       "Хэвийн (Excel)",

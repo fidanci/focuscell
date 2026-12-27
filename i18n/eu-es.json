@@ -22,6 +22,11 @@
     "ModeBoth": "Errenkada eta zutabea",
     "ModeRow": "Errenkada soilik",
     "ModeColumn": "Zutabea soilik",
+    "StyleLabel": "Estiloa",
+    "StyleFill": "Betegarria",
+    "StyleLines": "Lerroak",
+    "CellBorderLabel": "Gelaxkaren ertza",
+    "CellBorderTip": "Lerro bat marrazten du gelaxka aktiboaren inguruan, nabarmentzearen koloreekin.",
     "Opacity": [
       "Arina",
       "Normala (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "Wiersz i kolumna",
     "ModeRow": "Tylko wiersz",
     "ModeColumn": "Tylko kolumna",
+    "StyleLabel": "Styl",
+    "StyleFill": "Wypełnienie",
+    "StyleLines": "Linie",
+    "CellBorderLabel": "Obramowanie komórki",
+    "CellBorderTip": "Rysuje linię wokół aktywnej komórki w kolorach wyróżnienia.",
     "Opacity": [
       "Lekkie",
       "Normalne (Excel)",

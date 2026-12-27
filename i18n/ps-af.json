@@ -22,6 +22,11 @@
     "ModeBoth": "کرښه او ستن",
     "ModeRow": "یوازې کرښه",
     "ModeColumn": "یوازې ستن",
+    "StyleLabel": "سټایل",
+    "StyleFill": "ډکول",
+    "StyleLines": "کرښې",
+    "CellBorderLabel": "د حجرې پوله",
+    "CellBorderTip": "د فعالې حجرې شاوخوا د روښانولو په رنګونو یوه کرښه کاږي.",
     "Opacity": [
       "سپک",
       "عادي (Excel)",

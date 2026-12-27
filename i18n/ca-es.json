@@ -22,6 +22,11 @@
     "ModeBoth": "Fila i columna",
     "ModeRow": "Només la fila",
     "ModeColumn": "Només la columna",
+    "StyleLabel": "Estil",
+    "StyleFill": "Emplenament",
+    "StyleLines": "Línies",
+    "CellBorderLabel": "Vora de la cel·la",
+    "CellBorderTip": "Dibuixa una línia al voltant de la cel·la activa amb els colors del ressaltat.",
     "Opacity": [
       "Suau",
       "Normal (Excel)",

@@ -22,6 +22,11 @@
   "ModeBoth": "Mola le kholomo",
   "ModeRow": "Mola fela",
   "ModeColumn": "Kholomo fela",
+  "StyleLabel": "Setaele",
+  "StyleFill": "Tlatsa",
+  "StyleLines": "Mela",
+  "CellBorderLabel": "Molelwane wa sele",
+  "CellBorderTip": "E thala mola go dikologa sele e e dirang ka mebala ya go gatelela.",
   "Opacity": [
    "Bonolo",
    "Tlwaelegileng (Excel)",

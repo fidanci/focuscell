@@ -22,6 +22,11 @@
     "ModeBoth": "ជួរដេក និងជួរឈរ",
     "ModeRow": "តែជួរដេក",
     "ModeColumn": "តែជួរឈរ",
+    "StyleLabel": "រចនាប័ទ្ម",
+    "StyleFill": "បំពេញ",
+    "StyleLines": "បន្ទាត់",
+    "CellBorderLabel": "ស៊ុមក្រឡា",
+    "CellBorderTip": "គូរបន្ទាត់ជុំវិញក្រឡាសកម្មជាពណ៌បន្លិច។",
     "Opacity": [
       "ស្រាល",
       "ធម្មតា (Excel)",

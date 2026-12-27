@@ -22,6 +22,11 @@
     "ModeBoth": "Տող և սյունակ",
     "ModeRow": "Միայն տող",
     "ModeColumn": "Միայն սյունակ",
+    "StyleLabel": "Ոճ",
+    "StyleFill": "Լցում",
+    "StyleLines": "Գծեր",
+    "CellBorderLabel": "Վանդակի եզրագիծ",
+    "CellBorderTip": "Ակտիվ վանդակի շուրջ գիծ է գծում ընդգծման գույներով։",
     "Opacity": [
       "Թեթև",
       "Սովորական (Excel)",

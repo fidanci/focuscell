@@ -22,6 +22,11 @@
     "ModeBoth": "列和欄",
     "ModeRow": "僅列",
     "ModeColumn": "僅欄",
+    "StyleLabel": "樣式",
+    "StyleFill": "填滿",
+    "StyleLines": "線條",
+    "CellBorderLabel": "儲存格框線",
+    "CellBorderTip": "以醒目提示色彩在作用中儲存格周圍繪製線條。",
     "Opacity": [
       "淡",
       "一般 (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "అడ్డు మరియు నిలువు వరుస",
     "ModeRow": "అడ్డు వరుస మాత్రమే",
     "ModeColumn": "నిలువు వరుస మాత్రమే",
+    "StyleLabel": "శైలి",
+    "StyleFill": "నింపు",
+    "StyleLines": "గీతలు",
+    "CellBorderLabel": "గడి అంచు",
+    "CellBorderTip": "క్రియాశీల గడి చుట్టూ హైలైట్ రంగులలో గీత గీస్తుంది.",
     "Opacity": [
       "తేలిక",
       "సాధారణం (Excel)",

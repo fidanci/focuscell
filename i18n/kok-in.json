@@ -22,6 +22,11 @@
     "ModeBoth": "ओळ आनी स्तंभ",
     "ModeRow": "फकत ओळ",
     "ModeColumn": "फकत स्तंभ",
+    "StyleLabel": "शैली",
+    "StyleFill": "भरप",
+    "StyleLines": "रेशा",
+    "CellBorderLabel": "कोशाची शीम",
+    "CellBorderTip": "सक्रिय कोशाभोंवतणी हायलायटाच्या रंगांनी रेशा काडटा.",
     "Opacity": [
       "हलको",
       "सामान्य (Excel)",

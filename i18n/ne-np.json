@@ -22,6 +22,11 @@
     "ModeBoth": "पङ्क्ति र स्तम्भ",
     "ModeRow": "पङ्क्ति मात्र",
     "ModeColumn": "स्तम्भ मात्र",
+    "StyleLabel": "शैली",
+    "StyleFill": "भराइ",
+    "StyleLines": "रेखाहरू",
+    "CellBorderLabel": "कक्षको किनारा",
+    "CellBorderTip": "सक्रिय कक्षको वरिपरि हाइलाइटका रङमा रेखा कोर्छ।",
     "Opacity": [
       "हल्का",
       "सामान्य (Excel)",

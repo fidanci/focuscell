@@ -22,6 +22,11 @@
     "ModeBoth": "Redak i stupac",
     "ModeRow": "Samo redak",
     "ModeColumn": "Samo stupac",
+    "StyleLabel": "Stil",
+    "StyleFill": "Ispuna",
+    "StyleLines": "Crte",
+    "CellBorderLabel": "Obrub ćelije",
+    "CellBorderTip": "Crta liniju oko aktivne ćelije u bojama isticanja.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "الصف والعمود",
     "ModeRow": "الصف فقط",
     "ModeColumn": "العمود فقط",
+    "StyleLabel": "النمط",
+    "StyleFill": "تعبئة",
+    "StyleLines": "خطوط",
+    "CellBorderLabel": "حد الخلية",
+    "CellBorderTip": "يرسم خطًا حول الخلية النشطة بألوان التمييز.",
     "Opacity": [
       "خفيف",
       "عادي (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "قطار ۽ ڪالم",
     "ModeRow": "صرف قطار",
     "ModeColumn": "صرف ڪالم",
+    "StyleLabel": "انداز",
+    "StyleFill": "ڀرائي",
+    "StyleLines": "لڪيرون",
+    "CellBorderLabel": "سيل جي سرحد",
+    "CellBorderTip": "سرگرم سيل جي چوڌاري نمايان ڪرڻ جي رنگن ۾ لڪير ڪڍي ٿو.",
     "Opacity": [
       "هلڪو",
       "عام (Excel)",

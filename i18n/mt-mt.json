@@ -22,6 +22,11 @@
     "ModeBoth": "Ringiela u kolonna",
     "ModeRow": "Ringiela biss",
     "ModeColumn": "Kolonna biss",
+    "StyleLabel": "Stil",
+    "StyleFill": "Mili",
+    "StyleLines": "Linji",
+    "CellBorderLabel": "Bordura taċ-ċella",
+    "CellBorderTip": "Tpinġi linja madwar iċ-ċella attiva bil-kuluri tal-enfasi.",
     "Opacity": [
       "Ħafifa",
       "Normali (Excel)",

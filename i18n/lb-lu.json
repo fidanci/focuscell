@@ -22,6 +22,11 @@
     "ModeBoth": "Zeil a Kolonn",
     "ModeRow": "Just Zeil",
     "ModeColumn": "Just Kolonn",
+    "StyleLabel": "Stil",
+    "StyleFill": "Fëllung",
+    "StyleLines": "Linnen",
+    "CellBorderLabel": "Zellrumm",
+    "CellBorderTip": "Zeechent eng Linn ëm déi aktiv Zell an de Markéierungsfaarwen.",
     "Opacity": [
       "Liicht",
       "Normal (Excel)",

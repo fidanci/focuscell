@@ -22,6 +22,11 @@
     "ModeBoth": "Řádek a sloupec",
     "ModeRow": "Jen řádek",
     "ModeColumn": "Jen sloupec",
+    "StyleLabel": "Styl",
+    "StyleFill": "Výplň",
+    "StyleLines": "Čáry",
+    "CellBorderLabel": "Ohraničení buňky",
+    "CellBorderTip": "Nakreslí kolem aktivní buňky čáru v barvách zvýraznění.",
     "Opacity": [
       "Slabé",
       "Normální (Excel)",

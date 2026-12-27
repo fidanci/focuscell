@@ -22,6 +22,11 @@
     "ModeBoth": "Сап жана тилке",
     "ModeRow": "Сап гана",
     "ModeColumn": "Тилке гана",
+    "StyleLabel": "Стиль",
+    "StyleFill": "Толтуруу",
+    "StyleLines": "Сызыктар",
+    "CellBorderLabel": "Уячанын чеги",
+    "CellBorderTip": "Активдүү уячанын айланасына белгилөө түстөрү менен сызык тартат.",
     "Opacity": [
       "Жеңил",
       "Кадимки (Excel)",

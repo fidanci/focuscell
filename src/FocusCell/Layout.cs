@@ -3,10 +3,15 @@ using static FocusCell.NativeMethods;
 
 namespace FocusCell
 {
-    /// <summary>The four rectangles of the crosshair, in screen pixels; an empty one is not drawn.</summary>
+    /// <summary>The rectangles of the crosshair, in screen pixels; an empty one is not drawn.</summary>
     internal struct Bands
     {
+        /// <summary>The filled bands: the row left and right of the cell, the column above and below it.</summary>
         public RECT Left, Right, Top, Bottom;
+        /// <summary>The whole row and the whole column across the cells area, cell included.</summary>
+        public RECT Row, Column;
+        /// <summary>The active cell, when both its row and its column are on screen.</summary>
+        public RECT Cell;
     }
 
     /// <summary>
@@ -30,8 +35,11 @@ namespace FocusCell
             if (rowShown) { y0 = Math.Max(y0, area.Top); y1 = Math.Min(y1, area.Bottom); rowShown = y1 > y0; }
 
             var b = new Bands();
+            if (rowShown) b.Row = new RECT(area.Left, y0, area.Right, y1);
+            if (columnShown) b.Column = new RECT(x0, area.Top, x1, area.Bottom);
             if (rowShown && columnShown)
             {
+                b.Cell = new RECT(x0, y0, x1, y1);
                 b.Left = new RECT(area.Left, y0, x0, y1);
                 b.Right = new RECT(x1, y0, area.Right, y1);
                 b.Top = new RECT(x0, area.Top, x1, y0);
@@ -55,7 +63,52 @@ namespace FocusCell
         public static Bands Place(Bands b, bool rightToLeft, int axis, RECT cells)
         {
             RECT Fit(RECT r) => r.IsEmpty ? default : (rightToLeft ? Mirror(r, axis) : r).Intersect(cells);
-            return new Bands { Left = Fit(b.Left), Right = Fit(b.Right), Top = Fit(b.Top), Bottom = Fit(b.Bottom) };
+            return new Bands
+            {
+                Left = Fit(b.Left), Right = Fit(b.Right), Top = Fit(b.Top), Bottom = Fit(b.Bottom),
+                Row = Fit(b.Row), Column = Fit(b.Column), Cell = Fit(b.Cell),
+            };
+        }
+
+        /// <summary>
+        /// The Lines style: two lines along the long edges of the row (top, bottom) and two along
+        /// those of the column (left, right), each <paramref name="width"/> pixels inside the edge.
+        /// Where they cross they box in the cell.
+        /// </summary>
+        public static RECT[] Lines(RECT row, RECT column, int width)
+        {
+            var lines = new RECT[4];
+            if (!row.IsEmpty)
+            {
+                int w = Math.Min(width, row.Height / 2);
+                lines[0] = new RECT(row.Left, row.Top, row.Right, row.Top + w);
+                lines[1] = new RECT(row.Left, row.Bottom - w, row.Right, row.Bottom);
+            }
+            if (!column.IsEmpty)
+            {
+                int w = Math.Min(width, column.Width / 2);
+                lines[2] = new RECT(column.Left, column.Top, column.Left + w, column.Bottom);
+                lines[3] = new RECT(column.Right - w, column.Top, column.Right, column.Bottom);
+            }
+            return lines;
+        }
+
+        /// <summary>
+        /// The edges of a rectangle as four strips of <paramref name="width"/> pixels inside it, in the
+        /// order top, bottom, left, right. The side strips fit between the top and bottom ones.
+        /// </summary>
+        public static RECT[] Edges(RECT r, int width)
+        {
+            if (r.IsEmpty) return new RECT[4];
+            int w = Math.Min(width, Math.Min(r.Width, r.Height) / 2);
+            if (w <= 0) return new RECT[4];
+            return new[]
+            {
+                new RECT(r.Left, r.Top, r.Right, r.Top + w),
+                new RECT(r.Left, r.Bottom - w, r.Right, r.Bottom),
+                new RECT(r.Left, r.Top + w, r.Left + w, r.Bottom - w),
+                new RECT(r.Right - w, r.Top + w, r.Right, r.Bottom - w),
+            };
         }
 
         /// <summary>Mirrors a rectangle across the vertical line x = axis / 2.</summary>

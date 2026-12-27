@@ -22,6 +22,11 @@
     "ModeBoth": "Ìlà àti òpó",
     "ModeRow": "Ìlà nìkan",
     "ModeColumn": "Òpó nìkan",
+    "StyleLabel": "Àṣà",
+    "StyleFill": "Kíkún",
+    "StyleLines": "Ìlà",
+    "CellBorderLabel": "Ààlà sẹ́ẹ̀lì",
+    "CellBorderTip": "Ó fa ìlà yí sẹ́ẹ̀lì tó ń ṣiṣẹ́ ká pẹ̀lú àwọn àwọ̀ ìfihàn.",
     "Opacity": [
       "Fẹ́ẹ́rẹ́",
       "Déédé (Excel)",

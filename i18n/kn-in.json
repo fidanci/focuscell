@@ -22,6 +22,11 @@
     "ModeBoth": "ಸಾಲು ಮತ್ತು ಕಾಲಮ್",
     "ModeRow": "ಸಾಲು ಮಾತ್ರ",
     "ModeColumn": "ಕಾಲಮ್ ಮಾತ್ರ",
+    "StyleLabel": "ಶೈಲಿ",
+    "StyleFill": "ತುಂಬುವಿಕೆ",
+    "StyleLines": "ಗೆರೆಗಳು",
+    "CellBorderLabel": "ಕೋಶದ ಅಂಚು",
+    "CellBorderTip": "ಸಕ್ರಿಯ ಕೋಶದ ಸುತ್ತ ಹೈಲೈಟ್ ಬಣ್ಣಗಳಲ್ಲಿ ಗೆರೆ ಎಳೆಯುತ್ತದೆ.",
     "Opacity": [
       "ಹಗುರ",
       "ಸಾಮಾನ್ಯ (Excel)",

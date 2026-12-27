@@ -9,7 +9,7 @@ namespace FocusCell
     {
         public IntPtr Owner;
         public IntPtr Grid;
-        public RECT Left, Right, Top, Bottom;
+        public Bands Bands;
     }
 
     internal static class Geometry
@@ -74,10 +74,7 @@ namespace FocusCell
 
             result.Owner = owner;
             result.Grid = grid;
-            result.Left = bands.Left;
-            result.Right = bands.Right;
-            result.Top = bands.Top;
-            result.Bottom = bands.Bottom;
+            result.Bands = bands;
             return true;
         }
 
@@ -91,6 +88,9 @@ namespace FocusCell
         /// (measured in Excel 365); the crosshair stops before it.
         /// </summary>
         private static readonly int FrameWidth = ScaleForScreen(3);
+
+        /// <summary>The width of the lines of the Lines style and of the cell border: 2 pixels at 100%.</summary>
+        public static readonly int LineWidth = ScaleForScreen(2);
 
         private static int ScaleForScreen(int pixels)
         {

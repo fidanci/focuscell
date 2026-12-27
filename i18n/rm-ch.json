@@ -22,6 +22,11 @@
     "ModeBoth": "Lingia e colonna",
     "ModeRow": "Mo lingia",
     "ModeColumn": "Mo colonna",
+    "StyleLabel": "Stil",
+    "StyleFill": "Emplenida",
+    "StyleLines": "Lingias",
+    "CellBorderLabel": "Ur da la cella",
+    "CellBorderTip": "Dissegna ina lingia enturn la cella activa en las colurs da l'accentuaziun.",
     "Opacity": [
       "Levs",
       "Normal (Excel)",

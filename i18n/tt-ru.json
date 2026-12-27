@@ -22,6 +22,11 @@
     "ModeBoth": "Юл һәм багана",
     "ModeRow": "Юл гына",
     "ModeColumn": "Багана гына",
+    "StyleLabel": "Стиль",
+    "StyleFill": "Тутыру",
+    "StyleLines": "Сызыклар",
+    "CellBorderLabel": "Күзәнәк чиге",
+    "CellBorderTip": "Актив күзәнәк тирәли билгеләү төсләре белән сызык сыза.",
     "Opacity": [
       "Җиңел",
       "Гадәти (Excel)",

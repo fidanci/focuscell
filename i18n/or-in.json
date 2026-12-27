@@ -22,6 +22,11 @@
     "ModeBoth": "ଧାଡ଼ି ଓ ସ୍ତମ୍ଭ",
     "ModeRow": "କେବଳ ଧାଡ଼ି",
     "ModeColumn": "କେବଳ ସ୍ତମ୍ଭ",
+    "StyleLabel": "ଶୈଳୀ",
+    "StyleFill": "ପୂରଣ",
+    "StyleLines": "ରେଖା",
+    "CellBorderLabel": "ସେଲ୍ ସୀମା",
+    "CellBorderTip": "ସକ୍ରିୟ ସେଲ୍ ଚାରିପାଖରେ ହାଇଲାଇଟ୍ ରଙ୍ଗରେ ଏକ ରେଖା ଆଙ୍କେ।",
     "Opacity": [
       "ହାଲୁକା",
       "ସାଧାରଣ (Excel)",

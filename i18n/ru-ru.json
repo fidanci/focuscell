@@ -22,6 +22,11 @@
     "ModeBoth": "Строка и столбец",
     "ModeRow": "Только строка",
     "ModeColumn": "Только столбец",
+    "StyleLabel": "Стиль",
+    "StyleFill": "Заливка",
+    "StyleLines": "Линии",
+    "CellBorderLabel": "Граница ячейки",
+    "CellBorderTip": "Рисует линию вокруг активной ячейки цветами выделения.",
     "Opacity": [
       "Слабое",
       "Обычное (Excel)",

@@ -22,6 +22,11 @@
     "ModeBoth": "Række og kolonne",
     "ModeRow": "Kun række",
     "ModeColumn": "Kun kolonne",
+    "StyleLabel": "Typografi",
+    "StyleFill": "Fyld",
+    "StyleLines": "Linjer",
+    "CellBorderLabel": "Cellekant",
+    "CellBorderTip": "Tegner en linje rundt om den aktive celle i fremhævningsfarverne.",
     "Opacity": [
       "Let",
       "Normal (Excel)",

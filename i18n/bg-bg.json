@@ -22,6 +22,11 @@
     "ModeBoth": "Ред и колона",
     "ModeRow": "Само ред",
     "ModeColumn": "Само колона",
+    "StyleLabel": "Стил",
+    "StyleFill": "Запълване",
+    "StyleLines": "Линии",
+    "CellBorderLabel": "Граница на клетката",
+    "CellBorderTip": "Начертава линия около активната клетка в цветовете на маркирането.",
     "Opacity": [
       "Слабо",
       "Нормално (Excel)",

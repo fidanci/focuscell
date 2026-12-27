@@ -22,6 +22,11 @@
     "ModeBoth": "വരിയും നിരയും",
     "ModeRow": "വരി മാത്രം",
     "ModeColumn": "നിര മാത്രം",
+    "StyleLabel": "ശൈലി",
+    "StyleFill": "നിറയ്ക്കൽ",
+    "StyleLines": "വരകൾ",
+    "CellBorderLabel": "സെൽ ബോർഡർ",
+    "CellBorderTip": "സജീവ സെല്ലിന് ചുറ്റും ഹൈലൈറ്റ് നിറങ്ങളിൽ ഒരു വര വരയ്ക്കുന്നു.",
     "Opacity": [
       "നേരിയ",
       "സാധാരണ (Excel)",

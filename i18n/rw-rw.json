@@ -22,6 +22,11 @@
   "ModeBoth": "Umurongo n'inkingi",
   "ModeRow": "Umurongo gusa",
   "ModeColumn": "Inkingi gusa",
+  "StyleLabel": "Imisusire",
+  "StyleFill": "Kuzuza",
+  "StyleLines": "Imirongo",
+  "CellBorderLabel": "Urubibi rw'akazu",
+  "CellBorderTip": "Ishushanya umurongo uzengurutse akazu gakora mu mabara yo kugaragaza.",
   "Opacity": [
    "Byoroheje",
    "Bisanzwe (Excel)",

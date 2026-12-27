@@ -22,6 +22,11 @@
     "ModeBoth": "Rinda un kolonna",
     "ModeRow": "Tikai rinda",
     "ModeColumn": "Tikai kolonna",
+    "StyleLabel": "Stils",
+    "StyleFill": "Aizpildījums",
+    "StyleLines": "Līnijas",
+    "CellBorderLabel": "Šūnas apmale",
+    "CellBorderTip": "Uzzīmē līniju ap aktīvo šūnu izcēluma krāsās.",
     "Opacity": [
       "Viegla",
       "Parasta (Excel)",

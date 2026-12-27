@@ -6,8 +6,10 @@ using static FocusCell.NativeMethods;
 namespace FocusCell
 {
     /// <summary>
-    /// The crosshair: four semi-transparent, click-through windows around the active cell (left and
-    /// right of it on its row, above and below it in its column). Nothing touches the workbook.
+    /// The crosshair: semi-transparent, click-through windows around the active cell. The Fill style
+    /// uses four (left and right of it on its row, above and below it in its column), the Lines style
+    /// four thin ones along the edges of the row and the column, and the cell border four more.
+    /// Nothing touches the workbook.
     ///
     /// Each band is a per-pixel-alpha layered window updated with UpdateLayeredWindow: position,
     /// size and content change in one call that the desktop composes as a whole, with no
@@ -16,20 +18,22 @@ namespace FocusCell
     /// </summary>
     internal sealed class Overlay : IDisposable
     {
-        private readonly Band[] _bands = { new Band(), new Band(), new Band(), new Band() };
+        /// <summary>How many windows the overlay has; <see cref="Show"/> takes one rectangle for each.</summary>
+        public const int Count = 12;
+
+        private readonly Band[] _bands = new Band[Count];
         private IntPtr _owner;
 
-        /// <summary>Colors the row bands (left and right) and the column bands (above and below).</summary>
-        public void SetColor(int rowRgb, int columnRgb, byte alpha)
+        public Overlay()
         {
-            _bands[0].SetColor(rowRgb, alpha);
-            _bands[1].SetColor(rowRgb, alpha);
-            _bands[2].SetColor(columnRgb, alpha);
-            _bands[3].SetColor(columnRgb, alpha);
+            for (int i = 0; i < Count; i++) _bands[i] = new Band();
         }
 
-        /// <summary>Shows up to four rectangles in screen pixels; empty ones are hidden.</summary>
-        public void Show(IntPtr owner, RECT left, RECT right, RECT top, RECT bottom)
+        /// <summary>Sets the color and opacity of window <paramref name="index"/>.</summary>
+        public void SetColor(int index, int rgb, byte alpha) => _bands[index].SetColor(rgb, alpha);
+
+        /// <summary>Shows one rectangle in screen pixels per window; empty ones are hidden.</summary>
+        public void Show(IntPtr owner, RECT[] rects)
         {
             bool rebuilt = false;
             foreach (var band in _bands) rebuilt |= band.EnsureHandle();
@@ -38,10 +42,7 @@ namespace FocusCell
                 foreach (var band in _bands) SetOwner(band.Handle, owner);
                 _owner = owner;
             }
-            _bands[0].Place(left);
-            _bands[1].Place(right);
-            _bands[2].Place(top);
-            _bands[3].Place(bottom);
+            for (int i = 0; i < Count; i++) _bands[i].Place(rects[i]);
             KeepAboveOwner();
         }
 

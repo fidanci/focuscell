@@ -22,6 +22,11 @@
     "ModeBoth": "Umqolo nekholamu",
     "ModeRow": "Umqolo kuphela",
     "ModeColumn": "Ikholamu kuphela",
+    "StyleLabel": "Isimbo",
+    "StyleFill": "Ukuzalisa",
+    "StyleLines": "Imigca",
+    "CellBorderLabel": "Umda weseli",
+    "CellBorderTip": "Izoba umgca ojikeleza iseli esebenzayo ngemibala yokuqaqambisa.",
     "Opacity": [
       "Lula",
       "Eqhelekileyo (Excel)",

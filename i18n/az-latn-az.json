@@ -22,6 +22,11 @@
     "ModeBoth": "Sətir və sütun",
     "ModeRow": "Yalnız sətir",
     "ModeColumn": "Yalnız sütun",
+    "StyleLabel": "Üslub",
+    "StyleFill": "Doldurma",
+    "StyleLines": "Xətlər",
+    "CellBorderLabel": "Xana haşiyəsi",
+    "CellBorderTip": "Aktiv xananın ətrafında vurğu rənglərində xətt çəkir.",
     "Opacity": [
       "Zəif",
       "Normal (Excel)",

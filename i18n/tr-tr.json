@@ -22,6 +22,11 @@
     "ModeBoth": "Satır ve sütun",
     "ModeRow": "Yalnızca satır",
     "ModeColumn": "Yalnızca sütun",
+    "StyleLabel": "Stil",
+    "StyleFill": "Dolgu",
+    "StyleLines": "Çizgiler",
+    "CellBorderLabel": "Hücre çerçevesi",
+    "CellBorderTip": "Etkin hücrenin çevresine vurgu renklerinde bir çizgi çizer.",
     "Opacity": ["Hafif", "Normal (Excel)", "Belirgin", "Çok belirgin"],
     "Color": ["Yeşil (Excel)", "Mavi", "Turkuaz", "Mor", "Pembe", "Kırmızı", "Turuncu", "Sarı"]
   },

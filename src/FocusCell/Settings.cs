@@ -6,6 +6,9 @@ namespace FocusCell
 {
     internal enum HighlightMode { Both = 0, Row = 1, Column = 2 }
 
+    /// <summary>Filled bands, or lines along the edges of the row and the column.</summary>
+    internal enum HighlightStyle { Fill = 0, Lines = 1 }
+
     /// <summary>User preferences, stored per user in HKCU so nothing is written into workbooks.</summary>
     internal static class Settings
     {
@@ -25,6 +28,9 @@ namespace FocusCell
         public static int EffectiveColumnColor => ColumnColor == SameAsRow ? Color : ColumnColor;
         public static byte Alpha { get; private set; } = DefaultAlpha;
         public static HighlightMode Mode { get; private set; } = HighlightMode.Both;
+        public static HighlightStyle Style { get; private set; } = HighlightStyle.Fill;
+        /// <summary>A line around the active cell, in the highlight colors.</summary>
+        public static bool CellBorder { get; private set; }
         /// <summary>Ctrl+Shift+Q toggles the highlight. Off by default so no Excel key is taken unasked.</summary>
         public static bool Shortcut { get; private set; }
         /// <summary>Install signed updates from GitHub Releases once a day. On by default.</summary>
@@ -43,6 +49,8 @@ namespace FocusCell
                 Alpha = (byte)(Read(key, nameof(Alpha), DefaultAlpha) & 0xFF);
                 int mode = Read(key, nameof(Mode), 0);
                 Mode = mode >= 0 && mode <= 2 ? (HighlightMode)mode : HighlightMode.Both;
+                Style = Read(key, nameof(Style), 0) == 1 ? HighlightStyle.Lines : HighlightStyle.Fill;
+                CellBorder = Read(key, nameof(CellBorder), 0) != 0;
                 Shortcut = Read(key, nameof(Shortcut), 0) != 0;
                 AutoUpdate = Read(key, nameof(AutoUpdate), 1) != 0;
                 if (key.GetValue(nameof(LastUpdateCheck)) is string last &&
@@ -56,6 +64,8 @@ namespace FocusCell
         public static void SetColumnColor(int rgb) { ColumnColor = rgb == SameAsRow ? SameAsRow : rgb & 0xFFFFFF; Write(nameof(ColumnColor), ColumnColor); }
         public static void SetAlpha(byte value) { Alpha = value; Write(nameof(Alpha), value); }
         public static void SetMode(HighlightMode value) { Mode = value; Write(nameof(Mode), (int)value); }
+        public static void SetStyle(HighlightStyle value) { Style = value; Write(nameof(Style), (int)value); }
+        public static void SetCellBorder(bool value) { CellBorder = value; Write(nameof(CellBorder), value ? 1 : 0); }
         public static void SetShortcut(bool value) { Shortcut = value; Write(nameof(Shortcut), value ? 1 : 0); }
         public static void SetAutoUpdate(bool value) { AutoUpdate = value; Write(nameof(AutoUpdate), value ? 1 : 0); }
 
@@ -73,6 +83,8 @@ namespace FocusCell
             SetColumnColor(SameAsRow);
             SetAlpha(DefaultAlpha);
             SetMode(HighlightMode.Both);
+            SetStyle(HighlightStyle.Fill);
+            SetCellBorder(false);
         }
 
         private static int Read(RegistryKey key, string name, int fallback) =>

@@ -22,6 +22,11 @@
     "ModeBoth": "Ligne et colonne",
     "ModeRow": "Ligne seulement",
     "ModeColumn": "Colonne seulement",
+    "StyleLabel": "Style",
+    "StyleFill": "Remplissage",
+    "StyleLines": "Lignes",
+    "CellBorderLabel": "Bordure de cellule",
+    "CellBorderTip": "Trace une ligne autour de la cellule active dans les couleurs de surbrillance.",
     "Opacity": [
       "Légère",
       "Normale (Excel)",
