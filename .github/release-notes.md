@@ -1,3 +1,5 @@
+**What's new:** clearer Turkish tooltips on the FocusCell tab.
+
 **FocusCell64.xll** — 64-bit Office (most installs) · **FocusCell32.xll** — 32-bit Office
 
 Not sure which one you need? Excel → File → Account → About Excel: the first line ends with "64-bit" or "32-bit".
@@ -5,6 +7,8 @@ Not sure which one you need? Excel → File → Account → About Excel: the fir
 Installation steps (Turkish and English) are in the [README](https://github.com/fidanci/focuscell#readme). File checksums are in `SHA256SUMS.txt`. The `.sig` files are the signatures that installed copies check before updating themselves; you do not need to download them.
 
 ---
+
+**Yenilikler:** FocusCell sekmesindeki Türkçe ipuçları daha anlaşılır hale getirildi.
 
 **FocusCell64.xll**: 64 bit Office için (kurulumların çoğu böyledir) · **FocusCell32.xll**: 32 bit Office için
 
