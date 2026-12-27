@@ -163,6 +163,19 @@
         "Darbojas 32 un 64 bitu Excel operētājsistēmā Windows. Saskarne seko Excel valodai 105 valodās, un viss kods ir atvērts."
       ]
     ],
+    "feat_nav": "Iespējas",
+    "feat_eyebrow": "Jaunums v1.1",
+    "feat_h": "Pielāgojiet sev.",
+    "feat_p": "Viss cilnē FocusCell, izslēgts, līdz to ieslēdzat, un tikpat ātrs.",
+    "feat": [
+      "Piešķiriet kolonnai savu krāsu, lai rinda un kolonna nekad nesaplūstu.",
+      "Plānas līnijas gar rindu un kolonnu aizpildījuma vietā. Šūnu krāsas paliek salasāmas.",
+      "Krāsains rāmis ap aktīvo šūnu, pamanāms vienā mirklī.",
+      "Izslēdziet izcēlumu vienā lapā vai visā darbgrāmatā. Saglabātie faili to atceras.",
+      "Atlasiet diapazonu, un visas tā rindas un kolonnas tiks izceltas.",
+      "Izcēlums parādās tikai tad, kad ir atvērts logs “Atrast un aizstāt”, tāpēc katrs rezultāts izceļas.",
+      "Tiek izcelts arī aktīvās šūnas kolonnas burts un rindas numurs."
+    ],
     "inst_h": "Instalēts divās minūtēs.",
     "steps": [
       [

@@ -163,6 +163,19 @@
     "Berfungsi di Excel 32 dan 64 bit di Windows. Antara muka mengikuti bahasa Excel dalam 105 bahasa, dan semua kodenya terbuka."
    ]
   ],
+  "feat_nav": "Ciri",
+  "feat_eyebrow": "Baharu dalam v1.1",
+  "feat_h": "Jadikan milik anda.",
+  "feat_p": "Semuanya dalam tab FocusCell, mati sehingga anda menghidupkannya, dan tetap sepantas itu.",
+  "feat": [
+    "Beri lajur warnanya sendiri supaya baris dan lajur tidak pernah bercampur.",
+    "Garisan nipis di sepanjang baris dan lajur sebagai ganti isian. Warna sel kekal boleh dibaca.",
+    "Bingkai berwarna di sekeliling sel aktif, mudah dilihat sepintas lalu.",
+    "Matikan serlahan pada satu helaian atau dalam seluruh buku kerja. Fail yang disimpan mengingatinya.",
+    "Pilih julat dan setiap baris dan lajur di dalamnya diserlahkan.",
+    "Serlahan hanya muncul semasa Cari dan Ganti dibuka, jadi setiap hasil menonjol.",
+    "Huruf lajur dan nombor baris sel aktif turut diserlahkan."
+  ],
   "inst_h": "Dipasang dalam dua minit.",
   "steps": [
    [

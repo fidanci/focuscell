@@ -163,6 +163,19 @@
         "Ọ na-arụ ọrụ na Excel bit 32 na 64 na Windows. Ihu ya na-agbaso asụsụ Excel n'asụsụ 105, koodu niile mepere emepe."
       ]
     ],
+    "feat_nav": "Njirimara",
+    "feat_eyebrow": "Ọhụrụ na v1.1",
+    "feat_h": "Mee ka ọ bụrụ nke gị.",
+    "feat_p": "Ha niile dị na taabụ FocusCell, gbanyụọ ruo mgbe ị gbanyere ha, ma dịkwa ọsọ otu ahụ.",
+    "feat": [
+      "Nye kọlụm agba nke ya, ka ahịrị na kọlụm ghara ijikọta ọnụ.",
+      "Ahịrị dị gịrịgịrị n'akụkụ ahịrị na kọlụm kama mmejupụta. A ka na-agụ agba sel.",
+      "Fremu nwere agba gburugburu sel na-arụ ọrụ, dị mfe ịhụ ozugbo.",
+      "Gbanyụọ nkọwapụta n'otu mpempe akwụkwọ ma ọ bụ n'akwụkwọ ọrụ dum. Faịlụ echekwara na-echeta ya.",
+      "Họrọ oke, ahịrị na kọlụm ọ bụla dị n'ime ya ga-apụta ìhè.",
+      "Nkọwapụta na-apụta naanị mgbe Chọta ma Dochie meghere, ka nsonaazụ ọ bụla pụta ìhè.",
+      "Mkpụrụedemede kọlụm na nọmba ahịrị nke sel na-arụ ọrụ na-apụtakwa ìhè."
+    ],
     "inst_h": "Awụnyere ya na nkeji abụọ.",
     "steps": [
       [

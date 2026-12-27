@@ -163,6 +163,19 @@
         "Punon në Excel 32 dhe 64 bit në Windows. Ndërfaqja ndjek gjuhën e Excel në 105 gjuhë dhe i gjithë kodi është i hapur."
       ]
     ],
+    "feat_nav": "Veçoritë",
+    "feat_eyebrow": "E re në v1.1",
+    "feat_h": "Bëje sipas teje.",
+    "feat_p": "Të gjitha në skedën FocusCell, të çaktivizuara derisa t'i aktivizosh, dhe po aq të shpejta.",
+    "feat": [
+      "Jepi kolonës ngjyrën e vet, që rreshti dhe kolona të mos përzihen kurrë.",
+      "Vija të holla përgjatë rreshtit dhe kolonës në vend të mbushjes. Ngjyrat e qelizave mbeten të lexueshme.",
+      "Një kornizë me ngjyrë rreth qelizës aktive, e dukshme me një shikim.",
+      "Çaktivizo theksimin në një fletë ose në një libër pune të tërë. Skedarët e ruajtur e mbajnë mend.",
+      "Përzgjidh një gamë dhe çdo rresht e kolonë e saj theksohet.",
+      "Theksimi shfaqet vetëm kur Gjej dhe zëvendëso është i hapur, kështu çdo rezultat dallohet.",
+      "Theksohen edhe shkronja e kolonës dhe numri i rreshtit të qelizës aktive."
+    ],
     "inst_h": "Instaluar për dy minuta.",
     "steps": [
       [

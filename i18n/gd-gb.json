@@ -163,6 +163,19 @@
     "Obraichidh e ann an Excel 32 is 64-biod air Windows. Leanaidh an eadar-aghaidh cànan Excel ann an 105 cànain, agus tha an còd gu lèir fosgailte."
    ]
   ],
+  "feat_nav": "Feartan",
+  "feat_eyebrow": "Ùr ann an v1.1",
+  "feat_h": "Dèan e mar a thogras tu.",
+  "feat_p": "Iad uile air an taba FocusCell, dheth gus an cuir thu air iad, agus a cheart cho luath.",
+  "feat": [
+    "Thoir a dhath fhèin dhan cholbh, airson 's nach tèid an sreath 's an colbh am measg a chèile.",
+    "Loidhnichean tana ri taobh an t-sreatha 's a' chuilbh an àite lìonaidh. Gabhaidh dathan nan ceallan an leughadh fhathast.",
+    "Frèam dathte timcheall air a' chealla ghnìomhach, furasta fhaicinn sa bhad.",
+    "Cuir an soillseachadh dheth air aon duilleag no ann an leabhar-obrach slàn. Cuimhnichidh faidhlichean a chaidh a shàbhaladh air.",
+    "Tagh raon is thèid gach sreath is colbh ann a shoillseachadh.",
+    "Chan fhaicear an soillseachadh ach fhad 's a tha Lorg is cuir na àite fosgailte, mar sin seasaidh gach toradh a-mach.",
+    "Thèid litir a' chuilbh is àireamh an t-sreatha aig a' chealla ghnìomhach a shoillseachadh cuideachd."
+  ],
   "inst_h": "Stàlaichte ann an dà mhionaid.",
   "steps": [
    [

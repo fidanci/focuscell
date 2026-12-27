@@ -163,6 +163,19 @@
         "Funcziunescha en Excel da 32 e 64 bit sin Windows. L'interfatscha suonda la lingua dad Excel en 105 linguas, e tut il code è avert."
       ]
     ],
+    "feat_nav": "Funcziuns",
+    "feat_eyebrow": "Nov en la v1.1",
+    "feat_h": "Fa da quai tes.",
+    "feat_p": "Tut en il register FocusCell, deactivà fin che ti l'activeschas, e tuttina spert.",
+    "feat": [
+      "Dà a la colonna in'atgna colur, uschia che lingia e colonna na sa maschadan mai.",
+      "Lingias finas lung la lingia e la colonna empè d'emplenir. Las colurs da las cellas restan legiblas.",
+      "In rom colurà enturn la cella activa, facil da vesair cun in sguard.",
+      "Deactivescha l'accentuaziun sin in fegl u en ina entira carnet da lavur. Datotecas memorisadas sa regordan.",
+      "Tscherna ina zona e mintga lingia e colonna en quella vegn accentuada.",
+      "L'accentuaziun cumpara mo durant che Tschertgar e remplazzar è avert, uschia che mintga resultat dat en egl.",
+      "La letra da la colonna ed il numer da la lingia da la cella activa vegnan er accentuads."
+    ],
     "inst_h": "Installà en duas minutas.",
     "steps": [
       [

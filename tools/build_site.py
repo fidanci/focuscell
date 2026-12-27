@@ -17,6 +17,43 @@ RTL = {'ar', 'he', 'fa', 'ur', 'ps', 'prs', 'ug', 'sd'}
 SW = ['47,210,122', '59,130,246', '245,158,11', '236,72,153', '139,92,246']
 HEX = ['#2fd27a', '#3b82f6', '#f59e0b', '#ec4899', '#8b5cf6']
 IDS = ['karsilastirma', 'neden', 'kurulum', 'sss']
+FEAT_ID = 'ozellikler'  # sits in the menu after 'neden'
+
+# The features section: one card per option, titled with the option's own name on the ribbon (so it
+# reads exactly as in Excel), with a small drawing of a sheet that shows what the option does.
+# Drawing units: a 14-wide row-number column, a 12-high column-letter row, then 6 x 4 cells of 21.
+FEATURES = ['column', 'lines', 'border', 'off', 'selection', 'search', 'headings']
+
+
+def ribbon_title(kind, r):
+    return {'column': r['ColumnColorLabel'], 'lines': f"{r['StyleLabel']}: {r['StyleLines']}",
+            'border': r['CellBorderLabel'], 'off': r['SheetOffLabel'], 'selection': r['SelectionLabel'],
+            'search': r['SearchOnlyLabel'], 'headings': r['HeadingsLabel']}[kind]
+
+
+def drawing(kind):
+    cw, x0, y0 = 21, 14, 12
+    cx, cy, w, h = x0 + 2 * cw, y0 + cw, cw, cw  # the active cell, C2
+    if kind == 'selection':
+        w = h = 2 * cw
+    s = ['<rect class="bg" width="140" height="96"/>', f'<rect class="hd" width="140" height="{y0}"/>', f'<rect class="hd" width="{x0}" height="96"/>']
+    if kind == 'headings':
+        s += [f'<rect class="hh" x="{cx}" width="{w}" height="{y0}"/>', f'<rect class="hh" y="{cy}" width="{x0}" height="{h}"/>']
+    if kind in ('column', 'border', 'selection', 'search', 'headings'):
+        s += [f'<rect class="b" x="{x0}" y="{cy}" width="{140 - x0}" height="{h}"/>',
+              f'<rect class="{"b2" if kind == "column" else "b"}" x="{cx}" y="{y0}" width="{w}" height="{96 - y0}"/>']
+    s += [f'<path class="gl" d="{"".join(f"M{x0 + i * cw} 0V96" for i in range(6))}{"".join(f"M0 {y0 + j * cw}H140" for j in range(4))}"/>']
+    s += [f'<text class="t" x="{x0 + i * cw + cw / 2}" y="9">{"ABCDEF"[i]}</text>' for i in range(6)]
+    s += [f'<text class="t" x="7" y="{y0 + j * cw + 13.5}">{j + 1}</text>' for j in range(4)]
+    if kind == 'lines':
+        s += [f'<path class="ln" d="M{x0} {cy}H140M{x0} {cy + h}H140M{cx} {y0}V96M{cx + w} {y0}V96"/>']
+    s += [f'<rect class="{"bd" if kind == "border" else "sel"}" x="{cx}" y="{cy}" width="{w}" height="{h}"/>']
+    if kind == 'off':  # the highlight switch, turned off
+        s += ['<rect class="sw0" x="98" y="64" width="34" height="20" rx="10"/><circle class="sw1" cx="108" cy="74" r="7"/>']
+    if kind == 'search':  # the Find and Replace dialog
+        s += ['<rect class="dl" x="84" y="56" width="50" height="34" rx="3"/><rect class="dlt" x="84" y="56" width="50" height="8" rx="3"/>',
+              '<rect class="dli" x="89" y="70" width="40" height="8" rx="1.5"/><circle class="mg" cx="94" cy="74" r="2"/><path class="mg" d="M95.5 75.5l2 2"/>']
+    return f'<svg viewBox="0 0 140 96" aria-hidden="true" focusable="false">{"".join(s)}</svg>'
 # month, region, product, units, price, sales, target, actual %
 ROWS = [(0, 'north', 'notebook', 1240, 18.5, 22940, 21000, 109), (0, 'west', 'pen', 3120, 6.25, 19500, 20000, 98),
         (1, 'south', 'folder', 860, 24, 20640, 19500, 106), (1, 'central', 'notebook', 1410, 18.5, 26085, 24000, 109),
@@ -134,7 +171,10 @@ def picker(code, t, slug, langs, slug_of):
 def body(code, t, slug, langs, slug_of):
     prefix = '../' if slug else ''
     n = t['num']
-    nav = ''.join(f'<a href="#{i}">{E(x)}</a>' for i, x in zip(IDS, t['nav']))
+    items = list(zip(IDS, t['nav']))
+    items.insert(IDS.index('neden') + 1, (FEAT_ID, t['feat_nav']))
+    nav = ''.join(f'<a href="#{i}">{E(x)}</a>' for i, x in items)
+    feats = ''.join(f'<div class="fcard">{drawing(k)}<h3>{E(ribbon_title(k, t["_ribbon"]))}</h3><p>{E(d)}</p></div>' for k, d in zip(FEATURES, t['feat']))
     sw = ''.join(f'<button type="button" class="sw" data-v="{v}" aria-label="{E(x)}" aria-pressed="{str(i == 0).lower()}" style="background:{h}"></button>' for i, (v, x, h) in enumerate(zip(SW, t['colors'], HEX)))
     ops = ''.join(f'<button type="button" class="seg" data-g="op" data-v="{i}" aria-pressed="{str(i == 1).lower()}">{E(o)}</button>' for i, o in enumerate(t['ops']))
     modes = ''.join(f'<button type="button" class="seg" data-g="mode" data-v="{v}" aria-pressed="{str(i == 0).lower()}">{E(m)}</button>' for i, (v, m) in enumerate(zip(['both', 'row', 'col'], t['modes'])))
@@ -201,6 +241,13 @@ def body(code, t, slug, langs, slug_of):
 
 <section id="neden" class="wrap why">{why}</section>
 
+<section id="{FEAT_ID}" class="wrap feats">
+  <p class="eyebrow">{E(t['feat_eyebrow'])}</p>
+  <h2>{E(t['feat_h'])}</h2>
+  <p class="sub">{E(t['feat_p'])}</p>
+  <div class="fgrid">{feats}</div>
+</section>
+
 <section id="kurulum" class="wrap install">
   <h2>{E(t['inst_h'])}</h2>
   <div style="position:relative"><div class="steps-line" aria-hidden="true"></div><ol class="steps">{steps}</ol></div>
@@ -256,6 +303,7 @@ def build(master, tables, langs):
     for l in langs:
         code = l['code']
         t = merged(m, tables[code]['site'])
+        t['_ribbon'] = merged(master['addin'], tables[code].get('addin'))
         slug = slug_of[code]
         out = DOCS / slug / 'index.html' if slug else DOCS / 'index.html'
         out.parent.mkdir(parents=True, exist_ok=True)

@@ -163,6 +163,19 @@
         "Hufanya kazi kwenye Excel ya biti 32 na 64 katika Windows. Kiolesura hufuata lugha ya Excel katika lugha 105, na msimbo wote ni huria."
       ]
     ],
+    "feat_nav": "Vipengele",
+    "feat_eyebrow": "Mpya katika v1.1",
+    "feat_h": "Ifanye iwe yako.",
+    "feat_p": "Vyote viko kwenye kichupo cha FocusCell, vimezimwa hadi uviwashe, na kwa kasi ileile.",
+    "feat": [
+      "Ipe safu wima rangi yake, ili safu mlalo na safu wima zisichanganyike kamwe.",
+      "Mistari myembamba kando ya safu mlalo na safu wima badala ya kujaza. Rangi za visanduku zinabaki kusomeka.",
+      "Fremu ya rangi kuzunguka kisanduku amilifu, rahisi kuiona kwa mtazamo mmoja.",
+      "Zima kuangazia kwenye laha moja au katika kitabu chote cha kazi. Faili zilizohifadhiwa hukumbuka.",
+      "Chagua masafa na kila safu mlalo na safu wima ndani yake itaangaziwa.",
+      "Kuangazia huonekana tu wakati Tafuta na Ubadilishe imefunguliwa, hivyo kila tokeo hujitokeza.",
+      "Herufi ya safu wima na namba ya safu mlalo ya kisanduku amilifu pia huangaziwa."
+    ],
     "inst_h": "Imesakinishwa kwa dakika mbili.",
     "steps": [
       [

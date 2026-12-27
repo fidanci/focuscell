@@ -163,6 +163,19 @@
         "Radi u 32-bitnom i 64-bitnom Excelu u sustavu Windows. Sučelje prati jezik Excela na 105 jezika, a sav je kod otvoren."
       ]
     ],
+    "feat_nav": "Značajke",
+    "feat_eyebrow": "Novo u v1.1",
+    "feat_h": "Prilagodite ga sebi.",
+    "feat_p": "Sve je na kartici FocusCell, isključeno dok ga ne uključite, i jednako brzo.",
+    "feat": [
+      "Dajte stupcu vlastitu boju, da se redak i stupac nikad ne stapaju.",
+      "Tanke crte uz redak i stupac umjesto ispune. Boje ćelija ostaju čitljive.",
+      "Obojeni okvir oko aktivne ćelije, uočljiv na prvi pogled.",
+      "Isključite isticanje na jednom listu ili u cijeloj radnoj knjizi. Spremljene datoteke to pamte.",
+      "Odaberite raspon i svaki redak i stupac u njemu bit će istaknut.",
+      "Isticanje se prikazuje samo dok je otvoreno Traženje i zamjena, pa se svaki rezultat ističe.",
+      "Slovo stupca i broj retka aktivne ćelije također se ističu."
+    ],
     "inst_h": "Instalirano za dvije minute.",
     "steps": [
       [

@@ -163,6 +163,19 @@
         "Leeft an 32- a 64-Bit-Excel ënner Windows. D'Interface follegt der Excel-Sprooch an 105 Sproochen, an de ganze Code ass oppen."
       ]
     ],
+    "feat_nav": "Funktiounen",
+    "feat_eyebrow": "Nei an der v1.1",
+    "feat_h": "Maacht et no Ärem Goût.",
+    "feat_p": "Alles um Tab FocusCell, aus, bis Dir et uschalt, an esou séier wéi ëmmer.",
+    "feat": [
+      "Gitt der Kolonn eng eegen Faarf, sou datt Zeil a Kolonn ni verschwammen.",
+      "Dënn Linnen laanscht d'Zeil an d'Kolonn amplaz vun enger Fëllung. D'Zellfaarwe bleiwe liesbar.",
+      "E faarwege Rahmen ëm déi aktiv Zell, op ee Bléck ze gesinn.",
+      "Schalt d'Markéierung op engem Blat oder an engem ganze Classeur aus. Gespäichert Fichieren erënnere sech drun.",
+      "Markéiert e Beräich an all seng Zeilen a Kolonne ginn ervirgehuewen.",
+      "D'Markéierung erschéngt just, soulaang „Sichen an Ersetzen“ op ass, sou fält all Treffer op.",
+      "De Kolonnebuschtaf an d'Zeilennummer vun der aktiver Zell ginn och markéiert."
+    ],
     "inst_h": "An zwou Minutten installéiert.",
     "steps": [
       [

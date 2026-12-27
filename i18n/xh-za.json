@@ -163,6 +163,19 @@
         "Isebenza kwi-Excel ye-32 ne-64-bit kwi-Windows. Ujongano lulandela ulwimi lwe-Excel ngeelwimi ezili-105, kwaye yonke ikhowudi ivulekile."
       ]
     ],
+    "feat_nav": "Iimpawu",
+    "feat_eyebrow": "Okutsha kwi-v1.1",
+    "feat_h": "Yenze ibe yeyakho.",
+    "feat_p": "Zonke zikwithebhu ye-FocusCell, zicinyiwe de uzivule, kwaye zikhawuleza ngokufanayo.",
+    "feat": [
+      "Nika ikholamu umbala wayo, ukuze umqolo nekholamu zingaze zixubane.",
+      "Imigca emincinci ecaleni komqolo nekholamu endaweni yokuzalisa. Imibala yeeseli ihlala ifundeka.",
+      "Isakhelo esinombala esijikeleze iseli esebenzayo, esibonakala ngoko nangoko.",
+      "Cima ukuqaqambisa kwiphepha elinye okanye kwincwadi yonke yokusebenza. Iifayile ezigciniweyo ziyakhumbula.",
+      "Khetha uluhlu kwaye wonke umqolo nekholamu kulo ziyaqaqanjiswa.",
+      "Ukuqaqambisa kubonakala kuphela xa uFumana kwaye Utshintshe evuliwe, ngoko isiphumo ngasinye siyagqama.",
+      "Unobumba wekholamu nenombolo yomqolo weseli esebenzayo nazo ziyaqaqanjiswa."
+    ],
     "inst_h": "Ifakwe kwimizuzu emibini.",
     "steps": [
       [

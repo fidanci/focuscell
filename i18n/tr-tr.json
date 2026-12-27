@@ -86,6 +86,19 @@
       ["1×", "Kurun ve unutun", "Excel açılınca başlar, kapanınca kapanır. Yeni sürümler, dijital imzası doğrulandıktan sonra kendiliğinden kurulur."],
       ["2007", "'den 365'e her Excel", "Windows'ta 32 ve 64 bit Excel'de çalışır. Arayüz 105 dilde Excel'in diline uyar; kodun tamamı açık."]
     ],
+    "feat_nav": "Özellikler",
+    "feat_eyebrow": "v1.1 ile yeni",
+    "feat_h": "Tam size göre.",
+    "feat_p": "Hepsi FocusCell sekmesinde, siz açana kadar kapalı ve vurgu yine aynı hızda.",
+    "feat": [
+      "Sütuna ayrı bir renk verin; satır ve sütun birbirine karışmasın.",
+      "Dolgu yerine satırın ve sütunun kenarlarında ince çizgiler. Hücre renkleri okunur kalır.",
+      "Etkin hücrenin çevresinde ilk bakışta fark edilen renkli bir çerçeve.",
+      "Vurguyu tek bir sayfada ya da bütün çalışma kitabında kapatın. Kayıtlı dosyalar bunu hatırlar.",
+      "Bir aralık seçin; içindeki bütün satırlar ve sütunlar vurgulansın.",
+      "Vurgu yalnızca Bul ve Değiştir açıkken görünür; bulunan her hücre hemen göze çarpar.",
+      "Etkin hücrenin sütun harfi ve satır numarası da vurgulanır."
+    ],
     "inst_h": "İki dakikada kurulur.",
     "steps": [
       ["İndirin", "64 bit Office için FocusCell64.xll, 32 bit için FocusCell32.xll."],

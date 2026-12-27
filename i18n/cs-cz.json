@@ -163,6 +163,19 @@
         "Funguje ve 32bitovém i 64bitovém Excelu ve Windows. Rozhraní se řídí jazykem Excelu ve 105 jazycích a celý kód je otevřený."
       ]
     ],
+    "feat_nav": "Funkce",
+    "feat_eyebrow": "Novinky ve v1.1",
+    "feat_h": "Přizpůsobte si ho.",
+    "feat_p": "Vše najdete na kartě FocusCell, je vypnuté, dokud ho nezapnete, a je stejně rychlé.",
+    "feat": [
+      "Dejte sloupci vlastní barvu, aby řádek a sloupec nikdy nesplývaly.",
+      "Tenké čáry podél řádku a sloupce místo výplně. Barvy buněk zůstanou čitelné.",
+      "Barevný rámeček kolem aktivní buňky, viditelný na první pohled.",
+      "Vypněte zvýraznění na jednom listu nebo v celém sešitu. Uložené soubory si to pamatují.",
+      "Vyberte oblast a zvýrazní se všechny její řádky a sloupce.",
+      "Zvýraznění se zobrazí jen při otevřeném dialogu Najít a nahradit, takže každá shoda vynikne.",
+      "Zvýrazní se také písmeno sloupce a číslo řádku aktivní buňky."
+    ],
     "inst_h": "Instalace za dvě minuty.",
     "steps": [
       [

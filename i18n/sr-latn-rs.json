@@ -163,6 +163,19 @@
         "Radi u 32-bitnom i 64-bitnom Excelu na Windowsu. Interfejs prati jezik Excela na 105 jezika, a sav kod je otvoren."
       ]
     ],
+    "feat_nav": "Mogućnosti",
+    "feat_eyebrow": "Novo u v1.1",
+    "feat_h": "Prilagodite ga sebi.",
+    "feat_p": "Sve je na kartici FocusCell, isključeno dok ga ne uključite, i jednako brzo.",
+    "feat": [
+      "Dajte koloni sopstvenu boju, da se red i kolona nikad ne stapaju.",
+      "Tanke linije duž reda i kolone umesto popune. Boje ćelija ostaju čitljive.",
+      "Obojeni okvir oko aktivne ćelije, uočljiv na prvi pogled.",
+      "Isključite isticanje na jednom listu ili u celoj radnoj svesci. Sačuvane datoteke to pamte.",
+      "Izaberite opseg i svaki red i kolona u njemu biće istaknuti.",
+      "Isticanje se prikazuje samo dok je otvoreno Pronađi i zameni, pa se svaki rezultat ističe.",
+      "Slovo kolone i broj reda aktivne ćelije takođe se ističu."
+    ],
     "inst_h": "Instalirano za dva minuta.",
     "steps": [
       [

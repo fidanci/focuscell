@@ -163,6 +163,19 @@
         "Funciona en Excel de 32 y 64 bits en Windows. La interfaz sigue el idioma de Excel en 105 idiomas, y todo el código es abierto."
       ]
     ],
+    "feat_nav": "Funciones",
+    "feat_eyebrow": "Novedades de la v1.1",
+    "feat_h": "Hazlo tuyo.",
+    "feat_p": "Todo en la pestaña FocusCell, desactivado hasta que lo actives, e igual de rápido.",
+    "feat": [
+      "Dale a la columna su propio color para que fila y columna nunca se confundan.",
+      "Líneas finas en los bordes de la fila y la columna en lugar de relleno. Los colores de las celdas se siguen leyendo.",
+      "Un marco de color alrededor de la celda activa, fácil de ver de un vistazo.",
+      "Desactiva el resaltado en una hoja o en todo un libro. Los archivos guardados lo recuerdan.",
+      "Selecciona un rango y se resaltan todas sus filas y columnas.",
+      "El resaltado solo aparece mientras Buscar y reemplazar está abierto, así cada coincidencia destaca.",
+      "También se resaltan la letra de columna y el número de fila de la celda activa."
+    ],
     "inst_h": "Se instala en dos minutos.",
     "steps": [
       [

@@ -163,6 +163,19 @@
         "Windows’dagi 32 va 64 bitli Excel’da ishlaydi. Interfeys 105 tilda Excel tiliga moslashadi, barcha kod ochiq."
       ]
     ],
+    "feat_nav": "Imkoniyatlar",
+    "feat_eyebrow": "v1.1 da yangi",
+    "feat_h": "Oʻzingizga moslang.",
+    "feat_p": "Hammasi FocusCell varagʻida, siz yoqmaguningizcha oʻchiq va avvalgidek tez.",
+    "feat": [
+      "Satr va ustun hech qachon aralashib ketmasligi uchun ustunga oʻz rangini bering.",
+      "Toʻldirish oʻrniga satr va ustun chetlarida ingichka chiziqlar. Kataklar rangi oʻqiladi.",
+      "Faol katak atrofida bir qarashda koʻrinadigan rangli ramka.",
+      "Ajratishni bitta varaqda yoki butun ish kitobida oʻchiring. Saqlangan fayllar buni eslab qoladi.",
+      "Diapazonni tanlang, uning barcha satr va ustunlari ajratiladi.",
+      "Ajratish faqat Topish va almashtirish ochiq boʻlganda koʻrinadi, shuning uchun har bir natija koʻzga tashlanadi.",
+      "Faol katakning ustun harfi va satr raqami ham ajratiladi."
+    ],
     "inst_h": "Ikki daqiqada o‘rnatiladi.",
     "steps": [
       [

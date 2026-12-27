@@ -163,6 +163,19 @@
         "Ka mahi i Excel 32 me 64-moka i runga Windows. Ka whai te atanga i te reo o Excel i ngā reo 105, ā, he tuwhera te waehere katoa."
       ]
     ],
+    "feat_nav": "Ngā āhuatanga",
+    "feat_eyebrow": "Hou i te v1.1",
+    "feat_h": "Whakaritea kia rite ki a koe.",
+    "feat_p": "Kei te ripa FocusCell katoa, kua weto kia whakakā rā anō e koe, ā, he tere tonu.",
+    "feat": [
+      "Hoatu he tae motuhake ki te tīwae, kia kaua e whakaranu te rārangi me te tīwae.",
+      "He rārangi kikokore i ngā tapa o te rārangi me te tīwae hei utu mō te whakakī. Ka pānuitia tonutia ngā tae o ngā pūtau.",
+      "He anga tae huri noa i te pūtau hohe, he māmā te kite i te titiro tuatahi.",
+      "Whakawetohia te miramira i tētahi rau, i tētahi pukamahi katoa rānei. Ka maumahara ngā kōnae kua tiakina.",
+      "Tīpakohia tētahi awhe, ā, ka miramira ia rārangi me ia tīwae o roto.",
+      "Ka puta te miramira ina tuwhera a Kimihia me te Whakakapi anake, nā reira ka kitea ia hua.",
+      "Ka miramira anō te reta tīwae me te nama rārangi o te pūtau hohe."
+    ],
     "inst_h": "Ka tāutahia i roto i ngā meneti e rua.",
     "steps": [
       [

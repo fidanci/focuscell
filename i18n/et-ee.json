@@ -163,6 +163,19 @@
         "Töötab Windowsi 32- ja 64-bitises Excelis. Liides järgib Exceli keelt 105 keeles ning kogu kood on avatud."
       ]
     ],
+    "feat_nav": "Funktsioonid",
+    "feat_eyebrow": "Uus versioonis v1.1",
+    "feat_h": "Tehke see enda omaks.",
+    "feat_p": "Kõik on vahekaardil FocusCell, välja lülitatud, kuni need sisse lülitate, ja sama kiired.",
+    "feat": [
+      "Andke veerule oma värv, et rida ja veerg kunagi kokku ei sulaks.",
+      "Täite asemel õhukesed jooned rea ja veeru servades. Lahtrite värvid jäävad loetavaks.",
+      "Aktiivse lahtri ümber värviline raam, mis torkab kohe silma.",
+      "Lülitage esiletõst välja ühel lehel või terves töövihikus. Salvestatud failid jätavad selle meelde.",
+      "Valige vahemik ja kõik selle read ja veerud tõstetakse esile.",
+      "Esiletõst ilmub ainult siis, kui Otsing ja asendus on avatud, nii et iga vaste paistab silma.",
+      "Esile tõstetakse ka aktiivse lahtri veerutäht ja reanumber."
+    ],
     "inst_h": "Paigaldatud kahe minutiga.",
     "steps": [
       [

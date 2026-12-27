@@ -163,6 +163,19 @@
         "Chạy trên Excel 32 và 64 bit trong Windows. Giao diện theo ngôn ngữ của Excel với 105 ngôn ngữ, toàn bộ mã nguồn công khai."
       ]
     ],
+    "feat_nav": "Tính năng",
+    "feat_eyebrow": "Mới trong v1.1",
+    "feat_h": "Theo cách của bạn.",
+    "feat_p": "Tất cả nằm trên tab FocusCell, tắt cho đến khi bạn bật, và vẫn nhanh như vậy.",
+    "feat": [
+      "Đặt màu riêng cho cột để hàng và cột không bao giờ lẫn vào nhau.",
+      "Đường mảnh dọc theo hàng và cột thay cho tô màu. Màu của ô vẫn dễ đọc.",
+      "Khung màu quanh ô hiện hoạt, nhìn là thấy ngay.",
+      "Tắt tô sáng trên một trang tính hoặc cả sổ làm việc. Tệp đã lưu sẽ nhớ thiết lập này.",
+      "Chọn một phạm vi và mọi hàng, cột trong đó đều được tô sáng.",
+      "Tô sáng chỉ xuất hiện khi Tìm và Thay thế đang mở, nên mỗi kết quả đều nổi bật.",
+      "Chữ cái cột và số hàng của ô hiện hoạt cũng được tô sáng."
+    ],
     "inst_h": "Cài đặt trong hai phút.",
     "steps": [
       [

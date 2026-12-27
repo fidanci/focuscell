@@ -163,6 +163,19 @@
         "Verkar i 32- og 64-bits Excel på Windows. Grensesnittet følgjer språket i Excel på 105 språk, og all koden er open."
       ]
     ],
+    "feat_nav": "Funksjonar",
+    "feat_eyebrow": "Nytt i v1.1",
+    "feat_h": "Gjer det til ditt.",
+    "feat_p": "Alt på fana FocusCell, av til du slår det på, og like raskt.",
+    "feat": [
+      "Gje kolonnen sin eigen farge, så rada og kolonnen aldri flyt saman.",
+      "Tynne linjer langs rada og kolonnen i staden for fyll. Cellefargane er framleis lesbare.",
+      "Ei farga ramme rundt den aktive cella, lett å sjå med eitt blikk.",
+      "Slå av uthevinga på eitt ark eller i ei heil arbeidsbok. Lagra filer hugsar det.",
+      "Merk eit område, og alle radene og kolonnane i det blir utheva.",
+      "Uthevinga blir vist berre medan Søk og erstatt er open, så kvart treff skil seg ut.",
+      "Kolonnebokstaven og radnummeret til den aktive cella blir òg utheva."
+    ],
     "inst_h": "Installert på to minutt.",
     "steps": [
       [

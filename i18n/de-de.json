@@ -163,6 +163,19 @@
         "Funktioniert in 32- und 64-Bit-Excel unter Windows. Die Oberfläche folgt der Sprache von Excel in 105 Sprachen, und der gesamte Code ist offen."
       ]
     ],
+    "feat_nav": "Funktionen",
+    "feat_eyebrow": "Neu in v1.1",
+    "feat_h": "Ganz nach Ihrem Geschmack.",
+    "feat_p": "Alles auf der Registerkarte FocusCell, aus, bis Sie es einschalten, und genauso schnell.",
+    "feat": [
+      "Geben Sie der Spalte eine eigene Farbe, damit Zeile und Spalte nie verschwimmen.",
+      "Dünne Linien an Zeile und Spalte statt einer Füllung. Die Zellfarben bleiben lesbar.",
+      "Ein farbiger Rahmen um die aktive Zelle, auf einen Blick zu erkennen.",
+      "Schalten Sie die Hervorhebung auf einem Blatt oder in einer ganzen Arbeitsmappe aus. Gespeicherte Dateien merken sich das.",
+      "Markieren Sie einen Bereich, und alle seine Zeilen und Spalten werden hervorgehoben.",
+      "Die Hervorhebung erscheint nur, solange „Suchen und Ersetzen“ geöffnet ist, sodass jeder Treffer ins Auge fällt.",
+      "Auch der Spaltenbuchstabe und die Zeilennummer der aktiven Zelle werden hervorgehoben."
+    ],
     "inst_h": "In zwei Minuten installiert.",
     "steps": [
       [

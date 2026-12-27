@@ -163,6 +163,19 @@
         "Veikia 32 ir 64 bitų „Excel“ sistemoje „Windows“. Sąsaja seka „Excel“ kalbą 105 kalbomis, o visas kodas atviras."
       ]
     ],
+    "feat_nav": "Funkcijos",
+    "feat_eyebrow": "Nauja v1.1 versijoje",
+    "feat_h": "Pritaikykite sau.",
+    "feat_p": "Visa tai skirtuke FocusCell, išjungta, kol įjungsite, ir taip pat greita.",
+    "feat": [
+      "Suteikite stulpeliui savo spalvą, kad eilutė ir stulpelis niekada nesusilietų.",
+      "Plonos linijos eilutės ir stulpelio kraštuose vietoj užpildo. Langelių spalvos lieka įskaitomos.",
+      "Spalvotas rėmelis aplink aktyvųjį langelį, matomas iš pirmo žvilgsnio.",
+      "Išjunkite paryškinimą viename lape arba visoje darbaknygėje. Įrašyti failai tai įsimena.",
+      "Pažymėkite diapazoną ir visos jo eilutės bei stulpeliai bus paryškinti.",
+      "Paryškinimas rodomas tik tada, kai atidarytas langas „Ieškoti ir pakeisti“, todėl kiekvienas rezultatas išsiskiria.",
+      "Paryškinami ir aktyviojo langelio stulpelio raidė bei eilutės numeris."
+    ],
     "inst_h": "Įdiegta per dvi minutes.",
     "steps": [
       [

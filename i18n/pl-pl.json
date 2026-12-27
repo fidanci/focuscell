@@ -163,6 +163,19 @@
         "Działa w 32- i 64-bitowym Excelu w systemie Windows. Interfejs dopasowuje się do języka Excela w 105 językach, a cały kod jest otwarty."
       ]
     ],
+    "feat_nav": "Funkcje",
+    "feat_eyebrow": "Nowość w v1.1",
+    "feat_h": "Dopasuj do siebie.",
+    "feat_p": "Wszystko na karcie FocusCell, wyłączone, dopóki nie włączysz, i tak samo szybkie.",
+    "feat": [
+      "Nadaj kolumnie własny kolor, aby wiersz i kolumna nigdy się nie zlewały.",
+      "Cienkie linie wzdłuż wiersza i kolumny zamiast wypełnienia. Kolory komórek pozostają czytelne.",
+      "Kolorowa ramka wokół aktywnej komórki, widoczna na pierwszy rzut oka.",
+      "Wyłącz wyróżnienie w jednym arkuszu lub w całym skoroszycie. Zapisane pliki to zapamiętują.",
+      "Zaznacz zakres, a wszystkie jego wiersze i kolumny zostaną wyróżnione.",
+      "Wyróżnienie pojawia się tylko wtedy, gdy okno Znajdowanie i zamienianie jest otwarte, więc każdy wynik się wyróżnia.",
+      "Wyróżniane są też litera kolumny i numer wiersza aktywnej komórki."
+    ],
     "inst_h": "Instalacja w dwie minuty.",
     "steps": [
       [

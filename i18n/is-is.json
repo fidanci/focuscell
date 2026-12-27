@@ -163,6 +163,19 @@
         "Virkar í 32 og 64 bita Excel í Windows. Viðmótið fylgir tungumáli Excel á 105 tungumálum og allur kóðinn er opinn."
       ]
     ],
+    "feat_nav": "Eiginleikar",
+    "feat_eyebrow": "Nýtt í v1.1",
+    "feat_h": "Gerðu það að þínu.",
+    "feat_p": "Allt á flipanum FocusCell, slökkt þar til þú kveikir á því, og jafnhratt.",
+    "feat": [
+      "Gefðu dálkinum sinn eigin lit svo lína og dálkur renni aldrei saman.",
+      "Grannar línur meðfram línunni og dálkinum í stað fyllingar. Litir hólfanna haldast læsilegir.",
+      "Litaður rammi utan um virka hólfið sem sést strax.",
+      "Slökktu á áherslunni á einni síðu eða í heilli vinnubók. Vistaðar skrár muna það.",
+      "Veldu svið og allar línur og dálkar þess fá áherslu.",
+      "Áherslan birtist aðeins á meðan Leita og skipta út er opið, svo hver niðurstaða stendur upp úr.",
+      "Dálkstafur og línunúmer virka hólfsins fá líka áherslu."
+    ],
     "inst_h": "Uppsett á tveimur mínútum.",
     "steps": [
       [

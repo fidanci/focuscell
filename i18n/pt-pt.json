@@ -163,6 +163,19 @@
         "Funciona no Excel de 32 e 64 bits no Windows. A interface acompanha o idioma do Excel em 105 idiomas, e todo o código é aberto."
       ]
     ],
+    "feat_nav": "Funcionalidades",
+    "feat_eyebrow": "Novo na v1.1",
+    "feat_h": "À sua medida.",
+    "feat_p": "Tudo no separador FocusCell, desativado até o ativar, e igualmente rápido.",
+    "feat": [
+      "Dê à coluna uma cor própria, para que a linha e a coluna nunca se confundam.",
+      "Linhas finas ao longo da linha e da coluna em vez de preenchimento. As cores das células continuam legíveis.",
+      "Uma moldura colorida à volta da célula ativa, fácil de ver num relance.",
+      "Desative o realce numa folha ou num livro inteiro. Os ficheiros guardados lembram-se disso.",
+      "Selecione um intervalo e todas as suas linhas e colunas ficam realçadas.",
+      "O realce só aparece enquanto Localizar e Substituir estiver aberto, para que cada resultado se destaque.",
+      "A letra da coluna e o número da linha da célula ativa também ficam realçados."
+    ],
     "inst_h": "Instala-se em dois minutos.",
     "steps": [
       [

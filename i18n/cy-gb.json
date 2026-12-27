@@ -163,6 +163,19 @@
         "Mae'n gweithio yn Excel 32 a 64 did ar Windows. Mae'r rhyngwyneb yn dilyn iaith Excel mewn 105 o ieithoedd, ac mae'r holl god yn agored."
       ]
     ],
+    "feat_nav": "Nodweddion",
+    "feat_eyebrow": "Newydd yn v1.1",
+    "feat_h": "Gwnewch e'n eiddo i chi.",
+    "feat_p": "Y cyfan ar y tab FocusCell, i ffwrdd nes i chi eu troi ymlaen, a'r un mor gyflym.",
+    "feat": [
+      "Rhowch ei liw ei hun i'r golofn, fel nad yw'r rhes a'r golofn byth yn ymdoddi.",
+      "Llinellau tenau ar hyd y rhes a'r golofn yn lle llenwad. Mae lliwiau'r celloedd yn dal yn ddarllenadwy.",
+      "Ffrâm liw o amgylch y gell weithredol, hawdd ei gweld ar unwaith.",
+      "Diffoddwch yr amlygu ar un ddalen neu mewn llyfr gwaith cyfan. Mae ffeiliau sydd wedi'u cadw yn cofio hynny.",
+      "Dewiswch ystod ac mae pob rhes a cholofn ynddi'n cael eu hamlygu.",
+      "Dim ond tra bo Canfod a Disodli ar agor y mae'r amlygu'n ymddangos, felly mae pob canlyniad yn sefyll allan.",
+      "Mae llythyren colofn a rhif rhes y gell weithredol yn cael eu hamlygu hefyd."
+    ],
     "inst_h": "Wedi'i osod mewn dwy funud.",
     "steps": [
       [

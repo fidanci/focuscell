@@ -163,6 +163,19 @@
         "Deluje v 32- in 64-bitnem Excelu v sistemu Windows. Vmesnik sledi jeziku Excela v 105 jezikih, vsa koda pa je odprta."
       ]
     ],
+    "feat_nav": "Funkcije",
+    "feat_eyebrow": "Novo v v1.1",
+    "feat_h": "Prilagodite si ga.",
+    "feat_p": "Vse na zavihku FocusCell, izklopljeno, dokler ga ne vklopite, in enako hitro.",
+    "feat": [
+      "Stolpcu dodelite lastno barvo, da se vrstica in stolpec nikoli ne zlijeta.",
+      "Tanke črte ob vrstici in stolpcu namesto polnila. Barve celic ostanejo berljive.",
+      "Barvni okvir okrog aktivne celice, viden na prvi pogled.",
+      "Izklopite poudarek na enem listu ali v celem delovnem zvezku. Shranjene datoteke si to zapomnijo.",
+      "Izberite obseg in poudarijo se vse njegove vrstice in stolpci.",
+      "Poudarek se prikaže samo, dokler je odprto Iskanje in zamenjava, zato vsak zadetek izstopa.",
+      "Poudarita se tudi črka stolpca in številka vrstice aktivne celice."
+    ],
     "inst_h": "Nameščeno v dveh minutah.",
     "steps": [
       [

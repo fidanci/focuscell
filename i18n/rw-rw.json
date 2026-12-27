@@ -163,6 +163,19 @@
     "Ikora muri Excel ya biti 32 na 64 kuri Windows. Imigaragarire ikurikira ururimi rwa Excel mu ndimi 105, kandi kode yose irafunguye."
    ]
   ],
+  "feat_nav": "Ibiranga",
+  "feat_eyebrow": "Bishya muri v1.1",
+  "feat_h": "Bihindure ibyawe.",
+  "feat_p": "Byose biri ku gice cya FocusCell, bizimye kugeza ubifunguye, kandi byihuta nk'uko bisanzwe.",
+  "feat": [
+    "Ha inkingi ibara ryayo, kugira ngo umurongo n'inkingi bitazigera bivangana.",
+    "Imirongo mito ku mpande z'umurongo n'inkingi aho kuzuza. Amabara y'udukazu akomeza gusomeka.",
+    "Ikadiri y'ibara izengurutse akazu gakora, igaragara ako kanya.",
+    "Zimya kugaragaza ku rupapuro rumwe cyangwa mu gitabo cyose cy'akazi. Dosiye zabitswe zirabyibuka.",
+    "Hitamo urutonde maze umurongo n'inkingi byose birurimo bigaragazwe.",
+    "Kugaragaza bigaragara gusa iyo Shakisha kandi Usimbuze ifunguye, bityo buri gisubizo kikagaragara.",
+    "Inyuguti y'inkingi n'umubare w'umurongo by'akazu gakora na byo biragaragazwa."
+  ],
   "inst_h": "Yinjizwa mu minota ibiri.",
   "steps": [
    [

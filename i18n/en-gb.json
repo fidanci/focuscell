@@ -163,6 +163,19 @@
         "Works in 32 and 64-bit Excel on Windows. The interface follows Excel's language in 105 languages, and all the code is open."
       ]
     ],
+    "feat_nav": "Features",
+    "feat_eyebrow": "New in v1.1",
+    "feat_h": "Make it yours.",
+    "feat_p": "All on the FocusCell tab, off until you turn them on, and just as fast.",
+    "feat": [
+      "Give the column its own colour, so the row and the column never blend.",
+      "Thin lines along the row and the column instead of a fill. Cell colours stay readable.",
+      "A coloured frame around the active cell, easy to spot at a glance.",
+      "Turn the highlight off on one sheet or in a whole workbook. Saved files remember it.",
+      "Select a range and every row and column in it lights up.",
+      "The highlight appears only while Find and Replace is open, so every match stands out.",
+      "The column letter and row number of the active cell light up too."
+    ],
     "inst_h": "Installs in two minutes.",
     "steps": [
       [

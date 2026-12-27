@@ -163,6 +163,19 @@
         "Funguje v 32-bitovom aj 64-bitovom Exceli vo Windows. Rozhranie sa riadi jazykom Excelu v 105 jazykoch a celý kód je otvorený."
       ]
     ],
+    "feat_nav": "Funkcie",
+    "feat_eyebrow": "Novinky vo v1.1",
+    "feat_h": "Prispôsobte si ho.",
+    "feat_p": "Všetko na karte FocusCell, vypnuté, kým ho nezapnete, a rovnako rýchle.",
+    "feat": [
+      "Dajte stĺpcu vlastnú farbu, aby riadok a stĺpec nikdy nesplývali.",
+      "Tenké čiary pozdĺž riadka a stĺpca namiesto výplne. Farby buniek zostanú čitateľné.",
+      "Farebný rámček okolo aktívnej bunky, viditeľný na prvý pohľad.",
+      "Vypnite zvýraznenie na jednom hárku alebo v celom zošite. Uložené súbory si to pamätajú.",
+      "Vyberte rozsah a zvýraznia sa všetky jeho riadky a stĺpce.",
+      "Zvýraznenie sa zobrazí iba pri otvorenom dialógovom okne Hľadať a nahradiť, takže každá zhoda vynikne.",
+      "Zvýrazní sa aj písmeno stĺpca a číslo riadka aktívnej bunky."
+    ],
     "inst_h": "Inštalácia za dve minúty.",
     "steps": [
       [

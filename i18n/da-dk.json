@@ -163,6 +163,19 @@
         "Virker i 32- og 64-bit Excel på Windows. Brugerfladen følger Excels sprog på 105 sprog, og al koden er åben."
       ]
     ],
+    "feat_nav": "Funktioner",
+    "feat_eyebrow": "Nyt i v1.1",
+    "feat_h": "Gør det til dit eget.",
+    "feat_p": "Alt sammen på fanen FocusCell, slået fra, indtil du slår det til, og lige så hurtigt.",
+    "feat": [
+      "Giv kolonnen sin egen farve, så rækken og kolonnen aldrig flyder sammen.",
+      "Tynde linjer langs rækken og kolonnen i stedet for udfyldning. Cellefarverne kan stadig læses.",
+      "En farvet ramme om den aktive celle, let at få øje på.",
+      "Slå fremhævningen fra på ét ark eller i en hel projektmappe. Gemte filer husker det.",
+      "Markér et område, og alle dets rækker og kolonner fremhæves.",
+      "Fremhævningen vises kun, mens Søg og erstat er åben, så hvert fund springer i øjnene.",
+      "Den aktive celles kolonnebogstav og rækkenummer fremhæves også."
+    ],
     "inst_h": "Installeret på to minutter.",
     "steps": [
       [

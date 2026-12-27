@@ -163,6 +163,19 @@
         "Funcționează în Excel pe 32 și 64 de biți în Windows. Interfața urmează limba Excel în 105 limbi, iar tot codul este deschis."
       ]
     ],
+    "feat_nav": "Funcții",
+    "feat_eyebrow": "Nou în v1.1",
+    "feat_h": "Pe gustul tău.",
+    "feat_p": "Toate în fila FocusCell, dezactivate până le activezi, și la fel de rapide.",
+    "feat": [
+      "Dă coloanei o culoare proprie, ca rândul și coloana să nu se amestece niciodată.",
+      "Linii subțiri de-a lungul rândului și coloanei în loc de umplere. Culorile celulelor rămân lizibile.",
+      "Un cadru colorat în jurul celulei active, ușor de observat dintr-o privire.",
+      "Dezactivează evidențierea într-o foaie sau într-un registru de lucru întreg. Fișierele salvate își amintesc.",
+      "Selectează o zonă și toate rândurile și coloanele ei sunt evidențiate.",
+      "Evidențierea apare doar cât timp Găsire și înlocuire este deschisă, așa că fiecare rezultat iese în evidență.",
+      "Litera coloanei și numărul rândului celulei active sunt și ele evidențiate."
+    ],
     "inst_h": "Instalat în două minute.",
     "steps": [
       [

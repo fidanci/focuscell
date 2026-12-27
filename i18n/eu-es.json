@@ -163,6 +163,19 @@
         "Windows-eko 32 eta 64 biteko Excel-en dabil. Interfazeak Excel-en hizkuntzari jarraitzen dio 105 hizkuntzatan, eta kode guztia irekia da."
       ]
     ],
+    "feat_nav": "Ezaugarriak",
+    "feat_eyebrow": "Berria v1.1-en",
+    "feat_h": "Egin zurea.",
+    "feat_p": "Dena FocusCell fitxan, desaktibatuta zuk aktibatu arte, eta abiadura berean.",
+    "feat": [
+      "Eman zutabeari bere kolorea, errenkada eta zutabea inoiz nahas ez daitezen.",
+      "Lerro meheak errenkadaren eta zutabearen ertzetan, betegarriaren ordez. Gelaxken koloreak irakurgarri geratzen dira.",
+      "Kolorezko markoa gelaxka aktiboaren inguruan, begi-kolpe batean ikusteko.",
+      "Desaktibatu nabarmentzea orri batean edo liburu oso batean. Gordetako fitxategiek gogoratzen dute.",
+      "Hautatu barruti bat, eta bere errenkada eta zutabe guztiak nabarmenduko dira.",
+      "Nabarmentzea Bilatu eta ordeztu irekita dagoenean soilik agertzen da, eta emaitza bakoitza nabarmentzen da.",
+      "Gelaxka aktiboaren zutabe-letra eta errenkada-zenbakia ere nabarmentzen dira."
+    ],
     "inst_h": "Bi minututan instalatuta.",
     "steps": [
       [

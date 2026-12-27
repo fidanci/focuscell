@@ -163,6 +163,19 @@
         "Yana aiki a Excel na bit 32 da 64 a Windows. Fuskar yana bin harshen Excel a cikin harsuna 105, kuma duk lambar a buɗe take."
       ]
     ],
+    "feat_nav": "Fasaloli",
+    "feat_eyebrow": "Sabo a v1.1",
+    "feat_h": "Mai da shi naka.",
+    "feat_p": "Duka suna shafin FocusCell, a kashe har sai ka kunna su, kuma da sauri iri ɗaya.",
+    "feat": [
+      "Ba ginshiƙi launinsa, don layi da ginshiƙi kada su cakuɗe.",
+      "Sirararan layuka a gefen layi da ginshiƙi maimakon cikawa. Launukan sel suna nan a karanta.",
+      "Firam mai launi a kewayen sel mai aiki, mai sauƙin gani nan take.",
+      "Kashe haskakawa a takarda ɗaya ko a duk littafin aiki. Fayilolin da aka adana suna tunawa.",
+      "Zaɓi kewayo, kowane layi da ginshiƙi a cikinsa zai haskaka.",
+      "Haskakawa tana bayyana ne kawai lokacin da Nemo ka Musanya yake buɗe, don kowane sakamako ya fito fili.",
+      "Harafin ginshiƙi da lambar layin sel mai aiki ma suna haskaka."
+    ],
     "inst_h": "Shigarwa cikin mintuna biyu.",
     "steps": [
       [

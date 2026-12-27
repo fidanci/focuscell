@@ -163,6 +163,19 @@
         "Oibríonn sé in Excel 32 agus 64 giotán ar Windows. Leanann an comhéadan teanga Excel i 105 teanga, agus tá an cód ar fad oscailte."
       ]
     ],
+    "feat_nav": "Gnéithe",
+    "feat_eyebrow": "Nua i v1.1",
+    "feat_h": "Déan do chuid féin de.",
+    "feat_p": "Iad uile ar an táb FocusCell, múchta go dtí go gcasann tú air iad, agus chomh tapa céanna.",
+    "feat": [
+      "Tabhair a dath féin don cholún, ionas nach meascfar an ró agus an colún choíche.",
+      "Línte tanaí feadh an ró agus an cholúin in ionad líonta. Fanann dathanna na gcealla soléite.",
+      "Fráma daite timpeall na cille gníomhaí, furasta a fheiceáil d'aon sracfhéachaint.",
+      "Múch an t-aibhsiú ar bhileog amháin nó i leabhar oibre iomlán. Cuimhníonn comhaid shábháilte air.",
+      "Roghnaigh raon agus aibhsítear gach ró agus colún ann.",
+      "Ní thaispeántar an t-aibhsiú ach nuair atá Aimsigh agus Ionadaigh oscailte, mar sin seasann gach toradh amach.",
+      "Aibhsítear litir an cholúin agus uimhir an ró den chill ghníomhach freisin."
+    ],
     "inst_h": "Suiteáilte i gceann dhá nóiméad.",
     "steps": [
       [

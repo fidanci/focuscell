@@ -163,6 +163,19 @@
         "Werk in 32- en 64-bis-Excel op Windows. Die koppelvlak volg Excel se taal in 105 tale, en al die kode is oop."
       ]
     ],
+    "feat_nav": "Kenmerke",
+    "feat_eyebrow": "Nuut in v1.1",
+    "feat_h": "Maak dit joune.",
+    "feat_p": "Alles op die FocusCell-oortjie, af totdat jy dit aanskakel, en net so vinnig.",
+    "feat": [
+      "Gee die kolom sy eie kleur, sodat die ry en die kolom nooit saamsmelt nie.",
+      "Dun lyne langs die ry en die kolom in plaas van 'n vulling. Selkleure bly leesbaar.",
+      "'n Gekleurde raam om die aktiewe sel, maklik om met een oogopslag raak te sien.",
+      "Skakel die uitlig af op een blad of in 'n hele werkboek. Gestoorde lêers onthou dit.",
+      "Kies 'n reeks en elke ry en kolom daarin word uitgelig.",
+      "Die uitlig verskyn net terwyl Soek en Vervang oop is, sodat elke treffer uitstaan.",
+      "Die aktiewe sel se kolomletter en rynommer word ook uitgelig."
+    ],
     "inst_h": "Geïnstalleer in twee minute.",
     "steps": [
       [

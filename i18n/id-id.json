@@ -163,6 +163,19 @@
         "Berjalan di Excel 32 dan 64 bit di Windows. Antarmuka mengikuti bahasa Excel dalam 105 bahasa, dan semua kodenya terbuka."
       ]
     ],
+    "feat_nav": "Fitur",
+    "feat_eyebrow": "Baru di v1.1",
+    "feat_h": "Sesuaikan dengan Anda.",
+    "feat_p": "Semuanya di tab FocusCell, mati sampai Anda menyalakannya, dan tetap secepat biasa.",
+    "feat": [
+      "Beri kolom warnanya sendiri, agar baris dan kolom tidak pernah membaur.",
+      "Garis tipis di sepanjang baris dan kolom sebagai ganti isian. Warna sel tetap terbaca.",
+      "Bingkai berwarna di sekitar sel aktif, mudah terlihat sekilas.",
+      "Matikan sorotan di satu lembar atau di seluruh buku kerja. File yang disimpan mengingatnya.",
+      "Pilih rentang dan semua baris serta kolomnya tersorot.",
+      "Sorotan hanya muncul saat Temukan dan Ganti terbuka, sehingga setiap hasil menonjol.",
+      "Huruf kolom dan nomor baris sel aktif juga tersorot."
+    ],
     "inst_h": "Terpasang dalam dua menit.",
     "steps": [
       [

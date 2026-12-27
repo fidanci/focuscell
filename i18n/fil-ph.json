@@ -163,6 +163,19 @@
         "Gumagana sa 32 at 64-bit na Excel sa Windows. Sinusunod ng interface ang wika ng Excel sa 105 wika, at bukas ang lahat ng code."
       ]
     ],
+    "feat_nav": "Mga feature",
+    "feat_eyebrow": "Bago sa v1.1",
+    "feat_h": "Gawin mo itong iyo.",
+    "feat_p": "Lahat nasa tab na FocusCell, nakapatay hanggang buksan mo, at kasimbilis pa rin.",
+    "feat": [
+      "Bigyan ng sariling kulay ang column para hindi maghalo ang row at column.",
+      "Manipis na linya sa gilid ng row at column sa halip na fill. Nababasa pa rin ang kulay ng mga cell.",
+      "May kulay na frame sa paligid ng aktibong cell, madaling makita agad.",
+      "Patayin ang highlight sa isang sheet o sa buong workbook. Natatandaan ito ng mga naka-save na file.",
+      "Pumili ng range at mai-highlight ang lahat ng row at column nito.",
+      "Lumalabas lang ang highlight habang nakabukas ang Hanapin at Palitan, kaya litaw ang bawat resulta.",
+      "Nai-highlight din ang titik ng column at numero ng row ng aktibong cell."
+    ],
     "inst_h": "Naka-install sa loob ng dalawang minuto.",
     "steps": [
       [

@@ -163,6 +163,19 @@
     "E dira mo Excel ya 32 le 64-bit mo Windows. Sebopego se latela puo ya Excel ka dipuo di le 105, mme khoutu yotlhe e bulegile."
    ]
   ],
+  "feat_nav": "Dikarolo",
+  "feat_eyebrow": "Tse dintšhwa mo v1.1",
+  "feat_h": "E dire ya gago.",
+  "feat_p": "Tsotlhe di mo thebeng ya FocusCell, di timilwe go fitlha o di tshuba, mme di sa ntse di le bonako.",
+  "feat": [
+    "Naya kholomo mmala wa yone, gore mola le kholomo di se ka tsa tlhakana.",
+    "Methalo e metshesane go bapa le mola le kholomo go na le go tlatsa. Mebala ya disele e sa ntse e balega.",
+    "Foreime ya mmala e e dikologang sele e e dirang, e bonala ka bonako.",
+    "Tima go gatelela mo letlhareng le le lengwe kgotsa mo bukeng yotlhe ya tiro. Difaele tse di bolokilweng di a gakologelwa.",
+    "Tlhopha mokgahlo mme mola le kholomo nngwe le nngwe mo go one di a gatelelwa.",
+    "Go gatelela go bonala fela fa Batla le Emisetsa e butswe, ka jalo maduo mangwe le mangwe a a bonala.",
+    "Tlhaka ya kholomo le nomoro ya mola wa sele e e dirang le tsone di a gatelelwa."
+  ],
   "inst_h": "E tsenngwa ka metsotso e mebedi.",
   "steps": [
    [

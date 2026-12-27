@@ -163,6 +163,19 @@
         "Isebenza ku-Excel ye-32 ne-64-bit ku-Windows. Isixhumi esibonakalayo silandela ulimi lwe-Excel ngezilimi ezingu-105, futhi yonke ikhodi ivulekile."
       ]
     ],
+    "feat_nav": "Izici",
+    "feat_eyebrow": "Okusha ku-v1.1",
+    "feat_h": "Kwenze kube ngokwakho.",
+    "feat_p": "Konke kuthebhu ye-FocusCell, kuvaliwe uze ukuvule, futhi kusheshe ngokufanayo.",
+    "feat": [
+      "Nika ikholomu umbala wayo, ukuze umugqa nekholomu kungalokothi kuhlangane.",
+      "Imigqa emincane eceleni komugqa nekholomu esikhundleni sokugcwalisa. Imibala yamaseli ihlala ifundeka.",
+      "Uhlaka olunombala oluzungeze iseli esebenzayo, olubonakala ngokushesha.",
+      "Cisha ukugqamisa eshidini elilodwa noma encwadini yonke yokusebenza. Amafayela alondoloziwe ayakukhumbula.",
+      "Khetha ibanga futhi wonke umugqa nekholomu kulo kuzogqanyiswa.",
+      "Ukugqamisa kuvela kuphela lapho Thola futhi Ushintshe kuvuliwe, ngakho umphumela ngamunye uyagqama.",
+      "Uhlamvu lwekholomu nenombolo yomugqa weseli esebenzayo nakho kuyagqanyiswa."
+    ],
     "inst_h": "Kufakwa emizuzwini emibili.",
     "steps": [
       [

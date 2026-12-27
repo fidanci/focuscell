@@ -163,6 +163,19 @@
         "Fonctionne dans Excel 32 et 64 bits sous Windows. L'interface suit la langue d'Excel dans 105 langues, et tout le code est ouvert."
       ]
     ],
+    "feat_nav": "Fonctions",
+    "feat_eyebrow": "Nouveau dans la v1.1",
+    "feat_h": "À votre goût.",
+    "feat_p": "Tout se trouve dans l'onglet FocusCell, désactivé jusqu'à ce que vous l'activiez, et tout aussi rapide.",
+    "feat": [
+      "Donnez à la colonne sa propre couleur pour que la ligne et la colonne ne se confondent jamais.",
+      "De fines lignes le long de la ligne et de la colonne au lieu d'un remplissage. Les couleurs des cellules restent lisibles.",
+      "Un cadre de couleur autour de la cellule active, visible d'un coup d'œil.",
+      "Désactivez la surbrillance dans une feuille ou dans tout un classeur. Les fichiers enregistrés s'en souviennent.",
+      "Sélectionnez une plage et toutes ses lignes et colonnes sont mises en surbrillance.",
+      "La surbrillance n'apparaît que lorsque Rechercher et remplacer est ouvert, pour que chaque résultat ressorte.",
+      "La lettre de colonne et le numéro de ligne de la cellule active sont aussi mis en surbrillance."
+    ],
     "inst_h": "Installé en deux minutes.",
     "steps": [
       [

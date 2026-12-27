@@ -163,6 +163,19 @@
         "Toimii 32- ja 64-bittisessä Excelissä Windowsissa. Käyttöliittymä seuraa Excelin kieltä 105 kielellä, ja kaikki koodi on avointa."
       ]
     ],
+    "feat_nav": "Ominaisuudet",
+    "feat_eyebrow": "Uutta versiossa 1.1",
+    "feat_h": "Tee siitä omasi.",
+    "feat_p": "Kaikki FocusCell-välilehdellä, pois päältä kunnes otat ne käyttöön, ja yhtä nopeita.",
+    "feat": [
+      "Anna sarakkeelle oma värinsä, jotta rivi ja sarake eivät sulaudu yhteen.",
+      "Ohuet viivat rivin ja sarakkeen reunoilla täytön sijaan. Solujen värit pysyvät luettavina.",
+      "Värillinen kehys aktiivisen solun ympärillä, helppo huomata yhdellä silmäyksellä.",
+      "Poista korostus käytöstä yhdessä taulukossa tai koko työkirjassa. Tallennetut tiedostot muistavat sen.",
+      "Valitse alue, niin kaikki sen rivit ja sarakkeet korostetaan.",
+      "Korostus näkyy vain, kun Etsi ja korvaa on auki, joten jokainen osuma erottuu.",
+      "Myös aktiivisen solun sarakekirjain ja rivinumero korostetaan."
+    ],
     "inst_h": "Asennettu kahdessa minuutissa.",
     "steps": [
       [

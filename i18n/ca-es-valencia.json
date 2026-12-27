@@ -163,6 +163,19 @@
         "Funciona a l'Excel de 32 i 64 bits a Windows. La interfície segueix la llengua de l'Excel en 105 llengües, i tot el codi és obert."
       ]
     ],
+    "feat_nav": "Funcions",
+    "feat_eyebrow": "Novetats de la v1.1",
+    "feat_h": "Fes-lo teu.",
+    "feat_p": "Tot en la pestanya FocusCell, desactivat fins que ho actives, i igual de ràpid.",
+    "feat": [
+      "Dona a la columna un color propi, perquè la fila i la columna no es confonguen mai.",
+      "Línies fines en les vores de la fila i la columna en lloc d'emplenament. Els colors de les cel·les es lligen bé.",
+      "Un marc de color al voltant de la cel·la activa, fàcil de veure d'un colp d'ull.",
+      "Desactiva el ressaltat en un full o en tot un llibre. Els fitxers guardats ho recorden.",
+      "Selecciona un rang i es ressalten totes les seues files i columnes.",
+      "El ressaltat només apareix mentre Cerca i substitueix està obert, i cada coincidència destaca.",
+      "També es ressalten la lletra de columna i el número de fila de la cel·la activa."
+    ],
     "inst_h": "Instal·lat en dos minuts.",
     "steps": [
       [

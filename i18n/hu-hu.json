@@ -163,6 +163,19 @@
         "Működik a 32 és 64 bites Excelben Windowson. A felület 105 nyelven követi az Excel nyelvét, és a teljes kód nyílt."
       ]
     ],
+    "feat_nav": "Funkciók",
+    "feat_eyebrow": "Újdonságok a v1.1-ben",
+    "feat_h": "Szabja személyre.",
+    "feat_p": "Mind a FocusCell lapon van, kikapcsolva, amíg be nem kapcsolja, és ugyanolyan gyors.",
+    "feat": [
+      "Adjon saját színt az oszlopnak, hogy a sor és az oszlop soha ne mosódjon össze.",
+      "Kitöltés helyett vékony vonalak a sor és az oszlop szélén. A cellák színe olvasható marad.",
+      "Színes keret az aktív cella körül, első pillantásra észrevehető.",
+      "Kapcsolja ki a kiemelést egy munkalapon vagy egy teljes munkafüzetben. A mentett fájlok megjegyzik.",
+      "Jelöljön ki egy tartományt, és minden sora és oszlopa kiemelődik.",
+      "A kiemelés csak akkor látszik, amikor a Keresés és csere nyitva van, így minden találat kitűnik.",
+      "Az aktív cella oszlopbetűje és sorszáma is kiemelődik."
+    ],
     "inst_h": "Két perc alatt telepíthető.",
     "steps": [
       [

@@ -163,6 +163,19 @@
         "Werkt in 32- en 64-bits Excel op Windows. De interface volgt de taal van Excel in 105 talen, en alle code is open."
       ]
     ],
+    "feat_nav": "Functies",
+    "feat_eyebrow": "Nieuw in v1.1",
+    "feat_h": "Helemaal naar wens.",
+    "feat_p": "Alles op het tabblad FocusCell, uit tot u het aanzet, en net zo snel.",
+    "feat": [
+      "Geef de kolom een eigen kleur, zodat rij en kolom nooit in elkaar overlopen.",
+      "Dunne lijnen langs de rij en de kolom in plaats van een opvulling. Celkleuren blijven leesbaar.",
+      "Een gekleurd kader rond de actieve cel, in één oogopslag te zien.",
+      "Zet de markering uit op één blad of in een hele werkmap. Opgeslagen bestanden onthouden dat.",
+      "Selecteer een bereik en alle rijen en kolommen erin worden gemarkeerd.",
+      "De markering verschijnt alleen zolang Zoeken en vervangen open is, zodat elke treffer opvalt.",
+      "Ook de kolomletter en het rijnummer van de actieve cel worden gemarkeerd."
+    ],
     "inst_h": "In twee minuten geïnstalleerd.",
     "steps": [
       [

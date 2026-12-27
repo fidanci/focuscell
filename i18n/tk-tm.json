@@ -163,6 +163,19 @@
         "Windows-daky 32 we 64 bitli Excel-de işleýär. Interfeýs 105 dilde Excel-iň diline uýýar, ähli kod açyk."
       ]
     ],
+    "feat_nav": "Aýratynlyklar",
+    "feat_eyebrow": "v1.1-de täze",
+    "feat_h": "Özüňize laýyklaşdyryň.",
+    "feat_p": "Hemmesi FocusCell bölüminde, siz açýançaňyz öçük we şol bir tizlikde.",
+    "feat": [
+      "Setir bilen sütün hiç haçan garyşmazlygy üçin sütüne öz reňkini beriň.",
+      "Doldurmagyň deregine setiriň we sütüniň gyralarynda inçe çyzyklar. Öýjükleriň reňkleri okalýar.",
+      "Işjeň öýjügiň töwereginde bir seredeňde görünýän reňkli çarçuwa.",
+      "Bellemäni bir sahypada ýa-da tutuş iş kitabynda öçüriň. Ýatda saklanan faýllar muny ýatlaýar.",
+      "Aralyk saýlaň, onuň ähli setirleri we sütünleri bellener.",
+      "Bellemek diňe Tap we çalyş açyk wagty görünýär, şonuň üçin her netije göze ilýär.",
+      "Işjeň öýjügiň sütün harpy we setir belgisi hem bellenýär."
+    ],
     "inst_h": "Iki minutda gurnalýar.",
     "steps": [
       [

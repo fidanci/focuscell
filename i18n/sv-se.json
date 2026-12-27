@@ -163,6 +163,19 @@
         "Fungerar i 32- och 64-bitars Excel i Windows. Gränssnittet följer Excels språk på 105 språk, och all kod är öppen."
       ]
     ],
+    "feat_nav": "Funktioner",
+    "feat_eyebrow": "Nytt i v1.1",
+    "feat_h": "Gör det till ditt.",
+    "feat_p": "Allt på fliken FocusCell, avstängt tills du slår på det, och lika snabbt.",
+    "feat": [
+      "Ge kolumnen en egen färg så att raden och kolumnen aldrig flyter ihop.",
+      "Tunna linjer längs raden och kolumnen i stället för fyllning. Cellfärgerna förblir läsbara.",
+      "En färgad ram runt den aktiva cellen, lätt att se med en blick.",
+      "Stäng av markeringen på ett blad eller i en hel arbetsbok. Sparade filer kommer ihåg det.",
+      "Markera ett område så markeras alla dess rader och kolumner.",
+      "Markeringen visas bara medan Sök och ersätt är öppet, så varje träff sticker ut.",
+      "Även den aktiva cellens kolumnbokstav och radnummer markeras."
+    ],
     "inst_h": "Installerat på två minuter.",
     "steps": [
       [

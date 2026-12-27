@@ -163,6 +163,19 @@
         "Jaħdem f'Excel 32 u 64-bit fuq Windows. L-interfaċċa ssegwi l-lingwa ta' Excel f'105 lingwi, u l-kodiċi kollu huwa miftuħ."
       ]
     ],
+    "feat_nav": "Karatteristiċi",
+    "feat_eyebrow": "Ġdid fil-v1.1",
+    "feat_h": "Agħmlu tiegħek.",
+    "feat_p": "Kollox fit-tab FocusCell, mitfi sakemm tixgħelu, u veloċi daqs qabel.",
+    "feat": [
+      "Agħti lill-kolonna kulur tagħha, biex ir-ringiela u l-kolonna qatt ma jitħalltu.",
+      "Linji rqaq tul ir-ringiela u l-kolonna minflok mili. Il-kuluri taċ-ċelloli jibqgħu jinqraw.",
+      "Qafas ikkulurit madwar iċ-ċella attiva, faċli tinnotah f'daqqa t'għajn.",
+      "Itfi l-enfasi f'folja waħda jew f'ktieb tax-xogħol sħiħ. Il-fajls salvati jiftakruh.",
+      "Agħżel firxa u kull ringiela u kolonna fiha jiġu enfasizzati.",
+      "L-enfasi tidher biss waqt li Sib u Ibdel ikun miftuħ, għalhekk kull riżultat jispikka.",
+      "L-ittra tal-kolonna u n-numru tar-ringiela taċ-ċella attiva jiġu enfasizzati wkoll."
+    ],
     "inst_h": "Installat f'żewġ minuti.",
     "steps": [
       [

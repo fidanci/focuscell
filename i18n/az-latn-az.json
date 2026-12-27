@@ -163,6 +163,19 @@
         "Windows-da 32 və 64 bitlik Excel-də işləyir. İnterfeys 105 dildə Excel-in dilinə uyğunlaşır, bütün kod açıqdır."
       ]
     ],
+    "feat_nav": "Xüsusiyyətlər",
+    "feat_eyebrow": "v1.1-də yeni",
+    "feat_h": "Özünüzə uyğunlaşdırın.",
+    "feat_p": "Hamısı FocusCell tabındadır, siz açana qədər söndürülüdür və sürət eynidir.",
+    "feat": [
+      "Sütuna ayrıca rəng verin ki, sətir və sütun bir-birinə qarışmasın.",
+      "Doldurma əvəzinə sətir və sütunun kənarlarında nazik xətlər. Xana rəngləri oxunaqlı qalır.",
+      "Aktiv xananın ətrafında ilk baxışdan seçilən rəngli çərçivə.",
+      "Vurğunu bir vərəqdə və ya bütün iş kitabında söndürün. Saxlanmış fayllar bunu yadda saxlayır.",
+      "Bir diapazon seçin, içindəki bütün sətir və sütunlar vurğulansın.",
+      "Vurğu yalnız Tap və Əvəz et açıq olanda görünür, hər tapılan xana dərhal seçilir.",
+      "Aktiv xananın sütun hərfi və sətir nömrəsi də vurğulanır."
+    ],
     "inst_h": "İki dəqiqəyə quraşdırılır.",
     "steps": [
       [
