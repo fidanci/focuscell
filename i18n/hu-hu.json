@@ -31,6 +31,8 @@
     "SheetOffTip": "Ezen a munkalapon nincs kiemelés. Ezen a számítógépen tárolódik, nem a munkafüzetben.",
     "BookOffLabel": "Kikapcsolva ebben a munkafüzetben",
     "BookOffTip": "A munkafüzet egyik munkalapján sincs kiemelés. Ezen a számítógépen tárolódik, nem a munkafüzetben.",
+    "SelectionLabel": "Teljes kijelölés",
+    "SelectionTip": "Ha több cella van kijelölve, az összes sorukat és oszlopukat kiemeli.",
     "Opacity": [
       "Halvány",
       "Normál (Excel)",

@@ -31,6 +31,8 @@ namespace FocusCell
         public static HighlightStyle Style { get; private set; } = HighlightStyle.Fill;
         /// <summary>A line around the active cell, in the highlight colors.</summary>
         public static bool CellBorder { get; private set; }
+        /// <summary>The bands span every selected row and column, not only the active cell's.</summary>
+        public static bool WholeSelection { get; private set; }
         /// <summary>Ctrl+Shift+Q toggles the highlight. Off by default so no Excel key is taken unasked.</summary>
         public static bool Shortcut { get; private set; }
         /// <summary>Install signed updates from GitHub Releases once a day. On by default.</summary>
@@ -51,6 +53,7 @@ namespace FocusCell
                 Mode = mode >= 0 && mode <= 2 ? (HighlightMode)mode : HighlightMode.Both;
                 Style = Read(key, nameof(Style), 0) == 1 ? HighlightStyle.Lines : HighlightStyle.Fill;
                 CellBorder = Read(key, nameof(CellBorder), 0) != 0;
+                WholeSelection = Read(key, nameof(WholeSelection), 0) != 0;
                 Shortcut = Read(key, nameof(Shortcut), 0) != 0;
                 AutoUpdate = Read(key, nameof(AutoUpdate), 1) != 0;
                 if (key.GetValue(nameof(LastUpdateCheck)) is string last &&
@@ -66,6 +69,7 @@ namespace FocusCell
         public static void SetMode(HighlightMode value) { Mode = value; Write(nameof(Mode), (int)value); }
         public static void SetStyle(HighlightStyle value) { Style = value; Write(nameof(Style), (int)value); }
         public static void SetCellBorder(bool value) { CellBorder = value; Write(nameof(CellBorder), value ? 1 : 0); }
+        public static void SetWholeSelection(bool value) { WholeSelection = value; Write(nameof(WholeSelection), value ? 1 : 0); }
         public static void SetShortcut(bool value) { Shortcut = value; Write(nameof(Shortcut), value ? 1 : 0); }
         public static void SetAutoUpdate(bool value) { AutoUpdate = value; Write(nameof(AutoUpdate), value ? 1 : 0); }
 
@@ -85,6 +89,7 @@ namespace FocusCell
             SetMode(HighlightMode.Both);
             SetStyle(HighlightStyle.Fill);
             SetCellBorder(false);
+            SetWholeSelection(false);
         }
 
         private static int Read(RegistryKey key, string name, int fallback) =>

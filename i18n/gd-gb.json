@@ -31,6 +31,8 @@
   "SheetOffTip": "Gun soillseachadh air an duilleag seo. Air a shàbhaladh air a' choimpiutair seo, chan ann san leabhar-obrach.",
   "BookOffLabel": "Dheth san leabhar-obrach seo",
   "BookOffTip": "Gun soillseachadh air duilleag sam bith dhen leabhar-obrach seo. Air a shàbhaladh air a' choimpiutair seo, chan ann san leabhar-obrach.",
+  "SelectionLabel": "An taghadh slàn",
+  "SelectionTip": "Nuair a thèid iomadh cealla a thaghadh, soillsichidh seo na sreathan is na colbhan aca uile.",
   "Opacity": [
    "Aotrom",
    "Àbhaisteach (Excel)",

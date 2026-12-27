@@ -31,6 +31,8 @@
     "SheetOffTip": "Sen realce nesta folla. Gárdase neste computador, non no libro.",
     "BookOffLabel": "Desactivado neste libro",
     "BookOffTip": "Sen realce en ningunha folla deste libro. Gárdase neste computador, non no libro.",
+    "SelectionLabel": "Toda a selección",
+    "SelectionTip": "Cando hai varias celas seleccionadas, realza todas as súas filas e columnas.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

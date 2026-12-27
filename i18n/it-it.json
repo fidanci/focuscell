@@ -31,6 +31,8 @@
     "SheetOffTip": "Nessuna evidenziazione in questo foglio. Salvato su questo computer, non nella cartella di lavoro.",
     "BookOffLabel": "Disattivato in questa cartella di lavoro",
     "BookOffTip": "Nessuna evidenziazione nei fogli di questa cartella di lavoro. Salvato su questo computer, non nella cartella di lavoro.",
+    "SelectionLabel": "Intera selezione",
+    "SelectionTip": "Quando sono selezionate più celle, evidenzia tutte le loro righe e colonne.",
     "Opacity": [
       "Leggera",
       "Normale (Excel)",

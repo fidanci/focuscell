@@ -31,6 +31,8 @@
     "SheetOffTip": "Inga utheving på dette arket. Lagra på denne datamaskina, ikkje i arbeidsboka.",
     "BookOffLabel": "Av i denne arbeidsboka",
     "BookOffTip": "Inga utheving på nokon ark i denne arbeidsboka. Lagra på denne datamaskina, ikkje i arbeidsboka.",
+    "SelectionLabel": "Heile merkte området",
+    "SelectionTip": "Når fleire celler er merkte, blir alle radene og kolonnane deira utheva.",
     "Opacity": [
       "Lett",
       "Normal (Excel)",

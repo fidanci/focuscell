@@ -31,6 +31,8 @@
     "SheetOffTip": "Keng Markéierung op dësem Blat. Op dësem Computer gespäichert, net an der Aarbechtsmapp.",
     "BookOffLabel": "An dëser Aarbechtsmapp aus",
     "BookOffTip": "Keng Markéierung op iergendengem Blat vun dëser Aarbechtsmapp. Op dësem Computer gespäichert, net an der Aarbechtsmapp.",
+    "SelectionLabel": "Ganz Auswiel",
+    "SelectionTip": "Wa méi Zelle gewielt sinn, ginn all hir Zeilen a Kolonnen markéiert.",
     "Opacity": [
       "Liicht",
       "Normal (Excel)",

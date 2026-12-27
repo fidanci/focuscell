@@ -31,6 +31,8 @@
     "SheetOffTip": "Akukho kugqamisa kuleli shidi. Kugcinwa kule khompyutha, hhayi encwadini yokusebenza.",
     "BookOffLabel": "Kuvaliwe kule ncwadi yokusebenza",
     "BookOffTip": "Akukho kugqamisa kunoma yiliphi ishidi lale ncwadi yokusebenza. Kugcinwa kule khompyutha, hhayi encwadini yokusebenza.",
+    "SelectionLabel": "Ukukhetha konke",
+    "SelectionTip": "Uma kukhethwe amaseli amaningi, igqamisa yonke imigqa namakholomu awo.",
     "Opacity": [
       "Kancane",
       "Okujwayelekile (Excel)",

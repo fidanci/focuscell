@@ -31,6 +31,8 @@
     "SheetOffTip": "No highlight on this sheet. Saved on this computer, not in the workbook.",
     "BookOffLabel": "Off in this workbook",
     "BookOffTip": "No highlight on any sheet of this workbook. Saved on this computer, not in the workbook.",
+    "SelectionLabel": "Whole selection",
+    "SelectionTip": "When several cells are selected, highlight all of their rows and columns.",
     "Opacity": ["Light", "Normal (Excel)", "Strong", "Very strong"],
     "Color": ["Green (Excel)", "Blue", "Teal", "Purple", "Pink", "Red", "Orange", "Yellow"]
   },

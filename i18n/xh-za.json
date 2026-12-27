@@ -31,6 +31,8 @@
     "SheetOffTip": "Akukho kuqaqambisa kweli phepha. Igcinwa kule khompyutha, hayi kwincwadi yokusebenza.",
     "BookOffLabel": "Icinyiwe kule ncwadi yokusebenza",
     "BookOffTip": "Akukho kuqaqambisa kulo naliphi na iphepha lale ncwadi yokusebenza. Igcinwa kule khompyutha, hayi kwincwadi yokusebenza.",
+    "SelectionLabel": "Ukhetho lonke",
+    "SelectionTip": "Xa kukhethwe iiseli ezininzi, iqaqambisa yonke imiqolo neekholamu zazo.",
     "Opacity": [
       "Lula",
       "Eqhelekileyo (Excel)",

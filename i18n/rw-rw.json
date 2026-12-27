@@ -31,6 +31,8 @@
   "SheetOffTip": "Nta kugaragaza kuri uru rupapuro. Bibikwa kuri iyi mudasobwa, si mu gitabo cy'akazi.",
   "BookOffLabel": "Bizimye muri iki gitabo cy'akazi",
   "BookOffTip": "Nta kugaragaza ku rupapuro na rumwe rw'iki gitabo cy'akazi. Bibikwa kuri iyi mudasobwa, si mu gitabo cy'akazi.",
+  "SelectionLabel": "Ihitamo ryose",
+  "SelectionTip": "Iyo hatoranyijwe utuzu twinshi, igaragaza imirongo n'inkingi byatwo byose.",
   "Opacity": [
    "Byoroheje",
    "Bisanzwe (Excel)",

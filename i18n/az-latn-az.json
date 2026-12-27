@@ -31,6 +31,8 @@
     "SheetOffTip": "Bu vərəqdə vurğu yoxdur. İş kitabında deyil, bu kompüterdə saxlanılır.",
     "BookOffLabel": "Bu iş kitabında söndürülüb",
     "BookOffTip": "Bu iş kitabının heç bir vərəqində vurğu yoxdur. İş kitabında deyil, bu kompüterdə saxlanılır.",
+    "SelectionLabel": "Bütün seçim",
+    "SelectionTip": "Bir neçə xana seçildikdə onların bütün sətir və sütunlarını vurğulayır.",
     "Opacity": [
       "Zəif",
       "Normal (Excel)",

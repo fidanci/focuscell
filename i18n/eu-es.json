@@ -31,6 +31,8 @@
     "SheetOffTip": "Ez dago nabarmentzerik orri honetan. Ordenagailu honetan gordetzen da, ez liburuan.",
     "BookOffLabel": "Desaktibatuta liburu honetan",
     "BookOffTip": "Ez dago nabarmentzerik liburu honetako orrietan. Ordenagailu honetan gordetzen da, ez liburuan.",
+    "SelectionLabel": "Hautapen osoa",
+    "SelectionTip": "Hainbat gelaxka hautatuta daudenean, haien errenkada eta zutabe guztiak nabarmentzen ditu.",
     "Opacity": [
       "Arina",
       "Normala (Excel)",

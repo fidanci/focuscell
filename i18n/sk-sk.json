@@ -31,6 +31,8 @@
     "SheetOffTip": "Na tomto hárku sa nezvýrazňuje. Uložené v tomto počítači, nie v zošite.",
     "BookOffLabel": "Vypnuté v tomto zošite",
     "BookOffTip": "Na žiadnom hárku tohto zošita sa nezvýrazňuje. Uložené v tomto počítači, nie v zošite.",
+    "SelectionLabel": "Celý výber",
+    "SelectionTip": "Keď je vybratých viac buniek, zvýrazní všetky ich riadky a stĺpce.",
     "Opacity": [
       "Slabé",
       "Normálne (Excel)",

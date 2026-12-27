@@ -31,6 +31,8 @@
     "SheetOffTip": "Kay raphipiqa mana riqsichiyqa kanchu. Kay computadorapi waqaychakun, manan llamk'ana librupichu.",
     "BookOffLabel": "Kay llamk'ana libropi wañuchisqa",
     "BookOffTip": "Kay llamk'ana librop mayqin raphinpipas mana riqsichiyqa kanchu. Kay computadorapi waqaychakun, manan llamk'ana librupichu.",
+    "SelectionLabel": "Lliw akllasqa",
+    "SelectionTip": "Achka celdakuna akllasqa kaptin, lliw siq'inkunata sayaq siq'inkunatapas riqsichin.",
     "Opacity": [
       "Llamp'u",
       "Sapan (Excel)",

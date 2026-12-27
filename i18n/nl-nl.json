@@ -31,6 +31,8 @@
     "SheetOffTip": "Geen markering op dit blad. Opgeslagen op deze computer, niet in de werkmap.",
     "BookOffLabel": "Uit in deze werkmap",
     "BookOffTip": "Geen markering op de bladen van deze werkmap. Opgeslagen op deze computer, niet in de werkmap.",
+    "SelectionLabel": "Hele selectie",
+    "SelectionTip": "Als meerdere cellen zijn geselecteerd, worden al hun rijen en kolommen gemarkeerd.",
     "Opacity": [
       "Licht",
       "Normaal (Excel)",

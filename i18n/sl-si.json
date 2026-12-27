@@ -31,6 +31,8 @@
     "SheetOffTip": "Na tem listu ni poudarka. Shranjeno v tem računalniku, ne v delovnem zvezku.",
     "BookOffLabel": "Izklopljeno v tem delovnem zvezku",
     "BookOffTip": "Na nobenem listu tega delovnega zvezka ni poudarka. Shranjeno v tem računalniku, ne v delovnem zvezku.",
+    "SelectionLabel": "Celoten izbor",
+    "SelectionTip": "Ko je izbranih več celic, poudari vse njihove vrstice in stolpce.",
     "Opacity": [
       "Rahlo",
       "Običajno (Excel)",

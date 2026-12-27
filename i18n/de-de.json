@@ -31,6 +31,8 @@
     "SheetOffTip": "Keine Hervorhebung auf diesem Blatt. Wird auf diesem Computer gespeichert, nicht in der Arbeitsmappe.",
     "BookOffLabel": "In dieser Arbeitsmappe aus",
     "BookOffTip": "Auf keinem Blatt dieser Arbeitsmappe wird etwas hervorgehoben. Wird auf diesem Computer gespeichert, nicht in der Arbeitsmappe.",
+    "SelectionLabel": "Gesamte Auswahl",
+    "SelectionTip": "Wenn mehrere Zellen ausgewählt sind, werden alle ihre Zeilen und Spalten hervorgehoben.",
     "Opacity": [
       "Leicht",
       "Normal (Excel)",

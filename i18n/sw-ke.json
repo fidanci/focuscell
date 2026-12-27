@@ -31,6 +31,8 @@
     "SheetOffTip": "Hakuna kuangazia kwenye laha hii. Huhifadhiwa kwenye kompyuta hii, si kwenye kitabu cha kazi.",
     "BookOffLabel": "Imezimwa kwenye kitabu hiki cha kazi",
     "BookOffTip": "Hakuna kuangazia kwenye laha yoyote ya kitabu hiki cha kazi. Huhifadhiwa kwenye kompyuta hii, si kwenye kitabu cha kazi.",
+    "SelectionLabel": "Uteuzi wote",
+    "SelectionTip": "Visanduku kadhaa vikiteuliwa, huangazia safu mlalo na safu wima zao zote.",
     "Opacity": [
       "Hafifu",
       "Kawaida (Excel)",

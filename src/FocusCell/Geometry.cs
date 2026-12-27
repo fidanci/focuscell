@@ -29,9 +29,14 @@ namespace FocusCell
             if (grid == IntPtr.Zero) return false;
             RECT client = GetClientScreenRect(grid);
 
-            Excel.Range cell = window.ActiveCell?.MergeArea;
+            Excel.Range cell = Target(window);
             if (cell == null) return false;
             int row = cell.Row, rows = cell.Rows.Count, col = cell.Column, cols = cell.Columns.Count;
+            // A selection of whole columns or whole rows leaves nothing to show beyond itself: one band
+            // would lie on the selection and the other would tint the whole sheet. The sheet size is
+            // read only for a range that could reach it: no sheet has fewer than 65536 rows or 256
+            // columns (Excel 97-2003 format).
+            if ((rows >= 65536 && rows >= sheet.Rows.Count) || (cols >= 256 && cols >= sheet.Columns.Count)) return false;
             double left = (double)cell.Left, top = (double)cell.Top;
             double right = left + (double)cell.Width, bottom = top + (double)cell.Height;
 
@@ -76,6 +81,21 @@ namespace FocusCell
             result.Grid = grid;
             result.Bands = bands;
             return true;
+        }
+
+        /// <summary>
+        /// What the crosshair is drawn around: the active cell (its whole merged area), or with
+        /// <see cref="Settings.WholeSelection"/> the selected range. A selection of several separate
+        /// areas falls back to the active cell.
+        /// </summary>
+        private static Excel.Range Target(Excel.Window window)
+        {
+            if (Settings.WholeSelection)
+            {
+                Excel.Range selection = window.RangeSelection;
+                if (selection != null && selection.Areas.Count == 1) return selection;
+            }
+            return window.ActiveCell?.MergeArea;
         }
 
         private static bool Overlaps(int start, int count, int visibleStart, int visibleCount) =>

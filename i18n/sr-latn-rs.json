@@ -31,6 +31,8 @@
     "SheetOffTip": "Nema isticanja na ovom listu. Čuva se na ovom računaru, ne u radnoj svesci.",
     "BookOffLabel": "Isključeno u ovoj radnoj svesci",
     "BookOffTip": "Nema isticanja ni na jednom listu ove radne sveske. Čuva se na ovom računaru, ne u radnoj svesci.",
+    "SelectionLabel": "Ceo izbor",
+    "SelectionTip": "Kada je izabrano više ćelija, ističe sve njihove redove i kolone.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

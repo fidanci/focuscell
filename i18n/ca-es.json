@@ -31,6 +31,8 @@
     "SheetOffTip": "Sense ressaltat en aquest full. Es desa en aquest ordinador, no al llibre.",
     "BookOffLabel": "Desactivat en aquest llibre",
     "BookOffTip": "Sense ressaltat en cap full d'aquest llibre. Es desa en aquest ordinador, no al llibre.",
+    "SelectionLabel": "Tota la selecció",
+    "SelectionTip": "Quan hi ha diverses cel·les seleccionades, ressalta totes les seves files i columnes.",
     "Opacity": [
       "Suau",
       "Normal (Excel)",

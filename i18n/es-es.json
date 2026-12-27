@@ -31,6 +31,8 @@
     "SheetOffTip": "Sin resaltado en esta hoja. Se guarda en este equipo, no en el libro.",
     "BookOffLabel": "Desactivado en este libro",
     "BookOffTip": "Sin resaltado en ninguna hoja de este libro. Se guarda en este equipo, no en el libro.",
+    "SelectionLabel": "Toda la selección",
+    "SelectionTip": "Cuando hay varias celdas seleccionadas, resalta todas sus filas y columnas.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

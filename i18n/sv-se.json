@@ -31,6 +31,8 @@
     "SheetOffTip": "Ingen markering på det här bladet. Sparas på den här datorn, inte i arbetsboken.",
     "BookOffLabel": "Av i den här arbetsboken",
     "BookOffTip": "Ingen markering på något blad i den här arbetsboken. Sparas på den här datorn, inte i arbetsboken.",
+    "SelectionLabel": "Hela markeringen",
+    "SelectionTip": "När flera celler är markerade markeras alla deras rader och kolumner.",
     "Opacity": [
       "Lätt",
       "Normal (Excel)",

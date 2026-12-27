@@ -31,6 +31,8 @@
     "SheetOffTip": "Pa theksim në këtë fletë. Ruhet në këtë kompjuter, jo në librin e punës.",
     "BookOffLabel": "Joaktive në këtë libër pune",
     "BookOffTip": "Pa theksim në asnjë fletë të këtij libri pune. Ruhet në këtë kompjuter, jo në librin e punës.",
+    "SelectionLabel": "E gjithë përzgjedhja",
+    "SelectionTip": "Kur janë përzgjedhur disa qeliza, thekson të gjitha rreshtat dhe kolonat e tyre.",
     "Opacity": [
       "I lehtë",
       "Normal (Excel)",

@@ -31,6 +31,8 @@
     "SheetOffTip": "Geen uitlig op hierdie blad nie. Op hierdie rekenaar gestoor, nie in die werkboek nie.",
     "BookOffLabel": "Af in hierdie werkboek",
     "BookOffTip": "Geen uitlig op enige blad van hierdie werkboek nie. Op hierdie rekenaar gestoor, nie in die werkboek nie.",
+    "SelectionLabel": "Hele keuse",
+    "SelectionTip": "As verskeie selle gekies is, lig al hul rye en kolomme uit.",
     "Opacity": [
       "Lig",
       "Normaal (Excel)",

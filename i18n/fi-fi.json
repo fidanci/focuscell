@@ -31,6 +31,8 @@
     "SheetOffTip": "Tässä taulukossa ei korosteta. Tallennetaan tähän tietokoneeseen, ei työkirjaan.",
     "BookOffLabel": "Ei käytössä tässä työkirjassa",
     "BookOffTip": "Tämän työkirjan taulukoissa ei korosteta. Tallennetaan tähän tietokoneeseen, ei työkirjaan.",
+    "SelectionLabel": "Koko valinta",
+    "SelectionTip": "Kun valittuna on useita soluja, korostaa kaikki niiden rivit ja sarakkeet.",
     "Opacity": [
       "Kevyt",
       "Normaali (Excel)",

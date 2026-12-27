@@ -31,6 +31,8 @@
     "SheetOffTip": "Sellel lehel esiletõstu pole. Salvestatakse sellesse arvutisse, mitte töövihikusse.",
     "BookOffLabel": "Selles töövihikus väljas",
     "BookOffTip": "Selle töövihiku üheski lehes esiletõstu pole. Salvestatakse sellesse arvutisse, mitte töövihikusse.",
+    "SelectionLabel": "Kogu valik",
+    "SelectionTip": "Kui valitud on mitu lahtrit, tõstetakse esile kõik nende read ja veerud.",
     "Opacity": [
       "Kerge",
       "Tavaline (Excel)",

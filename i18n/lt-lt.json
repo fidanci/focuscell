@@ -31,6 +31,8 @@
     "SheetOffTip": "Šiame lape paryškinimo nėra. Įrašoma šiame kompiuteryje, ne darbaknygėje.",
     "BookOffLabel": "Išjungta šioje darbaknygėje",
     "BookOffTip": "Jokiame šios darbaknygės lape paryškinimo nėra. Įrašoma šiame kompiuteryje, ne darbaknygėje.",
+    "SelectionLabel": "Visa žymė",
+    "SelectionTip": "Kai pažymėti keli langeliai, paryškina visas jų eilutes ir stulpelius.",
     "Opacity": [
       "Silpnas",
       "Įprastas (Excel)",

@@ -31,6 +31,8 @@
     "SheetOffTip": "Bu varaqda ajratish yoʻq. Ishchi kitobda emas, shu kompyuterda saqlanadi.",
     "BookOffLabel": "Bu ishchi kitobda oʻchiq",
     "BookOffTip": "Bu ishchi kitobning hech bir varagʻida ajratish yoʻq. Ishchi kitobda emas, shu kompyuterda saqlanadi.",
+    "SelectionLabel": "Butun tanlov",
+    "SelectionTip": "Bir nechta katak tanlanganda, ularning barcha satr va ustunlarini ajratadi.",
     "Opacity": [
       "Yengil",
       "Oddiy (Excel)",

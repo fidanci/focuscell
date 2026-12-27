@@ -31,6 +31,8 @@
     "SheetOffTip": "此工作表上不突出显示。设置保存在此计算机上，而不是工作簿中。",
     "BookOffLabel": "在此工作簿中关闭",
     "BookOffTip": "此工作簿的所有工作表都不突出显示。设置保存在此计算机上，而不是工作簿中。",
+    "SelectionLabel": "整个选定区域",
+    "SelectionTip": "选中多个单元格时，突出显示它们的所有行和列。",
     "Opacity": [
       "浅",
       "正常 (Excel)",

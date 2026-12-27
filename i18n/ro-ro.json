@@ -31,6 +31,8 @@
     "SheetOffTip": "Fără evidențiere în această foaie. Salvat pe acest computer, nu în registrul de lucru.",
     "BookOffLabel": "Dezactivat în acest registru de lucru",
     "BookOffTip": "Fără evidențiere în nicio foaie a acestui registru de lucru. Salvat pe acest computer, nu în registrul de lucru.",
+    "SelectionLabel": "Toată selecția",
+    "SelectionTip": "Când sunt selectate mai multe celule, evidențiază toate rândurile și coloanele lor.",
     "Opacity": [
       "Slabă",
       "Normală (Excel)",

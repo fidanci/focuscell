@@ -100,6 +100,8 @@ namespace FocusCell
         public static string BookOffTip => T(KBookOffTip);
         public static string StyleLabel => T(KStyleLabel);
         public static string Style(HighlightStyle style) => T(style == HighlightStyle.Lines ? KStyleLines : KStyleFill);
+        public static string SelectionLabel => T(KSelectionLabel);
+        public static string SelectionTip => T(KSelectionTip);
         public static string CellBorderLabel => T(KCellBorderLabel);
         public static string CellBorderTip => T(KCellBorderTip);
 

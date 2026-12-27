@@ -31,6 +31,8 @@
     "SheetOffTip": "Dim amlygu ar y ddalen hon. Wedi'i gadw ar y cyfrifiadur hwn, nid yn y llyfr gwaith.",
     "BookOffLabel": "I ffwrdd yn y llyfr gwaith hwn",
     "BookOffTip": "Dim amlygu ar unrhyw ddalen yn y llyfr gwaith hwn. Wedi'i gadw ar y cyfrifiadur hwn, nid yn y llyfr gwaith.",
+    "SelectionLabel": "Y dewis cyfan",
+    "SelectionTip": "Pan fydd sawl cell wedi'u dewis, amlygu eu holl resi a cholofnau.",
     "Opacity": [
       "Ysgafn",
       "Arferol (Excel)",

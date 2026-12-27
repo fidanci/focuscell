@@ -31,6 +31,8 @@
     "SheetOffTip": "此工作表不會醒目提示。設定儲存在這部電腦上，而不是活頁簿中。",
     "BookOffLabel": "在此活頁簿中關閉",
     "BookOffTip": "此活頁簿的所有工作表都不會醒目提示。設定儲存在這部電腦上，而不是活頁簿中。",
+    "SelectionLabel": "整個選取範圍",
+    "SelectionTip": "選取多個儲存格時，醒目提示它們的所有列和欄。",
     "Opacity": [
       "淡",
       "一般 (Excel)",

@@ -31,6 +31,8 @@
     "SheetOffTip": "Nagina accentuaziun sin quest fegl. Memorisà sin quest computer, betg en il cudesch da lavur.",
     "BookOffLabel": "Deactivà en quest cudesch da lavur",
     "BookOffTip": "Nagina accentuaziun sin ils fegls da quest cudesch da lavur. Memorisà sin quest computer, betg en il cudesch da lavur.",
+    "SelectionLabel": "Entira selecziun",
+    "SelectionTip": "Sche pliras cellas èn selecziunadas, vegnan tut lur lingias e colonnas accentuadas.",
     "Opacity": [
       "Levs",
       "Normal (Excel)",

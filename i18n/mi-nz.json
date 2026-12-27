@@ -31,6 +31,8 @@
     "SheetOffTip": "Kāore he miramira i tēnei rau. Ka tiakina ki tēnei rorohiko, kaua ki te pukamahi.",
     "BookOffLabel": "Weto i tēnei pukamahi",
     "BookOffTip": "Kāore he miramira i ngā rau katoa o tēnei pukamahi. Ka tiakina ki tēnei rorohiko, kaua ki te pukamahi.",
+    "SelectionLabel": "Te kōwhiringa katoa",
+    "SelectionTip": "Ina kōwhiria he maha ngā pūtau, ka miramira i ō rātou rārangi me ō rātou tīwae katoa.",
     "Opacity": [
       "Māmā",
       "Noa (Excel)",

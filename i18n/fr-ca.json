@@ -31,6 +31,8 @@
     "SheetOffTip": "Aucune surbrillance sur cette feuille. Enregistré sur cet ordinateur, pas dans le classeur.",
     "BookOffLabel": "Désactivé dans ce classeur",
     "BookOffTip": "Aucune surbrillance sur les feuilles de ce classeur. Enregistré sur cet ordinateur, pas dans le classeur.",
+    "SelectionLabel": "Toute la sélection",
+    "SelectionTip": "Lorsque plusieurs cellules sont sélectionnées, met en surbrillance toutes leurs lignes et colonnes.",
     "Opacity": [
       "Légère",
       "Normale (Excel)",

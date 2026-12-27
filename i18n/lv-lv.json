@@ -31,6 +31,8 @@
     "SheetOffTip": "Šajā lapā nav izcēluma. Saglabāts šajā datorā, nevis darbgrāmatā.",
     "BookOffLabel": "Izslēgts šajā darbgrāmatā",
     "BookOffTip": "Nevienā šīs darbgrāmatas lapā nav izcēluma. Saglabāts šajā datorā, nevis darbgrāmatā.",
+    "SelectionLabel": "Visa atlase",
+    "SelectionTip": "Ja atlasītas vairākas šūnas, izceļ visas to rindas un kolonnas.",
     "Opacity": [
       "Viegla",
       "Parasta (Excel)",

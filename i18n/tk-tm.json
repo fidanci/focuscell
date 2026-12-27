@@ -31,6 +31,8 @@
     "SheetOffTip": "Bu sahypada belleme ýok. Iş kitabynda däl, bu kompýuterde saklanýar.",
     "BookOffLabel": "Bu iş kitabynda öçürilen",
     "BookOffTip": "Bu iş kitabynyň hiç bir sahypasynda belleme ýok. Iş kitabynda däl, bu kompýuterde saklanýar.",
+    "SelectionLabel": "Ähli saýlaw",
+    "SelectionTip": "Birnäçe öýjük saýlananda, olaryň ähli setirlerini we sütünlerini belleýär.",
     "Opacity": [
       "Ýeňil",
       "Adaty (Excel)",

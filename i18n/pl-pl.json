@@ -31,6 +31,8 @@
     "SheetOffTip": "Brak wyróżnienia w tym arkuszu. Zapisywane na tym komputerze, nie w skoroszycie.",
     "BookOffLabel": "Wyłączone w tym skoroszycie",
     "BookOffTip": "Brak wyróżnienia w żadnym arkuszu tego skoroszytu. Zapisywane na tym komputerze, nie w skoroszycie.",
+    "SelectionLabel": "Całe zaznaczenie",
+    "SelectionTip": "Gdy zaznaczono kilka komórek, wyróżnia wszystkie ich wiersze i kolumny.",
     "Opacity": [
       "Lekkie",
       "Normalne (Excel)",

@@ -31,6 +31,8 @@
     "SheetOffTip": "Bu sayfada vurgu gösterilmez. Ayar çalışma kitabına değil, bu bilgisayara kaydedilir.",
     "BookOffLabel": "Bu çalışma kitabında kapalı",
     "BookOffTip": "Bu çalışma kitabının hiçbir sayfasında vurgu gösterilmez. Ayar çalışma kitabına değil, bu bilgisayara kaydedilir.",
+    "SelectionLabel": "Seçimin tamamı",
+    "SelectionTip": "Birden çok hücre seçiliyken seçimin tüm satırlarını ve sütunlarını vurgular.",
     "Opacity": ["Hafif", "Normal (Excel)", "Belirgin", "Çok belirgin"],
     "Color": ["Yeşil (Excel)", "Mavi", "Turkuaz", "Mor", "Pembe", "Kırmızı", "Turuncu", "Sarı"]
   },

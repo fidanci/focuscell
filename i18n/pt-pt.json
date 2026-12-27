@@ -31,6 +31,8 @@
     "SheetOffTip": "Sem realce nesta folha. Guardado neste computador, não no livro.",
     "BookOffLabel": "Desativado neste livro",
     "BookOffTip": "Sem realce em nenhuma folha deste livro. Guardado neste computador, não no livro.",
+    "SelectionLabel": "Toda a seleção",
+    "SelectionTip": "Quando estão selecionadas várias células, realça todas as respetivas linhas e colunas.",
     "Opacity": [
       "Ligeira",
       "Normal (Excel)",

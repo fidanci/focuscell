@@ -31,6 +31,8 @@
     "SheetOffTip": "Tidak ada sorotan di lembar ini. Disimpan di komputer ini, bukan di buku kerja.",
     "BookOffLabel": "Nonaktif di buku kerja ini",
     "BookOffTip": "Tidak ada sorotan di lembar mana pun dalam buku kerja ini. Disimpan di komputer ini, bukan di buku kerja.",
+    "SelectionLabel": "Seluruh pilihan",
+    "SelectionTip": "Saat beberapa sel dipilih, sorot semua baris dan kolomnya.",
     "Opacity": [
       "Ringan",
       "Normal (Excel)",

@@ -49,6 +49,8 @@ namespace FocusCell
                     getPressed='GetPressed' getEnabled='GetEnabled' onAction='OnToggle' />
           <checkBox id='BookOffCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' getEnabled='GetEnabled' onAction='OnToggle' />
+          <checkBox id='SelectionCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
           <checkBox id='CellBorderCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
           <checkBox id='ShortcutCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
@@ -104,6 +106,7 @@ namespace FocusCell
                 case "ModeDropDown": return Strings.ModeLabel;
                 case "StyleDropDown": return Strings.StyleLabel;
                 case "CellBorderCheck": return Strings.CellBorderLabel;
+                case "SelectionCheck": return Strings.SelectionLabel;
                 case "SheetOffCheck": return Strings.SheetOffLabel;
                 case "BookOffCheck": return Strings.BookOffLabel;
                 case "ResetLook": return Strings.ResetLabel;
@@ -122,6 +125,7 @@ namespace FocusCell
                 case "ColumnColorGallery": return Strings.ColumnColorTip;
                 case "ResetLook": return Strings.ResetTip;
                 case "CellBorderCheck": return Strings.CellBorderTip;
+                case "SelectionCheck": return Strings.SelectionTip;
                 case "SheetOffCheck": return Strings.SheetOffTip;
                 case "BookOffCheck": return Strings.BookOffTip;
                 case "ShortcutCheck": return Strings.ShortcutTip;
@@ -147,6 +151,7 @@ namespace FocusCell
                 case "ShortcutCheck": return Settings.Shortcut;
                 case "AutoUpdateCheck": return Settings.AutoUpdate;
                 case "CellBorderCheck": return Settings.CellBorder;
+                case "SelectionCheck": return Settings.WholeSelection;
                 case "SheetOffCheck":
                     return ActiveSheet(out string book, out string sheet) &&
                            (Exclusions.Current.IsWorkbookOff(book) || Exclusions.Current.IsSheetOff(book, sheet));
@@ -261,6 +266,7 @@ namespace FocusCell
                 case "ShortcutCheck": Settings.SetShortcut(pressed); break;
                 case "AutoUpdateCheck": Settings.SetAutoUpdate(pressed); break;
                 case "CellBorderCheck": Settings.SetCellBorder(pressed); break;
+                case "SelectionCheck": Settings.SetWholeSelection(pressed); break;
                 case "SheetOffCheck": SetOff(false, pressed); break;
                 case "BookOffCheck": SetOff(true, pressed); break;
                 default: Settings.SetEnabled(pressed); break;

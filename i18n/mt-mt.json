@@ -31,6 +31,8 @@
     "SheetOffTip": "L-ebda enfasi f'din il-folja. Issalvat f'dan il-kompjuter, mhux fil-workbook.",
     "BookOffLabel": "Mitfi f'dan il-workbook",
     "BookOffTip": "L-ebda enfasi fl-ebda folja ta' dan il-workbook. Issalvat f'dan il-kompjuter, mhux fil-workbook.",
+    "SelectionLabel": "L-għażla kollha",
+    "SelectionTip": "Meta jintgħażlu diversi ċelel, jenfasizza r-ringieli u l-kolonni kollha tagħhom.",
     "Opacity": [
       "Ħafifa",
       "Normali (Excel)",

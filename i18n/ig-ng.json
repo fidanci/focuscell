@@ -31,6 +31,8 @@
     "SheetOffTip": "Enweghị nkọwapụta na mpempe a. A na-echekwa ya na kọmputa a, ọ bụghị n'akwụkwọ ọrụ.",
     "BookOffLabel": "Agbanyụọ n'akwụkwọ ọrụ a",
     "BookOffTip": "Enweghị nkọwapụta na mpempe ọ bụla nke akwụkwọ ọrụ a. A na-echekwa ya na kọmputa a, ọ bụghị n'akwụkwọ ọrụ.",
+    "SelectionLabel": "Nhọrọ niile",
+    "SelectionTip": "Mgbe a họrọ ọtụtụ sel, na-akọwapụta ahịrị na kọlụm ha niile.",
     "Opacity": [
       "Dị nro",
       "Nkịtị (Excel)",

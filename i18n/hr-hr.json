@@ -31,6 +31,8 @@
     "SheetOffTip": "Nema isticanja na ovom listu. Sprema se na ovo računalo, ne u radnu knjigu.",
     "BookOffLabel": "Isključeno u ovoj radnoj knjizi",
     "BookOffTip": "Nema isticanja ni na jednom listu ove radne knjige. Sprema se na ovo računalo, ne u radnu knjigu.",
+    "SelectionLabel": "Cijeli odabir",
+    "SelectionTip": "Kada je odabrano više ćelija, ističe sve njihove retke i stupce.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

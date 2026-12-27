@@ -31,6 +31,8 @@
     "SheetOffTip": "Walang highlight sa sheet na ito. Naka-save sa computer na ito, hindi sa workbook.",
     "BookOffLabel": "Naka-off sa workbook na ito",
     "BookOffTip": "Walang highlight sa alinmang sheet ng workbook na ito. Naka-save sa computer na ito, hindi sa workbook.",
+    "SelectionLabel": "Buong pinili",
+    "SelectionTip": "Kapag maraming cell ang napili, ini-highlight ang lahat ng kanilang row at column.",
     "Opacity": [
       "Mahina",
       "Normal (Excel)",

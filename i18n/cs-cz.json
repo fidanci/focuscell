@@ -31,6 +31,8 @@
     "SheetOffTip": "Na tomto listu se nezvýrazňuje. Uloženo v tomto počítači, ne v sešitu.",
     "BookOffLabel": "Vypnuto v tomto sešitu",
     "BookOffTip": "Na žádném listu tohoto sešitu se nezvýrazňuje. Uloženo v tomto počítači, ne v sešitu.",
+    "SelectionLabel": "Celý výběr",
+    "SelectionTip": "Když je vybráno více buněk, zvýrazní všechny jejich řádky a sloupce.",
     "Opacity": [
       "Slabé",
       "Normální (Excel)",

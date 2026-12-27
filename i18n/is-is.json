@@ -31,6 +31,8 @@
     "SheetOffTip": "Engin áhersla á þessari síðu. Vistað í þessari tölvu, ekki í vinnubókinni.",
     "BookOffLabel": "Slökkt í þessari vinnubók",
     "BookOffTip": "Engin áhersla á neinni síðu þessarar vinnubókar. Vistað í þessari tölvu, ekki í vinnubókinni.",
+    "SelectionLabel": "Allt valið",
+    "SelectionTip": "Þegar mörg hólf eru valin eru allar línur þeirra og dálkar auðkenndir.",
     "Opacity": [
       "Létt",
       "Venjulegt (Excel)",

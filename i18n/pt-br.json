@@ -31,6 +31,8 @@
     "SheetOffTip": "Sem realce nesta planilha. Salvo neste computador, não na pasta de trabalho.",
     "BookOffLabel": "Desativado nesta pasta de trabalho",
     "BookOffTip": "Sem realce em nenhuma planilha desta pasta de trabalho. Salvo neste computador, não na pasta de trabalho.",
+    "SelectionLabel": "Toda a seleção",
+    "SelectionTip": "Quando várias células estão selecionadas, realça todas as suas linhas e colunas.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",
