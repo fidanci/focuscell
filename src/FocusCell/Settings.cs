@@ -18,6 +18,11 @@ namespace FocusCell
 
         public static bool Enabled { get; private set; } = true;
         public static int Color { get; private set; } = DefaultColor;
+        /// <summary>The column band's color, or <see cref="SameAsRow"/> to use <see cref="Color"/> for both.</summary>
+        public static int ColumnColor { get; private set; } = SameAsRow;
+        public const int SameAsRow = -1;
+        /// <summary>The color the column band is drawn in.</summary>
+        public static int EffectiveColumnColor => ColumnColor == SameAsRow ? Color : ColumnColor;
         public static byte Alpha { get; private set; } = DefaultAlpha;
         public static HighlightMode Mode { get; private set; } = HighlightMode.Both;
         /// <summary>Ctrl+Shift+Q toggles the highlight. Off by default so no Excel key is taken unasked.</summary>
@@ -33,6 +38,8 @@ namespace FocusCell
                 if (key == null) return;
                 Enabled = Read(key, nameof(Enabled), 1) != 0;
                 Color = Read(key, nameof(Color), DefaultColor) & 0xFFFFFF;
+                int column = Read(key, nameof(ColumnColor), SameAsRow);
+                ColumnColor = column >= 0 && column <= 0xFFFFFF ? column : SameAsRow;
                 Alpha = (byte)(Read(key, nameof(Alpha), DefaultAlpha) & 0xFF);
                 int mode = Read(key, nameof(Mode), 0);
                 Mode = mode >= 0 && mode <= 2 ? (HighlightMode)mode : HighlightMode.Both;
@@ -46,6 +53,7 @@ namespace FocusCell
 
         public static void SetEnabled(bool value) { Enabled = value; Write(nameof(Enabled), value ? 1 : 0); }
         public static void SetColor(int rgb) { Color = rgb & 0xFFFFFF; Write(nameof(Color), Color); }
+        public static void SetColumnColor(int rgb) { ColumnColor = rgb == SameAsRow ? SameAsRow : rgb & 0xFFFFFF; Write(nameof(ColumnColor), ColumnColor); }
         public static void SetAlpha(byte value) { Alpha = value; Write(nameof(Alpha), value); }
         public static void SetMode(HighlightMode value) { Mode = value; Write(nameof(Mode), (int)value); }
         public static void SetShortcut(bool value) { Shortcut = value; Write(nameof(Shortcut), value ? 1 : 0); }
@@ -62,6 +70,7 @@ namespace FocusCell
         public static void ResetLook()
         {
             SetColor(DefaultColor);
+            SetColumnColor(SameAsRow);
             SetAlpha(DefaultAlpha);
             SetMode(HighlightMode.Both);
         }

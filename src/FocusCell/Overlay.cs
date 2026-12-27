@@ -19,9 +19,13 @@ namespace FocusCell
         private readonly Band[] _bands = { new Band(), new Band(), new Band(), new Band() };
         private IntPtr _owner;
 
-        public void SetColor(int rgb, byte alpha)
+        /// <summary>Colors the row bands (left and right) and the column bands (above and below).</summary>
+        public void SetColor(int rowRgb, int columnRgb, byte alpha)
         {
-            foreach (var band in _bands) band.SetColor(rgb, alpha);
+            _bands[0].SetColor(rowRgb, alpha);
+            _bands[1].SetColor(rowRgb, alpha);
+            _bands[2].SetColor(columnRgb, alpha);
+            _bands[3].SetColor(columnRgb, alpha);
         }
 
         /// <summary>Shows up to four rectangles in screen pixels; empty ones are hidden.</summary>

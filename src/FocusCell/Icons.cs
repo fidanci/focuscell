@@ -8,18 +8,22 @@ namespace FocusCell
     internal static class Icons
     {
         /// <summary>A small grid with a highlighted row and column.</summary>
-        public static object Crosshair(int rgb, byte alpha)
+        public static object Crosshair(int rgb, byte alpha) => Crosshair(rgb, rgb, alpha);
+
+        /// <summary>A small grid with a highlighted row and column, each in its own color.</summary>
+        public static object Crosshair(int rgb, int columnRgb, byte alpha)
         {
             const int size = 32, cells = 4, cell = size / cells;
             using (var bmp = new Bitmap(size, size))
             using (var g = Graphics.FromImage(bmp))
             {
                 g.Clear(System.Drawing.Color.White);
-                var tint = System.Drawing.Color.FromArgb(System.Math.Max((int)alpha, 110), FromRgb(rgb));
-                using (var brush = new SolidBrush(tint))
+                int a = System.Math.Max((int)alpha, 110);
+                using (var rowBrush = new SolidBrush(System.Drawing.Color.FromArgb(a, FromRgb(rgb))))
+                using (var columnBrush = new SolidBrush(System.Drawing.Color.FromArgb(a, FromRgb(columnRgb))))
                 {
-                    g.FillRectangle(brush, 0, cell, size, cell);
-                    g.FillRectangle(brush, cell, 0, cell, size);
+                    g.FillRectangle(rowBrush, 0, cell, size, cell);
+                    g.FillRectangle(columnBrush, cell, 0, cell, size);
                 }
                 using (var white = new SolidBrush(System.Drawing.Color.White))
                     g.FillRectangle(white, cell, cell, cell, cell);

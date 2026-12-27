@@ -70,6 +70,9 @@ namespace FocusCell
         public static string ColorLabel => T(KColorLabel);
         public static string ColorTip => T(KColorTip);
         public static string MoreColors => T(KMoreColors);
+        public static string ColumnColorLabel => T(KColumnColorLabel);
+        public static string ColumnColorTip => T(KColumnColorTip);
+        public static string SameAsRow => T(KSameAsRow);
         public static string OpacityLabel => T(KOpacityLabel);
         public static string ModeLabel => T(KModeLabel);
         public static string ShortcutLabel => T(KShortcutLabel);

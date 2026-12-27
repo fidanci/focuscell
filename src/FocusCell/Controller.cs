@@ -18,7 +18,7 @@ namespace FocusCell
         {
             _app = app;
             _watcher = new WindowWatcher(Refresh, Poll);
-            _overlay.SetColor(Settings.Color, Settings.Alpha);
+            _overlay.SetColor(Settings.Color, Settings.EffectiveColumnColor, Settings.Alpha);
             _app.SheetSelectionChange += OnSelectionChange;
             _app.SheetActivate += OnSheetEvent;
             _app.WindowActivate += OnWindowEvent;
@@ -74,7 +74,7 @@ namespace FocusCell
         /// <summary>Applies changed settings (color, opacity, mode, on/off) to the overlay.</summary>
         public void ApplySettings()
         {
-            _overlay.SetColor(Settings.Color, Settings.Alpha);
+            _overlay.SetColor(Settings.Color, Settings.EffectiveColumnColor, Settings.Alpha);
             ApplyShortcut();
             Refresh();
         }
