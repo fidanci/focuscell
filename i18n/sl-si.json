@@ -27,6 +27,10 @@
     "StyleLines": "Črte",
     "CellBorderLabel": "Obroba celice",
     "CellBorderTip": "Nariše črto okoli aktivne celice v barvah poudarka.",
+    "SheetOffLabel": "Izklopljeno na tem listu",
+    "SheetOffTip": "Na tem listu ni poudarka. Shranjeno v tem računalniku, ne v delovnem zvezku.",
+    "BookOffLabel": "Izklopljeno v tem delovnem zvezku",
+    "BookOffTip": "Na nobenem listu tega delovnega zvezka ni poudarka. Shranjeno v tem računalniku, ne v delovnem zvezku.",
     "Opacity": [
       "Rahlo",
       "Običajno (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Líneas",
     "CellBorderLabel": "Borde de celda",
     "CellBorderTip": "Dibuja una línea alrededor de la celda activa con los colores del resaltado.",
+    "SheetOffLabel": "Desactivado en esta hoja",
+    "SheetOffTip": "Sin resaltado en esta hoja. Se guarda en este equipo, no en el libro.",
+    "BookOffLabel": "Desactivado en este libro",
+    "BookOffTip": "Sin resaltado en ninguna hoja de este libro. Se guarda en este equipo, no en el libro.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

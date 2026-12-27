@@ -27,6 +27,10 @@
     "StyleLines": "線條",
     "CellBorderLabel": "儲存格框線",
     "CellBorderTip": "以醒目提示色彩在作用中儲存格周圍繪製線條。",
+    "SheetOffLabel": "在此工作表中關閉",
+    "SheetOffTip": "此工作表不會醒目提示。設定儲存在這部電腦上，而不是活頁簿中。",
+    "BookOffLabel": "在此活頁簿中關閉",
+    "BookOffTip": "此活頁簿的所有工作表都不會醒目提示。設定儲存在這部電腦上，而不是活頁簿中。",
     "Opacity": [
       "淡",
       "一般 (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Garis",
     "CellBorderLabel": "Batas sel",
     "CellBorderTip": "Menggambar garis di sekitar sel aktif dengan warna sorotan.",
+    "SheetOffLabel": "Nonaktif di lembar ini",
+    "SheetOffTip": "Tidak ada sorotan di lembar ini. Disimpan di komputer ini, bukan di buku kerja.",
+    "BookOffLabel": "Nonaktif di buku kerja ini",
+    "BookOffTip": "Tidak ada sorotan di lembar mana pun dalam buku kerja ini. Disimpan di komputer ini, bukan di buku kerja.",
     "Opacity": [
       "Ringan",
       "Normal (Excel)",

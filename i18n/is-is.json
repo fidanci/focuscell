@@ -27,6 +27,10 @@
     "StyleLines": "Línur",
     "CellBorderLabel": "Hólfsjaðar",
     "CellBorderTip": "Teiknar línu umhverfis virka hólfið í áherslulitunum.",
+    "SheetOffLabel": "Slökkt á þessari síðu",
+    "SheetOffTip": "Engin áhersla á þessari síðu. Vistað í þessari tölvu, ekki í vinnubókinni.",
+    "BookOffLabel": "Slökkt í þessari vinnubók",
+    "BookOffTip": "Engin áhersla á neinni síðu þessarar vinnubókar. Vistað í þessari tölvu, ekki í vinnubókinni.",
     "Opacity": [
       "Létt",
       "Venjulegt (Excel)",

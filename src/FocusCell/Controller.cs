@@ -21,12 +21,14 @@ namespace FocusCell
             ApplyColors();
             _app.SheetSelectionChange += OnSelectionChange;
             _app.SheetActivate += OnSheetEvent;
-            _app.WindowActivate += OnWindowEvent;
+            _app.WindowActivate += OnWindowActivate;
             _app.WindowResize += OnWindowEvent;
             // At startup the add-in loads before any workbook window exists; draw once one appears.
             _app.WorkbookOpen += OnWorkbookEvent;
             ((Excel.AppEvents_Event)_app).NewWorkbook += OnWorkbookEvent;
             _app.WorkbookActivate += OnWorkbookEvent;
+            _app.WorkbookBeforeSave += OnBeforeSave;
+            _app.WorkbookAfterSave += OnAfterSave;
         }
 
         public static void Start(Excel.Application app)
@@ -95,6 +97,7 @@ namespace FocusCell
         /// <summary>Applies changed settings (color, opacity, mode, on/off) to the overlay.</summary>
         public void ApplySettings()
         {
+            _offHereStale = true; // the off lists may have changed
             ApplyColors();
             ApplyShortcut();
             Refresh();
@@ -110,9 +113,16 @@ namespace FocusCell
 #if DEBUG
             var sw = System.Diagnostics.Stopwatch.StartNew();
 #endif
+            Crosshair c = default;
             try
             {
-                bool ok = Geometry.TryCompute(_app.ActiveWindow, out Crosshair c);
+                Excel.Window window = _app.ActiveWindow;
+                if (_offHereStale)
+                {
+                    _offHere = IsOffHere(window);
+                    _offHereStale = false;
+                }
+                bool ok = !_offHere && Geometry.TryCompute(window, out c);
 #if DEBUG
                 double tGeo = sw.Elapsed.TotalMilliseconds;
 #endif
@@ -188,10 +198,56 @@ namespace FocusCell
 
         private static readonly int _processId = System.Diagnostics.Process.GetCurrentProcess().Id;
 
+        // Whether the highlight is off for the active sheet. Looking it up takes four object-model
+        // calls, which would double the time of a refresh, so it is redone only after something that
+        // can change the active sheet or the off lists.
+        private bool _offHere, _offHereStale = true;
+
+        /// <summary>True if the user turned the highlight off for the window's sheet or workbook.</summary>
+        private static bool IsOffHere(Excel.Window window) =>
+            TryGetSheet(window, out Excel.Workbook book, out string sheet) && Exclusions.Current.IsOff(book.FullName, sheet);
+
+        /// <summary>The active worksheet and its workbook; false for none (no window, a chart sheet).</summary>
+        public bool TryGetActiveSheet(out Excel.Workbook book, out string sheet) => TryGetSheet(_app.ActiveWindow, out book, out sheet);
+
+        private static bool TryGetSheet(Excel.Window window, out Excel.Workbook book, out string sheet)
+        {
+            book = null;
+            sheet = null;
+            if (!(window?.ActiveSheet is Excel.Worksheet ws)) return false;
+            book = ws.Parent as Excel.Workbook;
+            sheet = ws.Name;
+            return book != null;
+        }
+
         private void OnSelectionChange(object sheet, Excel.Range target) => Refresh();
-        private void OnSheetEvent(object sheet) => Refresh();
+        private void OnSheetEvent(object sheet) { ActiveSheetChanged(); Refresh(); }
+        private void OnWindowActivate(Excel.Workbook book, Excel.Window window) { ActiveSheetChanged(); Refresh(); }
         private void OnWindowEvent(Excel.Workbook book, Excel.Window window) => Refresh();
-        private void OnWorkbookEvent(Excel.Workbook book) => _watcher.Signal();
+        private void OnWorkbookEvent(Excel.Workbook book) { ActiveSheetChanged(); _watcher.Signal(); }
+
+        private void ActiveSheetChanged()
+        {
+            _offHereStale = true;
+            Ribbon.InvalidateExclusions();
+        }
+
+        // Save As gives the workbook a new full name; its off list goes with it.
+        private string _savingFrom;
+        private bool _savingFromSaved;
+
+        private void OnBeforeSave(Excel.Workbook book, bool saveAsUI, ref bool cancel)
+        {
+            _savingFrom = book.FullName;
+            _savingFromSaved = book.Path.Length > 0;
+        }
+
+        private void OnAfterSave(Excel.Workbook book, bool success)
+        {
+            if (success && _savingFrom != null) Exclusions.Current.CopyOnSaveAs(_savingFrom, _savingFromSaved, book.FullName);
+            _savingFrom = null;
+            ActiveSheetChanged();
+        }
 
         public void Dispose()
         {

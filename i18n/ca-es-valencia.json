@@ -27,6 +27,10 @@
     "StyleLines": "Línies",
     "CellBorderLabel": "Vora de la cel·la",
     "CellBorderTip": "Dibuixa una línia al voltant de la cel·la activa amb els colors del ressaltat.",
+    "SheetOffLabel": "Desactivat en aquest full",
+    "SheetOffTip": "Sense ressaltat en aquest full. Es guarda en aquest ordinador, no al llibre.",
+    "BookOffLabel": "Desactivat en aquest llibre",
+    "BookOffTip": "Sense ressaltat en cap full d'aquest llibre. Es guarda en aquest ordinador, no al llibre.",
     "Opacity": [
       "Suau",
       "Normal (Excel)",

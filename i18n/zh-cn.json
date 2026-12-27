@@ -27,6 +27,10 @@
     "StyleLines": "线条",
     "CellBorderLabel": "单元格边框",
     "CellBorderTip": "用突出显示颜色在活动单元格周围绘制一条线。",
+    "SheetOffLabel": "在此工作表中关闭",
+    "SheetOffTip": "此工作表上不突出显示。设置保存在此计算机上，而不是工作簿中。",
+    "BookOffLabel": "在此工作簿中关闭",
+    "BookOffTip": "此工作簿的所有工作表都不突出显示。设置保存在此计算机上，而不是工作簿中。",
     "Opacity": [
       "浅",
       "正常 (Excel)",

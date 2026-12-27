@@ -27,6 +27,10 @@
     "StyleLines": "Çizgiler",
     "CellBorderLabel": "Hücre çerçevesi",
     "CellBorderTip": "Etkin hücrenin çevresine vurgu renklerinde bir çizgi çizer.",
+    "SheetOffLabel": "Bu sayfada kapalı",
+    "SheetOffTip": "Bu sayfada vurgu gösterilmez. Ayar çalışma kitabına değil, bu bilgisayara kaydedilir.",
+    "BookOffLabel": "Bu çalışma kitabında kapalı",
+    "BookOffTip": "Bu çalışma kitabının hiçbir sayfasında vurgu gösterilmez. Ayar çalışma kitabına değil, bu bilgisayara kaydedilir.",
     "Opacity": ["Hafif", "Normal (Excel)", "Belirgin", "Çok belirgin"],
     "Color": ["Yeşil (Excel)", "Mavi", "Turkuaz", "Mor", "Pembe", "Kırmızı", "Turuncu", "Sarı"]
   },

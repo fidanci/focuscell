@@ -27,6 +27,10 @@
     "StyleLines": "Čiary",
     "CellBorderLabel": "Orámovanie bunky",
     "CellBorderTip": "Nakreslí okolo aktívnej bunky čiaru vo farbách zvýraznenia.",
+    "SheetOffLabel": "Vypnuté na tomto hárku",
+    "SheetOffTip": "Na tomto hárku sa nezvýrazňuje. Uložené v tomto počítači, nie v zošite.",
+    "BookOffLabel": "Vypnuté v tomto zošite",
+    "BookOffTip": "Na žiadnom hárku tohto zošita sa nezvýrazňuje. Uložené v tomto počítači, nie v zošite.",
     "Opacity": [
       "Slabé",
       "Normálne (Excel)",

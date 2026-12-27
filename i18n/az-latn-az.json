@@ -27,6 +27,10 @@
     "StyleLines": "Xətlər",
     "CellBorderLabel": "Xana haşiyəsi",
     "CellBorderTip": "Aktiv xananın ətrafında vurğu rənglərində xətt çəkir.",
+    "SheetOffLabel": "Bu vərəqdə söndürülüb",
+    "SheetOffTip": "Bu vərəqdə vurğu yoxdur. İş kitabında deyil, bu kompüterdə saxlanılır.",
+    "BookOffLabel": "Bu iş kitabında söndürülüb",
+    "BookOffTip": "Bu iş kitabının heç bir vərəqində vurğu yoxdur. İş kitabında deyil, bu kompüterdə saxlanılır.",
     "Opacity": [
       "Zəif",
       "Normal (Excel)",

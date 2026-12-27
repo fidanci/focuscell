@@ -27,6 +27,10 @@
     "StyleLines": "Layuka",
     "CellBorderLabel": "Iyakar sel",
     "CellBorderTip": "Yana zana layi kewaye da sel mai aiki a launukan haskakawa.",
+    "SheetOffLabel": "A kashe a wannan shafi",
+    "SheetOffTip": "Babu haskakawa a wannan shafi. Ana adana shi a wannan kwamfuta, ba a littafin aiki ba.",
+    "BookOffLabel": "A kashe a wannan littafin aiki",
+    "BookOffTip": "Babu haskakawa a kowane shafi na wannan littafin aiki. Ana adana shi a wannan kwamfuta, ba a littafin aiki ba.",
     "Opacity": [
       "Mara ƙarfi",
       "Na al'ada (Excel)",

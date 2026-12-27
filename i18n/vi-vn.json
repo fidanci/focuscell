@@ -27,6 +27,10 @@
     "StyleLines": "Đường kẻ",
     "CellBorderLabel": "Viền ô",
     "CellBorderTip": "Vẽ một đường quanh ô hiện hoạt bằng màu tô sáng.",
+    "SheetOffLabel": "Tắt trên trang tính này",
+    "SheetOffTip": "Không tô sáng trên trang tính này. Lưu trên máy tính này, không lưu trong sổ làm việc.",
+    "BookOffLabel": "Tắt trong sổ làm việc này",
+    "BookOffTip": "Không tô sáng trên trang tính nào của sổ làm việc này. Lưu trên máy tính này, không lưu trong sổ làm việc.",
     "Opacity": [
       "Nhạt",
       "Bình thường (Excel)",

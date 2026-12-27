@@ -27,6 +27,10 @@
     "StyleLines": "Lingias",
     "CellBorderLabel": "Ur da la cella",
     "CellBorderTip": "Dissegna ina lingia enturn la cella activa en las colurs da l'accentuaziun.",
+    "SheetOffLabel": "Deactivà sin quest fegl",
+    "SheetOffTip": "Nagina accentuaziun sin quest fegl. Memorisà sin quest computer, betg en il cudesch da lavur.",
+    "BookOffLabel": "Deactivà en quest cudesch da lavur",
+    "BookOffTip": "Nagina accentuaziun sin ils fegls da quest cudesch da lavur. Memorisà sin quest computer, betg en il cudesch da lavur.",
     "Opacity": [
       "Levs",
       "Normal (Excel)",

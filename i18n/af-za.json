@@ -27,6 +27,10 @@
     "StyleLines": "Lyne",
     "CellBorderLabel": "Selrand",
     "CellBorderTip": "Trek 'n lyn om die aktiewe sel in die uitligkleure.",
+    "SheetOffLabel": "Af op hierdie blad",
+    "SheetOffTip": "Geen uitlig op hierdie blad nie. Op hierdie rekenaar gestoor, nie in die werkboek nie.",
+    "BookOffLabel": "Af in hierdie werkboek",
+    "BookOffTip": "Geen uitlig op enige blad van hierdie werkboek nie. Op hierdie rekenaar gestoor, nie in die werkboek nie.",
     "Opacity": [
       "Lig",
       "Normaal (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Jooned",
     "CellBorderLabel": "Lahtri ääris",
     "CellBorderTip": "Joonistab aktiivse lahtri ümber joone esiletõstu värvides.",
+    "SheetOffLabel": "Sellel lehel väljas",
+    "SheetOffTip": "Sellel lehel esiletõstu pole. Salvestatakse sellesse arvutisse, mitte töövihikusse.",
+    "BookOffLabel": "Selles töövihikus väljas",
+    "BookOffTip": "Selle töövihiku üheski lehes esiletõstu pole. Salvestatakse sellesse arvutisse, mitte töövihikusse.",
     "Opacity": [
       "Kerge",
       "Tavaline (Excel)",

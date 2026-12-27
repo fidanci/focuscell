@@ -27,6 +27,10 @@
     "StyleLines": "Vonalak",
     "CellBorderLabel": "Cellaszegély",
     "CellBorderTip": "Vonalat rajzol az aktív cella köré a kiemelés színeivel.",
+    "SheetOffLabel": "Kikapcsolva ezen a munkalapon",
+    "SheetOffTip": "Ezen a munkalapon nincs kiemelés. Ezen a számítógépen tárolódik, nem a munkafüzetben.",
+    "BookOffLabel": "Kikapcsolva ebben a munkafüzetben",
+    "BookOffTip": "A munkafüzet egyik munkalapján sincs kiemelés. Ezen a számítógépen tárolódik, nem a munkafüzetben.",
     "Opacity": [
       "Halvány",
       "Normál (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Linijos",
     "CellBorderLabel": "Langelio kraštinė",
     "CellBorderTip": "Nubrėžia liniją aplink aktyvųjį langelį paryškinimo spalvomis.",
+    "SheetOffLabel": "Išjungta šiame lape",
+    "SheetOffTip": "Šiame lape paryškinimo nėra. Įrašoma šiame kompiuteryje, ne darbaknygėje.",
+    "BookOffLabel": "Išjungta šioje darbaknygėje",
+    "BookOffTip": "Jokiame šios darbaknygės lape paryškinimo nėra. Įrašoma šiame kompiuteryje, ne darbaknygėje.",
     "Opacity": [
       "Silpnas",
       "Įprastas (Excel)",

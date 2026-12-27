@@ -27,6 +27,10 @@
   "StyleLines": "Mela",
   "CellBorderLabel": "Molelwane wa sele",
   "CellBorderTip": "E thala mola go dikologa sele e e dirang ka mebala ya go gatelela.",
+  "SheetOffLabel": "E timilwe mo letlhareng leno",
+  "SheetOffTip": "Ga go na go gatelela mo letlhareng leno. E bolokwa mo khomphiutareng eno, e seng mo bukeng ya tiro.",
+  "BookOffLabel": "E timilwe mo bukeng eno ya tiro",
+  "BookOffTip": "Ga go na go gatelela mo letlhareng lepe la buka eno ya tiro. E bolokwa mo khomphiutareng eno, e seng mo bukeng ya tiro.",
   "Opacity": [
    "Bonolo",
    "Tlwaelegileng (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Linee",
     "CellBorderLabel": "Bordo cella",
     "CellBorderTip": "Disegna una linea intorno alla cella attiva con i colori dell'evidenziazione.",
+    "SheetOffLabel": "Disattivato in questo foglio",
+    "SheetOffTip": "Nessuna evidenziazione in questo foglio. Salvato su questo computer, non nella cartella di lavoro.",
+    "BookOffLabel": "Disattivato in questa cartella di lavoro",
+    "BookOffTip": "Nessuna evidenziazione nei fogli di questa cartella di lavoro. Salvato su questo computer, non nella cartella di lavoro.",
     "Opacity": [
       "Leggera",
       "Normale (Excel)",

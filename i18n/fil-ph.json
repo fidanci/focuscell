@@ -27,6 +27,10 @@
     "StyleLines": "Mga linya",
     "CellBorderLabel": "Border ng cell",
     "CellBorderTip": "Gumuguhit ng linya sa paligid ng aktibong cell sa mga kulay ng highlight.",
+    "SheetOffLabel": "Naka-off sa sheet na ito",
+    "SheetOffTip": "Walang highlight sa sheet na ito. Naka-save sa computer na ito, hindi sa workbook.",
+    "BookOffLabel": "Naka-off sa workbook na ito",
+    "BookOffTip": "Walang highlight sa alinmang sheet ng workbook na ito. Naka-save sa computer na ito, hindi sa workbook.",
     "Opacity": [
       "Mahina",
       "Normal (Excel)",

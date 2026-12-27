@@ -27,6 +27,10 @@
     "StyleLines": "Rārangi",
     "CellBorderLabel": "Taitapa pūtau",
     "CellBorderTip": "Ka tuhi i tētahi rārangi huri noa i te pūtau hohe ki ngā tae miramira.",
+    "SheetOffLabel": "Weto i tēnei rau",
+    "SheetOffTip": "Kāore he miramira i tēnei rau. Ka tiakina ki tēnei rorohiko, kaua ki te pukamahi.",
+    "BookOffLabel": "Weto i tēnei pukamahi",
+    "BookOffTip": "Kāore he miramira i ngā rau katoa o tēnei pukamahi. Ka tiakina ki tēnei rorohiko, kaua ki te pukamahi.",
     "Opacity": [
       "Māmā",
       "Noa (Excel)",

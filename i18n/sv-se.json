@@ -27,6 +27,10 @@
     "StyleLines": "Linjer",
     "CellBorderLabel": "Cellkantlinje",
     "CellBorderTip": "Ritar en linje runt den aktiva cellen i markeringsfärgerna.",
+    "SheetOffLabel": "Av på det här bladet",
+    "SheetOffTip": "Ingen markering på det här bladet. Sparas på den här datorn, inte i arbetsboken.",
+    "BookOffLabel": "Av i den här arbetsboken",
+    "BookOffTip": "Ingen markering på något blad i den här arbetsboken. Sparas på den här datorn, inte i arbetsboken.",
     "Opacity": [
       "Lätt",
       "Normal (Excel)",

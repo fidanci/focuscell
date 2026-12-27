@@ -27,6 +27,10 @@
     "StyleLines": "Línte",
     "CellBorderLabel": "Imlíne an chill",
     "CellBorderTip": "Tarraingíonn sé líne timpeall ar an gcill ghníomhach i ndathanna na haibhsithe.",
+    "SheetOffLabel": "As ar an mbileog seo",
+    "SheetOffTip": "Gan aibhsiú ar an mbileog seo. Sábháilte ar an ríomhaire seo, ní sa leabhar oibre.",
+    "BookOffLabel": "As sa leabhar oibre seo",
+    "BookOffTip": "Gan aibhsiú ar aon bhileog den leabhar oibre seo. Sábháilte ar an ríomhaire seo, ní sa leabhar oibre.",
     "Opacity": [
       "Éadrom",
       "Gnáth (Excel)",

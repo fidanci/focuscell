@@ -27,6 +27,10 @@
     "StyleLines": "Linji",
     "CellBorderLabel": "Bordura taċ-ċella",
     "CellBorderTip": "Tpinġi linja madwar iċ-ċella attiva bil-kuluri tal-enfasi.",
+    "SheetOffLabel": "Mitfi f'din il-folja",
+    "SheetOffTip": "L-ebda enfasi f'din il-folja. Issalvat f'dan il-kompjuter, mhux fil-workbook.",
+    "BookOffLabel": "Mitfi f'dan il-workbook",
+    "BookOffTip": "L-ebda enfasi fl-ebda folja ta' dan il-workbook. Issalvat f'dan il-kompjuter, mhux fil-workbook.",
     "Opacity": [
       "Ħafifa",
       "Normali (Excel)",

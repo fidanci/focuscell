@@ -27,6 +27,10 @@
     "StyleLines": "Linnen",
     "CellBorderLabel": "Zellrumm",
     "CellBorderTip": "Zeechent eng Linn ëm déi aktiv Zell an de Markéierungsfaarwen.",
+    "SheetOffLabel": "Op dësem Blat aus",
+    "SheetOffTip": "Keng Markéierung op dësem Blat. Op dësem Computer gespäichert, net an der Aarbechtsmapp.",
+    "BookOffLabel": "An dëser Aarbechtsmapp aus",
+    "BookOffTip": "Keng Markéierung op iergendengem Blat vun dëser Aarbechtsmapp. Op dësem Computer gespäichert, net an der Aarbechtsmapp.",
     "Opacity": [
       "Liicht",
       "Normal (Excel)",

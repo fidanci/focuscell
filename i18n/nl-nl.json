@@ -27,6 +27,10 @@
     "StyleLines": "Lijnen",
     "CellBorderLabel": "Celrand",
     "CellBorderTip": "Tekent een lijn rond de actieve cel in de markeringskleuren.",
+    "SheetOffLabel": "Uit op dit blad",
+    "SheetOffTip": "Geen markering op dit blad. Opgeslagen op deze computer, niet in de werkmap.",
+    "BookOffLabel": "Uit in deze werkmap",
+    "BookOffTip": "Geen markering op de bladen van deze werkmap. Opgeslagen op deze computer, niet in de werkmap.",
     "Opacity": [
       "Licht",
       "Normaal (Excel)",

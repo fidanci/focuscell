@@ -27,6 +27,10 @@
     "StyleLines": "Llinellau",
     "CellBorderLabel": "Ffin y gell",
     "CellBorderTip": "Yn tynnu llinell o amgylch y gell weithredol yn lliwiau'r amlygu.",
+    "SheetOffLabel": "I ffwrdd ar y ddalen hon",
+    "SheetOffTip": "Dim amlygu ar y ddalen hon. Wedi'i gadw ar y cyfrifiadur hwn, nid yn y llyfr gwaith.",
+    "BookOffLabel": "I ffwrdd yn y llyfr gwaith hwn",
+    "BookOffTip": "Dim amlygu ar unrhyw ddalen yn y llyfr gwaith hwn. Wedi'i gadw ar y cyfrifiadur hwn, nid yn y llyfr gwaith.",
     "Opacity": [
       "Ysgafn",
       "Arferol (Excel)",

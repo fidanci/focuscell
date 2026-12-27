@@ -27,6 +27,10 @@
   "StyleLines": "Loidhnichean",
   "CellBorderLabel": "Iomall na cealla",
   "CellBorderTip": "Tarraingidh seo loidhne timcheall na cealla gnìomhaich ann an dathan an soillseachaidh.",
+  "SheetOffLabel": "Dheth air an duilleag seo",
+  "SheetOffTip": "Gun soillseachadh air an duilleag seo. Air a shàbhaladh air a' choimpiutair seo, chan ann san leabhar-obrach.",
+  "BookOffLabel": "Dheth san leabhar-obrach seo",
+  "BookOffTip": "Gun soillseachadh air duilleag sam bith dhen leabhar-obrach seo. Air a shàbhaladh air a' choimpiutair seo, chan ann san leabhar-obrach.",
   "Opacity": [
    "Aotrom",
    "Àbhaisteach (Excel)",

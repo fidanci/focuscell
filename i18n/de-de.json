@@ -27,6 +27,10 @@
     "StyleLines": "Linien",
     "CellBorderLabel": "Zellrahmen",
     "CellBorderTip": "Zeichnet eine Linie um die aktive Zelle in den Hervorhebungsfarben.",
+    "SheetOffLabel": "Auf diesem Blatt aus",
+    "SheetOffTip": "Keine Hervorhebung auf diesem Blatt. Wird auf diesem Computer gespeichert, nicht in der Arbeitsmappe.",
+    "BookOffLabel": "In dieser Arbeitsmappe aus",
+    "BookOffTip": "Auf keinem Blatt dieser Arbeitsmappe wird etwas hervorgehoben. Wird auf diesem Computer gespeichert, nicht in der Arbeitsmappe.",
     "Opacity": [
       "Leicht",
       "Normal (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Lignes",
     "CellBorderLabel": "Bordure de cellule",
     "CellBorderTip": "Trace une ligne autour de la cellule active dans les couleurs de surbrillance.",
+    "SheetOffLabel": "Désactivé sur cette feuille",
+    "SheetOffTip": "Aucune surbrillance sur cette feuille. Enregistré sur cet ordinateur, pas dans le classeur.",
+    "BookOffLabel": "Désactivé dans ce classeur",
+    "BookOffTip": "Aucune surbrillance sur les feuilles de ce classeur. Enregistré sur cet ordinateur, pas dans le classeur.",
     "Opacity": [
       "Légère",
       "Normale (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Ìlà",
     "CellBorderLabel": "Ààlà sẹ́ẹ̀lì",
     "CellBorderTip": "Ó fa ìlà yí sẹ́ẹ̀lì tó ń ṣiṣẹ́ ká pẹ̀lú àwọn àwọ̀ ìfihàn.",
+    "SheetOffLabel": "Ó wà ní pípa lórí ìwé yìí",
+    "SheetOffTip": "Kò sí ìfihàn lórí ìwé yìí. A fi pamọ́ sórí kọ̀ǹpútà yìí, kì í ṣe sínú ìwé iṣẹ́.",
+    "BookOffLabel": "Ó wà ní pípa nínú ìwé iṣẹ́ yìí",
+    "BookOffTip": "Kò sí ìfihàn lórí ìwé kankan nínú ìwé iṣẹ́ yìí. A fi pamọ́ sórí kọ̀ǹpútà yìí, kì í ṣe sínú ìwé iṣẹ́.",
     "Opacity": [
       "Fẹ́ẹ́rẹ́",
       "Déédé (Excel)",

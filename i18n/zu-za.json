@@ -27,6 +27,10 @@
     "StyleLines": "Imigqa",
     "CellBorderLabel": "Umngcele weseli",
     "CellBorderTip": "Idweba umugqa ozungeze iseli esebenzayo ngemibala yokugqamisa.",
+    "SheetOffLabel": "Kuvaliwe kuleli shidi",
+    "SheetOffTip": "Akukho kugqamisa kuleli shidi. Kugcinwa kule khompyutha, hhayi encwadini yokusebenza.",
+    "BookOffLabel": "Kuvaliwe kule ncwadi yokusebenza",
+    "BookOffTip": "Akukho kugqamisa kunoma yiliphi ishidi lale ncwadi yokusebenza. Kugcinwa kule khompyutha, hhayi encwadini yokusebenza.",
     "Opacity": [
       "Kancane",
       "Okujwayelekile (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Chiziqlar",
     "CellBorderLabel": "Katak chegarasi",
     "CellBorderTip": "Faol katak atrofida ajratish ranglarida chiziq chizadi.",
+    "SheetOffLabel": "Bu varaqda oʻchiq",
+    "SheetOffTip": "Bu varaqda ajratish yoʻq. Ishchi kitobda emas, shu kompyuterda saqlanadi.",
+    "BookOffLabel": "Bu ishchi kitobda oʻchiq",
+    "BookOffTip": "Bu ishchi kitobning hech bir varagʻida ajratish yoʻq. Ishchi kitobda emas, shu kompyuterda saqlanadi.",
     "Opacity": [
       "Yengil",
       "Oddiy (Excel)",

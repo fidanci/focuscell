@@ -45,6 +45,10 @@ namespace FocusCell
           <dropDown id='StyleDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
                     getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
                     getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <checkBox id='SheetOffCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' getEnabled='GetEnabled' onAction='OnToggle' />
+          <checkBox id='BookOffCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' getEnabled='GetEnabled' onAction='OnToggle' />
           <checkBox id='CellBorderCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
           <checkBox id='ShortcutCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
@@ -100,6 +104,8 @@ namespace FocusCell
                 case "ModeDropDown": return Strings.ModeLabel;
                 case "StyleDropDown": return Strings.StyleLabel;
                 case "CellBorderCheck": return Strings.CellBorderLabel;
+                case "SheetOffCheck": return Strings.SheetOffLabel;
+                case "BookOffCheck": return Strings.BookOffLabel;
                 case "ResetLook": return Strings.ResetLabel;
                 case "ShortcutCheck": return Strings.ShortcutLabel;
                 case "AutoUpdateCheck": return Strings.AutoUpdateLabel;
@@ -116,6 +122,8 @@ namespace FocusCell
                 case "ColumnColorGallery": return Strings.ColumnColorTip;
                 case "ResetLook": return Strings.ResetTip;
                 case "CellBorderCheck": return Strings.CellBorderTip;
+                case "SheetOffCheck": return Strings.SheetOffTip;
+                case "BookOffCheck": return Strings.BookOffTip;
                 case "ShortcutCheck": return Strings.ShortcutTip;
                 case "AutoUpdateCheck": return AutoUpdateTip();
                 default: return string.Empty;
@@ -139,8 +147,56 @@ namespace FocusCell
                 case "ShortcutCheck": return Settings.Shortcut;
                 case "AutoUpdateCheck": return Settings.AutoUpdate;
                 case "CellBorderCheck": return Settings.CellBorder;
+                case "SheetOffCheck":
+                    return ActiveSheet(out string book, out string sheet) &&
+                           (Exclusions.Current.IsWorkbookOff(book) || Exclusions.Current.IsSheetOff(book, sheet));
+                case "BookOffCheck": return ActiveSheet(out string b, out _) && Exclusions.Current.IsWorkbookOff(b);
                 default: return Settings.Enabled;
             }
+        }
+
+        /// <summary>The off check boxes need a worksheet; the sheet one is moot while the workbook is off.</summary>
+        public bool GetEnabled(IRibbonControl control)
+        {
+            if (!ActiveSheet(out string book, out _)) return false;
+            return control.Id != "SheetOffCheck" || !Exclusions.Current.IsWorkbookOff(book);
+        }
+
+        private static bool ActiveSheet(out string book, out string sheet)
+        {
+            book = sheet = null;
+            try
+            {
+                if (Controller.Instance == null || !Controller.Instance.TryGetActiveSheet(out var wb, out sheet)) return false;
+                book = wb.FullName;
+                return true;
+            }
+            catch (System.Runtime.InteropServices.COMException)
+            {
+                return false; // Excel busy
+            }
+        }
+
+        private static void SetOff(bool workbook, bool off)
+        {
+            try
+            {
+                if (Controller.Instance == null || !Controller.Instance.TryGetActiveSheet(out var wb, out string sheet)) return;
+                bool saved = wb.Path.Length > 0;
+                if (workbook) Exclusions.Current.SetWorkbookOff(wb.FullName, saved, off);
+                else Exclusions.Current.SetSheetOff(wb.FullName, saved, sheet, off);
+            }
+            catch (System.Runtime.InteropServices.COMException)
+            {
+                // Excel busy: nothing changed; the check box shows the real state again below.
+            }
+        }
+
+        /// <summary>The active sheet changed: the off check boxes may need another state.</summary>
+        public static void InvalidateExclusions()
+        {
+            _ui?.InvalidateControl("SheetOffCheck");
+            _ui?.InvalidateControl("BookOffCheck");
         }
 
         private static string AutoUpdateTip()
@@ -205,6 +261,8 @@ namespace FocusCell
                 case "ShortcutCheck": Settings.SetShortcut(pressed); break;
                 case "AutoUpdateCheck": Settings.SetAutoUpdate(pressed); break;
                 case "CellBorderCheck": Settings.SetCellBorder(pressed); break;
+                case "SheetOffCheck": SetOff(false, pressed); break;
+                case "BookOffCheck": SetOff(true, pressed); break;
                 default: Settings.SetEnabled(pressed); break;
             }
             Changed();

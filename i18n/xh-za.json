@@ -27,6 +27,10 @@
     "StyleLines": "Imigca",
     "CellBorderLabel": "Umda weseli",
     "CellBorderTip": "Izoba umgca ojikeleza iseli esebenzayo ngemibala yokuqaqambisa.",
+    "SheetOffLabel": "Icinyiwe kweli phepha",
+    "SheetOffTip": "Akukho kuqaqambisa kweli phepha. Igcinwa kule khompyutha, hayi kwincwadi yokusebenza.",
+    "BookOffLabel": "Icinyiwe kule ncwadi yokusebenza",
+    "BookOffTip": "Akukho kuqaqambisa kulo naliphi na iphepha lale ncwadi yokusebenza. Igcinwa kule khompyutha, hayi kwincwadi yokusebenza.",
     "Opacity": [
       "Lula",
       "Eqhelekileyo (Excel)",

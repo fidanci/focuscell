@@ -27,6 +27,10 @@
     "StyleLines": "Ahịrị",
     "CellBorderLabel": "Ókè sel",
     "CellBorderTip": "Na-ese ahịrị gburugburu sel na-arụ ọrụ n'agba nkọwapụta.",
+    "SheetOffLabel": "Agbanyụọ na mpempe a",
+    "SheetOffTip": "Enweghị nkọwapụta na mpempe a. A na-echekwa ya na kọmputa a, ọ bụghị n'akwụkwọ ọrụ.",
+    "BookOffLabel": "Agbanyụọ n'akwụkwọ ọrụ a",
+    "BookOffTip": "Enweghị nkọwapụta na mpempe ọ bụla nke akwụkwọ ọrụ a. A na-echekwa ya na kọmputa a, ọ bụghị n'akwụkwọ ọrụ.",
     "Opacity": [
       "Dị nro",
       "Nkịtị (Excel)",

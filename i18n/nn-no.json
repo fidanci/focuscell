@@ -27,6 +27,10 @@
     "StyleLines": "Linjer",
     "CellBorderLabel": "Cellekantlinje",
     "CellBorderTip": "Teiknar ei linje rundt den aktive cella i uthevingsfargane.",
+    "SheetOffLabel": "Av på dette arket",
+    "SheetOffTip": "Inga utheving på dette arket. Lagra på denne datamaskina, ikkje i arbeidsboka.",
+    "BookOffLabel": "Av i denne arbeidsboka",
+    "BookOffTip": "Inga utheving på nokon ark i denne arbeidsboka. Lagra på denne datamaskina, ikkje i arbeidsboka.",
     "Opacity": [
       "Lett",
       "Normal (Excel)",

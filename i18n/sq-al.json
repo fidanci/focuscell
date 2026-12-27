@@ -27,6 +27,10 @@
     "StyleLines": "Vija",
     "CellBorderLabel": "Kufiri i qelizës",
     "CellBorderTip": "Vizaton një vijë rreth qelizës aktive me ngjyrat e theksimit.",
+    "SheetOffLabel": "Joaktive në këtë fletë",
+    "SheetOffTip": "Pa theksim në këtë fletë. Ruhet në këtë kompjuter, jo në librin e punës.",
+    "BookOffLabel": "Joaktive në këtë libër pune",
+    "BookOffTip": "Pa theksim në asnjë fletë të këtij libri pune. Ruhet në këtë kompjuter, jo në librin e punës.",
     "Opacity": [
       "I lehtë",
       "Normal (Excel)",

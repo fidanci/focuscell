@@ -27,6 +27,10 @@
     "StyleLines": "Çyzyklar",
     "CellBorderLabel": "Öýjügiň serhedi",
     "CellBorderTip": "Işjeň öýjügiň töweregine bellemäniň reňklerinde çyzyk çekýär.",
+    "SheetOffLabel": "Bu sahypada öçürilen",
+    "SheetOffTip": "Bu sahypada belleme ýok. Iş kitabynda däl, bu kompýuterde saklanýar.",
+    "BookOffLabel": "Bu iş kitabynda öçürilen",
+    "BookOffTip": "Bu iş kitabynyň hiç bir sahypasynda belleme ýok. Iş kitabynda däl, bu kompýuterde saklanýar.",
     "Opacity": [
       "Ýeňil",
       "Adaty (Excel)",

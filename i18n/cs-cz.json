@@ -27,6 +27,10 @@
     "StyleLines": "Čáry",
     "CellBorderLabel": "Ohraničení buňky",
     "CellBorderTip": "Nakreslí kolem aktivní buňky čáru v barvách zvýraznění.",
+    "SheetOffLabel": "Vypnuto na tomto listu",
+    "SheetOffTip": "Na tomto listu se nezvýrazňuje. Uloženo v tomto počítači, ne v sešitu.",
+    "BookOffLabel": "Vypnuto v tomto sešitu",
+    "BookOffTip": "Na žádném listu tohoto sešitu se nezvýrazňuje. Uloženo v tomto počítači, ne v sešitu.",
     "Opacity": [
       "Slabé",
       "Normální (Excel)",

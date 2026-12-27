@@ -27,6 +27,10 @@
     "StyleLines": "Crte",
     "CellBorderLabel": "Obrub ćelije",
     "CellBorderTip": "Crta liniju oko aktivne ćelije u bojama isticanja.",
+    "SheetOffLabel": "Isključeno na ovom listu",
+    "SheetOffTip": "Nema isticanja na ovom listu. Sprema se na ovo računalo, ne u radnu knjigu.",
+    "BookOffLabel": "Isključeno u ovoj radnoj knjizi",
+    "BookOffTip": "Nema isticanja ni na jednom listu ove radne knjige. Sprema se na ovo računalo, ne u radnu knjigu.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Lerroak",
     "CellBorderLabel": "Gelaxkaren ertza",
     "CellBorderTip": "Lerro bat marrazten du gelaxka aktiboaren inguruan, nabarmentzearen koloreekin.",
+    "SheetOffLabel": "Desaktibatuta orri honetan",
+    "SheetOffTip": "Ez dago nabarmentzerik orri honetan. Ordenagailu honetan gordetzen da, ez liburuan.",
+    "BookOffLabel": "Desaktibatuta liburu honetan",
+    "BookOffTip": "Ez dago nabarmentzerik liburu honetako orrietan. Ordenagailu honetan gordetzen da, ez liburuan.",
     "Opacity": [
       "Arina",
       "Normala (Excel)",

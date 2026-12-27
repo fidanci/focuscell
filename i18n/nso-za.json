@@ -27,6 +27,10 @@
   "StyleLines": "Methaladi",
   "CellBorderLabel": "Molokwane wa sele",
   "CellBorderTip": "E thala mothaladi go dikologa sele ye e šomago ka mebala ya go gatelela.",
+  "SheetOffLabel": "E tima letlakaleng le",
+  "SheetOffTip": "Ga go na go gatelela letlakaleng le. E bolokwa khomphutheng ye, e sego pukung ya mošomo.",
+  "BookOffLabel": "E tima pukung ye ya mošomo",
+  "BookOffTip": "Ga go na go gatelela letlakaleng lefe goba lefe la puku ye ya mošomo. E bolokwa khomphutheng ye, e sego pukung ya mošomo.",
   "Opacity": [
    "Bonolo",
    "Tlwaelegilego (Excel)",

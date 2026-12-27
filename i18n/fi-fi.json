@@ -27,6 +27,10 @@
     "StyleLines": "Viivat",
     "CellBorderLabel": "Solun reuna",
     "CellBorderTip": "Piirtää aktiivisen solun ympärille viivan korostusväreillä.",
+    "SheetOffLabel": "Ei käytössä tässä taulukossa",
+    "SheetOffTip": "Tässä taulukossa ei korosteta. Tallennetaan tähän tietokoneeseen, ei työkirjaan.",
+    "BookOffLabel": "Ei käytössä tässä työkirjassa",
+    "BookOffTip": "Tämän työkirjan taulukoissa ei korosteta. Tallennetaan tähän tietokoneeseen, ei työkirjaan.",
     "Opacity": [
       "Kevyt",
       "Normaali (Excel)",

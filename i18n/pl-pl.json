@@ -27,6 +27,10 @@
     "StyleLines": "Linie",
     "CellBorderLabel": "Obramowanie komórki",
     "CellBorderTip": "Rysuje linię wokół aktywnej komórki w kolorach wyróżnienia.",
+    "SheetOffLabel": "Wyłączone w tym arkuszu",
+    "SheetOffTip": "Brak wyróżnienia w tym arkuszu. Zapisywane na tym komputerze, nie w skoroszycie.",
+    "BookOffLabel": "Wyłączone w tym skoroszycie",
+    "BookOffTip": "Brak wyróżnienia w żadnym arkuszu tego skoroszytu. Zapisywane na tym komputerze, nie w skoroszycie.",
     "Opacity": [
       "Lekkie",
       "Normalne (Excel)",

@@ -27,6 +27,10 @@
     "StyleLines": "Linhas",
     "CellBorderLabel": "Limite da célula",
     "CellBorderTip": "Desenha uma linha à volta da célula ativa nas cores do realce.",
+    "SheetOffLabel": "Desativado nesta folha",
+    "SheetOffTip": "Sem realce nesta folha. Guardado neste computador, não no livro.",
+    "BookOffLabel": "Desativado neste livro",
+    "BookOffTip": "Sem realce em nenhuma folha deste livro. Guardado neste computador, não no livro.",
     "Opacity": [
       "Ligeira",
       "Normal (Excel)",

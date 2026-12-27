@@ -9,6 +9,7 @@ namespace FocusCell
         public void AutoOpen()
         {
             Settings.Load();
+            Exclusions.Load();
             Log.Write("AutoOpen " + Updater.CurrentVersion);
             Updater.Start();
             // Wait until Excel is ready for object-model calls before hooking events.

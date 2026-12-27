@@ -27,6 +27,10 @@
     "StyleLines": "Linjer",
     "CellBorderLabel": "Cellekant",
     "CellBorderTip": "Tegner en linje rundt om den aktive celle i fremhævningsfarverne.",
+    "SheetOffLabel": "Slået fra på dette ark",
+    "SheetOffTip": "Ingen fremhævning på dette ark. Gemmes på denne computer, ikke i projektmappen.",
+    "BookOffLabel": "Slået fra i denne projektmappe",
+    "BookOffTip": "Ingen fremhævning på nogen ark i denne projektmappe. Gemmes på denne computer, ikke i projektmappen.",
     "Opacity": [
       "Let",
       "Normal (Excel)",

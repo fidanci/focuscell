@@ -27,6 +27,10 @@
     "StyleLines": "Rëdd yi",
     "CellBorderLabel": "Digu xaana",
     "CellBorderTip": "Dafay rëdd ab rëdd ci wetu xaana bu dox bi ak melokaani leeral yi.",
+    "SheetOffLabel": "Fey na ci xët wii",
+    "SheetOffTip": "Amul leeral ci xët wii. Dañuy denc ci ordinatëer bii, du ci téereb liggéey bi.",
+    "BookOffLabel": "Fey na ci téereb liggéey bii",
+    "BookOffTip": "Amul leeral ci benn xët ci téereb liggéey bii. Dañuy denc ci ordinatëer bii, du ci téereb liggéey bi.",
     "Opacity": [
       "Woyof",
       "Bu baax (Excel)",

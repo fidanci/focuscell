@@ -27,6 +27,10 @@
     "StyleLines": "線",
     "CellBorderLabel": "セルの枠線",
     "CellBorderTip": "アクティブ セルの周りに強調表示の色で線を描きます。",
+    "SheetOffLabel": "このシートでオフ",
+    "SheetOffTip": "このシートでは強調表示しません。設定はブックではなく、このコンピューターに保存されます。",
+    "BookOffLabel": "このブックでオフ",
+    "BookOffTip": "このブックのどのシートでも強調表示しません。設定はブックではなく、このコンピューターに保存されます。",
     "Opacity": [
       "薄い",
       "標準 (Excel)",

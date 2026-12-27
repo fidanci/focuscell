@@ -27,6 +27,10 @@
   "StyleLines": "Garisan",
   "CellBorderLabel": "Sempadan sel",
   "CellBorderTip": "Melukis garisan di sekeliling sel aktif dalam warna serlahan.",
+  "SheetOffLabel": "Dimatikan pada helaian ini",
+  "SheetOffTip": "Tiada serlahan pada helaian ini. Disimpan pada komputer ini, bukan dalam buku kerja.",
+  "BookOffLabel": "Dimatikan dalam buku kerja ini",
+  "BookOffTip": "Tiada serlahan pada mana-mana helaian buku kerja ini. Disimpan pada komputer ini, bukan dalam buku kerja.",
   "Opacity": [
    "Ringan",
    "Biasa (Excel)",

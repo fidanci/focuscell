@@ -27,6 +27,10 @@
     "StyleLines": "Linii",
     "CellBorderLabel": "Bordura celulei",
     "CellBorderTip": "Desenează o linie în jurul celulei active în culorile evidențierii.",
+    "SheetOffLabel": "Dezactivat în această foaie",
+    "SheetOffTip": "Fără evidențiere în această foaie. Salvat pe acest computer, nu în registrul de lucru.",
+    "BookOffLabel": "Dezactivat în acest registru de lucru",
+    "BookOffTip": "Fără evidențiere în nicio foaie a acestui registru de lucru. Salvat pe acest computer, nu în registrul de lucru.",
     "Opacity": [
       "Slabă",
       "Normală (Excel)",

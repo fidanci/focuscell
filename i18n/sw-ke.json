@@ -27,6 +27,10 @@
     "StyleLines": "Mistari",
     "CellBorderLabel": "Mpaka wa kisanduku",
     "CellBorderTip": "Huchora mstari kuzunguka kisanduku amilifu kwa rangi za kuangazia.",
+    "SheetOffLabel": "Imezimwa kwenye laha hii",
+    "SheetOffTip": "Hakuna kuangazia kwenye laha hii. Huhifadhiwa kwenye kompyuta hii, si kwenye kitabu cha kazi.",
+    "BookOffLabel": "Imezimwa kwenye kitabu hiki cha kazi",
+    "BookOffTip": "Hakuna kuangazia kwenye laha yoyote ya kitabu hiki cha kazi. Huhifadhiwa kwenye kompyuta hii, si kwenye kitabu cha kazi.",
     "Opacity": [
       "Hafifu",
       "Kawaida (Excel)",

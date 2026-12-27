@@ -27,6 +27,10 @@
     "StyleLines": "Lines",
     "CellBorderLabel": "Cell border",
     "CellBorderTip": "Draws a line around the active cell in the highlight colours.",
+    "SheetOffLabel": "Off on this sheet",
+    "SheetOffTip": "No highlight on this sheet. Saved on this computer, not in the workbook.",
+    "BookOffLabel": "Off in this workbook",
+    "BookOffTip": "No highlight on any sheet of this workbook. Saved on this computer, not in the workbook.",
     "Opacity": [
       "Light",
       "Normal (Excel)",

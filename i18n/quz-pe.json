@@ -27,6 +27,10 @@
     "StyleLines": "Siq'ikuna",
     "CellBorderLabel": "Celdap patan",
     "CellBorderTip": "Llamk'achkaq celdap muyuriqninpi riqsichiq llimpikunawan huk siq'ita siq'in.",
+    "SheetOffLabel": "Kay raphipi wañuchisqa",
+    "SheetOffTip": "Kay raphipiqa mana riqsichiyqa kanchu. Kay computadorapi waqaychakun, manan llamk'ana librupichu.",
+    "BookOffLabel": "Kay llamk'ana libropi wañuchisqa",
+    "BookOffTip": "Kay llamk'ana librop mayqin raphinpipas mana riqsichiyqa kanchu. Kay computadorapi waqaychakun, manan llamk'ana librupichu.",
     "Opacity": [
       "Llamp'u",
       "Sapan (Excel)",
