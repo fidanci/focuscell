@@ -241,3 +241,52 @@
   }
   if (document.readyState === 'complete') suggest(); else addEventListener('load', suggest);
 }
+
+// Seasonal snow, 20 December to 10 January by the visitor's own date.
+// ?snow=1 shows it on any date, ?snow=0 hides it. Off for visitors who ask for reduced motion.
+{
+  const q = new URLSearchParams(location.search).get('snow');
+  const now = new Date(), m = now.getMonth() + 1, d = now.getDate();
+  const season = (m === 12 && d >= 20) || (m === 1 && d <= 10);
+  if ((q === '1' || (q !== '0' && season)) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const cv = document.createElement('canvas');
+    cv.setAttribute('aria-hidden', 'true');
+    cv.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40';
+    document.body.append(cv);
+    const cx = cv.getContext('2d');
+    let W = 0, H = 0, flakes = [], t = 0;
+    const flake = above => ({
+      x: Math.random() * W, y: above ? -10 : Math.random() * H,
+      r: 0.8 + Math.random() * 2.2, v: 0.35 + Math.random() * 0.9, ph: Math.random() * 6.3, sw: 0.3 + Math.random() * 0.7
+    });
+    function resize() {
+      const dpr = Math.min(2, devicePixelRatio || 1);
+      W = innerWidth; H = innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr;
+      cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const want = Math.round(Math.min(150, W / 9));
+      while (flakes.length < want) flakes.push(flake(false));
+      flakes.length = want;
+    }
+    function frame() {
+      requestAnimationFrame(frame);
+      t++;
+      const wind = Math.sin(t / 400) * 0.4;
+      cx.clearRect(0, 0, W, H);
+      cx.fillStyle = document.documentElement.dataset.theme === 'light' ? '#b9cadc' : 'rgba(255,255,255,.85)';
+      cx.beginPath();
+      for (const f of flakes) {
+        f.y += f.v;
+        f.x += wind + Math.sin(t / 60 + f.ph) * f.sw * 0.5;
+        if (f.x < -5) f.x = W + 5; else if (f.x > W + 5) f.x = -5;
+        if (f.y > H + 10) Object.assign(f, flake(true));
+        cx.moveTo(f.x + f.r, f.y);
+        cx.arc(f.x, f.y, f.r, 0, 6.2832);
+      }
+      cx.fill();
+    }
+    addEventListener('resize', resize);
+    resize();
+    requestAnimationFrame(frame);
+  }
+}
