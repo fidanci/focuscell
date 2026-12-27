@@ -1,5 +1,6 @@
 """Website pages for every language in i18n/. Called by build_i18n.py."""
 import datetime
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -10,6 +11,7 @@ SITE = 'https://fidanci.github.io/focuscell/'
 DL = 'https://github.com/fidanci/focuscell/releases/latest'
 GH = 'https://github.com/fidanci/focuscell'
 E = html.escape
+VER = {}  # file -> short content hash, so browsers fetch new CSS/JS after every change
 
 RTL = {'ar', 'he', 'fa', 'ur', 'ps', 'prs', 'ug', 'sd'}
 SW = ['47,210,122', '59,130,246', '245,158,11', '236,72,153', '139,92,246']
@@ -95,7 +97,7 @@ def head(code, t, slug, langs, slug_of, master):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="{prefix}site.css">
+<link rel="stylesheet" href="{prefix}site.css?v={VER['site.css']}">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
 </script>
@@ -219,8 +221,8 @@ def body(code, t, slug, langs, slug_of):
 </section>
 </main>
 <footer class="wrap"><span>FocusCell · {E(t['foot'][0])}</span><a href="{GH}">{E(t['foot'][1])}</a><a href="{GH}/releases">{E(t['foot'][2])}</a><a href="{GH}/issues/new/choose">{E(t['foot'][3])}</a></footer>
-<script src="{prefix}langs.js" defer></script>
-<script src="{prefix}site.js" defer></script>
+<script src="{prefix}langs.js?v={VER['langs.js']}" defer></script>
+<script src="{prefix}site.js?v={VER['site.js']}" defer></script>
 </body>
 </html>
 '''
@@ -242,13 +244,6 @@ def build(master, tables, langs):
     m = master['site']
     slug_of = slugs([l['code'] for l in langs])  # from the whole catalog, so folders never move
     langs = [l for l in langs if l['code'] in tables]
-    for l in langs:
-        code = l['code']
-        t = merged(m, tables[code]['site'])
-        slug = slug_of[code]
-        out = DOCS / slug / 'index.html' if slug else DOCS / 'index.html'
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(head(code, t, slug, langs, slug_of, m) + body(code, t, slug, langs, slug_of), encoding='utf-8', newline='\n')
     # The suggestion banner speaks the visitor's language: each language's own sentence and button.
     entries = []
     for l in langs:
@@ -256,6 +251,15 @@ def build(master, tables, langs):
         entries.append([l['code'], slug_of[l['code']], t['sug_text'], t['sug_btn'], t['sug_close']])
     (DOCS / 'langs.js').write_text('// Made by tools/build_i18n.py. [code, folder, banner text, button, close]\nwindow.FC_LANGS=' +
                                    json.dumps(entries, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8', newline='\n')
+    for name in ('site.css', 'site.js', 'langs.js'):
+        VER[name] = hashlib.sha1((DOCS / name).read_bytes()).hexdigest()[:8]
+    for l in langs:
+        code = l['code']
+        t = merged(m, tables[code]['site'])
+        slug = slug_of[code]
+        out = DOCS / slug / 'index.html' if slug else DOCS / 'index.html'
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(head(code, t, slug, langs, slug_of, m) + body(code, t, slug, langs, slug_of), encoding='utf-8', newline='\n')
     today = datetime.date.today().isoformat()
     urls = '\n'.join(f'  <url><loc>{SITE}{slug_of[l["code"]] + "/" if slug_of[l["code"]] else ""}</loc><lastmod>{today}</lastmod></url>' for l in langs)
     (DOCS / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n', encoding='utf-8', newline='\n')
