@@ -47,6 +47,17 @@ araçların yerine kullanılabilir.
 - **Rengi Excel'le aynıdır:** Varsayılan renk, Excel 365'in Odak Hücresi rengiyle birebir aynıdır.
 - **Açık kaynaklıdır:** Kodun tamamı bu sayfada, herkesin incelemesine açıktır.
 
+### Özellikler
+
+Hepsi **FocusCell** sekmesinde, siz açana kadar kapalı ve vurgu yine aynı hızda.
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/features/column-color.svg" alt="Satır yeşil, sütun mavi vurgulanıyor" width="420"><br><b>Sütun Rengi</b><br>Sütuna ayrı bir renk verin; satır ve sütun birbirine karışmasın.</td><td width="50%" valign="top"><img src="docs/features/lines.svg" alt="Satırın ve sütunun kenarlarında ince çizgiler" width="420"><br><b>Stil: Çizgiler</b><br>Dolgu yerine satırın ve sütunun kenarlarında ince çizgiler. Hücre renkleri okunur kalır.</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/features/cell-border.svg" alt="Etkin hücrenin çevresinde renkli çerçeve" width="420"><br><b>Hücre çerçevesi</b><br>Etkin hücrenin çevresinde ilk bakışta fark edilen renkli bir çerçeve.</td><td width="50%" valign="top"><img src="docs/features/off-here.svg" alt="Q1 sayfasında vurgu var, Q2 sayfasında kapalı" width="420"><br><b>Bu sayfada kapalı</b><br>Vurguyu tek bir sayfada ya da bütün çalışma kitabında kapatın. Kayıtlı dosyalar bunu hatırlar.</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/features/whole-selection.svg" alt="Tek hücreden 3×3 aralığa genişleyen seçim ve vurgusu" width="420"><br><b>Seçimin tamamı</b><br>Bir aralık seçin; içindeki bütün satırlar ve sütunlar vurgulansın.</td><td width="50%" valign="top"><img src="docs/features/search-only.svg" alt="Bul penceresi açıkken vurgu bulunan hücreler arasında geziyor" width="420"><br><b>Yalnızca aramada</b><br>Vurgu yalnızca Bul ve Değiştir açıkken görünür; bulunan her hücre hemen göze çarpar.</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/features/headings.svg" alt="Sütun harfi ve satır numarası da vurgulanıyor" width="420"><br><b>Başlıkları vurgula</b><br>Etkin hücrenin sütun harfi ve satır numarası da vurgulanır.</td></tr>
+</table>
+
 ### Kurulum
 
 Kurulum yaklaşık iki dakika sürer. Yönetici izni gerekmez.
@@ -217,6 +228,17 @@ It is free and open source: an alternative to LocalizeXL, ZenCel and the Reading
 - **Speaks Excel's language:** The ribbon and dialogs appear in whatever language Excel uses (105 languages).
 - **Matches Excel:** The default color is the same as Excel 365's Focus Cell color.
 - **Open source:** All of the code is here, with no password.
+
+### Features
+
+All on the **FocusCell** tab, off until you turn them on, and just as fast.
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/features/column-color.svg" alt="The row highlighted in green, the column in blue" width="420"><br><b>Column Color</b><br>Give the column its own color, so the row and the column never blend.</td><td width="50%" valign="top"><img src="docs/features/lines.svg" alt="Thin lines along the edges of the row and the column" width="420"><br><b>Style: Lines</b><br>Thin lines along the row and the column instead of a fill. Cell colors stay readable.</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/features/cell-border.svg" alt="A colored frame around the active cell" width="420"><br><b>Cell border</b><br>A colored frame around the active cell, easy to spot at a glance.</td><td width="50%" valign="top"><img src="docs/features/off-here.svg" alt="Highlight on sheet Q1, turned off on sheet Q2" width="420"><br><b>Off on this sheet</b><br>Turn the highlight off on one sheet or in a whole workbook. Saved files remember it.</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/features/whole-selection.svg" alt="A selection growing from one cell to three by three, with its highlight" width="420"><br><b>Whole selection</b><br>Select a range and every row and column in it lights up.</td><td width="50%" valign="top"><img src="docs/features/search-only.svg" alt="While Find is open the highlight jumps between the matches" width="420"><br><b>Only while searching</b><br>The highlight appears only while Find and Replace is open, so every match stands out.</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/features/headings.svg" alt="The column letter and row number are highlighted too" width="420"><br><b>Highlight headings</b><br>The column letter and row number of the active cell light up too.</td></tr>
+</table>
 
 ### Installation
 
