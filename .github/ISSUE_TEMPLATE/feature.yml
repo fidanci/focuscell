@@ -1,0 +1,11 @@
+name: Öneri · Suggest a feature
+description: FocusCell'e eklenmesini istediğiniz bir şey · Something you would like FocusCell to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ne istiyorsunuz? · What would you like?
+      description: Ne işinize yarar, şu an nasıl yapıyorsunuz? · How would it help, and how do you do it today?
+    validations:
+      required: true

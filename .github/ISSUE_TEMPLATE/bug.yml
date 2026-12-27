@@ -1,0 +1,37 @@
+name: Hata bildir · Report a bug
+description: FocusCell beklendiği gibi çalışmıyor · FocusCell does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu? · What happened?
+      description: Ne yaptınız, ne bekliyordunuz, ne oldu? Ekran görüntüsü çok yardımcı olur. · What did you do, what did you expect, what happened? A screenshot helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: focuscell
+    attributes:
+      label: FocusCell sürümü · FocusCell version
+      description: FocusCell sekmesinde "Otomatik güncelle" kutusunun üzerine gelince görünür. · Hover over "Update automatically" on the FocusCell tab.
+      placeholder: v1.0.2
+    validations:
+      required: true
+  - type: input
+    id: excel
+    attributes:
+      label: Excel sürümü · Excel version
+      description: Dosya → Hesap → Excel Hakkında, ilk satır. · File → Account → About Excel, first line.
+      placeholder: Microsoft® Excel® for Microsoft 365 MSO (Version 2511) 64-bit
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows sürümü · Windows version
+      placeholder: Windows 11 24H2
+  - type: textarea
+    id: more
+    attributes:
+      label: Ek bilgi · Anything else
+      description: Birden çok ekran, ekran ölçeği (%125, %150…), başka eklentiler… · Multiple monitors, display scaling (125%, 150%…), other add-ins…

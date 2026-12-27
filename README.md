@@ -24,6 +24,8 @@
 
 FocusCell, Excel'de seçili hücrenin bulunduğu satırı ve sütunu renklendiren hafif bir eklentidir.
 Böylece büyük tablolarda hangi satırda ve hangi sütunda olduğunuzu kolayca takip edersiniz.
+Ücretsiz ve açık kaynaklıdır. LocalizeXL, ZenCel ya da Kutools'un Okuma Düzeni (Reading Layout) gibi
+araçların yerine kullanılabilir.
 
 ### Neden FocusCell?
 
@@ -183,6 +185,7 @@ Derlenen dosyalar `src\FocusCell\bin\Release\net48\publish\` klasörüne yazıl�
 
 FocusCell is a lightweight Excel add-in that highlights the row and column of the active cell,
 so you never lose your place in large sheets.
+It is free and open source: an alternative to LocalizeXL, ZenCel and the Reading Layout of Kutools for Excel.
 
 <p align="center">
   <img src="docs/navigate-en.gif" alt="Moving around an Excel sheet: the row and column of the active cell stay highlighted" width="880">

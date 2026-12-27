@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Soru sor · Ask a question
+    url: https://github.com/fidanci/focuscell/discussions
+    about: Kurulum ve kullanım soruları için · For installation and usage questions
