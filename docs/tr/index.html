@@ -16,7 +16,11 @@
 <meta property="og:url" content="https://fidanci.github.io/focuscell/tr/">
 <meta property="og:image" content="https://fidanci.github.io/focuscell/social-preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#107c41">
+<meta name="theme-color" content="#0f1512">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("fc-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="../site.css">
 <script type="application/ld+json">
 {
@@ -59,84 +63,77 @@
 </script>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="./">Focus<span>Cell</span></a>
-  <nav><a href="#kurulum">Kurulum</a><a href="#sss">SSS</a><a href="https://github.com/fidanci/focuscell">GitHub</a><a href="../" hreflang="en" lang="en">English</a></nav>
+<header class="wrap hdr">
+  <a class="brand" href="./" aria-label="FocusCell ana sayfa"><svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="7" fill="var(--logo)"/><rect x="4" y="12" width="22" height="6" fill="#2fd27a" opacity=".6"/><rect x="12" y="4" width="6" height="22" fill="#2fd27a" opacity=".6"/><rect x="11.5" y="11.5" width="7" height="7" fill="none" stroke="var(--logoInk)" stroke-width="1.6"/></svg>FocusCell</a>
+  <nav class="nav" aria-label="Bölümler"><a href="#karsilastirma">Karşılaştırma</a><a href="#neden">Neden</a><a href="#kurulum">Kurulum</a><a href="#sss">SSS</a><a href="https://github.com/fidanci/focuscell">GitHub</a></nav>
+  <nav class="lang" aria-label="Dil"><a href="./" hreflang="tr" lang="tr" title="Türkçe" aria-current="page">TR</a><a href="../" hreflang="en" lang="en" title="English">EN</a></nav>
+  <button type="button" class="iconbtn" id="theme" aria-label="Açık moda geç"><svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+  <a class="btn hdr-dl" href="https://github.com/fidanci/focuscell/releases/latest">İndir</a>
 </header>
-
-<div class="hero">
-  <div class="wrap">
-    <img class="banner" src="../banner.svg" alt="FocusCell: Excel tablosunda aktif hücrenin satırı ve sütunu vurgulanmış" width="880" height="230">
-    <h1>Excel'de seçili hücrenin satırını ve sütununu vurgulayın</h1>
-    <p class="lead">FocusCell, seçili hücreyi bir artı işaretiyle gösteren ücretsiz ve açık kaynak bir Excel eklentisidir. Büyük tablolarda hangi satırda olduğunuzu kaybetmezsiniz.</p>
-    <div class="buttons">
-      <a class="btn" href="https://github.com/fidanci/focuscell/releases/latest">FocusCell'i indir</a>
-      <a class="btn ghost" href="https://github.com/fidanci/focuscell">Kaynak kod (GitHub)</a>
-    </div>
-    <small>Windows · Excel 2007–365 · 32 ve 64 bit · MIT lisansı</small>
+<main>
+<section class="wrap hero">
+  <div class="hero-text">
+    <p class="chip">Excel için ücretsiz eklenti</p>
+    <h1>Tablonun içinde kaybolmayın.</h1>
+    <p class="lead">FocusCell seçili hücrenin satırını ve sütununu vurgular. Yandaki tabloda kendiniz deneyin: bir hücreye tıklayın ya da ok tuşlarını kullanın.</p>
+    <div class="cta-row"><a class="btn big" href="https://github.com/fidanci/focuscell/releases/latest">FocusCell&#x27;i indir</a><span class="meta">Windows · Excel 2007–365<br>32 ve 64 bit · MIT lisansı</span></div>
   </div>
-</div>
+  <div class="demo">
+    <div class="tools">
+      <button type="button" class="toggle" id="toggle" aria-pressed="true"><span class="track"><i></i></span><span id="toggle-label">Vurgu açık</span></button>
+      <div class="swatches" role="group" aria-label="Renk"><button type="button" class="sw" data-v="47,210,122" aria-label="Yeşil" aria-pressed="true" style="background:#2fd27a"></button><button type="button" class="sw" data-v="59,130,246" aria-label="Mavi" aria-pressed="false" style="background:#3b82f6"></button><button type="button" class="sw" data-v="245,158,11" aria-label="Turuncu" aria-pressed="false" style="background:#f59e0b"></button><button type="button" class="sw" data-v="236,72,153" aria-label="Pembe" aria-pressed="false" style="background:#ec4899"></button><button type="button" class="sw" data-v="139,92,246" aria-label="Mor" aria-pressed="false" style="background:#8b5cf6"></button></div>
+      <div class="segs" role="group" aria-label="Opaklık"><button type="button" class="seg" data-g="op" data-v="0" aria-pressed="false">Hafif</button><button type="button" class="seg" data-g="op" data-v="1" aria-pressed="true">Normal</button><button type="button" class="seg" data-g="op" data-v="2" aria-pressed="false">Güçlü</button></div>
+      <div class="segs" role="group" aria-label="Göster"><button type="button" class="seg" data-g="mode" data-v="both" aria-pressed="true">İkisi</button><button type="button" class="seg" data-g="mode" data-v="row" aria-pressed="false">Satır</button><button type="button" class="seg" data-g="mode" data-v="col" aria-pressed="false">Sütun</button></div>
+    </div>
+    <div class="fx"><span class="ref" id="ref">B4</span><span style="color:var(--faint)">=</span><span class="val" id="val"></span></div>
+    <div class="sheet-scroll" id="sheet-scroll">
+      <div class="sheet" id="sheet" role="grid" aria-label="Deneme tablosu: ok tuşlarıyla gezinin" tabindex="0">
+        <div class="row cols"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span></div>
+        <div class="grid" id="grid">
+          <div class="band row" aria-hidden="true"></div><div class="band col" aria-hidden="true"></div><div class="band sel" aria-hidden="true"></div>
+          <div class="row titles"><span class="n">1</span><div class="c">Ay</div><div class="c">Bölge</div><div class="c">Ürün</div><div class="c r">Adet</div><div class="c r">Birim ₺</div><div class="c r">Tutar ₺</div><div class="c r">Hedef ₺</div><div class="c r">Gerç. %</div></div><div class="row data"><span class="n">2</span><div class="c">Ocak</div><div class="c">Marmara</div><div class="c">Defter</div><div class="c r">1.240</div><div class="c r">18,50</div><div class="c r">22.940</div><div class="c r">21.000</div><div class="c r">109</div></div><div class="row data"><span class="n">3</span><div class="c">Ocak</div><div class="c">Ege</div><div class="c">Kalem</div><div class="c r">3.120</div><div class="c r">6,25</div><div class="c r">19.500</div><div class="c r">20.000</div><div class="c r">98</div></div><div class="row data"><span class="n">4</span><div class="c">Şubat</div><div class="c">Akdeniz</div><div class="c">Dosya</div><div class="c r">860</div><div class="c r">24,00</div><div class="c r">20.640</div><div class="c r">19.500</div><div class="c r">106</div></div><div class="row data"><span class="n">5</span><div class="c">Şubat</div><div class="c">İç Anadolu</div><div class="c">Defter</div><div class="c r">1.410</div><div class="c r">18,50</div><div class="c r">26.085</div><div class="c r">24.000</div><div class="c r">109</div></div><div class="row data"><span class="n">6</span><div class="c">Mart</div><div class="c">Karadeniz</div><div class="c">Ajanda</div><div class="c r">540</div><div class="c r">42,00</div><div class="c r">22.680</div><div class="c r">23.500</div><div class="c r">97</div></div><div class="row data"><span class="n">7</span><div class="c">Mart</div><div class="c">Marmara</div><div class="c">Kalem</div><div class="c r">4.050</div><div class="c r">6,25</div><div class="c r">25.313</div><div class="c r">22.000</div><div class="c r">115</div></div><div class="row data"><span class="n">8</span><div class="c">Nisan</div><div class="c">Ege</div><div class="c">Dosya</div><div class="c r">990</div><div class="c r">24,00</div><div class="c r">23.760</div><div class="c r">24.000</div><div class="c r">99</div></div><div class="row data"><span class="n">9</span><div class="c">Nisan</div><div class="c">Doğu Anadolu</div><div class="c">Defter</div><div class="c r">720</div><div class="c r">18,50</div><div class="c r">13.320</div><div class="c r">14.000</div><div class="c r">95</div></div><div class="row data"><span class="n">10</span><div class="c">Mayıs</div><div class="c">Akdeniz</div><div class="c">Ajanda</div><div class="c r">610</div><div class="c r">42,00</div><div class="c r">25.620</div><div class="c r">23.000</div><div class="c r">111</div></div><div class="row data"><span class="n">11</span><div class="c">Mayıs</div><div class="c">Güneydoğu</div><div class="c">Kalem</div><div class="c r">2.380</div><div class="c r">6,25</div><div class="c r">14.875</div><div class="c r">15.500</div><div class="c r">96</div></div><div class="row data"><span class="n">12</span><div class="c">Haziran</div><div class="c">Marmara</div><div class="c">Dosya</div><div class="c r">1.130</div><div class="c r">24,00</div><div class="c r">27.120</div><div class="c r">25.000</div><div class="c r">108</div></div><div class="row data"><span class="n">13</span><div class="c">Haziran</div><div class="c">İç Anadolu</div><div class="c">Ajanda</div><div class="c r">480</div><div class="c r">42,00</div><div class="c r">20.160</div><div class="c r">21.000</div><div class="c r">96</div></div>
+        </div>
+      </div>
+    </div>
+    <p class="note">Canlı örnek. Gerçek eklenti, Excel&#x27;in kendi tablosunda aynı şeyi yapar.</p>
+  </div>
+</section>
 
-<main class="wrap">
-  <section>
-    <img class="demo" src="../navigate.gif" alt="Excel tablosunda gezinirken aktif hücrenin satırı ve sütunu vurgulu kalıyor" width="880" loading="lazy">
-  </section>
+<section id="karsilastirma" class="race">
+  <div class="wrap sec">
+    <p class="eyebrow">Yavaş çekim · 10 kat</p>
+    <h2>Aynı hücreler seçiliyor. Vurgu hangisinde önce geliyor?</h2>
+    <p class="sub">Soldaki FocusCell 12 ms&#x27;de, sağdaki Excel&#x27;in kendi Odak Hücresi 35 ms&#x27;de vurguluyor. Fark gözle seçilsin diye karşılaştırma 10 kat yavaşlatıldı.</p>
+    <div class="race-grid">
+      <div class="rcard fast"><div class="rhead"><span>FocusCell</span><span class="ms">12 ms</span></div><div class="mini" aria-hidden="true"><div class="h"></div><div class="v"></div><div class="p"></div></div></div>
+      <div class="rcard slow"><div class="rhead"><span class="name">Excel Odak Hücresi</span><span class="ms">35 ms</span></div><div class="mini" aria-hidden="true"><div class="h"></div><div class="v"></div><div class="p"></div></div></div>
+    </div>
+    <p class="fine">Ölçülen ortanca süreler, Excel 365 (64 bit). En yavaş %10&#x27;luk dilimde: FocusCell 19 ms, Excel 48 ms. Boştayken FocusCell 10 saniyede yaklaşık 16 ms işlemci kullanır.</p>
+  </div>
+</section>
 
-  <section id="neden">
-    <h2>Neden FocusCell?</h2>
-    <ul class="features">
-      <li><b>Hızlıdır</b>Başka bir hücreyi seçtiğinizde vurgu yaklaşık 12 ms'de yerine geçer; Excel'in kendi Odak Hücresi özelliğinde bu süre 35 ms'dir. Boşta işlemciyi neredeyse hiç kullanmaz.</li>
-      <li><b>Dosyanızı değiştirmez</b>Vurgu hücrelerin üzerinde ayrı bir katmanda çizilir. Biçimlendirme, kural ya da makro eklenmez; Geri Al çalışmaya devam eder.</li>
-      <li><b>Kendiliğinden çalışır</b>Excel açılınca başlar, kapanınca kapanır. Her seferinde açmanız gerekmez.</li>
-      <li><b>Kendi sekmesi vardır</b>Açıp kapatın, rengini ve opaklığını seçin; satırı, sütunu ya da ikisini gösterin. İsteğe bağlı <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Q</kbd> kısayolu.</li>
-      <li><b>Güvenle güncellenir</b>Yeni sürümler, dijital imzaları doğrulandıktan sonra kendiliğinden kurulur.</li>
-      <li><b>Ücretsiz ve açık kaynak</b>MIT lisansı. LocalizeXL, ZenCel ve Kutools'un Okuma Düzeni gibi araçların yerine kullanılabilir.</li>
-    </ul>
-  </section>
+<section id="neden" class="wrap why"><div><div class="num">0</div><h3>Dosyaya eklenen kural</h3><p>Vurgu, hücrelerin üzerinde ayrı bir katmanda çizilir. Biçimlendirme, koşullu biçimlendirme ya da makro eklenmez; Geri Al geçmişiniz bozulmaz.</p></div><div><div class="num">1×</div><h3>Kurun ve unutun</h3><p>Excel açılınca başlar, kapanınca kapanır. Yeni sürümler, dijital imzası doğrulandıktan sonra kendiliğinden kurulur.</p></div><div><div class="num">2007</div><h3>&#x27;den 365&#x27;e her Excel</h3><p>Windows&#x27;ta 32 ve 64 bit Excel&#x27;de çalışır. Arayüz Türkçe ve İngilizce, kodun tamamı açık.</p></div></section>
 
-  <section id="kurulum">
-    <h2>İki dakikada kurulum</h2>
-    <p>Yönetici izni gerekmez.</p>
-    <ol class="steps">
-      <li><b>İndirin:</b> <a href="https://github.com/fidanci/focuscell/releases/latest">Son sürüm sayfasından</a> 64 bit Office için <code>FocusCell64.xll</code> (çoğu bilgisayar), 32 bit Office için <code>FocusCell32.xll</code> dosyasını indirin. Hangisi olduğunu Excel'de Dosya → Hesap → Excel Hakkında penceresinin ilk satırında görürsünüz.</li>
-      <li><b>Kalıcı bir klasöre taşıyın:</b> örneğin <code>C:\Users\Adınız\FocusCell</code>. Excel eklentiyi her açılışta buradan yükler.</li>
-      <li><b>Engeli kaldırın:</b> dosyaya sağ tıklayın → Özellikler → <b>Engellemeyi kaldır</b> kutusunu işaretleyin → Tamam. (Bu kutu yoksa bu adımı atlayın.)</li>
-      <li><b>Excel'e ekleyin:</b> Dosya → Seçenekler → Eklentiler → Yönet: Excel Eklentileri → Git → Gözat, dosyayı seçin, <b>Focuscell64</b> (ya da Focuscell32) kutusunun işaretli olduğundan emin olun ve Tamam'a basın.</li>
-    </ol>
-    <img class="demo" src="../install-addins-tr.png" alt="Excel Eklentiler penceresi: Gözat düğmesi ve işaretli Focuscell64" width="420" loading="lazy">
-    <p>Üstte <b>FocusCell</b> sekmesi çıkar ve vurgu hemen çalışmaya başlar. Ekran görüntülü ayrıntılı adımlar <a href="https://github.com/fidanci/focuscell#türkçe">README</a> sayfasındadır.</p>
-  </section>
+<section id="kurulum" class="wrap install">
+  <h2>İki dakikada kurulur.</h2>
+  <div style="position:relative"><div class="steps-line" aria-hidden="true"></div><ol class="steps"><li><span class="dot">1</span><b>İndirin</b><p>64 bit Office için FocusCell64.xll, 32 bit için FocusCell32.xll.</p></li><li><span class="dot">2</span><b>Kalıcı klasöre taşıyın</b><p>Excel eklentiyi her açılışta oradan yükler.</p></li><li><span class="dot">3</span><b>Engeli kaldırın</b><p>Sağ tık → Özellikler → Engellemeyi kaldır.</p></li><li><span class="dot">4</span><b>Excel&#x27;e ekleyin</b><p>Dosya → Seçenekler → Eklentiler → Gözat.</p></li><li><span class="dot last" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18M12 3v18" opacity=".45"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg></span><b class="last-t">Odak sizde.</b><p>Herhangi bir dosyayı açın: satırınız ve sütununuz artık hep gözünüzün önünde.</p></li></ol></div>
+</section>
 
-  <section id="ayarlar">
-    <h2>Size göre ayarlayın</h2>
-    <img class="demo" src="../customize.gif" alt="FocusCell sekmesinden vurgu rengini, opaklığını ve gösterimini değiştirme" width="880" loading="lazy">
-  </section>
+<section class="wrap">
+  <div class="cta-box"><h2>Bir daha &quot;hangi satırdaydım?&quot; demeyin.</h2><a class="btn big" href="https://github.com/fidanci/focuscell/releases/latest">Ücretsiz indir</a></div>
+</section>
 
-  <section id="hiz">
-    <h2>Excel'in kendi Odak Hücresi özelliğinden hızlı</h2>
-    <p>Hücre seçildiği andan vurgunun ekranda görünmesine kadar geçen süre, Excel 365 (64 bit) üzerinde ölçüldü:</p>
-    <img src="../speed.svg" alt="Ortanca süre: FocusCell 12 ms, Excel Odak Hücresi 35 ms" width="880" loading="lazy">
-    <table>
-      <tr><th></th><th>FocusCell</th><th>Excel Odak Hücresi</th></tr>
-      <tr><td>Ortanca</td><td>12 ms</td><td>35 ms</td></tr>
-      <tr><td>En yavaş %10</td><td>19 ms</td><td>48 ms</td></tr>
-    </table>
-  </section>
-
-  <section id="sss">
-    <h2>Sık sorulan sorular</h2>
-    <details open><summary>Excel'de aktif hücrenin satırı ve sütunu nasıl vurgulanır?</summary>
-      <p>FocusCell'i yukarıdaki gibi kurun. Seçili hücrenin satırını ve sütununu bütün dosyalarda, dosyayı değiştirmeden vurgular. Excel 365'te Görünüm sekmesinde Odak Hücresi özelliği de vardır; FocusCell ondan hızlıdır ve Excel 2007–2021'de de çalışır.</p></details>
-    <details><summary>Ücretsiz mi?</summary><p>Evet. FocusCell, MIT lisansıyla ücretsiz ve açık kaynaklıdır.</p></details>
-    <details><summary>Dosyamı değiştirir mi?</summary><p>Hayır. Dosyaya hiçbir şey yazılmaz: biçimlendirme, koşullu biçimlendirme, ad ya da makro eklenmez. Geri Al geçmişi korunur.</p></details>
-    <details><summary>Hangi Excel sürümlerinde çalışır?</summary><p>Windows için Excel 2007 ve sonrası, Microsoft 365 dahil, 32 ve 64 bit. Mac için Excel, web için Excel ve WPS Office desteklenmez.</p></details>
-    <details><summary>Otomatik güncelleme güvenli mi?</summary><p>Her sürüm, yalnızca geliştiricinin bilgisayarında duran bir anahtarla imzalanır. İmzası tutmayan dosya asla kurulmaz ve eklenti eski bir sürüme dönmez. GitHub'dan yalnızca son sürüm numarası istenir; sizinle ilgili hiçbir bilgi gönderilmez.</p></details>
-    <details><summary>Nasıl kaldırırım?</summary><p>Dosya → Seçenekler → Eklentiler → Excel Eklentileri → Git penceresinde FocusCell'in işaretini kaldırın, sonra dosyayı silin.</p></details>
-  </section>
+<section id="sss" class="wrap faq">
+  <h2>Sık sorulan sorular</h2>
+  <div class="fq">
+    <div class="fq-bar"><span class="ref" id="fq-ref">B2</span><i>fx</i><span class="val" id="fq-val"></span></div>
+    <div class="fq-head" aria-hidden="true"><span></span><span>A · Soru</span><span class="b">B · Cevap</span></div>
+    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">Excel&#x27;de aktif hücrenin satırı ve sütunu nasıl vurgulanır?</h3><p class="fq-a">FocusCell&#x27;i yukarıdaki gibi kurun. Seçili hücrenin satırını ve sütununu bütün dosyalarda, dosyayı değiştirmeden vurgular. Excel 365&#x27;te Görünüm sekmesinde Odak Hücresi özelliği de vardır; FocusCell ondan hızlıdır ve Excel 2007–2021&#x27;de de çalışır.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">Ücretsiz mi?</h3><p class="fq-a">Evet. FocusCell, MIT lisansıyla ücretsiz ve açık kaynaklıdır.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">Dosyamı değiştirir mi?</h3><p class="fq-a">Hayır. Dosyaya hiçbir şey yazılmaz: biçimlendirme, koşullu biçimlendirme, ad ya da makro eklenmez. Geri Al geçmişi korunur.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">Hangi Excel sürümlerinde çalışır?</h3><p class="fq-a">Windows için Excel 2007 ve sonrası, Microsoft 365 dahil, 32 ve 64 bit. Mac için Excel, web için Excel ve WPS Office desteklenmez.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">Otomatik güncelleme güvenli mi?</h3><p class="fq-a">Her sürüm, yalnızca geliştiricinin bilgisayarında duran bir anahtarla imzalanır. İmzası tutmayan dosya asla kurulmaz ve eklenti eski bir sürüme dönmez. GitHub&#x27;dan yalnızca son sürüm numarası istenir; sizinle ilgili hiçbir bilgi gönderilmez.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">LocalizeXL ya da Kutools Okuma Düzeni yerine ücretsiz ne kullanabilirim?</h3><p class="fq-a">FocusCell; LocalizeXL, ZenCel ve Kutools for Excel&#x27;in Okuma Düzeni (Reading Layout) özelliğine ücretsiz ve açık kaynak bir alternatiftir.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">Nasıl kaldırırım?</h3><p class="fq-a">Dosya → Seçenekler → Eklentiler → Excel Eklentileri → Git penceresinde FocusCell&#x27;in işaretini kaldırın, sonra dosyayı silin.</p></div>
+  </div>
+  <p class="hint">Cevabı okumak için bir satıra tıklayın.</p>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">FocusCell, MIT lisanslı açık kaynak bir projedir · <a href="https://github.com/fidanci/focuscell">GitHub</a> · <a href="https://github.com/fidanci/focuscell/issues">Sorun bildir</a> · <a href="../" hreflang="en" lang="en">English</a></div>
-</footer>
+<footer class="wrap"><span>FocusCell · MIT lisanslı, açık kaynak</span><a href="https://github.com/fidanci/focuscell">Kaynak kod</a><a href="https://github.com/fidanci/focuscell/releases">Sürümler</a><a href="https://github.com/fidanci/focuscell/issues/new/choose">Hata bildir</a></footer>
+<script src="../site.js"></script>
 </body>
 </html>

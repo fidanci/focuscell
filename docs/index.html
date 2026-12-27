@@ -15,7 +15,11 @@
 <meta property="og:url" content="https://fidanci.github.io/focuscell/">
 <meta property="og:image" content="https://fidanci.github.io/focuscell/social-preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#107c41">
+<meta name="theme-color" content="#0f1512">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("fc-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
@@ -58,84 +62,77 @@
 </script>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="./">Focus<span>Cell</span></a>
-  <nav><a href="#install">Install</a><a href="#faq">FAQ</a><a href="https://github.com/fidanci/focuscell">GitHub</a><a href="tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
+<header class="wrap hdr">
+  <a class="brand" href="./" aria-label="FocusCell home"><svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="7" fill="var(--logo)"/><rect x="4" y="12" width="22" height="6" fill="#2fd27a" opacity=".6"/><rect x="12" y="4" width="6" height="22" fill="#2fd27a" opacity=".6"/><rect x="11.5" y="11.5" width="7" height="7" fill="none" stroke="var(--logoInk)" stroke-width="1.6"/></svg>FocusCell</a>
+  <nav class="nav" aria-label="Sections"><a href="#karsilastirma">Comparison</a><a href="#neden">Why</a><a href="#kurulum">Install</a><a href="#sss">FAQ</a><a href="https://github.com/fidanci/focuscell">GitHub</a></nav>
+  <nav class="lang" aria-label="Language"><a href="tr/" hreflang="tr" lang="tr" title="Türkçe">TR</a><a href="./" hreflang="en" lang="en" title="English" aria-current="page">EN</a></nav>
+  <button type="button" class="iconbtn" id="theme" aria-label="Switch to light mode"><svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+  <a class="btn hdr-dl" href="https://github.com/fidanci/focuscell/releases/latest">Download</a>
 </header>
-
-<div class="hero">
-  <div class="wrap">
-    <img class="banner" src="banner.svg" alt="FocusCell: the row and column of the active cell highlighted in an Excel sheet" width="880" height="230">
-    <h1>Highlight the active cell's row and column in Excel</h1>
-    <p class="lead">FocusCell is a free, open-source Excel add-in that draws a crosshair on the selected cell, so you never lose your place in large sheets.</p>
-    <div class="buttons">
-      <a class="btn" href="https://github.com/fidanci/focuscell/releases/latest">Download FocusCell</a>
-      <a class="btn ghost" href="https://github.com/fidanci/focuscell">Source code on GitHub</a>
-    </div>
-    <small>Windows · Excel 2007–365 · 32 and 64-bit · MIT license</small>
+<main>
+<section class="wrap hero">
+  <div class="hero-text">
+    <p class="chip">Free add-in for Excel</p>
+    <h1>Never lose your place in a sheet.</h1>
+    <p class="lead">FocusCell highlights the row and column of the selected cell. Try it in the sheet: click a cell or use the arrow keys.</p>
+    <div class="cta-row"><a class="btn big" href="https://github.com/fidanci/focuscell/releases/latest">Download FocusCell</a><span class="meta">Windows · Excel 2007–365<br>32 and 64 bit · MIT license</span></div>
   </div>
-</div>
+  <div class="demo">
+    <div class="tools">
+      <button type="button" class="toggle" id="toggle" aria-pressed="true"><span class="track"><i></i></span><span id="toggle-label">Highlight on</span></button>
+      <div class="swatches" role="group" aria-label="Color"><button type="button" class="sw" data-v="47,210,122" aria-label="Green" aria-pressed="true" style="background:#2fd27a"></button><button type="button" class="sw" data-v="59,130,246" aria-label="Blue" aria-pressed="false" style="background:#3b82f6"></button><button type="button" class="sw" data-v="245,158,11" aria-label="Orange" aria-pressed="false" style="background:#f59e0b"></button><button type="button" class="sw" data-v="236,72,153" aria-label="Pink" aria-pressed="false" style="background:#ec4899"></button><button type="button" class="sw" data-v="139,92,246" aria-label="Purple" aria-pressed="false" style="background:#8b5cf6"></button></div>
+      <div class="segs" role="group" aria-label="Opacity"><button type="button" class="seg" data-g="op" data-v="0" aria-pressed="false">Light</button><button type="button" class="seg" data-g="op" data-v="1" aria-pressed="true">Normal</button><button type="button" class="seg" data-g="op" data-v="2" aria-pressed="false">Strong</button></div>
+      <div class="segs" role="group" aria-label="Show"><button type="button" class="seg" data-g="mode" data-v="both" aria-pressed="true">Both</button><button type="button" class="seg" data-g="mode" data-v="row" aria-pressed="false">Row</button><button type="button" class="seg" data-g="mode" data-v="col" aria-pressed="false">Column</button></div>
+    </div>
+    <div class="fx"><span class="ref" id="ref">B4</span><span style="color:var(--faint)">=</span><span class="val" id="val"></span></div>
+    <div class="sheet-scroll" id="sheet-scroll">
+      <div class="sheet" id="sheet" role="grid" aria-label="Demo sheet: move with the arrow keys" tabindex="0">
+        <div class="row cols"><span></span><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span></div>
+        <div class="grid" id="grid">
+          <div class="band row" aria-hidden="true"></div><div class="band col" aria-hidden="true"></div><div class="band sel" aria-hidden="true"></div>
+          <div class="row titles"><span class="n">1</span><div class="c">Month</div><div class="c">Region</div><div class="c">Product</div><div class="c r">Units</div><div class="c r">Price $</div><div class="c r">Sales $</div><div class="c r">Target $</div><div class="c r">Actual %</div></div><div class="row data"><span class="n">2</span><div class="c">Jan</div><div class="c">North</div><div class="c">Notebook</div><div class="c r">1,240</div><div class="c r">18.50</div><div class="c r">22,940</div><div class="c r">21,000</div><div class="c r">109</div></div><div class="row data"><span class="n">3</span><div class="c">Jan</div><div class="c">West</div><div class="c">Pen</div><div class="c r">3,120</div><div class="c r">6.25</div><div class="c r">19,500</div><div class="c r">20,000</div><div class="c r">98</div></div><div class="row data"><span class="n">4</span><div class="c">Feb</div><div class="c">South</div><div class="c">Folder</div><div class="c r">860</div><div class="c r">24.00</div><div class="c r">20,640</div><div class="c r">19,500</div><div class="c r">106</div></div><div class="row data"><span class="n">5</span><div class="c">Feb</div><div class="c">Central</div><div class="c">Notebook</div><div class="c r">1,410</div><div class="c r">18.50</div><div class="c r">26,085</div><div class="c r">24,000</div><div class="c r">109</div></div><div class="row data"><span class="n">6</span><div class="c">Mar</div><div class="c">East</div><div class="c">Planner</div><div class="c r">540</div><div class="c r">42.00</div><div class="c r">22,680</div><div class="c r">23,500</div><div class="c r">97</div></div><div class="row data"><span class="n">7</span><div class="c">Mar</div><div class="c">North</div><div class="c">Pen</div><div class="c r">4,050</div><div class="c r">6.25</div><div class="c r">25,313</div><div class="c r">22,000</div><div class="c r">115</div></div><div class="row data"><span class="n">8</span><div class="c">Apr</div><div class="c">West</div><div class="c">Folder</div><div class="c r">990</div><div class="c r">24.00</div><div class="c r">23,760</div><div class="c r">24,000</div><div class="c r">99</div></div><div class="row data"><span class="n">9</span><div class="c">Apr</div><div class="c">Northeast</div><div class="c">Notebook</div><div class="c r">720</div><div class="c r">18.50</div><div class="c r">13,320</div><div class="c r">14,000</div><div class="c r">95</div></div><div class="row data"><span class="n">10</span><div class="c">May</div><div class="c">South</div><div class="c">Planner</div><div class="c r">610</div><div class="c r">42.00</div><div class="c r">25,620</div><div class="c r">23,000</div><div class="c r">111</div></div><div class="row data"><span class="n">11</span><div class="c">May</div><div class="c">Southwest</div><div class="c">Pen</div><div class="c r">2,380</div><div class="c r">6.25</div><div class="c r">14,875</div><div class="c r">15,500</div><div class="c r">96</div></div><div class="row data"><span class="n">12</span><div class="c">Jun</div><div class="c">North</div><div class="c">Folder</div><div class="c r">1,130</div><div class="c r">24.00</div><div class="c r">27,120</div><div class="c r">25,000</div><div class="c r">108</div></div><div class="row data"><span class="n">13</span><div class="c">Jun</div><div class="c">Central</div><div class="c">Planner</div><div class="c r">480</div><div class="c r">42.00</div><div class="c r">20,160</div><div class="c r">21,000</div><div class="c r">96</div></div>
+        </div>
+      </div>
+    </div>
+    <p class="note">Live demo. The real add-in does the same in Excel&#x27;s own grid.</p>
+  </div>
+</section>
 
-<main class="wrap">
-  <section>
-    <img class="demo" src="navigate-en.gif" alt="Moving around an Excel sheet: the row and column of the active cell stay highlighted" width="880" loading="lazy">
-  </section>
+<section id="karsilastirma" class="race">
+  <div class="wrap sec">
+    <p class="eyebrow">Slow motion · 10×</p>
+    <h2>The same cells get selected. Which one highlights first?</h2>
+    <p class="sub">FocusCell on the left highlights in 12 ms, Excel&#x27;s own Focus Cell on the right in 35 ms. The comparison runs 10 times slower so you can see the gap.</p>
+    <div class="race-grid">
+      <div class="rcard fast"><div class="rhead"><span>FocusCell</span><span class="ms">12 ms</span></div><div class="mini" aria-hidden="true"><div class="h"></div><div class="v"></div><div class="p"></div></div></div>
+      <div class="rcard slow"><div class="rhead"><span class="name">Excel Focus Cell</span><span class="ms">35 ms</span></div><div class="mini" aria-hidden="true"><div class="h"></div><div class="v"></div><div class="p"></div></div></div>
+    </div>
+    <p class="fine">Measured median times, Excel 365 (64-bit). Slowest 10%: FocusCell 19 ms, Excel 48 ms. When idle, FocusCell uses about 16 ms of CPU every 10 seconds.</p>
+  </div>
+</section>
 
-  <section id="why">
-    <h2>Why FocusCell?</h2>
-    <ul class="features">
-      <li><b>Fast</b>The highlight follows a new selection in about 12 ms, versus 35 ms for Excel's own Focus Cell. Almost no CPU while idle.</li>
-      <li><b>Leaves your files alone</b>Drawn on a separate layer above the cells. No formatting, rules or VBA are added, and Undo keeps working.</li>
-      <li><b>Always on</b>Starts with Excel and stops when Excel closes. Nothing to turn on each time.</li>
-      <li><b>Its own ribbon tab</b>Turn it on or off, choose the color and opacity, show row, column or both. Optional <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Q</kbd> shortcut.</li>
-      <li><b>Updates itself safely</b>New versions are installed only after their digital signature is checked.</li>
-      <li><b>Free and open source</b>MIT license. An alternative to LocalizeXL, ZenCel and the Reading Layout of Kutools for Excel.</li>
-    </ul>
-  </section>
+<section id="neden" class="wrap why"><div><div class="num">0</div><h3>Rules added to your file</h3><p>The highlight is drawn on a separate layer above the cells. No formatting, conditional formatting or macros are added, and your Undo history stays intact.</p></div><div><div class="num">1×</div><h3>Install and forget</h3><p>It starts with Excel and closes with it. New versions install themselves after their digital signature is verified.</p></div><div><div class="num">2007</div><h3>to 365, every Excel</h3><p>Works in 32 and 64-bit Excel on Windows. The interface is in English and Turkish, and all the code is open.</p></div></section>
 
-  <section id="install">
-    <h2>Install in two minutes</h2>
-    <p>No administrator rights are needed.</p>
-    <ol class="steps">
-      <li><b>Download</b> <code>FocusCell64.xll</code> (64-bit Office, most computers) or <code>FocusCell32.xll</code> (32-bit Office) from the <a href="https://github.com/fidanci/focuscell/releases/latest">latest release</a>. To check, open Excel → File → Account → About Excel; the first line ends with “64-bit” or “32-bit”.</li>
-      <li><b>Move it to a folder you will keep</b>, for example <code>C:\Users\YourName\FocusCell</code>. Excel loads the add-in from there every time it starts.</li>
-      <li><b>Unblock it:</b> right-click the file → Properties → check <b>Unblock</b> → OK. (If there is no Unblock box, skip this.)</li>
-      <li><b>Add it to Excel:</b> File → Options → Add-ins → Manage: Excel Add-ins → Go → Browse, select the file, make sure <b>Focuscell64</b> (or Focuscell32) is checked, then OK.</li>
-    </ol>
-    <img class="demo" src="install-addins-en.png" alt="The Excel Add-ins window with the Browse button and Focuscell64 checked" width="420" loading="lazy">
-    <p>The <b>FocusCell</b> tab appears and the highlight starts working right away. Detailed steps are in the <a href="https://github.com/fidanci/focuscell#english">README</a>.</p>
-  </section>
+<section id="kurulum" class="wrap install">
+  <h2>Installs in two minutes.</h2>
+  <div style="position:relative"><div class="steps-line" aria-hidden="true"></div><ol class="steps"><li><span class="dot">1</span><b>Download</b><p>FocusCell64.xll for 64-bit Office, FocusCell32.xll for 32-bit.</p></li><li><span class="dot">2</span><b>Move it to a permanent folder</b><p>Excel loads the add-in from there every time it starts.</p></li><li><span class="dot">3</span><b>Unblock it</b><p>Right-click → Properties → Unblock.</p></li><li><span class="dot">4</span><b>Add it to Excel</b><p>File → Options → Add-ins → Go… → Browse.</p></li><li><span class="dot last" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18M12 3v18" opacity=".45"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg></span><b class="last-t">You stay in focus.</b><p>Open any workbook: your row and column are always in sight.</p></li></ol></div>
+</section>
 
-  <section id="use">
-    <h2>Customize it</h2>
-    <img class="demo" src="customize-en.gif" alt="Changing the highlight color, opacity and display from the FocusCell ribbon tab" width="880" loading="lazy">
-  </section>
+<section class="wrap">
+  <div class="cta-box"><h2>Never ask &quot;which row was I on?&quot; again.</h2><a class="btn big" href="https://github.com/fidanci/focuscell/releases/latest">Download free</a></div>
+</section>
 
-  <section id="speed">
-    <h2>Faster than Excel's own Focus Cell</h2>
-    <p>Time from selecting a cell until the highlight is on screen, measured on Excel 365 (64-bit):</p>
-    <img src="speed.svg" alt="Median time: FocusCell 12 ms, Excel's Focus Cell 35 ms" width="880" loading="lazy">
-    <table>
-      <tr><th></th><th>FocusCell</th><th>Excel's Focus Cell</th></tr>
-      <tr><td>Median</td><td>12 ms</td><td>35 ms</td></tr>
-      <tr><td>Slowest 10%</td><td>19 ms</td><td>48 ms</td></tr>
-    </table>
-  </section>
-
-  <section id="faq">
-    <h2>Frequently asked questions</h2>
-    <details open><summary>How do I highlight the active row and column in Excel?</summary>
-      <p>Install FocusCell as shown above. It highlights the row and column of the selected cell in every workbook, without changing the file. Excel 365 also has a built-in Focus Cell feature on the View tab; FocusCell is faster and also works in Excel 2007–2021.</p></details>
-    <details><summary>Is it free?</summary><p>Yes. FocusCell is free and open source under the MIT license.</p></details>
-    <details><summary>Does it change my workbook?</summary><p>No. Nothing is written to the file: no formatting, conditional formatting, names or VBA. Undo history is kept.</p></details>
-    <details><summary>Which Excel versions are supported?</summary><p>Excel for Windows 2007 and later, including Microsoft 365, in 32-bit and 64-bit. Excel for Mac, Excel for the web and WPS Office are not supported.</p></details>
-    <details><summary>Is the automatic update safe?</summary><p>Every release is signed with a key kept only on the maintainer's computer. A file whose signature does not match is never installed, and the add-in never goes back to an older version. Only the latest version number is requested from GitHub; nothing about you is sent.</p></details>
-    <details><summary>How do I uninstall it?</summary><p>File → Options → Add-ins → Excel Add-ins → Go, uncheck FocusCell, then delete the file.</p></details>
-  </section>
+<section id="sss" class="wrap faq">
+  <h2>Frequently asked questions</h2>
+  <div class="fq">
+    <div class="fq-bar"><span class="ref" id="fq-ref">B2</span><i>fx</i><span class="val" id="fq-val"></span></div>
+    <div class="fq-head" aria-hidden="true"><span></span><span>A · Question</span><span class="b">B · Answer</span></div>
+    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">How do I highlight the active row and column in Excel?</h3><p class="fq-a">Install FocusCell as shown above. It highlights the row and column of the selected cell in every workbook, without changing the file. Excel 365 also has a built-in Focus Cell feature on the View tab; FocusCell is faster and also works in Excel 2007–2021.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">Is it free?</h3><p class="fq-a">Yes. FocusCell is free and open source under the MIT license.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">Does it change my workbook?</h3><p class="fq-a">No. Nothing is written to the file: no formatting, conditional formatting, names or VBA. Undo history is kept.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">Which Excel versions are supported?</h3><p class="fq-a">Excel for Windows 2007 and later, including Microsoft 365, in 32-bit and 64-bit. Excel for Mac, Excel for the web and WPS Office are not supported.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">Is the automatic update safe?</h3><p class="fq-a">Every release is signed with a key kept only on the maintainer&#x27;s computer. A file whose signature does not match is never installed, and the add-in never goes back to an older version. Only the latest version number is requested from GitHub; nothing about you is sent.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">What is a free alternative to Kutools Reading Layout or LocalizeXL?</h3><p class="fq-a">FocusCell is a free, open-source alternative to Kutools for Excel&#x27;s Reading Layout, LocalizeXL and ZenCel for highlighting the active cell&#x27;s row and column.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">How do I uninstall it?</h3><p class="fq-a">File → Options → Add-ins → Excel Add-ins → Go, uncheck FocusCell, then delete the file.</p></div>
+  </div>
+  <p class="hint">Click a row to read its answer.</p>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">FocusCell is open source under the MIT license · <a href="https://github.com/fidanci/focuscell">GitHub</a> · <a href="https://github.com/fidanci/focuscell/issues">Report a problem</a> · <a href="tr/" hreflang="tr" lang="tr">Türkçe</a></div>
-</footer>
+<footer class="wrap"><span>FocusCell · MIT licensed, open source</span><a href="https://github.com/fidanci/focuscell">Source code</a><a href="https://github.com/fidanci/focuscell/releases">Releases</a><a href="https://github.com/fidanci/focuscell/issues/new/choose">Report a bug</a></footer>
+<script src="site.js"></script>
 </body>
 </html>
