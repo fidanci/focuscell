@@ -35,6 +35,8 @@ namespace FocusCell
         public static bool WholeSelection { get; private set; }
         /// <summary>Show the highlight only while Excel's Find and Replace dialog is open.</summary>
         public static bool SearchOnly { get; private set; }
+        /// <summary>Also tint the active cell's column letter and row number in the headings.</summary>
+        public static bool Headings { get; private set; }
         /// <summary>Ctrl+Shift+Q toggles the highlight. Off by default so no Excel key is taken unasked.</summary>
         public static bool Shortcut { get; private set; }
         /// <summary>Install signed updates from GitHub Releases once a day. On by default.</summary>
@@ -57,6 +59,7 @@ namespace FocusCell
                 CellBorder = Read(key, nameof(CellBorder), 0) != 0;
                 WholeSelection = Read(key, nameof(WholeSelection), 0) != 0;
                 SearchOnly = Read(key, nameof(SearchOnly), 0) != 0;
+                Headings = Read(key, nameof(Headings), 0) != 0;
                 Shortcut = Read(key, nameof(Shortcut), 0) != 0;
                 AutoUpdate = Read(key, nameof(AutoUpdate), 1) != 0;
                 if (key.GetValue(nameof(LastUpdateCheck)) is string last &&
@@ -74,6 +77,7 @@ namespace FocusCell
         public static void SetCellBorder(bool value) { CellBorder = value; Write(nameof(CellBorder), value ? 1 : 0); }
         public static void SetWholeSelection(bool value) { WholeSelection = value; Write(nameof(WholeSelection), value ? 1 : 0); }
         public static void SetSearchOnly(bool value) { SearchOnly = value; Write(nameof(SearchOnly), value ? 1 : 0); }
+        public static void SetHeadings(bool value) { Headings = value; Write(nameof(Headings), value ? 1 : 0); }
         public static void SetShortcut(bool value) { Shortcut = value; Write(nameof(Shortcut), value ? 1 : 0); }
         public static void SetAutoUpdate(bool value) { AutoUpdate = value; Write(nameof(AutoUpdate), value ? 1 : 0); }
 
@@ -95,6 +99,7 @@ namespace FocusCell
             SetCellBorder(false);
             SetWholeSelection(false);
             SetSearchOnly(false);
+            SetHeadings(false);
         }
 
         private static int Read(RegistryKey key, string name, int fallback) =>

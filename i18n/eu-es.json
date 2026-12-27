@@ -36,6 +36,8 @@
     "AlwaysLabel": "Beti",
     "SearchOnlyLabel": "Bilatzean soilik",
     "SearchOnlyTip": "Bilatu eta ordeztu irekita dagoenean soilik erakusten du nabarmentzea.",
+    "HeadingsLabel": "Nabarmendu goiburuak",
+    "HeadingsTip": "Gelaxka aktiboaren zutabe-letra eta errenkada-zenbakia ere nabarmentzen ditu goiburuetan.",
     "Opacity": [
       "Arina",
       "Normala (Excel)",

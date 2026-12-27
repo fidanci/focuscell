@@ -36,6 +36,8 @@
     "AlwaysLabel": "Alltid",
     "SearchOnlyLabel": "Bara vid sökning",
     "SearchOnlyTip": "Visar markeringen bara medan Sök och ersätt är öppet.",
+    "HeadingsLabel": "Markera rubriker",
+    "HeadingsTip": "Markerar även den aktiva cellens kolumnbokstav och radnummer i rubrikerna.",
     "Opacity": [
       "Lätt",
       "Normal (Excel)",

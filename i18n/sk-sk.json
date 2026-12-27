@@ -36,6 +36,8 @@
     "AlwaysLabel": "Vždy",
     "SearchOnlyLabel": "Iba pri hľadaní",
     "SearchOnlyTip": "Zvýraznenie sa zobrazí iba pri otvorenom dialógovom okne Hľadať a nahradiť.",
+    "HeadingsLabel": "Zvýrazniť hlavičky",
+    "HeadingsTip": "Zvýrazní aj písmeno stĺpca a číslo riadka aktívnej bunky v hlavičkách.",
     "Opacity": [
       "Slabé",
       "Normálne (Excel)",

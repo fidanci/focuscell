@@ -36,6 +36,8 @@
     "AlwaysLabel": "Rhoqo",
     "SearchOnlyLabel": "Xa ukhangela kuphela",
     "SearchOnlyTip": "Ibonisa ukuqaqambisa kuphela xa uFumana kwaye Utshintshe evuliwe.",
+    "HeadingsLabel": "Qaqambisa izihloko",
+    "HeadingsTip": "Ikwaqaqambisa unobumba wekholamu nenombolo yomqolo weseli esebenzayo kwizihloko.",
     "Opacity": [
       "Lula",
       "Eqhelekileyo (Excel)",

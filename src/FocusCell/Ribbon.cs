@@ -58,6 +58,8 @@ namespace FocusCell
                     getPressed='GetPressed' getEnabled='GetEnabled' onAction='OnToggle' />
           <checkBox id='SelectionCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
+          <checkBox id='HeadingsCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
           <checkBox id='CellBorderCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
           <checkBox id='ShortcutCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
@@ -114,6 +116,7 @@ namespace FocusCell
                 case "StyleDropDown": return Strings.StyleLabel;
                 case "CellBorderCheck": return Strings.CellBorderLabel;
                 case "SelectionCheck": return Strings.SelectionLabel;
+                case "HeadingsCheck": return Strings.HeadingsLabel;
                 case "AlwaysItem": return Strings.AlwaysLabel;
                 case "SearchOnlyItem": return Strings.SearchOnlyLabel;
                 case "SheetOffCheck": return Strings.SheetOffLabel;
@@ -135,6 +138,7 @@ namespace FocusCell
                 case "ResetLook": return Strings.ResetTip;
                 case "CellBorderCheck": return Strings.CellBorderTip;
                 case "SelectionCheck": return Strings.SelectionTip;
+                case "HeadingsCheck": return Strings.HeadingsTip;
                 case "SearchOnlyItem": return Strings.SearchOnlyTip;
                 case "SheetOffCheck": return Strings.SheetOffTip;
                 case "BookOffCheck": return Strings.BookOffTip;
@@ -162,6 +166,7 @@ namespace FocusCell
                 case "AutoUpdateCheck": return Settings.AutoUpdate;
                 case "CellBorderCheck": return Settings.CellBorder;
                 case "SelectionCheck": return Settings.WholeSelection;
+                case "HeadingsCheck": return Settings.Headings;
                 case "AlwaysItem": return !Settings.SearchOnly;
                 case "SearchOnlyItem": return Settings.SearchOnly;
                 case "SheetOffCheck":
@@ -279,6 +284,7 @@ namespace FocusCell
                 case "AutoUpdateCheck": Settings.SetAutoUpdate(pressed); break;
                 case "CellBorderCheck": Settings.SetCellBorder(pressed); break;
                 case "SelectionCheck": Settings.SetWholeSelection(pressed); break;
+                case "HeadingsCheck": Settings.SetHeadings(pressed); break;
                 // The two menu items act as a choice: picking one also turns the highlight on.
                 case "AlwaysItem": Settings.SetSearchOnly(false); Settings.SetEnabled(true); break;
                 case "SearchOnlyItem": Settings.SetSearchOnly(true); Settings.SetEnabled(true); break;

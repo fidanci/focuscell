@@ -36,6 +36,8 @@
     "AlwaysLabel": "Ëmmer",
     "SearchOnlyLabel": "Just beim Sichen",
     "SearchOnlyTip": "Weist d'Markéierung just, soulaang „Sichen an Ersetzen“ op ass.",
+    "HeadingsLabel": "Iwwerschrëften markéieren",
+    "HeadingsTip": "Markéiert och de Kolonnebuschtaf an d'Zeilennummer vun der aktiver Zell an den Iwwerschrëften.",
     "Opacity": [
       "Liicht",
       "Normal (Excel)",

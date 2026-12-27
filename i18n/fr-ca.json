@@ -36,6 +36,8 @@
     "AlwaysLabel": "Toujours",
     "SearchOnlyLabel": "Seulement pendant la recherche",
     "SearchOnlyTip": "Affiche la surbrillance uniquement lorsque Rechercher et remplacer est ouvert.",
+    "HeadingsLabel": "Mettre en surbrillance les en-têtes",
+    "HeadingsTip": "Met aussi en surbrillance la lettre de colonne et le numéro de ligne de la cellule active dans les en-têtes.",
     "Opacity": [
       "Légère",
       "Normale (Excel)",

@@ -36,6 +36,8 @@
     "AlwaysLabel": "Kila mara",
     "SearchOnlyLabel": "Wakati wa kutafuta tu",
     "SearchOnlyTip": "Huonyesha kuangazia tu wakati Tafuta na Ubadilishe imefunguliwa.",
+    "HeadingsLabel": "Angazia vichwa",
+    "HeadingsTip": "Pia huangazia herufi ya safu wima na namba ya safu mlalo ya kisanduku amilifu katika vichwa.",
     "Opacity": [
       "Hafifu",
       "Kawaida (Excel)",

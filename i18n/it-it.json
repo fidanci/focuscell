@@ -36,6 +36,8 @@
     "AlwaysLabel": "Sempre",
     "SearchOnlyLabel": "Solo durante la ricerca",
     "SearchOnlyTip": "Mostra l'evidenziazione solo quando Trova e sostituisci è aperto.",
+    "HeadingsLabel": "Evidenzia intestazioni",
+    "HeadingsTip": "Evidenzia anche la lettera di colonna e il numero di riga della cella attiva nelle intestazioni.",
     "Opacity": [
       "Leggera",
       "Normale (Excel)",

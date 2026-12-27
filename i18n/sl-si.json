@@ -36,6 +36,8 @@
     "AlwaysLabel": "Vedno",
     "SearchOnlyLabel": "Samo med iskanjem",
     "SearchOnlyTip": "Poudarek prikaže samo, dokler je odprto Iskanje in zamenjava.",
+    "HeadingsLabel": "Poudari glave",
+    "HeadingsTip": "V glavah poudari tudi črko stolpca in številko vrstice aktivne celice.",
     "Opacity": [
       "Rahlo",
       "Običajno (Excel)",

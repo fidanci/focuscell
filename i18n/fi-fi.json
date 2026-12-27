@@ -36,6 +36,8 @@
     "AlwaysLabel": "Aina",
     "SearchOnlyLabel": "Vain haettaessa",
     "SearchOnlyTip": "Näyttää korostuksen vain, kun Etsi ja korvaa on auki.",
+    "HeadingsLabel": "Korosta otsikot",
+    "HeadingsTip": "Korostaa otsikoissa myös aktiivisen solun sarakekirjaimen ja rivinumeron.",
     "Opacity": [
       "Kevyt",
       "Normaali (Excel)",

@@ -36,6 +36,8 @@
     "AlwaysLabel": "Har doim",
     "SearchOnlyLabel": "Faqat qidirganda",
     "SearchOnlyTip": "Ajratishni faqat Topish va almashtirish ochiq boʻlganda koʻrsatadi.",
+    "HeadingsLabel": "Sarlavhalarni ajratish",
+    "HeadingsTip": "Sarlavhalarda faol katakning ustun harfi va satr raqamini ham ajratadi.",
     "Opacity": [
       "Yengil",
       "Oddiy (Excel)",

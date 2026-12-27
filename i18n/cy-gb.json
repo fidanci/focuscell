@@ -36,6 +36,8 @@
     "AlwaysLabel": "Bob amser",
     "SearchOnlyLabel": "Wrth chwilio yn unig",
     "SearchOnlyTip": "Dangos yr amlygu dim ond tra bo Canfod a Disodli ar agor.",
+    "HeadingsLabel": "Amlygu penawdau",
+    "HeadingsTip": "Hefyd yn amlygu llythyren colofn a rhif rhes y gell weithredol yn y penawdau.",
     "Opacity": [
       "Ysgafn",
       "Arferol (Excel)",

@@ -36,6 +36,8 @@
     "AlwaysLabel": "Sapa kuti",
     "SearchOnlyLabel": "Maskhaspalla",
     "SearchOnlyTip": "Riqsichiyta rikuchin Maskay hinallataq Rantiy kichasqa kachkaptinlla.",
+    "HeadingsLabel": "Umalliqkunata riqsichiy",
+    "HeadingsTip": "Umalliqkunapi llamk'achkaq celdap sayaq siq'in qillqanta siq'inpa yupayninta ima riqsichin.",
     "Opacity": [
       "Llamp'u",
       "Sapan (Excel)",

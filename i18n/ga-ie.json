@@ -36,6 +36,8 @@
     "AlwaysLabel": "I gcónaí",
     "SearchOnlyLabel": "Le linn cuardaigh amháin",
     "SearchOnlyTip": "Taispeáin an aibhsiú ach amháin nuair atá Aimsigh agus Ionadaigh oscailte.",
+    "HeadingsLabel": "Aibhsigh ceannteidil",
+    "HeadingsTip": "Aibhsíonn sé freisin litir an cholúin agus uimhir an ró den chill ghníomhach sna ceannteidil.",
     "Opacity": [
       "Éadrom",
       "Gnáth (Excel)",

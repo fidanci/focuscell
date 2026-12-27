@@ -36,6 +36,8 @@
     "AlwaysLabel": "Palagi",
     "SearchOnlyLabel": "Kapag naghahanap lang",
     "SearchOnlyTip": "Ipakita lang ang highlight habang nakabukas ang Hanapin at Palitan.",
+    "HeadingsLabel": "I-highlight ang mga heading",
+    "HeadingsTip": "Ini-highlight din ang titik ng column at numero ng row ng aktibong cell sa mga heading.",
     "Opacity": [
       "Mahina",
       "Normal (Excel)",

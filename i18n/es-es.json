@@ -36,6 +36,8 @@
     "AlwaysLabel": "Siempre",
     "SearchOnlyLabel": "Solo al buscar",
     "SearchOnlyTip": "Muestra el resaltado solo mientras Buscar y reemplazar está abierto.",
+    "HeadingsLabel": "Resaltar encabezados",
+    "HeadingsTip": "También resalta la letra de columna y el número de fila de la celda activa en los encabezados.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

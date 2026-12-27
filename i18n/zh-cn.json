@@ -36,6 +36,8 @@
     "AlwaysLabel": "始终",
     "SearchOnlyLabel": "仅在查找时",
     "SearchOnlyTip": "仅在“查找和替换”打开时显示突出显示。",
+    "HeadingsLabel": "突出显示标题",
+    "HeadingsTip": "同时突出显示标题中活动单元格的列标和行号。",
     "Opacity": [
       "浅",
       "正常 (Excel)",

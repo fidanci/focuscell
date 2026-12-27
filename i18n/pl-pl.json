@@ -36,6 +36,8 @@
     "AlwaysLabel": "Zawsze",
     "SearchOnlyLabel": "Tylko podczas wyszukiwania",
     "SearchOnlyTip": "Pokazuje wyróżnienie tylko wtedy, gdy okno Znajdowanie i zamienianie jest otwarte.",
+    "HeadingsLabel": "Wyróżnij nagłówki",
+    "HeadingsTip": "Wyróżnia też literę kolumny i numer wiersza aktywnej komórki w nagłówkach.",
     "Opacity": [
       "Lekkie",
       "Normalne (Excel)",

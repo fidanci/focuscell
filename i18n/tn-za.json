@@ -36,6 +36,8 @@
   "AlwaysLabel": "Ka metlha",
   "SearchOnlyLabel": "Fela fa go batlwa",
   "SearchOnlyTip": "E bontsha go gatelela fela fa Batla le Emisetsa e butswe.",
+  "HeadingsLabel": "Gatelela ditlhogo",
+  "HeadingsTip": "E gatelela gape tlhaka ya kholomo le nomoro ya mola wa sele e e dirang mo ditlhogong.",
   "Opacity": [
    "Bonolo",
    "Tlwaelegileng (Excel)",

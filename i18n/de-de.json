@@ -36,6 +36,8 @@
     "AlwaysLabel": "Immer",
     "SearchOnlyLabel": "Nur beim Suchen",
     "SearchOnlyTip": "Zeigt die Hervorhebung nur, solange „Suchen und Ersetzen“ geöffnet ist.",
+    "HeadingsLabel": "Überschriften hervorheben",
+    "HeadingsTip": "Hebt auch den Spaltenbuchstaben und die Zeilennummer der aktiven Zelle in den Überschriften hervor.",
     "Opacity": [
       "Leicht",
       "Normal (Excel)",

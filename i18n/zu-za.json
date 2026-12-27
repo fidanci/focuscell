@@ -36,6 +36,8 @@
     "AlwaysLabel": "Njalo",
     "SearchOnlyLabel": "Lapho kuseshwa kuphela",
     "SearchOnlyTip": "Ibonisa ukugqamisa kuphela lapho Thola futhi Ushintshe kuvuliwe.",
+    "HeadingsLabel": "Gqamisa izihloko",
+    "HeadingsTip": "Iphinde igqamise uhlamvu lwekholomu nenombolo yomugqa weseli esebenzayo ezihlokweni.",
     "Opacity": [
       "Kancane",
       "Okujwayelekile (Excel)",

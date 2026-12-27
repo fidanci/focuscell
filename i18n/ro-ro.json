@@ -36,6 +36,8 @@
     "AlwaysLabel": "Întotdeauna",
     "SearchOnlyLabel": "Doar la căutare",
     "SearchOnlyTip": "Afișează evidențierea doar cât timp Găsire și înlocuire este deschisă.",
+    "HeadingsLabel": "Evidențiază titlurile",
+    "HeadingsTip": "Evidențiază și litera coloanei și numărul rândului celulei active în titluri.",
     "Opacity": [
       "Slabă",
       "Normală (Excel)",

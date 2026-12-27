@@ -76,6 +76,7 @@ namespace FocusCell
             int axis = client.Left + client.Right;
             RECT cells = ClipToScrollBars(owner, client, rightToLeft ? Layout.Mirror(area, axis) : area);
             bands = Layout.Place(bands, rightToLeft, axis, cells);
+            bands = Layout.Headings(bands, client, rightToLeft);
 
             result.Owner = owner;
             result.Grid = grid;

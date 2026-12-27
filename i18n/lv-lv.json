@@ -36,6 +36,8 @@
     "AlwaysLabel": "Vienmēr",
     "SearchOnlyLabel": "Tikai meklējot",
     "SearchOnlyTip": "Rāda izcēlumu tikai tad, kad ir atvērts logs “Atrast un aizstāt”.",
+    "HeadingsLabel": "Izcelt virsrakstus",
+    "HeadingsTip": "Virsrakstos izceļ arī aktīvās šūnas kolonnas burtu un rindas numuru.",
     "Opacity": [
       "Viegla",
       "Parasta (Excel)",

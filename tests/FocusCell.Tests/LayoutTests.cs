@@ -197,5 +197,43 @@ namespace FocusCell.Tests
         {
             foreach (var r in Layout.Edges(default, 2)) Assert.IsTrue(r.IsEmpty);
         }
+
+        [TestMethod]
+        public void Headings_LeftToRight_LetterAboveAndNumberLeft()
+        {
+            var b = Layout.Place(Layout.Split(Area, 282, 346, true, 489, 509, true), false, 0, Area);
+            b = Layout.Headings(b, Client, false);
+            AreEqual(new RECT(282, 249, 346, 269), b.ColumnHeading);
+            AreEqual(new RECT(0, 489, 26, 509), b.RowHeading);
+        }
+
+        [TestMethod]
+        public void Headings_RightToLeft_NumberOnTheRight()
+        {
+            int axis = Client.Left + Client.Right;
+            var b = Layout.Place(Layout.Split(Area, 282, 346, true, 489, 509, true), true, axis, Layout.Mirror(Area, axis));
+            b = Layout.Headings(b, Client, true);
+            AreEqual(new RECT(2214, 249, 2278, 269), b.ColumnHeading);
+            AreEqual(new RECT(2534, 489, 2560, 509), b.RowHeading);
+        }
+
+        [TestMethod]
+        public void Headings_Hidden_NothingDrawn()
+        {
+            var area = new RECT(0, 249, 2560, 1378); // no headings: the cells start at the window edge
+            var b = Layout.Place(Layout.Split(area, 282, 346, true, 489, 509, true), false, 0, area);
+            b = Layout.Headings(b, Client, false);
+            Assert.IsTrue(b.ColumnHeading.IsEmpty);
+            Assert.IsTrue(b.RowHeading.IsEmpty);
+        }
+
+        [TestMethod]
+        public void Headings_ColumnScrolledAway_OnlyRowNumber()
+        {
+            var b = Layout.Place(Layout.Split(Area, 0, 0, false, 489, 509, true), false, 0, Area);
+            b = Layout.Headings(b, Client, false);
+            Assert.IsTrue(b.ColumnHeading.IsEmpty);
+            AreEqual(new RECT(0, 489, 26, 509), b.RowHeading);
+        }
     }
 }

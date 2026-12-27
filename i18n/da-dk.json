@@ -36,6 +36,8 @@
     "AlwaysLabel": "Altid",
     "SearchOnlyLabel": "Kun ved søgning",
     "SearchOnlyTip": "Viser kun fremhævningen, mens Søg og erstat er åben.",
+    "HeadingsLabel": "Fremhæv overskrifter",
+    "HeadingsTip": "Fremhæver også den aktive celles kolonnebogstav og rækkenummer i overskrifterne.",
     "Opacity": [
       "Let",
       "Normal (Excel)",

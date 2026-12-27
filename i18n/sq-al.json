@@ -36,6 +36,8 @@
     "AlwaysLabel": "Gjithmonë",
     "SearchOnlyLabel": "Vetëm gjatë kërkimit",
     "SearchOnlyTip": "Shfaq theksimin vetëm kur Gjej dhe zëvendëso është i hapur.",
+    "HeadingsLabel": "Thekso titujt",
+    "HeadingsTip": "Thekson gjithashtu shkronjën e kolonës dhe numrin e rreshtit të qelizës aktive në tituj.",
     "Opacity": [
       "I lehtë",
       "Normal (Excel)",

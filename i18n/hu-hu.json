@@ -36,6 +36,8 @@
     "AlwaysLabel": "Mindig",
     "SearchOnlyLabel": "Csak kereséskor",
     "SearchOnlyTip": "Csak akkor jelenik meg a kiemelés, amikor a Keresés és csere nyitva van.",
+    "HeadingsLabel": "Fejlécek kiemelése",
+    "HeadingsTip": "A fejlécekben az aktív cella oszlopbetűjét és sorszámát is kiemeli.",
     "Opacity": [
       "Halvány",
       "Normál (Excel)",

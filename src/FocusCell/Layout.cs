@@ -12,6 +12,8 @@ namespace FocusCell
         public RECT Row, Column;
         /// <summary>The active cell, when both its row and its column are on screen.</summary>
         public RECT Cell;
+        /// <summary>The cell's column letter and row number in the sheet's headings.</summary>
+        public RECT ColumnHeading, RowHeading;
     }
 
     /// <summary>
@@ -68,6 +70,23 @@ namespace FocusCell
                 Left = Fit(b.Left), Right = Fit(b.Right), Top = Fit(b.Top), Bottom = Fit(b.Bottom),
                 Row = Fit(b.Row), Column = Fit(b.Column), Cell = Fit(b.Cell),
             };
+        }
+
+        /// <summary>
+        /// The headings of the row and the column, from bands already on the screen: the column
+        /// letter above the column band, up to the top of the grid window, and the row number beside
+        /// the row band, on the left (on the right for a right-to-left sheet). With headings hidden the
+        /// bands start at the window's edge and these come out empty.
+        /// </summary>
+        public static Bands Headings(Bands b, RECT client, bool rightToLeft)
+        {
+            if (!b.Column.IsEmpty)
+                b.ColumnHeading = new RECT(b.Column.Left, client.Top, b.Column.Right, b.Column.Top);
+            if (!b.Row.IsEmpty)
+                b.RowHeading = rightToLeft
+                    ? new RECT(b.Row.Right, b.Row.Top, client.Right, b.Row.Bottom)
+                    : new RECT(client.Left, b.Row.Top, b.Row.Left, b.Row.Bottom);
+            return b;
         }
 
         /// <summary>

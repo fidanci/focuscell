@@ -36,6 +36,8 @@
     "AlwaysLabel": "Adina",
     "SearchOnlyLabel": "Mo durant tschertgar",
     "SearchOnlyTip": "Mussa l'accentuaziun mo durant che Tschertgar e remplazzar è avert.",
+    "HeadingsLabel": "Accentuar ils tituls",
+    "HeadingsTip": "Accentuescha era la letra da la colonna ed il numer da la lingia da la cella activa en ils tituls.",
     "Opacity": [
       "Levs",
       "Normal (Excel)",

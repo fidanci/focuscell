@@ -36,6 +36,8 @@
     "AlwaysLabel": "Alati",
     "SearchOnlyLabel": "Ainult otsimisel",
     "SearchOnlyTip": "Näitab esiletõstu ainult siis, kui Otsing ja asendus on avatud.",
+    "HeadingsLabel": "Tõsta päised esile",
+    "HeadingsTip": "Tõstab päistes esile ka aktiivse lahtri veerutähe ja reanumbri.",
     "Opacity": [
       "Kerge",
       "Tavaline (Excel)",

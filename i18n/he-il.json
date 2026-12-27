@@ -36,6 +36,8 @@
     "AlwaysLabel": "תמיד",
     "SearchOnlyLabel": "רק בזמן חיפוש",
     "SearchOnlyTip": "הצג את ההדגשה רק כאשר חיפוש והחלפה פתוח.",
+    "HeadingsLabel": "הדגש כותרות",
+    "HeadingsTip": "מדגיש גם את אות העמודה ואת מספר השורה של התא הפעיל בכותרות.",
     "Opacity": [
       "קלה",
       "רגילה (Excel)",

@@ -36,6 +36,8 @@
   "AlwaysLabel": "Sentiasa",
   "SearchOnlyLabel": "Hanya semasa mencari",
   "SearchOnlyTip": "Tunjukkan serlahan hanya semasa Cari dan Ganti dibuka.",
+  "HeadingsLabel": "Serlahkan tajuk",
+  "HeadingsTip": "Turut menyerlahkan huruf lajur dan nombor baris sel aktif dalam tajuk.",
   "Opacity": [
    "Ringan",
    "Biasa (Excel)",

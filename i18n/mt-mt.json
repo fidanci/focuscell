@@ -36,6 +36,8 @@
     "AlwaysLabel": "Dejjem",
     "SearchOnlyLabel": "Waqt it-tfittxija biss",
     "SearchOnlyTip": "Juri l-enfasi biss waqt li Sib u Ibdel ikun miftuħ.",
+    "HeadingsLabel": "Enfasizza l-intestaturi",
+    "HeadingsTip": "Jenfasizza wkoll l-ittra tal-kolonna u n-numru tar-ringiela taċ-ċella attiva fl-intestaturi.",
     "Opacity": [
       "Ħafifa",
       "Normali (Excel)",

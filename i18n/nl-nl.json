@@ -36,6 +36,8 @@
     "AlwaysLabel": "Altijd",
     "SearchOnlyLabel": "Alleen tijdens zoeken",
     "SearchOnlyTip": "Toont de markering alleen zolang Zoeken en vervangen open is.",
+    "HeadingsLabel": "Koppen markeren",
+    "HeadingsTip": "Markeert ook de kolomletter en het rijnummer van de actieve cel in de koppen.",
     "Opacity": [
       "Licht",
       "Normaal (Excel)",

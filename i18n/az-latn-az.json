@@ -36,6 +36,8 @@
     "AlwaysLabel": "Həmişə",
     "SearchOnlyLabel": "Yalnız axtarışda",
     "SearchOnlyTip": "Vurğunu yalnız Tap və Əvəz et açıq olanda göstərir.",
+    "HeadingsLabel": "Başlıqları vurğula",
+    "HeadingsTip": "Başlıqlarda aktiv xananın sütun hərfini və sətir nömrəsini də vurğulayır.",
     "Opacity": [
       "Zəif",
       "Normal (Excel)",

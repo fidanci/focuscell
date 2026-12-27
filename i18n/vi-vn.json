@@ -36,6 +36,8 @@
     "AlwaysLabel": "Luôn luôn",
     "SearchOnlyLabel": "Chỉ khi tìm kiếm",
     "SearchOnlyTip": "Chỉ hiện tô sáng khi Tìm và Thay thế đang mở.",
+    "HeadingsLabel": "Tô sáng đầu đề",
+    "HeadingsTip": "Cũng tô sáng chữ cái cột và số hàng của ô hiện hoạt trong đầu đề.",
     "Opacity": [
       "Nhạt",
       "Bình thường (Excel)",

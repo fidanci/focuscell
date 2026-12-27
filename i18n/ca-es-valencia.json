@@ -36,6 +36,8 @@
     "AlwaysLabel": "Sempre",
     "SearchOnlyLabel": "Només en cercar",
     "SearchOnlyTip": "Mostra el ressaltat només mentre Cerca i substitueix està obert.",
+    "HeadingsLabel": "Ressalta els encapçalaments",
+    "HeadingsTip": "També ressalta la lletra de columna i el número de fila de la cel·la activa als encapçalaments.",
     "Opacity": [
       "Suau",
       "Normal (Excel)",

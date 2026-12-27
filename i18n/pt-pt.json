@@ -36,6 +36,8 @@
     "AlwaysLabel": "Sempre",
     "SearchOnlyLabel": "Só ao procurar",
     "SearchOnlyTip": "Mostra o realce apenas enquanto Localizar e Substituir estiver aberto.",
+    "HeadingsLabel": "Realçar cabeçalhos",
+    "HeadingsTip": "Também realça a letra da coluna e o número da linha da célula ativa nos cabeçalhos.",
     "Opacity": [
       "Ligeira",
       "Normal (Excel)",

@@ -74,8 +74,9 @@ namespace FocusCell
         }
 
         // Overlay windows: 0-3 the filled bands (left, right, above, below), 4-7 the lines (row top,
-        // row bottom, column left, column right), 8-11 the cell border (top, bottom, left, right).
-        private const int FillWindows = 0, LineWindows = 4, BorderWindows = 8;
+        // row bottom, column left, column right), 8-11 the cell border (top, bottom, left, right),
+        // 12-13 the headings (column letter, row number).
+        private const int FillWindows = 0, LineWindows = 4, BorderWindows = 8, HeadingWindows = 12;
 
         /// <summary>
         /// The row is drawn in the highlight color, the column in the column color. Lines and the cell
@@ -89,9 +90,11 @@ namespace FocusCell
             byte line = (byte)Math.Min(255, Math.Max(fill * 3, 160));
             int borderH = Settings.Mode == HighlightMode.Column ? column : row;
             int borderV = Settings.Mode == HighlightMode.Row ? row : column;
-            int[] colors = { row, row, column, column, row, row, column, column, borderH, borderH, borderV, borderV };
+            // Headings are gray, so a fill-strength tint hardly shows there; they get twice as much.
+            byte heading = (byte)Math.Min(255, Math.Max(fill * 2, 90));
+            int[] colors = { row, row, column, column, row, row, column, column, borderH, borderH, borderV, borderV, column, row };
             for (int i = 0; i < Overlay.Count; i++)
-                _overlay.SetColor(i, colors[i], i < LineWindows ? fill : line);
+                _overlay.SetColor(i, colors[i], i < LineWindows ? fill : i < HeadingWindows ? line : heading);
         }
 
         /// <summary>Applies changed settings (color, opacity, mode, on/off) to the overlay.</summary>
@@ -162,6 +165,11 @@ namespace FocusCell
             }
             if (Settings.CellBorder)
                 Array.Copy(Layout.Edges(b.Cell, Geometry.LineWidth), 0, rects, BorderWindows, 4);
+            if (Settings.Headings)
+            {
+                if (column) rects[HeadingWindows] = b.ColumnHeading;
+                if (row) rects[HeadingWindows + 1] = b.RowHeading;
+            }
             return rects;
         }
 

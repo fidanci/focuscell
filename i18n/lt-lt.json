@@ -36,6 +36,8 @@
     "AlwaysLabel": "Visada",
     "SearchOnlyLabel": "Tik ieškant",
     "SearchOnlyTip": "Paryškinimas rodomas tik tada, kai atidarytas langas „Ieškoti ir pakeisti“.",
+    "HeadingsLabel": "Paryškinti antraštes",
+    "HeadingsTip": "Antraštėse taip pat paryškina aktyviojo langelio stulpelio raidę ir eilutės numerį.",
     "Opacity": [
       "Silpnas",
       "Įprastas (Excel)",

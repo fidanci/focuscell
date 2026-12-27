@@ -8,7 +8,8 @@ namespace FocusCell
     /// <summary>
     /// The crosshair: semi-transparent, click-through windows around the active cell. The Fill style
     /// uses four (left and right of it on its row, above and below it in its column), the Lines style
-    /// four thin ones along the edges of the row and the column, and the cell border four more.
+    /// four thin ones along the edges of the row and the column, the cell border four more, and two
+    /// cover the column letter and the row number in the headings.
     /// Nothing touches the workbook.
     ///
     /// Each band is a per-pixel-alpha layered window updated with UpdateLayeredWindow: position,
@@ -19,7 +20,7 @@ namespace FocusCell
     internal sealed class Overlay : IDisposable
     {
         /// <summary>How many windows the overlay has; <see cref="Show"/> takes one rectangle for each.</summary>
-        public const int Count = 12;
+        public const int Count = 14;
 
         private readonly Band[] _bands = new Band[Count];
         private IntPtr _owner;

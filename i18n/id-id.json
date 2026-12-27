@@ -36,6 +36,8 @@
     "AlwaysLabel": "Selalu",
     "SearchOnlyLabel": "Hanya saat mencari",
     "SearchOnlyTip": "Tampilkan sorotan hanya saat Temukan dan Ganti terbuka.",
+    "HeadingsLabel": "Sorot judul",
+    "HeadingsTip": "Juga menyorot huruf kolom dan nomor baris sel aktif di judul.",
     "Opacity": [
       "Ringan",
       "Normal (Excel)",

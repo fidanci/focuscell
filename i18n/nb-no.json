@@ -36,6 +36,8 @@
     "AlwaysLabel": "Alltid",
     "SearchOnlyLabel": "Bare ved søk",
     "SearchOnlyTip": "Viser uthevingen bare mens Søk og erstatt er åpen.",
+    "HeadingsLabel": "Uthev overskrifter",
+    "HeadingsTip": "Uthever også kolonnebokstaven og radnummeret til den aktive cellen i overskriftene.",
     "Opacity": [
       "Lett",
       "Normal (Excel)",

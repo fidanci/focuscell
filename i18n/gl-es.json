@@ -36,6 +36,8 @@
     "AlwaysLabel": "Sempre",
     "SearchOnlyLabel": "Só ao buscar",
     "SearchOnlyTip": "Mostra o realce só mentres Buscar e substituír está aberto.",
+    "HeadingsLabel": "Realzar encabezados",
+    "HeadingsTip": "Tamén realza a letra de columna e o número de fila da cela activa nos encabezados.",
     "Opacity": [
       "Suave",
       "Normal (Excel)",

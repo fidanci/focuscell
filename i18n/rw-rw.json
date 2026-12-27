@@ -36,6 +36,8 @@
   "AlwaysLabel": "Buri gihe",
   "SearchOnlyLabel": "Mu gushakisha gusa",
   "SearchOnlyTip": "Igaragaza gusa iyo Shakisha kandi Usimbuze ifunguye.",
+  "HeadingsLabel": "Garagaza imitwe",
+  "HeadingsTip": "Igaragaza kandi inyuguti y'inkingi n'umubare w'umurongo by'akazu gakora mu mitwe.",
   "Opacity": [
    "Byoroheje",
    "Bisanzwe (Excel)",

@@ -36,6 +36,8 @@
     "AlwaysLabel": "Always",
     "SearchOnlyLabel": "Only while searching",
     "SearchOnlyTip": "Show the highlight only while Find and Replace is open.",
+    "HeadingsLabel": "Highlight headings",
+    "HeadingsTip": "Also highlights the active cell's column letter and row number in the headings.",
     "Opacity": ["Light", "Normal (Excel)", "Strong", "Very strong"],
     "Color": ["Green (Excel)", "Blue", "Teal", "Purple", "Pink", "Red", "Orange", "Yellow"]
   },

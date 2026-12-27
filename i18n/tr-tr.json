@@ -36,6 +36,8 @@
     "AlwaysLabel": "Her zaman",
     "SearchOnlyLabel": "Yalnızca aramada",
     "SearchOnlyTip": "Vurguyu yalnızca Bul ve Değiştir penceresi açıkken gösterir.",
+    "HeadingsLabel": "Başlıkları vurgula",
+    "HeadingsTip": "Etkin hücrenin başlıklardaki sütun harfini ve satır numarasını da vurgular.",
     "Opacity": ["Hafif", "Normal (Excel)", "Belirgin", "Çok belirgin"],
     "Color": ["Yeşil (Excel)", "Mavi", "Turkuaz", "Mor", "Pembe", "Kırmızı", "Turuncu", "Sarı"]
   },

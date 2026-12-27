@@ -36,6 +36,8 @@
     "AlwaysLabel": "Altyd",
     "SearchOnlyLabel": "Slegs tydens soek",
     "SearchOnlyTip": "Wys die uitlig net terwyl Soek en Vervang oop is.",
+    "HeadingsLabel": "Lig opskrifte uit",
+    "HeadingsTip": "Lig ook die aktiewe sel se kolomletter en rynommer in die opskrifte uit.",
     "Opacity": [
       "Lig",
       "Normaal (Excel)",

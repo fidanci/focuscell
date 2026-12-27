@@ -36,6 +36,8 @@
     "AlwaysLabel": "Alltaf",
     "SearchOnlyLabel": "Aðeins við leit",
     "SearchOnlyTip": "Sýnir áhersluna aðeins á meðan Leita og skipta út er opið.",
+    "HeadingsLabel": "Auðkenna fyrirsagnir",
+    "HeadingsTip": "Auðkennir einnig dálkstaf og línunúmer virka hólfsins í fyrirsögnunum.",
     "Opacity": [
       "Létt",
       "Venjulegt (Excel)",

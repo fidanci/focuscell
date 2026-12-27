@@ -36,6 +36,8 @@
     "AlwaysLabel": "常に",
     "SearchOnlyLabel": "検索中のみ",
     "SearchOnlyTip": "[検索と置換] が開いているときだけ強調表示します。",
+    "HeadingsLabel": "見出しを強調表示",
+    "HeadingsTip": "見出しにあるアクティブ セルの列記号と行番号も強調表示します。",
     "Opacity": [
       "薄い",
       "標準 (Excel)",

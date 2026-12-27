@@ -36,6 +36,8 @@
     "AlwaysLabel": "Uvijek",
     "SearchOnlyLabel": "Samo pri traženju",
     "SearchOnlyTip": "Prikazuje isticanje samo dok je otvoreno Traženje i zamjena.",
+    "HeadingsLabel": "Istakni zaglavlja",
+    "HeadingsTip": "Ističe i slovo stupca i broj retka aktivne ćelije u zaglavljima.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

@@ -36,6 +36,8 @@
     "AlwaysLabel": "Vždy",
     "SearchOnlyLabel": "Jen při hledání",
     "SearchOnlyTip": "Zvýraznění se zobrazí jen při otevřeném dialogu Najít a nahradit.",
+    "HeadingsLabel": "Zvýraznit záhlaví",
+    "HeadingsTip": "Zvýrazní také písmeno sloupce a číslo řádku aktivní buňky v záhlaví.",
     "Opacity": [
       "Slabé",
       "Normální (Excel)",

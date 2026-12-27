@@ -36,6 +36,8 @@
     "AlwaysLabel": "항상",
     "SearchOnlyLabel": "검색할 때만",
     "SearchOnlyTip": "[찾기 및 바꾸기]가 열려 있을 때만 강조를 표시합니다.",
+    "HeadingsLabel": "머리글 강조",
+    "HeadingsTip": "머리글에서 활성 셀의 열 문자와 행 번호도 강조합니다.",
     "Opacity": [
       "연하게",
       "보통(Excel)",

@@ -36,6 +36,8 @@
     "AlwaysLabel": "Uvijek",
     "SearchOnlyLabel": "Samo pri pretraživanju",
     "SearchOnlyTip": "Prikazuje isticanje samo dok je otvoreno Pronađi i zamijeni.",
+    "HeadingsLabel": "Istakni zaglavlja",
+    "HeadingsTip": "Ističe i slovo kolone i broj reda aktivne ćelije u zaglavljima.",
     "Opacity": [
       "Blago",
       "Normalno (Excel)",

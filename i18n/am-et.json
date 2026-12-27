@@ -36,6 +36,8 @@
     "AlwaysLabel": "ሁልጊዜ",
     "SearchOnlyLabel": "ሲፈለግ ብቻ",
     "SearchOnlyTip": "ማድመቁን የሚያሳየው ፈልግ እና ተካ ሲከፈት ብቻ ነው።",
+    "HeadingsLabel": "ርዕሶችን አድምቅ",
+    "HeadingsTip": "በርዕሶቹ ውስጥ የንቁውን ሕዋስ የአምድ ፊደልና የረድፍ ቁጥር ያደምቃል።",
     "Opacity": [
       "ቀላል",
       "መደበኛ (Excel)",

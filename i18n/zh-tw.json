@@ -36,6 +36,8 @@
     "AlwaysLabel": "一律",
     "SearchOnlyLabel": "僅在尋找時",
     "SearchOnlyTip": "只在「尋找及取代」開啟時顯示醒目提示。",
+    "HeadingsLabel": "醒目提示標題",
+    "HeadingsTip": "同時醒目提示標題中作用中儲存格的欄名和列號。",
     "Opacity": [
       "淡",
       "一般 (Excel)",
