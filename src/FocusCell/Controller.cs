@@ -29,6 +29,8 @@ namespace FocusCell
             _app.WorkbookActivate += OnWorkbookEvent;
             _app.WorkbookBeforeSave += OnBeforeSave;
             _app.WorkbookAfterSave += OnAfterSave;
+            _app.SheetChange += OnSheetChange;
+            _flashTimer.Tick += (s, e) => FlashStep();
         }
 
         public static void Start(Excel.Application app)
@@ -37,6 +39,7 @@ namespace FocusCell
             Log.Write("Controller.Start");
             Instance = new Controller(app);
             Instance.ApplyShortcut();
+            Instance.RememberActiveCell();
             Instance.Refresh();
         }
 
@@ -54,18 +57,37 @@ namespace FocusCell
             GC.WaitForPendingFinalizers();
         }
 
-        private const string ShortcutKey = "^+q"; // Ctrl+Shift+Q
-        private bool _shortcutAssigned;
+        /// <summary>Excel's OnKey code of each shortcut: ^ Ctrl, + Shift.</summary>
+        private static string KeyCode(ShortcutKey key)
+        {
+            switch (key)
+            {
+                case ShortcutKey.CtrlShiftQ: return "^+q";
+                case ShortcutKey.CtrlShiftH: return "^+h";
+                case ShortcutKey.CtrlShiftY: return "^+y";
+                default: return null;
+            }
+        }
 
-        /// <summary>Assigns or releases Ctrl+Shift+Q to match the setting.</summary>
+        // While a shortcut is chosen these two also work: Ctrl+Shift+M (mode) and Ctrl+Shift+C (color).
+        private const string NextModeKey = "^+m", NextColorKey = "^+c";
+        private ShortcutKey _assigned;
+
+        /// <summary>Assigns the chosen shortcut, and the two that go with it, and releases the previous one.</summary>
         public void ApplyShortcut()
         {
-            if (Settings.Shortcut == _shortcutAssigned) return;
+            if (Settings.Shortcut == _assigned) return;
             try
             {
-                if (Settings.Shortcut) _app.OnKey(ShortcutKey, "FocusCell.Toggle");
-                else _app.OnKey(ShortcutKey); // back to Excel's own behavior
-                _shortcutAssigned = Settings.Shortcut;
+                if (_assigned != ShortcutKey.None) ReleaseKeys();
+                string key = KeyCode(Settings.Shortcut);
+                if (key != null)
+                {
+                    _app.OnKey(key, "FocusCell.Toggle");
+                    _app.OnKey(NextModeKey, "FocusCell.NextMode");
+                    _app.OnKey(NextColorKey, "FocusCell.NextColor");
+                }
+                _assigned = Settings.Shortcut;
             }
             catch (COMException)
             {
@@ -73,34 +95,73 @@ namespace FocusCell
             }
         }
 
+        /// <summary>Gives the keys back to Excel's own behavior.</summary>
+        private void ReleaseKeys()
+        {
+            _app.OnKey(KeyCode(_assigned));
+            _app.OnKey(NextModeKey);
+            _app.OnKey(NextColorKey);
+            _assigned = ShortcutKey.None;
+        }
+
         // Overlay windows: 0-3 the filled bands (left, right, above, below), 4-7 the lines (row top,
         // row bottom, column left, column right), 8-11 the cell border (top, bottom, left, right),
-        // 12-13 the headings (column letter, row number).
-        private const int FillWindows = 0, LineWindows = 4, BorderWindows = 8, HeadingWindows = 12;
+        // 12-13 the headings (column letter, row number), 14-17 the flash ring (top, bottom, left,
+        // right). The Dim style puts the four corners outside the row and the column in 0-3.
+        private const int FillWindows = 0, LineWindows = 4, BorderWindows = 8, HeadingWindows = 12, RingWindows = 14;
+
+        // A color shown instead of the saved ones while a color dialog previews it; None when not.
+        private int _previewRow = SheetColors.None, _previewColumn = SheetColors.None;
+        // The active sheet's own color (SheetColors), or None.
+        private int _sheetColor = SheetColors.None;
 
         /// <summary>
-        /// The row is drawn in the highlight color, the column in the column color. Lines and the cell
-        /// border are only 2 pixels wide, so they get at least 160/255 opacity to stay visible.
-        /// The border's top and bottom follow the row, its sides the column, unless only one is shown.
+        /// The row is drawn in the highlight color, the column in the column color; a sheet with its
+        /// own color uses it for both. Lines and the cell border are thin, so they get at least
+        /// 160/255 opacity to stay visible. The border's top and bottom follow the row, its sides the
+        /// column, unless only one is shown. The Dim style darkens with black; the flash ring is
+        /// drawn at full strength and faded as a whole.
         /// </summary>
         private void ApplyColors()
         {
-            int row = Settings.Color, column = Settings.EffectiveColumnColor;
+            int row = _sheetColor != SheetColors.None ? _sheetColor : Settings.Color;
+            int column = _sheetColor != SheetColors.None ? _sheetColor : Settings.EffectiveColumnColor;
+            if (_previewRow != SheetColors.None) row = _previewRow;
+            if (_previewColumn != SheetColors.None) column = _previewColumn;
             byte fill = Settings.Alpha;
             byte line = (byte)Math.Min(255, Math.Max(fill * 3, 160));
             int borderH = Settings.Mode == HighlightMode.Column ? column : row;
             int borderV = Settings.Mode == HighlightMode.Row ? row : column;
             // Headings are gray, so a fill-strength tint hardly shows there; they get twice as much.
             byte heading = (byte)Math.Min(255, Math.Max(fill * 2, 90));
-            int[] colors = { row, row, column, column, row, row, column, column, borderH, borderH, borderV, borderV, column, row };
+            bool dim = Settings.Style == HighlightStyle.Dim;
+            int[] colors =
+            {
+                row, row, column, column, row, row, column, column, borderH, borderH, borderV, borderV, column, row,
+                borderH, borderH, borderV, borderV,
+            };
             for (int i = 0; i < Overlay.Count; i++)
-                _overlay.SetColor(i, colors[i], i < LineWindows ? fill : i < HeadingWindows ? line : heading);
+            {
+                byte alpha = i < LineWindows ? fill : i < HeadingWindows ? line : i < RingWindows ? heading : (byte)255;
+                _overlay.SetColor(i, i < LineWindows && dim ? 0 : colors[i], alpha);
+            }
         }
+
+        /// <summary>Shows these colors (None: the saved one) until <see cref="EndPreview"/>, without saving them.</summary>
+        public void Preview(int row, int column)
+        {
+            _previewRow = row;
+            _previewColumn = column;
+            ApplyColors();
+        }
+
+        public void EndPreview() => Preview(SheetColors.None, SheetColors.None);
 
         /// <summary>Applies changed settings (color, opacity, mode, on/off) to the overlay.</summary>
         public void ApplySettings()
         {
             _offHereStale = true; // the off lists may have changed
+            RememberActiveCell(); // Flash may have just been turned on
             ApplyColors();
             ApplyShortcut();
             Refresh();
@@ -108,8 +169,10 @@ namespace FocusCell
 
         public void Refresh()
         {
-            if (!Settings.Enabled || (Settings.SearchOnly && !(_findOpen = FindDialogOpen())))
+            if (!Settings.Enabled || (Settings.SearchOnly && !(_findOpen = FindDialogOpen())) ||
+                (Settings.HideWhileEditing && Editing()))
             {
+                StopFlash();
                 _overlay.Hide();
                 return;
             }
@@ -123,6 +186,8 @@ namespace FocusCell
                 if (_offHereStale)
                 {
                     _offHere = IsOffHere(window);
+                    int sheetColor = SheetColorHere(window);
+                    if (sheetColor != _sheetColor) { _sheetColor = sheetColor; ApplyColors(); }
                     _offHereStale = false;
                 }
                 bool ok = !_offHere && Geometry.TryCompute(window, out c);
@@ -132,10 +197,15 @@ namespace FocusCell
                 if (ok)
                 {
                     _watcher.Watch(c.Owner, c.Grid);
+                    _owner = c.Owner;
+                    _bands = c.Bands;
                     _overlay.Show(c.Owner, Rectangles(c.Bands));
                 }
                 else
+                {
+                    StopFlash();
                     _overlay.Hide();
+                }
 #if DEBUG
                 Log.Write($"refresh ok={ok} geo={tGeo:F3}ms total={sw.Elapsed.TotalMilliseconds:F3}ms");
 #endif
@@ -147,30 +217,148 @@ namespace FocusCell
             }
         }
 
-        /// <summary>One rectangle per overlay window for the current style, mode and cell border.</summary>
-        private static RECT[] Rectangles(Bands b)
+        /// <summary>One rectangle per overlay window for the current style, mode, cell border and flash.</summary>
+        private RECT[] Rectangles(Bands b)
         {
             bool row = Settings.Mode != HighlightMode.Column;
             bool column = Settings.Mode != HighlightMode.Row;
             var rects = new RECT[Overlay.Count];
-            if (Settings.Style == HighlightStyle.Fill)
+            HighlightStyle style = Settings.Style;
+            int width = Geometry.LineWidth;
+            if (style == HighlightStyle.Dim)
             {
-                if (row) { rects[FillWindows] = b.Left; rects[FillWindows + 1] = b.Right; }
-                if (column) { rects[FillWindows + 2] = b.Top; rects[FillWindows + 3] = b.Bottom; }
+                Array.Copy(Layout.Dim(b.Area, row ? b.Row : default, column ? b.Column : default), 0, rects, FillWindows, 4);
             }
             else
             {
-                RECT[] lines = Layout.Lines(row ? b.Row : default, column ? b.Column : default, Geometry.LineWidth);
-                Array.Copy(lines, 0, rects, LineWindows, 4);
+                if (style != HighlightStyle.Lines)
+                {
+                    if (row) { rects[FillWindows] = b.Left; rects[FillWindows + 1] = b.Right; }
+                    if (column) { rects[FillWindows + 2] = b.Top; rects[FillWindows + 3] = b.Bottom; }
+                }
+                if (style != HighlightStyle.Fill)
+                {
+                    RECT[] lines = Layout.Lines(row ? b.Row : default, column ? b.Column : default, width);
+                    Array.Copy(lines, 0, rects, LineWindows, 4);
+                }
             }
             if (Settings.CellBorder)
-                Array.Copy(Layout.Edges(b.Cell, Geometry.LineWidth), 0, rects, BorderWindows, 4);
+                Array.Copy(Layout.Edges(b.Cell, width), 0, rects, BorderWindows, 4);
+            if (_flashing)
+                Array.Copy(Layout.Edges(Layout.Inflate(b.Cell, _flashGrow), Geometry.ScaleForScreen(3)), 0, rects, RingWindows, 4);
             if (Settings.Headings)
             {
                 if (column) rects[HeadingWindows] = b.ColumnHeading;
                 if (row) rects[HeadingWindows + 1] = b.RowHeading;
             }
             return rects;
+        }
+
+        // The last crosshair drawn, for the flash animation.
+        private IntPtr _owner;
+        private Bands _bands;
+
+        // The flash: a ring around the active cell that shrinks onto it and fades out.
+        private const int FlashMs = 450;
+        private readonly System.Windows.Forms.Timer _flashTimer = new System.Windows.Forms.Timer { Interval = 15 };
+        private bool _flashing;
+        private int _flashStart, _flashGrow;
+        // Where the active cell was, to tell a jump from a step to the next cell.
+        private int _lastRow, _lastColumn;
+        private string _lastSheet;
+
+        /// <summary>
+        /// Flashes after the active cell moved further than the next cell on the same sheet by
+        /// keyboard, Go To or Find; not for a mouse click, which shows where it went by itself.
+        /// </summary>
+        private void NoticeMove()
+        {
+            if (!Settings.Flash) return;
+            string sheet = _lastSheet;
+            int row = _lastRow, column = _lastColumn;
+            RememberActiveCell();
+            bool jump = sheet != null && sheet == _lastSheet && (Math.Abs(row - _lastRow) > 1 || Math.Abs(column - _lastColumn) > 1);
+            if (jump && (GetAsyncKeyState(VK_LBUTTON) & 0x8000) == 0) StartFlash();
+        }
+
+        /// <summary>Notes where the active cell is, so the next move can be told apart from a jump.</summary>
+        private void RememberActiveCell()
+        {
+            _lastSheet = null;
+            if (!Settings.Flash) return;
+            try
+            {
+                Excel.Range cell = _app.ActiveCell;
+                if (cell == null || !(cell.Worksheet is Excel.Worksheet ws)) return;
+                _lastRow = cell.Row;
+                _lastColumn = cell.Column;
+                // Sheet objects from Excel are not the same .NET object each time; compare names.
+                _lastSheet = ws.Name + "|" + ((Excel.Workbook)ws.Parent).Name;
+            }
+            catch (COMException)
+            {
+                // Busy: the next move is not taken for a jump.
+            }
+        }
+
+        private const int VK_LBUTTON = 0x01;
+
+        private void StartFlash()
+        {
+            _flashing = true;
+            _flashStart = Environment.TickCount;
+            _flashGrow = Geometry.ScaleForScreen(24);
+            for (int i = 0; i < 4; i++) _overlay.SetFade(RingWindows + i, 255);
+            _flashTimer.Start();
+        }
+
+        private void FlashStep()
+        {
+            double t = (Environment.TickCount - _flashStart) / (double)FlashMs;
+            if (t >= 1 || _owner == IntPtr.Zero) { StopFlash(); RedrawLast(); return; }
+            double left = 1 - t;
+            _flashGrow = (int)Math.Round(Geometry.ScaleForScreen(24) * left * left);
+            byte fade = (byte)Math.Round(255 * left);
+            for (int i = 0; i < 4; i++) _overlay.SetFade(RingWindows + i, fade);
+            RedrawLast();
+        }
+
+        private void StopFlash()
+        {
+            if (!_flashing) return;
+            _flashing = false;
+            _flashTimer.Stop();
+        }
+
+        /// <summary>Draws the last crosshair again, as the flash moves on; no call to Excel.</summary>
+        private void RedrawLast()
+        {
+            if (_owner != IntPtr.Zero && Settings.Enabled) _overlay.Show(_owner, Rectangles(_bands));
+        }
+
+        // Excel edits a cell in place in a child window of class EXCEL6, shown over the cell only
+        // while editing. Found once per Excel window.
+        private IntPtr _editorOwner, _editor;
+
+        /// <summary>True while a cell is being edited in place in the active Excel window.</summary>
+        private bool Editing()
+        {
+            IntPtr owner = (IntPtr)_app.Hwnd;
+            if (owner != _editorOwner || !IsWindow(_editor))
+            {
+                _editorOwner = owner;
+                _editor = IntPtr.Zero;
+                var name = new System.Text.StringBuilder(16);
+                EnumChildWindows(owner, (h, _) =>
+                {
+                    name.Length = 0;
+                    GetClassName(h, name, name.Capacity);
+                    if (name.ToString() != "EXCEL6") return true;
+                    _editor = h;
+                    return false;
+                }, IntPtr.Zero);
+            }
+            return _editor != IntPtr.Zero && IsWindowVisible(_editor) && GetWindowRect(_editor, out RECT r) && !r.IsEmpty;
         }
 
         private int _scrollRow, _scrollColumn;
@@ -243,6 +431,10 @@ namespace FocusCell
         private static bool IsOffHere(Excel.Window window) =>
             TryGetSheet(window, out Excel.Workbook book, out string sheet) && Exclusions.Current.IsOff(book.FullName, sheet);
 
+        /// <summary>The window's sheet's own color, or None.</summary>
+        private static int SheetColorHere(Excel.Window window) =>
+            TryGetSheet(window, out Excel.Workbook book, out string sheet) ? SheetColors.Current.Get(book.FullName, sheet) : SheetColors.None;
+
         /// <summary>The active worksheet and its workbook; false for none (no window, a chart sheet).</summary>
         public bool TryGetActiveSheet(out Excel.Workbook book, out string sheet) => TryGetSheet(_app.ActiveWindow, out book, out sheet);
 
@@ -256,9 +448,15 @@ namespace FocusCell
             return book != null;
         }
 
-        private void OnSelectionChange(object sheet, Excel.Range target) => Refresh();
-        private void OnSheetEvent(object sheet) { ActiveSheetChanged(); Refresh(); }
-        private void OnWindowActivate(Excel.Workbook book, Excel.Window window) { ActiveSheetChanged(); Refresh(); }
+        private void OnSelectionChange(object sheet, Excel.Range target)
+        {
+            NoticeMove();
+            Refresh();
+        }
+
+        private void OnSheetChange(object sheet, Excel.Range target) => Geometry.DataChanged();
+        private void OnSheetEvent(object sheet) { ActiveSheetChanged(); RememberActiveCell(); Refresh(); }
+        private void OnWindowActivate(Excel.Workbook book, Excel.Window window) { ActiveSheetChanged(); RememberActiveCell(); Refresh(); }
         private void OnWindowEvent(Excel.Workbook book, Excel.Window window) => Refresh();
         private void OnWorkbookEvent(Excel.Workbook book) { ActiveSheetChanged(); _watcher.Signal(); }
 
@@ -280,20 +478,26 @@ namespace FocusCell
 
         private void OnAfterSave(Excel.Workbook book, bool success)
         {
-            if (success && _savingFrom != null) Exclusions.Current.CopyOnSaveAs(_savingFrom, _savingFromSaved, book.FullName);
+            if (success && _savingFrom != null)
+            {
+                Exclusions.Current.CopyOnSaveAs(_savingFrom, _savingFromSaved, book.FullName);
+                SheetColors.Current.CopyOnSaveAs(_savingFrom, _savingFromSaved, book.FullName);
+            }
             _savingFrom = null;
             ActiveSheetChanged();
         }
 
         public void Dispose()
         {
-            if (_shortcutAssigned)
+            if (_assigned != ShortcutKey.None)
             {
-                try { _app.OnKey(ShortcutKey); } catch (COMException) { }
+                try { ReleaseKeys(); } catch (COMException) { }
             }
+            _flashTimer.Dispose();
+            _app.SheetChange -= OnSheetChange;
             _app.SheetSelectionChange -= OnSelectionChange;
             _app.SheetActivate -= OnSheetEvent;
-            _app.WindowActivate -= OnWindowEvent;
+            _app.WindowActivate -= OnWindowActivate;
             _app.WindowResize -= OnWindowEvent;
             _app.WorkbookOpen -= OnWorkbookEvent;
             ((Excel.AppEvents_Event)_app).NewWorkbook -= OnWorkbookEvent;

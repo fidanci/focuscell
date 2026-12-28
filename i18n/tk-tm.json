@@ -11,14 +11,14 @@
     "SameAsRow": "Setir ýaly",
     "OpacityLabel": "Dury däldigi",
     "ModeLabel": "Görkez",
-    "ShortcutLabel": "Gysga ýol (Ctrl+Shift+Q)",
-    "ShortcutTip": "Açyk bolanda Ctrl+Shift+Q saýlamagy açýar ýa-da öçürýär. Bu düwmeleri başga buýruk ulanýan bolsa, öçük goýuň.",
+    "ShortcutLabel": "Gysga ýol",
+    "ShortcutTip": "Bellemäni açýan we öçürýän düwmeleri saýlaň. Biri saýlanan wagty Ctrl+Shift+M görkezilýäni, Ctrl+Shift+C bolsa reňki çalyşýar.",
     "AutoUpdateLabel": "Awtomatik täzele",
     "AutoUpdateTip": "Açyk bolanda günde bir gezek GitHub-da täze wersiýa barlanýar. Goly dogry wersiýa ýüklenýär we Excel indiki gezek açylanda güýje girýär.",
     "UpdatePending": "v{0} gurnaldy we Excel indiki gezek açylanda güýje girer.",
     "VersionLine": "Gurnalan wersiýa: v{0}",
     "ResetLabel": "Başlangyja gaýtar",
-    "ResetTip": "Adaty reňki, dury däldigi we görnüşi dikeldýär.",
+    "ResetTip": "Görnüşiň ähli sazlamalaryny deslapkysyna gaýtarýar. Öçüren sahypalaryňyz we iş kitaplaryňyz öçük galýar.",
     "ModeBoth": "Setir we sütün",
     "ModeRow": "Diňe setir",
     "ModeColumn": "Diňe sütün",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Bellemäni diňe Tap we çalyş açyk wagty görkezýär.",
     "HeadingsLabel": "Sözbaşylary belle",
     "HeadingsTip": "Sözbaşylarda işjeň öýjügiň sütün harpyny we setir belgisini hem belleýär.",
+    "StyleFillLines": "Doldurma we çyzyklar",
+    "StyleDim": "Galanyny garalt",
+    "ThicknessLabel": "Galyňlyk",
+    "HighVisibilityLabel": "Ýokary görünijilik",
+    "HighVisibilityTip": "Bir basyşda iň görnükli görnüş: güýçli aýdyň dällik, galyň öýjük gyrasy we bellenen sözbaşylar.",
+    "SheetColorLabel": "Bu sahypa üçin reňk...",
+    "SheetColorTip": "Diňe bu sahypada ulanylýan reňki saýlaň. Iş kitabynda däl, bu kompýuterde saklanýar.",
+    "ClearSheetColorLabel": "Sahypanyň reňkini aýyr",
+    "FlashLabel": "Bökende ýalpyldy",
+    "FlashTip": "Işjeň öýjük uzaga böküp geçende (Ctrl+ok, Geç, Tap) gysga halka onuň nirä baranyny görkezýär.",
+    "EditingLabel": "Redaktirlände gizle",
+    "EditingTip": "Öýjüge ýazýarkaňyz bellemäni gizleýär.",
+    "DataOnlyLabel": "Diňe maglumatlaryň içinde",
+    "DataOnlyTip": "Zolaklar işjeň öýjügiň töweregindäki tablisanyň ýa-da maglumatlaryň gyrasynda saklanýar.",
+    "Thickness": [
+      "Inçe",
+      "Orta",
+      "Galyň"
+    ],
+    "Shortcut": [
+      "Öçük",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Ýeňil",
       "Adaty (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Aýratynlyklar",
-    "feat_eyebrow": "v1.1-de täze",
+    "feat_eyebrow": "v1.1–1.2-de täze",
     "feat_h": "Özüňize laýyklaşdyryň.",
     "feat_p": "Hemmesi FocusCell bölüminde, siz açýançaňyz öçük we şol bir tizlikde.",
     "feat": [
@@ -174,7 +199,10 @@
       "Bellemäni bir sahypada ýa-da tutuş iş kitabynda öçüriň. Ýatda saklanan faýllar muny ýatlaýar.",
       "Aralyk saýlaň, onuň ähli setirleri we sütünleri bellener.",
       "Bellemek diňe Tap we çalyş açyk wagty görünýär, şonuň üçin her netije göze ilýär.",
-      "Işjeň öýjügiň sütün harpy we setir belgisi hem bellenýär."
+      "Işjeň öýjügiň sütün harpy we setir belgisi hem bellenýär.",
+      "Inçe, orta ýa-da galyň çyzyklar, islendik ekranda aňsat görünýär.",
+      "Setiriň we sütüniň daşyndaky ähli zat garalýar.",
+      "Ýeňil doldurma we gyra çyzyklary bilelikde."
     ],
     "inst_h": "Iki minutda gurnalýar.",
     "steps": [

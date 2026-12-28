@@ -11,14 +11,14 @@
     "SameAsRow": "Errenkadaren berdina",
     "OpacityLabel": "Opakutasuna",
     "ModeLabel": "Erakutsi",
-    "ShortcutLabel": "Lasterbidea (Ctrl+Shift+Q)",
-    "ShortcutTip": "Aktibatuta dagoenean, Ctrl+Shift+Q teklek nabarmentzea aktibatu edo desaktibatzen dute. Utzi desaktibatuta beste komando batek tekla horiek erabiltzen baditu.",
+    "ShortcutLabel": "Lasterbidea",
+    "ShortcutTip": "Aukeratu nabarmentzea aktibatu eta desaktibatzen duten teklak. Bat aukeratuta dagoela, Ctrl+Shift+M-k erakusten dena aldatzen du eta Ctrl+Shift+C-k kolorea.",
     "AutoUpdateLabel": "Eguneratu automatikoki",
     "AutoUpdateTip": "Aktibatuta dagoenean, egunean behin bertsio berririk dagoen begiratzen du GitHub-en. Sinadura baliozkoa duen bertsioa deskargatu egiten da, eta Excel abiarazten den hurrengo aldian hasten da erabiltzen.",
     "UpdatePending": "v{0} instalatuta dago, eta Excel abiarazten den hurrengo aldian hasiko da erabiltzen.",
     "VersionLine": "Instalatutako bertsioa: v{0}",
     "ResetLabel": "Berrezarri",
-    "ResetTip": "Kolore, opakutasun eta bistaratze lehenetsiak leheneratzen ditu.",
+    "ResetTip": "Itxuraren ezarpen guztiak lehenetsira itzultzen ditu. Desaktibatu dituzun orriak eta liburuak desaktibatuta geratzen dira.",
     "ModeBoth": "Errenkada eta zutabea",
     "ModeRow": "Errenkada soilik",
     "ModeColumn": "Zutabea soilik",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Bilatu eta ordeztu irekita dagoenean soilik erakusten du nabarmentzea.",
     "HeadingsLabel": "Nabarmendu goiburuak",
     "HeadingsTip": "Gelaxka aktiboaren zutabe-letra eta errenkada-zenbakia ere nabarmentzen ditu goiburuetan.",
+    "StyleFillLines": "Betegarria eta lerroak",
+    "StyleDim": "Ilundu gainerakoa",
+    "ThicknessLabel": "Lodiera",
+    "HighVisibilityLabel": "Ikusgarritasun handia",
+    "HighVisibilityTip": "Klik bakarrean itxura ikusgarriena: opakutasun handia, gelaxka-ertz lodia eta nabarmendutako goiburuak.",
+    "SheetColorLabel": "Orri honetarako kolorea...",
+    "SheetColorTip": "Aukeratu orri honetan soilik erabiltzen den kolore bat. Ordenagailu honetan gordetzen da, ez liburuan.",
+    "ClearSheetColorLabel": "Kendu orriaren kolorea",
+    "FlashLabel": "Distira jauzian",
+    "FlashTip": "Gelaxka aktiboak urrutira jauzi egiten duenean (Ctrl+gezia, Joan hona, Bilatu), eraztun labur batek non gelditu den erakusten du.",
+    "EditingLabel": "Ezkutatu editatzean",
+    "EditingTip": "Nabarmentzea ezkutatzen du gelaxka batean idazten duzun bitartean.",
+    "DataOnlyLabel": "Datuen barruan soilik",
+    "DataOnlyTip": "Bandak gelaxka aktiboaren inguruko taularen edo datuen ertzetan gelditzen dira.",
+    "Thickness": [
+      "Mehea",
+      "Ertaina",
+      "Lodia"
+    ],
+    "Shortcut": [
+      "Desaktibatuta",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Arina",
       "Normala (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Ezaugarriak",
-    "feat_eyebrow": "Berria v1.1-en",
+    "feat_eyebrow": "Berria v1.1–1.2-en",
     "feat_h": "Egin zurea.",
     "feat_p": "Dena FocusCell fitxan, desaktibatuta zuk aktibatu arte, eta abiadura berean.",
     "feat": [
@@ -174,7 +199,10 @@
       "Desaktibatu nabarmentzea orri batean edo liburu oso batean. Gordetako fitxategiek gogoratzen dute.",
       "Hautatu barruti bat, eta bere errenkada eta zutabe guztiak nabarmenduko dira.",
       "Nabarmentzea Bilatu eta ordeztu irekita dagoenean soilik agertzen da, eta emaitza bakoitza nabarmentzen da.",
-      "Gelaxka aktiboaren zutabe-letra eta errenkada-zenbakia ere nabarmentzen dira."
+      "Gelaxka aktiboaren zutabe-letra eta errenkada-zenbakia ere nabarmentzen dira.",
+      "Lerro meheak, ertainak edo lodiak, edozein pantailatan erraz ikusteko.",
+      "Errenkadatik eta zutabetik kanpo dagoen guztia iluntzen da.",
+      "Betegarri arina eta ertz-lerroak batera."
     ],
     "inst_h": "Bi minututan instalatuta.",
     "steps": [

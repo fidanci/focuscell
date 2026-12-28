@@ -11,14 +11,14 @@
     "SameAsRow": "Kot vrstica",
     "OpacityLabel": "Neprosojnost",
     "ModeLabel": "Pokaži",
-    "ShortcutLabel": "Bližnjica (Ctrl+Shift+Q)",
-    "ShortcutTip": "Ko je vklopljeno, Ctrl+Shift+Q vklopi ali izklopi poudarjanje. Pustite izklopljeno, če te tipke uporablja drug ukaz.",
+    "ShortcutLabel": "Bližnjica",
+    "ShortcutTip": "Izberite tipke, ki vklopijo in izklopijo poudarek. Ko je ena izbrana, Ctrl+Shift+M spremeni prikazano, Ctrl+Shift+C pa barvo.",
     "AutoUpdateLabel": "Samodejno posodabljaj",
     "AutoUpdateTip": "Ko je vklopljeno, enkrat na dan na GitHubu preveri, ali je na voljo nova različica. Različica z veljavnim podpisom se prenese in začne veljati ob naslednjem zagonu Excela.",
     "UpdatePending": "Različica v{0} je nameščena in začne veljati ob naslednjem zagonu Excela.",
     "VersionLine": "Nameščena različica: v{0}",
     "ResetLabel": "Ponastavi",
-    "ResetTip": "Obnovi privzeto barvo, neprosojnost in prikaz.",
+    "ResetTip": "Vse nastavitve videza ponastavi na privzete. Listi in delovni zvezki, ki ste jih izklopili, ostanejo izklopljeni.",
     "ModeBoth": "Vrstica in stolpec",
     "ModeRow": "Samo vrstica",
     "ModeColumn": "Samo stolpec",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Poudarek prikaže samo, dokler je odprto Iskanje in zamenjava.",
     "HeadingsLabel": "Poudari glave",
     "HeadingsTip": "V glavah poudari tudi črko stolpca in številko vrstice aktivne celice.",
+    "StyleFillLines": "Polnilo in črte",
+    "StyleDim": "Zatemni ostalo",
+    "ThicknessLabel": "Debelina",
+    "HighVisibilityLabel": "Visoka vidnost",
+    "HighVisibilityTip": "Najbolj viden videz z enim klikom: močna neprosojnost, debela obroba celice in poudarjeni naslovi.",
+    "SheetColorLabel": "Barva za ta list...",
+    "SheetColorTip": "Izberite barvo, ki se uporablja samo na tem listu. Shranjeno v tem računalniku, ne v delovnem zvezku.",
+    "ClearSheetColorLabel": "Odstrani barvo lista",
+    "FlashLabel": "Utrip ob skoku",
+    "FlashTip": "Ko aktivna celica skoči daleč (Ctrl+puščica, Pojdi na, Najdi), kratek obroč pokaže, kam je prišla.",
+    "EditingLabel": "Skrij med urejanjem",
+    "EditingTip": "Skrije poudarek, medtem ko tipkate v celico.",
+    "DataOnlyLabel": "Samo znotraj podatkov",
+    "DataOnlyTip": "Trakovi se ustavijo ob robovih tabele ali podatkov okoli aktivne celice.",
+    "Thickness": [
+      "Tanka",
+      "Srednja",
+      "Debela"
+    ],
+    "Shortcut": [
+      "Izklopljeno",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Rahlo",
       "Običajno (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funkcije",
-    "feat_eyebrow": "Novo v v1.1",
+    "feat_eyebrow": "Novo v v1.1–1.2",
     "feat_h": "Prilagodite si ga.",
     "feat_p": "Vse na zavihku FocusCell, izklopljeno, dokler ga ne vklopite, in enako hitro.",
     "feat": [
@@ -174,7 +199,10 @@
       "Izklopite poudarek na enem listu ali v celem delovnem zvezku. Shranjene datoteke si to zapomnijo.",
       "Izberite obseg in poudarijo se vse njegove vrstice in stolpci.",
       "Poudarek se prikaže samo, dokler je odprto Iskanje in zamenjava, zato vsak zadetek izstopa.",
-      "Poudarita se tudi črka stolpca in številka vrstice aktivne celice."
+      "Poudarita se tudi črka stolpca in številka vrstice aktivne celice.",
+      "Tanke, srednje ali debele črte, dobro vidne na vsakem zaslonu.",
+      "Vse zunaj vrstice in stolpca potemni.",
+      "Rahlo polnilo in robne črte hkrati."
     ],
     "inst_h": "Nameščeno v dveh minutah.",
     "steps": [

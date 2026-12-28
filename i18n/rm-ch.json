@@ -11,14 +11,14 @@
     "SameAsRow": "Sco la lingia",
     "OpacityLabel": "Opacitad",
     "ModeLabel": "Mussar",
-    "ShortcutLabel": "Cumbinaziun da tastas (Ctrl+Shift+Q)",
-    "ShortcutTip": "Sche activà, activescha u deactivescha Ctrl+Shift+Q l'accentuaziun. Laschai deactivà, sch'in auter cumond utilisescha questas tastas.",
+    "ShortcutLabel": "Cumbinaziun da tastas",
+    "ShortcutTip": "Tscherni las tastas che activeschan e deactiveschan l’accentuaziun. Uschè ditg che ina è tschernida, mida Ctrl+Shift+M quai ch’è mussà e Ctrl+Shift+C la colur.",
     "AutoUpdateLabel": "Actualisar automaticamain",
     "AutoUpdateTip": "Sche activà, vegni controllà ina giada al di sin GitHub, sch'i dat ina nova versiun. Ina versiun cun ina signatura valida vegn chargiada giu ed entra en vigur la proxima giada che Excel vegn avià.",
     "UpdatePending": "La v{0} è installada ed entra en vigur la proxima giada che Excel vegn avià.",
     "VersionLine": "Versiun installada: v{0}",
     "ResetLabel": "Reinizialisar",
-    "ResetTip": "Restaurescha la colur, l'opacitad e la vista da standard.",
+    "ResetTip": "Remetta tut ils parameters da la vista a la valur predefinida. Ils fegls e cudeschs da lavur che Vus avais deactivà restan deactivads.",
     "ModeBoth": "Lingia e colonna",
     "ModeRow": "Mo lingia",
     "ModeColumn": "Mo colonna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Mussa l'accentuaziun mo durant che Tschertgar e remplazzar è avert.",
     "HeadingsLabel": "Accentuar ils tituls",
     "HeadingsTip": "Accentuescha era la letra da la colonna ed il numer da la lingia da la cella activa en ils tituls.",
+    "StyleFillLines": "Emplenida e lingias",
+    "StyleDim": "Stgirentar il rest",
+    "ThicknessLabel": "Grossezza",
+    "HighVisibilityLabel": "Visibilitad auta",
+    "HighVisibilityTip": "La vista la pli visibla cun in clic: opacitad ferma, in ur da la cella gross e titels accentuads.",
+    "SheetColorLabel": "Colur per quest fegl...",
+    "SheetColorTip": "Tscherni ina colur che vegn duvrada mo sin quest fegl. Memorisà sin quest computer, betg en il cudesch da lavur.",
+    "ClearSheetColorLabel": "Allontanar la colur dal fegl",
+    "FlashLabel": "Glischar cun siglir",
+    "FlashTip": "Sche la cella activa siglia lunsch (Ctrl+frizza, Ir a, Tschertgar), mussa in curt anè, nua ch’ella è arrivada.",
+    "EditingLabel": "Zuppar durant modifitgar",
+    "EditingTip": "Zuppa l’accentuaziun durant che Vus tippais en ina cella.",
+    "DataOnlyLabel": "Mo entaifer las datas",
+    "DataOnlyTip": "Las bindas sa ferman als urs da la tabella u da las datas enturn la cella activa.",
+    "Thickness": [
+      "Satigl",
+      "Mesaun",
+      "Gross"
+    ],
+    "Shortcut": [
+      "Deactivà",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Levs",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funcziuns",
-    "feat_eyebrow": "Nov en la v1.1",
+    "feat_eyebrow": "Nov en la v1.1–1.2",
     "feat_h": "Fa da quai tes.",
     "feat_p": "Tut en il register FocusCell, deactivà fin che ti l'activeschas, e tuttina spert.",
     "feat": [
@@ -174,7 +199,10 @@
       "Deactivescha l'accentuaziun sin in fegl u en ina entira carnet da lavur. Datotecas memorisadas sa regordan.",
       "Tscherna ina zona e mintga lingia e colonna en quella vegn accentuada.",
       "L'accentuaziun cumpara mo durant che Tschertgar e remplazzar è avert, uschia che mintga resultat dat en egl.",
-      "La letra da la colonna ed il numer da la lingia da la cella activa vegnan er accentuads."
+      "La letra da la colonna ed il numer da la lingia da la cella activa vegnan er accentuads.",
+      "Lingias fistagnas, mesaunas u grossas, bain visiblas sin mintga visur.",
+      "Tut quai ordaifer la lingia e la colonna daventa stgir.",
+      "Ina emplenida levgia e lingias da l'ur ensemen."
     ],
     "inst_h": "Installà en duas minutas.",
     "steps": [

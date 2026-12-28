@@ -2,10 +2,11 @@
 
 Each one is a small dark sheet in the style of docs/banner.svg and docs/speed.svg, animated with CSS
 keyframes (which GitHub plays in an <img>), showing one option of the add-in at work. The pictures
-carry no words, so both language sections of the README use the same files.
+carry no words (only key names), so both language sections of the README use the same files.
 
     python tools/build_feature_svgs.py
 """
+import html
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / 'docs' / 'features'
@@ -174,12 +175,295 @@ def off():
     return sheet(row_band() + col_band(), css, below, top=active())
 
 
+# ---- The options added after v1.1 ----
+# These pictures run as a series of phases (Phases below); each element shows only in its phases.
+HUE_BLUE, HUE_TEAL, HUE_PURPLE, HUE_ORANGE = "#3b8ff0", "#00b7c3", "#8764b8", "#ff8c00"
+RIBBON_COLORS = [ACCENT, "#0078d4", HUE_TEAL, HUE_PURPLE, "#e3008c", "#e81123", HUE_ORANGE, "#ffc000"]  # the Color menu
+INK, MUTED = "#dfe7e2", "#8fa99b"
+
+
+def cx(i): return HC + CW * i
+def ry(j): return HR + RH * j
+
+
+def rgba(hex_, a):
+    h = hex_.lstrip("#")
+    return "rgba(%d,%d,%d,%s)" % (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), a)
+
+
+class Phases:
+    """A timeline of equal-or-given-length phases; show(...) gives a class visible only in those phases."""
+
+    def __init__(self, durs):
+        self.durs, self.T = durs, sum(durs)
+        self.starts, t = [], 0.0
+        for d in durs:
+            self.starts.append(t / self.T * 100)
+            t += d
+        self.css, self.done = [], {}
+
+    def pct(self, seconds): return seconds / self.T * 100
+
+    def show(self, *idx):
+        key = tuple(sorted(set(idx)))
+        if key in self.done: return self.done[key]
+        name = "v" + "_".join(map(str, key))
+        segs = []
+        n = len(self.durs)
+        for i in range(n):
+            a = self.starts[i]
+            b = self.starts[i + 1] - 0.01 if i + 1 < n else 100
+            segs.append("%.2f%%,%.2f%%{opacity:%d}" % (a, b, 1 if i in key else 0))
+        self.css.append("@keyframes %s{%s}.%s{animation:%s %.1fs infinite}" % (name, " ".join(segs), name, name, self.T))
+        self.done[key] = name
+        return name
+
+    def flash(self, phase, length=0.7, scale=2.6):
+        """A class that shrinks and fades once, at the start of the given phase."""
+        name = "f%d" % phase
+        s = self.starts[phase]
+        e = s + self.pct(length)
+        self.css.append(
+            "@keyframes {n}{{0%,{s0:.2f}%{{opacity:0;transform:scale({k})}} {s1:.2f}%{{opacity:1;transform:scale({k})}} "
+            "{e:.2f}%,100%{{opacity:0;transform:scale(1)}}}}.{n}{{animation:{n} {T:.1f}s infinite}}"
+            .format(n=name, s0=max(s - 0.01, 0), s1=s, e=e, k=scale, T=self.T))
+        return name
+
+
+def shown(cls, body): return '<g class="%s">%s</g>' % (cls, body)
+
+
+def label(x, y, s, fill=None, anchor=None, size=None):
+    st = []
+    if fill: st.append("fill:" + fill)
+    if anchor: st.append("text-anchor:" + anchor)
+    if size: st.append("font-size:%spx" % size)
+    style = ' style="%s"' % ";".join(st) if st else ""
+    return '<text x="%s" y="%s"%s>%s</text>' % (x, y, style, html.escape(s))
+
+
+def cell_text(i, j, s, fill=INK): return label(cx(i) + CW / 2, ry(j) + 21, s, fill)
+
+
+def band_fill(i, j, color, a=".34", area=None, mode="both"):
+    x0, y0, x1, y1 = area or (HC, HR, GRID_W, GRID_H)
+    out = ""
+    if mode in ("both", "row"):
+        out += '<rect x="%s" y="%s" width="%s" height="%s" fill="%s"/>' % (x0, ry(j), x1 - x0, RH, rgba(color, a))
+    if mode in ("both", "col"):
+        out += '<rect x="%s" y="%s" width="%s" height="%s" fill="%s"/>' % (cx(i), y0, CW, y1 - y0, rgba(color, a))
+    return out
+
+
+def band_lines(i, j, color, w=2.5):
+    return ('<path d="M{x0} {t}H{x1}M{x0} {b}H{x1}M{l} {y0}V{y1}M{r} {y0}V{y1}" stroke="{c}" stroke-width="{w}" fill="none"/>'
+            .format(x0=HC, x1=GRID_W, y0=HR, y1=GRID_H, t=ry(j), b=ry(j) + RH, l=cx(i), r=cx(i) + CW, c=color, w=w))
+
+
+def cell_box(i, j, w=2.5, color="#fff"):
+    return '<rect x="%s" y="%s" width="%s" height="%s" fill="none" stroke="%s" stroke-width="%s"/>' % (cx(i), ry(j), CW, RH, color, w)
+
+
+def heading_marks(i, j, color):
+    return ('<rect x="%s" y="0" width="%s" height="%s" fill="%s"/><rect x="0" y="%s" width="%s" height="%s" fill="%s"/>'
+            % (cx(i), CW, HR, rgba(color, ".55"), ry(j), HC, RH, rgba(color, ".55")))
+
+
+def chip(name, x=None, accent=False):
+    w = 14 + 7 * len(name)
+    x = (GRID_W - w) if x is None else x
+    bg = rgba(ACCENT, ".22") if accent else "#1b2a22"
+    return ('<rect x="%s" y="198" width="%s" height="20" rx="4" fill="%s" stroke="#4d6a5b"/>' % (x, w, bg)
+            + label(x + w / 2, 212, name, INK))
+
+
+def sheet_tab(x, name, color, on):
+    out = '<rect x="%s" y="198" width="56" height="20" rx="4" fill="%s"/>' % (x, "#22362c" if on else "#15241d")
+    if on: out += '<rect x="%s" y="215" width="44" height="3" rx="1.5" fill="%s"/>' % (x + 6, color)
+    return out + label(x + 28, 212, name, INK if on else None)
+
+
+Q1_TAB = sheet_tab(30, "Q1", ACCENT, True)
+
+
+def frame(ph, under='', over='', bottom=None, cells='', top=''):
+    return sheet(under, ''.join(ph.css), bottom, top=cells + over + top)
+
+
+DATA = {(1, 1): "120", (2, 1): "85", (3, 1): "42", (4, 1): "310", (1, 2): "64", (2, 2): "97", (3, 2): "18",
+        (4, 2): "205", (1, 3): "33", (2, 3): "71", (3, 3): "150", (4, 3): "9"}
+
+
+def data_cells(d=DATA): return "".join(cell_text(i, j, s) for (i, j), s in d.items())
+
+
+# 1. The highlight stays when another window is in front
+def keep_on_blur():
+    ph = Phases([1.6, 1.6, 4.0, 1.4])
+    pos = [(1, 1), (3, 2), (3, 2), (3, 2)]
+    under = "".join(shown(ph.show(k), band_fill(i, j, ACCENT)) for k, (i, j) in enumerate(pos))
+    over = "".join(shown(ph.show(k), cell_box(i, j)) for k, (i, j) in enumerate(pos))
+    win = ('<rect x="250" y="58" width="146" height="112" rx="6" fill="#f3f5f4" stroke="#9aa8a1"/>'
+           '<rect x="250" y="58" width="146" height="18" rx="6" fill="#dfe5e2"/><rect x="250" y="70" width="146" height="6" fill="#dfe5e2"/>'
+           '<circle cx="384" cy="67" r="3" fill="#e81123"/><circle cx="374" cy="67" r="3" fill="#b8c2bd"/><circle cx="364" cy="67" r="3" fill="#b8c2bd"/>'
+           + "".join('<rect x="260" y="%d" width="%d" height="5" rx="2" fill="#c7cfcb"/>' % (86 + 12 * k, w)
+                     for k, w in enumerate([110, 90, 120, 70, 100, 60])))
+    return frame(ph, under, over, top=shown(ph.show(2), win))
+
+
+# 2. Thickness and High Visibility
+def thickness():
+    ph = Phases([2.2, 2.2, 2.2, 2.6])
+    pos = [(1, 1), (4, 3), (2, 2), (3, 1)]
+    under = shown(ph.show(3), band_fill(*pos[3], ACCENT, ".6") + heading_marks(*pos[3], ACCENT))
+    over = "".join(shown(ph.show(k), band_lines(*pos[k], ACCENT, w) + cell_box(*pos[k])) for k, w in enumerate([2, 4, 6]))
+    over += shown(ph.show(3), cell_box(*pos[3], 4))
+    bottom = Q1_TAB
+    x = 214
+    for k, w in enumerate([2, 4, 6]):
+        bottom += ('<rect x="%d" y="198" width="36" height="20" rx="4" fill="#1b2a22" stroke="#4d6a5b"/>' % (x + 42 * k)
+                   + shown(ph.show(k), '<rect x="%d" y="198" width="36" height="20" rx="4" fill="%s" stroke="%s"/>' % (x + 42 * k, rgba(ACCENT, ".3"), ACCENT))
+                   + '<rect x="%d" y="%s" width="20" height="%d" rx="%s" fill="%s"/>' % (x + 42 * k + 8, 208 - w / 2, w, w / 2, INK))
+    ex = x + 126
+    eye = ('<path d="M{a} 208q12-9 24 0q-12 9-24 0z" fill="none" stroke="{c}" stroke-width="1.6"/><circle cx="{m}" cy="208" r="3" fill="{c}"/>'
+           .format(a=ex + 8, m=ex + 20, c=INK))
+    bottom += ('<rect x="%d" y="198" width="40" height="20" rx="4" fill="#1b2a22" stroke="#4d6a5b"/>' % ex
+               + shown(ph.show(3), '<rect x="%d" y="198" width="40" height="20" rx="4" fill="%s" stroke="%s"/>' % (ex, rgba(ACCENT, ".3"), ACCENT)) + eye)
+    return frame(ph, under, over, bottom)
+
+
+# 3. A color for each sheet
+def sheet_color():
+    ph = Phases([2.4, 2.4, 2.4])
+    cols = [ACCENT, HUE_BLUE, HUE_ORANGE]
+    pos = [(2, 2), (4, 1), (1, 3)]
+    under = "".join(shown(ph.show(k), band_fill(*pos[k], cols[k])) for k in range(3))
+    over = "".join(shown(ph.show(k), cell_box(*pos[k])) for k in range(3))
+    bottom = ""
+    for k, name in enumerate(["Q1", "Q2", "Q3"]):
+        bottom += shown(ph.show(*[m for m in range(3) if m != k]), sheet_tab(30 + 62 * k, name, cols[k], False))
+        bottom += shown(ph.show(k), sheet_tab(30 + 62 * k, name, cols[k], True))
+    return frame(ph, under, over, bottom)
+
+
+# 4. Dim everything else
+def dim():
+    ph = Phases([2.0, 2.0, 2.0, 2.0])
+    pos = [(2, 2), (4, 1), (1, 3), (5, 2)]
+    d = dict(DATA)
+    d.update({(5, 1): "57", (5, 2): "88", (5, 3): "14", (6, 1): "26", (6, 2): "73", (6, 3): "41",
+              (1, 4): "19", (2, 4): "60", (3, 4): "35", (4, 4): "92", (5, 4): "11", (6, 4): "47", (6, 0): "", (0, 2): "Kuzey"})
+    d = {k: v for k, v in d.items() if v}
+    shade = "rgba(0,0,0,.62)"
+    over = ""
+    for k, (i, j) in enumerate(pos):
+        l, r, t, b = cx(i), cx(i) + CW, ry(j), ry(j) + RH
+        rects = [(HC, HR, l - HC, t - HR), (r, HR, GRID_W - r, t - HR), (HC, b, l - HC, GRID_H - b), (r, b, GRID_W - r, GRID_H - b)]
+        over += shown(ph.show(k), "".join('<rect x="%s" y="%s" width="%s" height="%s" fill="%s"/>' % (x, y, w, h, shade)
+                                       for x, y, w, h in rects if w > 0 and h > 0) + cell_box(i, j))
+    return frame(ph, "", over, cells=data_cells(d))
+
+
+# 5. Flash after a jump
+def flash():
+    ph = Phases([1.6, 1.6, 2.6, 2.6])
+    pos = [(1, 1), (2, 1), (2, 3), (5, 3)]
+    under = "".join(shown(ph.show(k), band_fill(*pos[k], ACCENT)) for k in range(4))
+    over = "".join(shown(ph.show(k), cell_box(*pos[k])) for k in range(4))
+    for k in (2, 3):
+        i, j = pos[k]
+        over += '<g transform="translate(%s %s)"><rect class="%s" x="-25" y="-17" width="50" height="34" rx="3" fill="none" stroke="%s" stroke-width="3"/></g>' % (
+            cx(i) + CW / 2, ry(j) + RH / 2, ph.flash(k), ACCENT)
+    bottom = Q1_TAB + shown(ph.show(1), chip("\u2192")) + shown(ph.show(2), chip("Ctrl+\u2193", accent=True)) + shown(ph.show(3), chip("Ctrl+\u2192", accent=True))
+    return frame(ph, under, over, bottom)
+
+
+# 6. Hide while editing
+def hide_editing():
+    ph = Phases([1.8, 0.45, 0.45, 1.1, 2.2])
+    under = shown(ph.show(0), band_fill(2, 2, ACCENT)) + shown(ph.show(4), band_fill(2, 3, ACCENT))
+    over = shown(ph.show(0, 1, 2, 3), cell_box(2, 2)) + shown(ph.show(4), cell_box(2, 3))
+    typed = ["", "1", "12", "125"]
+    for k in (1, 2, 3):
+        s = typed[k]
+        over += shown(ph.show(k), label(cx(2) + 6, ry(2) + 21, s, INK, "start")
+                  + '<rect x="%s" y="%s" width="1.5" height="14" fill="%s"/>' % (cx(2) + 7 + 6.5 * len(s), ry(2) + 10, INK))
+    over += shown(ph.show(4), label(cx(2) + CW - 6, ry(2) + 21, "125", INK, "end"))
+    bottom = Q1_TAB + "".join(shown(ph.show(k), chip(typed[k])) for k in (1, 2, 3)) + shown(ph.show(4), chip("Enter", accent=True))
+    return frame(ph, under, over, bottom)
+
+
+# 7. Fill and lines
+def fill_lines():
+    ph = Phases([2.0] * 5)
+    pos = [(2, 1), (4, 3), (1, 3), (5, 0), (3, 2)]
+    under = "".join(shown(ph.show(k), band_fill(*p, ACCENT, ".26")) for k, p in enumerate(pos))
+    over = "".join(shown(ph.show(k), band_lines(*p, ACCENT) + cell_box(*p)) for k, p in enumerate(pos))
+    return frame(ph, under, over)
+
+
+# 8. Shortcut keys
+def shortcuts():
+    ph = Phases([1.5, 1.6, 1.6, 1.4, 1.6, 1.6, 1.4, 1.4])
+    p = (2, 2)
+    spec = [("both", ACCENT), ("row", ACCENT), ("col", ACCENT), ("both", ACCENT), ("both", HUE_BLUE), ("both", HUE_TEAL), (None, None), ("both", HUE_TEAL)]
+    under = "".join(shown(ph.show(k), band_fill(*p, c, mode=m)) for k, (m, c) in enumerate(spec) if m)
+    over = cell_box(*p)
+    keys = [None, "Ctrl+Shift+M", "Ctrl+Shift+M", "Ctrl+Shift+M", "Ctrl+Shift+C", "Ctrl+Shift+C", "Ctrl+Shift+Q", "Ctrl+Shift+Q"]
+    bottom = Q1_TAB + "".join(shown(ph.show(k), chip(s, accent=True)) for k, s in enumerate(keys) if s)
+    return frame(ph, under, over, bottom)
+
+
+# 9. Live preview in the color dialog
+def live_preview():
+    ph = Phases([1.4, 1.0, 1.2, 1.2, 1.2, 0.7, 1.8])
+    p = (1, 2)
+    colors = [ACCENT, ACCENT, RIBBON_COLORS[1], RIBBON_COLORS[3], RIBBON_COLORS[6], RIBBON_COLORS[6], ACCENT]
+    sel = [None, 0, 1, 3, 6, 6, None]
+    under = "".join(shown(ph.show(k), band_fill(*p, c)) for k, c in enumerate(colors))
+    over = cell_box(*p)
+    dx, dy, dw, dh = 196, 30, 172, 150
+    dlg = ('<rect x="%d" y="%d" width="%d" height="%d" rx="6" fill="#1b2a22" stroke="#4d6a5b"/>' % (dx, dy, dw, dh)
+           + '<rect x="%d" y="%d" width="%d" height="18" rx="6" fill="#22362c"/><rect x="%d" y="%d" width="%d" height="6" fill="#22362c"/>' % (dx, dy, dw, dx, dy + 12, dw))
+    sw = []
+    for n, c in enumerate(RIBBON_COLORS):
+        sx, sy = dx + 14 + 38 * (n % 4), dy + 30 + 34 * (n // 4)
+        sw.append((sx, sy))
+        dlg += '<rect x="%d" y="%d" width="30" height="24" rx="4" fill="%s"/>' % (sx, sy, c)
+    for k, s in enumerate(sel):
+        if s is None: continue
+        sx, sy = sw[s]
+        dlg += shown(ph.show(k), '<rect x="%d" y="%d" width="36" height="30" rx="6" fill="none" stroke="#fff" stroke-width="2"/>' % (sx - 3, sy - 3))
+    bx, by = dx + dw - 104, dy + dh - 34
+    dlg += '<rect x="%d" y="%d" width="44" height="22" rx="4" fill="#22362c" stroke="#4d6a5b"/>' % (bx, by) + label(bx + 22, by + 15, "\u2713", INK)
+    dlg += '<rect x="%d" y="%d" width="44" height="22" rx="4" fill="#22362c" stroke="#4d6a5b"/>' % (bx + 52, by)
+    dlg += shown(ph.show(5), '<rect x="%d" y="%d" width="44" height="22" rx="4" fill="%s" stroke="#fff"/>' % (bx + 52, by, rgba("#e81123", ".55")))
+    dlg += label(bx + 74, by + 15, "\u2715", INK)
+    return frame(ph, under, over, top=shown(ph.show(1, 2, 3, 4, 5), dlg))
+
+
+# 10. Only within the data
+def data_only():
+    ph = Phases([2.0, 2.0, 2.2, 2.6])
+    area = (cx(1), ry(1), cx(5), ry(4))
+    wide = (cx(1), ry(1), cx(6), ry(4))
+    pos = [(2, 2), (4, 1), (6, 4), (3, 3)]
+    under = (shown(ph.show(0), band_fill(*pos[0], ACCENT, area=area)) + shown(ph.show(1), band_fill(*pos[1], ACCENT, area=area))
+             + shown(ph.show(2), band_fill(*pos[2], ACCENT)) + shown(ph.show(3), band_fill(*pos[3], ACCENT, area=wide)))
+    over = "".join(shown(ph.show(k), cell_box(*p)) for k, p in enumerate(pos))
+    extra = shown(ph.show(3), cell_text(5, 1, "48") + cell_text(5, 2, "77") + cell_text(5, 3, "26"))
+    return frame(ph, under, over, cells=data_cells() + extra)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, make in [('column-color', column), ('lines', lines), ('cell-border', border), ('off-here', off),
-                       ('whole-selection', selection), ('search-only', search), ('headings', headings)]:
+                       ('whole-selection', selection), ('search-only', search), ('headings', headings),
+                       ('keep-on-blur', keep_on_blur), ('thickness', thickness), ('sheet-color', sheet_color), ('dim', dim),
+                       ('flash', flash), ('hide-editing', hide_editing), ('fill-lines', fill_lines), ('shortcuts', shortcuts),
+                       ('live-preview', live_preview), ('data-only', data_only)]:
         (OUT / f'{name}.svg').write_text(make(), encoding='utf-8', newline='\n')
-    print(f'wrote 7 pictures to {OUT}')
+    print(f'wrote 17 pictures to {OUT}')
 
 
 if __name__ == '__main__':

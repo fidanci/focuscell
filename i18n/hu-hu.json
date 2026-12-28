@@ -11,14 +11,14 @@
     "SameAsRow": "Mint a sor",
     "OpacityLabel": "Átlátszatlanság",
     "ModeLabel": "Megjelenítés",
-    "ShortcutLabel": "Billentyűparancs (Ctrl+Shift+Q)",
-    "ShortcutTip": "Ha be van kapcsolva, a Ctrl+Shift+Q be- és kikapcsolja a kiemelést. Hagyja kikapcsolva, ha ezeket a billentyűket egy másik parancs használja.",
+    "ShortcutLabel": "Billentyűparancs",
+    "ShortcutTip": "Válassza ki a kiemelést be- és kikapcsoló billentyűket. Amíg egy ki van választva, a Ctrl+Shift+M a megjelenítést, a Ctrl+Shift+C a színt váltja.",
     "AutoUpdateLabel": "Automatikus frissítés",
     "AutoUpdateTip": "Ha be van kapcsolva, naponta egyszer megnézi a GitHubon, van-e új verzió. Az érvényes aláírású verziót letölti, és az az Excel következő indításakor lép életbe.",
     "UpdatePending": "A(z) v{0} verzió telepítve van, és az Excel következő indításakor lép életbe.",
     "VersionLine": "Telepített verzió: v{0}",
     "ResetLabel": "Alaphelyzet",
-    "ResetTip": "Visszaállítja az alapértelmezett színt, átlátszatlanságot és megjelenítést.",
+    "ResetTip": "Minden megjelenési beállítást visszaállít az alapértékre. A kikapcsolt munkalapok és munkafüzetek kikapcsolva maradnak.",
     "ModeBoth": "Sor és oszlop",
     "ModeRow": "Csak sor",
     "ModeColumn": "Csak oszlop",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Csak akkor jelenik meg a kiemelés, amikor a Keresés és csere nyitva van.",
     "HeadingsLabel": "Fejlécek kiemelése",
     "HeadingsTip": "A fejlécekben az aktív cella oszlopbetűjét és sorszámát is kiemeli.",
+    "StyleFillLines": "Kitöltés és vonalak",
+    "StyleDim": "A többi elhalványítása",
+    "ThicknessLabel": "Vastagság",
+    "HighVisibilityLabel": "Nagy láthatóság",
+    "HighVisibilityTip": "A legjobban látható megjelenés egy kattintással: erős átlátszatlanság, vastag cellaszegély és kiemelt fejlécek.",
+    "SheetColorLabel": "Szín ehhez a munkalaphoz...",
+    "SheetColorTip": "Válasszon egy színt, amely csak ezen a munkalapon érvényes. Ezen a számítógépen tárolódik, nem a munkafüzetben.",
+    "ClearSheetColorLabel": "Munkalap színének törlése",
+    "FlashLabel": "Felvillanás ugráskor",
+    "FlashTip": "Ha az aktív cella messzire ugrik (Ctrl+nyíl, Ugrás, Keresés), egy rövid gyűrű mutatja, hová érkezett.",
+    "EditingLabel": "Elrejtés szerkesztés közben",
+    "EditingTip": "Elrejti a kiemelést, amíg cellába gépel.",
+    "DataOnlyLabel": "Csak az adatokon belül",
+    "DataOnlyTip": "A sávok az aktív cella körüli táblázat vagy adatok szélénél véget érnek.",
+    "Thickness": [
+      "Vékony",
+      "Közepes",
+      "Vastag"
+    ],
+    "Shortcut": [
+      "Ki",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Halvány",
       "Normál (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funkciók",
-    "feat_eyebrow": "Újdonságok a v1.1-ben",
+    "feat_eyebrow": "Újdonságok a v1.1–1.2-ben",
     "feat_h": "Szabja személyre.",
     "feat_p": "Mind a FocusCell lapon van, kikapcsolva, amíg be nem kapcsolja, és ugyanolyan gyors.",
     "feat": [
@@ -174,7 +199,10 @@
       "Kapcsolja ki a kiemelést egy munkalapon vagy egy teljes munkafüzetben. A mentett fájlok megjegyzik.",
       "Jelöljön ki egy tartományt, és minden sora és oszlopa kiemelődik.",
       "A kiemelés csak akkor látszik, amikor a Keresés és csere nyitva van, így minden találat kitűnik.",
-      "Az aktív cella oszlopbetűje és sorszáma is kiemelődik."
+      "Az aktív cella oszlopbetűje és sorszáma is kiemelődik.",
+      "Vékony, közepes vagy vastag vonalak, bármilyen képernyőn jól láthatók.",
+      "A soron és az oszlopon kívül minden elsötétül.",
+      "Halvány kitöltés és szegélyvonalak együtt."
     ],
     "inst_h": "Két perc alatt telepíthető.",
     "steps": [

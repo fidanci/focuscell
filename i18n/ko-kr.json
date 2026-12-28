@@ -11,14 +11,14 @@
     "SameAsRow": "행과 같음",
     "OpacityLabel": "불투명도",
     "ModeLabel": "표시",
-    "ShortcutLabel": "바로 가기 키(Ctrl+Shift+Q)",
-    "ShortcutTip": "켜면 Ctrl+Shift+Q로 강조 표시를 켜거나 끌 수 있습니다. 다른 명령이 이 키를 사용하면 끈 상태로 두세요.",
+    "ShortcutLabel": "바로 가기 키",
+    "ShortcutTip": "강조 표시를 켜고 끄는 키를 선택합니다. 선택된 동안 Ctrl+Shift+M은 표시 대상을, Ctrl+Shift+C는 색을 바꿉니다.",
     "AutoUpdateLabel": "자동 업데이트",
     "AutoUpdateTip": "켜면 하루에 한 번 GitHub에서 새 버전을 확인합니다. 서명이 확인된 버전을 다운로드하며, 다음에 Excel을 시작할 때 적용됩니다.",
     "UpdatePending": "v{0}이(가) 설치되었으며 다음에 Excel을 시작할 때 적용됩니다.",
     "VersionLine": "설치된 버전: v{0}",
     "ResetLabel": "다시 설정",
-    "ResetTip": "기본 색, 불투명도 및 표시 방식을 복원합니다.",
+    "ResetTip": "모든 모양 설정을 기본값으로 되돌립니다. 끈 시트와 통합 문서는 꺼진 상태로 유지됩니다.",
     "ModeBoth": "행 및 열",
     "ModeRow": "행만",
     "ModeColumn": "열만",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "[찾기 및 바꾸기]가 열려 있을 때만 강조를 표시합니다.",
     "HeadingsLabel": "머리글 강조",
     "HeadingsTip": "머리글에서 활성 셀의 열 문자와 행 번호도 강조합니다.",
+    "StyleFillLines": "채우기 및 선",
+    "StyleDim": "나머지 어둡게",
+    "ThicknessLabel": "두께",
+    "HighVisibilityLabel": "높은 가시성",
+    "HighVisibilityTip": "클릭 한 번으로 가장 잘 보이는 모양: 높은 불투명도, 굵은 셀 테두리, 강조 표시된 머리글.",
+    "SheetColorLabel": "이 시트의 색...",
+    "SheetColorTip": "이 시트에서만 사용할 색을 선택합니다. 통합 문서가 아닌 이 컴퓨터에 저장됩니다.",
+    "ClearSheetColorLabel": "시트 색 제거",
+    "FlashLabel": "이동 시 깜박임",
+    "FlashTip": "활성 셀이 멀리 이동하면(Ctrl+화살표, 이동, 찾기) 짧은 고리가 도착한 위치를 보여 줍니다.",
+    "EditingLabel": "편집 중 숨기기",
+    "EditingTip": "셀에 입력하는 동안 강조 표시를 숨깁니다.",
+    "DataOnlyLabel": "데이터 안에서만",
+    "DataOnlyTip": "띠가 활성 셀 주변의 표나 데이터 가장자리에서 멈춥니다.",
+    "Thickness": [
+      "가늘게",
+      "보통",
+      "굵게"
+    ],
+    "Shortcut": [
+      "끄기",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "연하게",
       "보통(Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "기능",
-    "feat_eyebrow": "v1.1의 새 기능",
+    "feat_eyebrow": "v1.1–1.2의 새 기능",
     "feat_h": "내 방식대로.",
     "feat_p": "모두 [FocusCell] 탭에 있고, 켜기 전까지는 꺼져 있으며, 속도도 그대로입니다.",
     "feat": [
@@ -174,7 +199,10 @@
       "특정 시트나 통합 문서 전체에서 강조를 끌 수 있습니다. 저장한 파일은 이 설정을 기억합니다.",
       "범위를 선택하면 그 안의 모든 행과 열이 강조됩니다.",
       "[찾기 및 바꾸기]가 열려 있을 때만 강조가 나타나 찾은 셀이 눈에 띕니다.",
-      "활성 셀의 열 문자와 행 번호도 강조됩니다."
+      "활성 셀의 열 문자와 행 번호도 강조됩니다.",
+      "가는 선, 보통 선, 굵은 선 중에서 골라 어떤 화면에서도 잘 보입니다.",
+      "행과 열 바깥의 모든 영역이 어두워집니다.",
+      "옅은 채우기와 테두리 선을 함께 표시합니다."
     ],
     "inst_h": "2분이면 설치 완료.",
     "steps": [

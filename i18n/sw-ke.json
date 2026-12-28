@@ -11,14 +11,14 @@
     "SameAsRow": "Sawa na safu mlalo",
     "OpacityLabel": "Uangavu",
     "ModeLabel": "Onyesha",
-    "ShortcutLabel": "Njia ya mkato (Ctrl+Shift+Q)",
-    "ShortcutTip": "Ikiwashwa, Ctrl+Shift+Q huwasha au kuzima kuangazia. Iache imezimwa ikiwa amri nyingine inatumia vitufe hivi.",
+    "ShortcutLabel": "Njia ya mkato",
+    "ShortcutTip": "Chagua vitufe vinavyowasha na kuzima kuangazia. Kimoja kikichaguliwa, Ctrl+Shift+M hubadilisha kinachoonyeshwa na Ctrl+Shift+C hubadilisha rangi.",
     "AutoUpdateLabel": "Sasisha kiotomatiki",
     "AutoUpdateTip": "Ikiwashwa, hukagua toleo jipya kwenye GitHub mara moja kwa siku. Toleo lenye sahihi halali hupakuliwa na huanza kufanya kazi Excel itakapoanza tena.",
     "UpdatePending": "v{0} imesakinishwa na itaanza kufanya kazi Excel itakapoanza tena.",
     "VersionLine": "Toleo lililosakinishwa: v{0}",
     "ResetLabel": "Weka upya",
-    "ResetTip": "Hurejesha rangi, uangavu na mwonekano chaguomsingi.",
+    "ResetTip": "Hurejesha mipangilio yote ya mwonekano kwenye chaguomsingi. Laha na vitabu vya kazi ulivyozima hubaki vimezimwa.",
     "ModeBoth": "Safu mlalo na wima",
     "ModeRow": "Safu mlalo pekee",
     "ModeColumn": "Safu wima pekee",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Huonyesha kuangazia tu wakati Tafuta na Ubadilishe imefunguliwa.",
     "HeadingsLabel": "Angazia vichwa",
     "HeadingsTip": "Pia huangazia herufi ya safu wima na namba ya safu mlalo ya kisanduku amilifu katika vichwa.",
+    "StyleFillLines": "Kujaza na mistari",
+    "StyleDim": "Fifisha vingine",
+    "ThicknessLabel": "Unene",
+    "HighVisibilityLabel": "Uonekano wa juu",
+    "HighVisibilityTip": "Mwonekano unaoonekana zaidi kwa kubofya mara moja: uangavu mkubwa, mpaka mnene wa kisanduku na vichwa vilivyoangaziwa.",
+    "SheetColorLabel": "Rangi ya laha hii...",
+    "SheetColorTip": "Chagua rangi inayotumika kwenye laha hii pekee. Huhifadhiwa kwenye kompyuta hii, si kwenye kitabu cha kazi.",
+    "ClearSheetColorLabel": "Ondoa rangi ya laha",
+    "FlashLabel": "Mweko wakati wa kuruka",
+    "FlashTip": "Kisanduku amilifu kinaporuka mbali (Ctrl+mshale, Nenda kwa, Tafuta), pete fupi inaonyesha kilipofika.",
+    "EditingLabel": "Ficha wakati wa kuhariri",
+    "EditingTip": "Huficha kuangazia unapoandika kwenye kisanduku.",
+    "DataOnlyLabel": "Ndani ya data pekee",
+    "DataOnlyTip": "Mikanda husimama kwenye kingo za jedwali au data inayozunguka kisanduku amilifu.",
+    "Thickness": [
+      "Nyembamba",
+      "Wastani",
+      "Nene"
+    ],
+    "Shortcut": [
+      "Imezimwa",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Hafifu",
       "Kawaida (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Vipengele",
-    "feat_eyebrow": "Mpya katika v1.1",
+    "feat_eyebrow": "Mpya katika v1.1–1.2",
     "feat_h": "Ifanye iwe yako.",
     "feat_p": "Vyote viko kwenye kichupo cha FocusCell, vimezimwa hadi uviwashe, na kwa kasi ileile.",
     "feat": [
@@ -174,7 +199,10 @@
       "Zima kuangazia kwenye laha moja au katika kitabu chote cha kazi. Faili zilizohifadhiwa hukumbuka.",
       "Chagua masafa na kila safu mlalo na safu wima ndani yake itaangaziwa.",
       "Kuangazia huonekana tu wakati Tafuta na Ubadilishe imefunguliwa, hivyo kila tokeo hujitokeza.",
-      "Herufi ya safu wima na namba ya safu mlalo ya kisanduku amilifu pia huangaziwa."
+      "Herufi ya safu wima na namba ya safu mlalo ya kisanduku amilifu pia huangaziwa.",
+      "Mistari myembamba, ya wastani au minene, inayoonekana kwa urahisi kwenye skrini yoyote.",
+      "Kila kitu nje ya safu mlalo na safu wima kinakuwa giza.",
+      "Ujazo mwepesi na mistari ya ukingo kwa pamoja."
     ],
     "inst_h": "Imesakinishwa kwa dakika mbili.",
     "steps": [

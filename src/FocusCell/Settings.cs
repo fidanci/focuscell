@@ -6,8 +6,20 @@ namespace FocusCell
 {
     internal enum HighlightMode { Both = 0, Row = 1, Column = 2 }
 
-    /// <summary>Filled bands, or lines along the edges of the row and the column.</summary>
-    internal enum HighlightStyle { Fill = 0, Lines = 1 }
+    /// <summary>
+    /// Filled bands, lines along the edges of the row and the column, both together, or the rest
+    /// of the sheet dimmed with the row and the column left clear.
+    /// </summary>
+    internal enum HighlightStyle { Fill = 0, Lines = 1, FillAndLines = 2, Dim = 3 }
+
+    /// <summary>How thick the lines and the cell border are.</summary>
+    internal enum LineThickness { Thin = 0, Medium = 1, Thick = 2 }
+
+    /// <summary>
+    /// The keyboard shortcut that turns the highlight on and off. Only Ctrl+Shift keys Excel leaves
+    /// free: Ctrl+Alt is AltGr on many keyboards, where it types characters such as @.
+    /// </summary>
+    internal enum ShortcutKey { None = 0, CtrlShiftQ = 1, CtrlShiftH = 2, CtrlShiftY = 3 }
 
     /// <summary>User preferences, stored per user in HKCU so nothing is written into workbooks.</summary>
     internal static class Settings
@@ -37,8 +49,19 @@ namespace FocusCell
         public static bool SearchOnly { get; private set; }
         /// <summary>Also tint the active cell's column letter and row number in the headings.</summary>
         public static bool Headings { get; private set; }
-        /// <summary>Ctrl+Shift+Q toggles the highlight. Off by default so no Excel key is taken unasked.</summary>
-        public static bool Shortcut { get; private set; }
+        /// <summary>How thick the lines of the Lines style and the cell border are.</summary>
+        public static LineThickness Thickness { get; private set; } = LineThickness.Thin;
+        /// <summary>A short ring around the active cell after it jumps further than the next cell.</summary>
+        public static bool Flash { get; private set; }
+        /// <summary>Hide the highlight while a cell is being edited in place.</summary>
+        public static bool HideWhileEditing { get; private set; }
+        /// <summary>Keep the bands within the table or block of data around the active cell.</summary>
+        public static bool DataOnly { get; private set; }
+        /// <summary>
+        /// The key that toggles the highlight. None by default so no Excel key is taken unasked.
+        /// Stored in the value "Shortcut", where 1 was Ctrl+Shift+Q before the choice existed.
+        /// </summary>
+        public static ShortcutKey Shortcut { get; private set; }
         /// <summary>Install signed updates from GitHub Releases once a day. On by default.</summary>
         public static bool AutoUpdate { get; private set; } = true;
         public static DateTime LastUpdateCheck { get; private set; } = DateTime.MinValue;
@@ -55,12 +78,19 @@ namespace FocusCell
                 Alpha = (byte)(Read(key, nameof(Alpha), DefaultAlpha) & 0xFF);
                 int mode = Read(key, nameof(Mode), 0);
                 Mode = mode >= 0 && mode <= 2 ? (HighlightMode)mode : HighlightMode.Both;
-                Style = Read(key, nameof(Style), 0) == 1 ? HighlightStyle.Lines : HighlightStyle.Fill;
+                int style = Read(key, nameof(Style), 0);
+                Style = style >= 0 && style <= 3 ? (HighlightStyle)style : HighlightStyle.Fill;
+                int thickness = Read(key, nameof(Thickness), 0);
+                Thickness = thickness >= 0 && thickness <= 2 ? (LineThickness)thickness : LineThickness.Thin;
+                Flash = Read(key, nameof(Flash), 0) != 0;
+                HideWhileEditing = Read(key, nameof(HideWhileEditing), 0) != 0;
+                DataOnly = Read(key, nameof(DataOnly), 0) != 0;
                 CellBorder = Read(key, nameof(CellBorder), 0) != 0;
                 WholeSelection = Read(key, nameof(WholeSelection), 0) != 0;
                 SearchOnly = Read(key, nameof(SearchOnly), 0) != 0;
                 Headings = Read(key, nameof(Headings), 0) != 0;
-                Shortcut = Read(key, nameof(Shortcut), 0) != 0;
+                int shortcut = Read(key, nameof(Shortcut), 0);
+                Shortcut = shortcut >= 0 && shortcut <= 3 ? (ShortcutKey)shortcut : ShortcutKey.None;
                 AutoUpdate = Read(key, nameof(AutoUpdate), 1) != 0;
                 if (key.GetValue(nameof(LastUpdateCheck)) is string last &&
                     DateTime.TryParse(last, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind, out var time))
@@ -78,7 +108,22 @@ namespace FocusCell
         public static void SetWholeSelection(bool value) { WholeSelection = value; Write(nameof(WholeSelection), value ? 1 : 0); }
         public static void SetSearchOnly(bool value) { SearchOnly = value; Write(nameof(SearchOnly), value ? 1 : 0); }
         public static void SetHeadings(bool value) { Headings = value; Write(nameof(Headings), value ? 1 : 0); }
-        public static void SetShortcut(bool value) { Shortcut = value; Write(nameof(Shortcut), value ? 1 : 0); }
+        public static void SetShortcut(ShortcutKey value) { Shortcut = value; Write(nameof(Shortcut), (int)value); }
+        public static void SetThickness(LineThickness value) { Thickness = value; Write(nameof(Thickness), (int)value); }
+        public static void SetFlash(bool value) { Flash = value; Write(nameof(Flash), value ? 1 : 0); }
+        public static void SetHideWhileEditing(bool value) { HideWhileEditing = value; Write(nameof(HideWhileEditing), value ? 1 : 0); }
+        public static void SetDataOnly(bool value) { DataOnly = value; Write(nameof(DataOnly), value ? 1 : 0); }
+
+        public const byte HighVisibilityAlpha = 110;
+
+        /// <summary>The strongest look, for low vision: the most visible opacity, a thick cell border, the headings.</summary>
+        public static void HighVisibility()
+        {
+            SetAlpha(HighVisibilityAlpha);
+            SetThickness(LineThickness.Thick);
+            SetCellBorder(true);
+            SetHeadings(true);
+        }
         public static void SetAutoUpdate(bool value) { AutoUpdate = value; Write(nameof(AutoUpdate), value ? 1 : 0); }
 
         public static void SetLastUpdateCheck(DateTime utc)
@@ -100,6 +145,10 @@ namespace FocusCell
             SetWholeSelection(false);
             SetSearchOnly(false);
             SetHeadings(false);
+            SetThickness(LineThickness.Thin);
+            SetFlash(false);
+            SetHideWhileEditing(false);
+            SetDataOnly(false);
         }
 
         private static int Read(RegistryKey key, string name, int fallback) =>

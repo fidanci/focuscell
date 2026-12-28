@@ -11,14 +11,14 @@
     "SameAsRow": "Kamar layi",
     "OpacityLabel": "Rashin bayyana",
     "ModeLabel": "Nuna",
-    "ShortcutLabel": "Gajeriyar hanya (Ctrl+Shift+Q)",
-    "ShortcutTip": "Idan an kunna, Ctrl+Shift+Q yana kunna ko kashe haskakawa. Bar shi a kashe idan wani umarni yana amfani da waɗannan maɓallan.",
+    "ShortcutLabel": "Gajeriyar hanya",
+    "ShortcutTip": "Zaɓi maɓallan da ke kunna da kashe haskakawa. Idan an zaɓi ɗaya, Ctrl+Shift+M yana canza abin da ake nunawa, Ctrl+Shift+C kuma launi.",
     "AutoUpdateLabel": "Sabunta kai tsaye",
     "AutoUpdateTip": "Idan an kunna, yana duba sabon siga a GitHub sau ɗaya a rana. Ana sauke sigar da ke da sa hannu mai inganci kuma za ta fara aiki idan Excel ya sake farawa.",
     "UpdatePending": "An shigar da v{0} kuma za ta fara aiki idan Excel ya sake farawa.",
     "VersionLine": "Sigar da aka shigar: v{0}",
     "ResetLabel": "Sake saitawa",
-    "ResetTip": "Yana dawo da tsoffin launi, rashin bayyana da nuni.",
+    "ResetTip": "Yana mayar da duk saitunan kamanni zuwa na asali. Shafuka da littattafan aiki da ka kashe suna nan a kashe.",
     "ModeBoth": "Layi da shafi",
     "ModeRow": "Layi kawai",
     "ModeColumn": "Shafi kawai",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Yana nuna haskakawa ne kawai lokacin da Nemo ka Musanya yake buɗe.",
     "HeadingsLabel": "Haskaka kanun labarai",
     "HeadingsTip": "Yana kuma haskaka harafin ginshiƙi da lambar layin sel mai aiki a kanun labarai.",
+    "StyleFillLines": "Cikawa da layuka",
+    "StyleDim": "Dusashe sauran",
+    "ThicknessLabel": "Kauri",
+    "HighVisibilityLabel": "Bayyana sosai",
+    "HighVisibilityTip": "Kallon da ya fi bayyana da danna ɗaya: ƙarfin rashin haske, iyakar sel mai kauri da kanun da aka haskaka.",
+    "SheetColorLabel": "Launi don wannan shafi...",
+    "SheetColorTip": "Zaɓi launin da za a yi amfani da shi a wannan shafi kawai. Ana adana shi a wannan kwamfuta, ba a littafin aiki ba.",
+    "ClearSheetColorLabel": "Cire launin shafi",
+    "FlashLabel": "Walƙiya bayan tsalle",
+    "FlashTip": "Idan sel mai aiki ya yi tsalle mai nisa (Ctrl+kibiya, Je zuwa, Nemo), ɗan zobe yana nuna inda ya sauka.",
+    "EditingLabel": "Ɓoye yayin gyara",
+    "EditingTip": "Yana ɓoye haskakawa yayin da kake rubutu a sel.",
+    "DataOnlyLabel": "A cikin bayanai kawai",
+    "DataOnlyTip": "Ratsin suna tsayawa a gefen tebur ko bayanan da ke kewaye da sel mai aiki.",
+    "Thickness": [
+      "Sirara",
+      "Matsakaici",
+      "Mai kauri"
+    ],
+    "Shortcut": [
+      "A kashe",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Mara ƙarfi",
       "Na al'ada (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Fasaloli",
-    "feat_eyebrow": "Sabo a v1.1",
+    "feat_eyebrow": "Sabo a v1.1–1.2",
     "feat_h": "Mai da shi naka.",
     "feat_p": "Duka suna shafin FocusCell, a kashe har sai ka kunna su, kuma da sauri iri ɗaya.",
     "feat": [
@@ -174,7 +199,10 @@
       "Kashe haskakawa a takarda ɗaya ko a duk littafin aiki. Fayilolin da aka adana suna tunawa.",
       "Zaɓi kewayo, kowane layi da ginshiƙi a cikinsa zai haskaka.",
       "Haskakawa tana bayyana ne kawai lokacin da Nemo ka Musanya yake buɗe, don kowane sakamako ya fito fili.",
-      "Harafin ginshiƙi da lambar layin sel mai aiki ma suna haskaka."
+      "Harafin ginshiƙi da lambar layin sel mai aiki ma suna haskaka.",
+      "Layuka sirara, matsakaita ko masu kauri, masu sauƙin gani a kowane allo.",
+      "Duk abin da ke wajen jere da shafi yana yin duhu.",
+      "Cikawa mai sauƙi da layukan gefe tare."
     ],
     "inst_h": "Shigarwa cikin mintuna biyu.",
     "steps": [

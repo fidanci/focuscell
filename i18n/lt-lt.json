@@ -11,14 +11,14 @@
     "SameAsRow": "Kaip eilutė",
     "OpacityLabel": "Nepermatomumas",
     "ModeLabel": "Rodyti",
-    "ShortcutLabel": "Spartusis klavišas (Ctrl+Shift+Q)",
-    "ShortcutTip": "Kai įjungta, Ctrl+Shift+Q įjungia arba išjungia paryškinimą. Palikite išjungtą, jei šiuos klavišus naudoja kita komanda.",
+    "ShortcutLabel": "Spartusis klavišas",
+    "ShortcutTip": "Pasirinkite klavišus, kurie įjungia ir išjungia paryškinimą. Kol vienas pasirinktas, Ctrl+Shift+M keičia, kas rodoma, o Ctrl+Shift+C – spalvą.",
     "AutoUpdateLabel": "Naujinti automatiškai",
     "AutoUpdateTip": "Kai įjungta, kartą per dieną „GitHub“ tikrinama, ar yra nauja versija. Galiojančiu parašu pasirašyta versija atsisiunčiama ir pradeda veikti kitą kartą paleidus „Excel“.",
     "UpdatePending": "Versija v{0} įdiegta ir pradės veikti kitą kartą paleidus „Excel“.",
     "VersionLine": "Įdiegta versija: v{0}",
     "ResetLabel": "Nustatyti iš naujo",
-    "ResetTip": "Atkuria numatytąją spalvą, nepermatomumą ir rodymą.",
+    "ResetTip": "Grąžina visus išvaizdos parametrus į numatytuosius. Išjungti lapai ir darbaknygės lieka išjungti.",
     "ModeBoth": "Eilutė ir stulpelis",
     "ModeRow": "Tik eilutė",
     "ModeColumn": "Tik stulpelis",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Paryškinimas rodomas tik tada, kai atidarytas langas „Ieškoti ir pakeisti“.",
     "HeadingsLabel": "Paryškinti antraštes",
     "HeadingsTip": "Antraštėse taip pat paryškina aktyviojo langelio stulpelio raidę ir eilutės numerį.",
+    "StyleFillLines": "Užpildas ir linijos",
+    "StyleDim": "Pritemdyti likusius",
+    "ThicknessLabel": "Storis",
+    "HighVisibilityLabel": "Didelis matomumas",
+    "HighVisibilityTip": "Matomiausia išvaizda vienu spustelėjimu: stiprus neskaidrumas, stora langelio kraštinė ir paryškintos antraštės.",
+    "SheetColorLabel": "Spalva šiam lapui...",
+    "SheetColorTip": "Pasirinkite spalvą, naudojamą tik šiame lape. Įrašoma šiame kompiuteryje, ne darbaknygėje.",
+    "ClearSheetColorLabel": "Šalinti lapo spalvą",
+    "FlashLabel": "Blyksnis šuolio metu",
+    "FlashTip": "Kai aktyvusis langelis peršoka toli (Ctrl+rodyklė, Eiti į, Rasti), trumpas žiedas parodo, kur jis atsidūrė.",
+    "EditingLabel": "Slėpti redaguojant",
+    "EditingTip": "Slepia paryškinimą, kol rašote langelyje.",
+    "DataOnlyLabel": "Tik duomenų ribose",
+    "DataOnlyTip": "Juostos baigiasi ties lentelės ar duomenų aplink aktyvųjį langelį kraštais.",
+    "Thickness": [
+      "Plona",
+      "Vidutinė",
+      "Stora"
+    ],
+    "Shortcut": [
+      "Išjungta",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Silpnas",
       "Įprastas (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funkcijos",
-    "feat_eyebrow": "Nauja v1.1 versijoje",
+    "feat_eyebrow": "Nauja v1.1–1.2 versijoje",
     "feat_h": "Pritaikykite sau.",
     "feat_p": "Visa tai skirtuke FocusCell, išjungta, kol įjungsite, ir taip pat greita.",
     "feat": [
@@ -174,7 +199,10 @@
       "Išjunkite paryškinimą viename lape arba visoje darbaknygėje. Įrašyti failai tai įsimena.",
       "Pažymėkite diapazoną ir visos jo eilutės bei stulpeliai bus paryškinti.",
       "Paryškinimas rodomas tik tada, kai atidarytas langas „Ieškoti ir pakeisti“, todėl kiekvienas rezultatas išsiskiria.",
-      "Paryškinami ir aktyviojo langelio stulpelio raidė bei eilutės numeris."
+      "Paryškinami ir aktyviojo langelio stulpelio raidė bei eilutės numeris.",
+      "Plonos, vidutinės arba storos linijos, gerai matomos bet kuriame ekrane.",
+      "Viskas už eilutės ir stulpelio ribų patamsėja.",
+      "Švelnus užpildas ir kraštinės linijos kartu."
     ],
     "inst_h": "Įdiegta per dvi minutes.",
     "steps": [

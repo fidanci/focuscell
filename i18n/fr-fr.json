@@ -11,14 +11,14 @@
     "SameAsRow": "Comme la ligne",
     "OpacityLabel": "Opacité",
     "ModeLabel": "Afficher",
-    "ShortcutLabel": "Raccourci (Ctrl+Maj+Q)",
-    "ShortcutTip": "Lorsque cette option est activée, Ctrl+Maj+Q active ou désactive la surbrillance. Laissez-la désactivée si une autre commande utilise ces touches.",
+    "ShortcutLabel": "Raccourci",
+    "ShortcutTip": "Choisissez les touches qui activent et désactivent la surbrillance. Tant qu’un raccourci est choisi, Ctrl+Maj+M change ce qui est affiché et Ctrl+Maj+C la couleur.",
     "AutoUpdateLabel": "Mettre à jour automatiquement",
     "AutoUpdateTip": "Lorsque cette option est activée, une nouvelle version est recherchée sur GitHub une fois par jour. Une version dont la signature est valide est téléchargée et prend effet au prochain démarrage d'Excel.",
     "UpdatePending": "La v{0} est installée et prendra effet au prochain démarrage d'Excel.",
     "VersionLine": "Version installée : v{0}",
     "ResetLabel": "Réinitialiser",
-    "ResetTip": "Rétablit la couleur, l'opacité et l'affichage par défaut.",
+    "ResetTip": "Rétablit tous les réglages d’apparence par défaut. Les feuilles et classeurs désactivés le restent.",
     "ModeBoth": "Ligne et colonne",
     "ModeRow": "Ligne seulement",
     "ModeColumn": "Colonne seulement",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Affiche la surbrillance uniquement lorsque Rechercher et remplacer est ouvert.",
     "HeadingsLabel": "Mettre en surbrillance les en-têtes",
     "HeadingsTip": "Met aussi en surbrillance la lettre de colonne et le numéro de ligne de la cellule active dans les en-têtes.",
+    "StyleFillLines": "Remplissage et lignes",
+    "StyleDim": "Assombrir le reste",
+    "ThicknessLabel": "Épaisseur",
+    "HighVisibilityLabel": "Haute visibilité",
+    "HighVisibilityTip": "L’aspect le plus visible en un clic : opacité forte, bordure de cellule épaisse et en-têtes en surbrillance.",
+    "SheetColorLabel": "Couleur pour cette feuille...",
+    "SheetColorTip": "Choisissez une couleur utilisée uniquement sur cette feuille. Enregistré sur cet ordinateur, pas dans le classeur.",
+    "ClearSheetColorLabel": "Supprimer la couleur de la feuille",
+    "FlashLabel": "Flash lors d’un saut",
+    "FlashTip": "Quand la cellule active saute loin (Ctrl+flèche, Atteindre, Rechercher), un bref anneau montre où elle est arrivée.",
+    "EditingLabel": "Masquer pendant la saisie",
+    "EditingTip": "Masque la surbrillance pendant que vous tapez dans une cellule.",
+    "DataOnlyLabel": "Uniquement dans les données",
+    "DataOnlyTip": "Les bandes s’arrêtent aux bords du tableau ou des données autour de la cellule active.",
+    "Thickness": [
+      "Fine",
+      "Moyenne",
+      "Épaisse"
+    ],
+    "Shortcut": [
+      "Désactivé",
+      "Ctrl+Maj+Q",
+      "Ctrl+Maj+H",
+      "Ctrl+Maj+Y"
+    ],
     "Opacity": [
       "Légère",
       "Normale (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Fonctions",
-    "feat_eyebrow": "Nouveau dans la v1.1",
+    "feat_eyebrow": "Nouveau dans la v1.1–1.2",
     "feat_h": "À votre goût.",
     "feat_p": "Tout se trouve dans l'onglet FocusCell, désactivé jusqu'à ce que vous l'activiez, et tout aussi rapide.",
     "feat": [
@@ -174,7 +199,10 @@
       "Désactivez la surbrillance dans une feuille ou dans tout un classeur. Les fichiers enregistrés s'en souviennent.",
       "Sélectionnez une plage et toutes ses lignes et colonnes sont mises en surbrillance.",
       "La surbrillance n'apparaît que lorsque Rechercher et remplacer est ouvert, pour que chaque résultat ressorte.",
-      "La lettre de colonne et le numéro de ligne de la cellule active sont aussi mis en surbrillance."
+      "La lettre de colonne et le numéro de ligne de la cellule active sont aussi mis en surbrillance.",
+      "Des lignes fines, moyennes ou épaisses, faciles à voir sur tout écran.",
+      "Tout ce qui est hors de la ligne et de la colonne s'assombrit.",
+      "Un remplissage léger et des lignes de bordure à la fois."
     ],
     "inst_h": "Installé en deux minutes.",
     "steps": [

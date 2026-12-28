@@ -11,14 +11,14 @@
     "SameAsRow": "Bíi ìlà",
     "OpacityLabel": "Àìṣàfihàn",
     "ModeLabel": "Fihàn",
-    "ShortcutLabel": "Ọ̀nà àbùjá (Ctrl+Shift+Q)",
-    "ShortcutTip": "Nígbà tó bá wà ní títàn, Ctrl+Shift+Q máa ń tan ìtẹnumọ́ tàbí pa á. Fi sílẹ̀ ní pípa tí àṣẹ míì bá ń lo àwọn bọ́tìnnì yìí.",
+    "ShortcutLabel": "Ọ̀nà àbùjá",
+    "ShortcutTip": "Yan àwọn bọtìnnì tí ń tan àti pa ìtànmọ́lẹ̀. Nígbà tí a bá yan ọ̀kan, Ctrl+Shift+M ń yí ohun tí a fihàn padà, Ctrl+Shift+C sì ń yí àwọ̀ padà.",
     "AutoUpdateLabel": "Ṣe àfikún ìmúdójúìwọ̀n láìfọwọ́yí",
     "AutoUpdateTip": "Nígbà tó bá wà ní títàn, ó máa ń yẹ GitHub wò lẹ́ẹ̀kan lójúmọ́ fún ẹ̀yà tuntun. Ẹ̀yà tó ní ìbuwọ́lù tó tọ́ ni a máa ń gbà sílẹ̀, ó sì máa bẹ̀rẹ̀ iṣẹ́ nígbà míì tí Excel bá bẹ̀rẹ̀.",
     "UpdatePending": "A ti fi v{0} sílẹ̀, ó sì máa bẹ̀rẹ̀ iṣẹ́ nígbà míì tí Excel bá bẹ̀rẹ̀.",
     "VersionLine": "Ẹ̀yà tí a fi sílẹ̀: v{0}",
     "ResetLabel": "Tún tò",
-    "ResetTip": "Ó ń dá àwọ̀, àìṣàfihàn àti ìfihàn àkọ́kọ́ padà.",
+    "ResetTip": "Ó ń dá gbogbo ètò ìrísí padà sí àìyípadà. Àwọn ìwé àti ìwé iṣẹ́ tí o pa máa wà ní pípa.",
     "ModeBoth": "Ìlà àti òpó",
     "ModeRow": "Ìlà nìkan",
     "ModeColumn": "Òpó nìkan",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Ó máa fi ìfihàn hàn nígbà tí Wá kí o sì Rọ́pò bá ṣí sílẹ̀ nìkan.",
     "HeadingsLabel": "Ṣe ìfihàn àwọn àkọlé",
     "HeadingsTip": "Ó tún máa ṣe ìfihàn lẹ́tà ọ̀wọ̀n àti nọ́ńbà ìlà sẹ́ẹ̀lì tó ń ṣiṣẹ́ nínú àwọn àkọlé.",
+    "StyleFillLines": "Àkúnwọ́ àti ìlà",
+    "StyleDim": "Mú ìyókù ṣókùnkùn",
+    "ThicknessLabel": "Nínípọn",
+    "HighVisibilityLabel": "Ìhàn gíga",
+    "HighVisibilityTip": "Ìrísí tó hàn jù lọ pẹ̀lú títẹ̀ ẹ̀ẹ̀kan: àìríranṣẹ́ tó lágbára, ààlà sẹ́ẹ̀lì tó nípọn àti àwọn àkọlé tí a tàn.",
+    "SheetColorLabel": "Àwọ̀ fún ìwé yìí...",
+    "SheetColorTip": "Yan àwọ̀ tí a ó lò lórí ìwé yìí nìkan. A fi pamọ́ sórí kọ̀ǹpútà yìí, kì í ṣe sínú ìwé iṣẹ́.",
+    "ClearSheetColorLabel": "Yọ àwọ̀ ìwé kúrò",
+    "FlashLabel": "Tàn nígbà fífò",
+    "FlashTip": "Nígbà tí sẹ́ẹ̀lì tó ń ṣiṣẹ́ bá fò jìnnà (Ctrl+ọfà, Lọ sí, Wá), òrùka kúkúrú kan á fi ibi tó dé hàn.",
+    "EditingLabel": "Fi pamọ́ nígbà àtúnṣe",
+    "EditingTip": "Ó ń fi ìtànmọ́lẹ̀ pamọ́ nígbà tí o bá ń tẹ̀ sínú sẹ́ẹ̀lì.",
+    "DataOnlyLabel": "Nínú dátà nìkan",
+    "DataOnlyTip": "Àwọn ìgbànú dúró ní etí tábìlì tàbí dátà tó yí sẹ́ẹ̀lì tó ń ṣiṣẹ́ ká.",
+    "Thickness": [
+      "Tínrín",
+      "Àárín",
+      "Nípọn"
+    ],
+    "Shortcut": [
+      "Pa á",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Fẹ́ẹ́rẹ́",
       "Déédé (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Àwọn ẹ̀yà",
-    "feat_eyebrow": "Tuntun nínú v1.1",
+    "feat_eyebrow": "Tuntun nínú v1.1–1.2",
     "feat_h": "Ṣe é bí o ṣe fẹ́.",
     "feat_p": "Gbogbo rẹ̀ wà lórí táàbù FocusCell, ó wà ní pípa títí o fi tàn án, ó sì yára bákan náà.",
     "feat": [
@@ -174,7 +199,10 @@
       "Pa ìfihàn náà lórí ìwé kan tàbí nínú gbogbo ìwé iṣẹ́. Àwọn fáìlì tí a fipamọ́ máa ń rántí.",
       "Yan àgbègbè kan, gbogbo ìlà àti ọ̀wọ̀n inú rẹ̀ yóò fi hàn.",
       "Ìfihàn máa hàn nígbà tí Wá kí o sì Rọ́pò bá ṣí sílẹ̀ nìkan, nítorí náà gbogbo àbájáde máa yọ.",
-      "Lẹ́tà ọ̀wọ̀n àti nọ́ńbà ìlà sẹ́ẹ̀lì tó ń ṣiṣẹ́ náà máa fi hàn."
+      "Lẹ́tà ọ̀wọ̀n àti nọ́ńbà ìlà sẹ́ẹ̀lì tó ń ṣiṣẹ́ náà máa fi hàn.",
+      "Àwọn ìlà tínínrín, àárín tàbí nípọn, tí ó rọrùn láti rí lórí èyíkéyìí ìbojú.",
+      "Gbogbo ohun tó wà níta ìlà àti ọ̀wọ̀n náà á ṣókùnkùn.",
+      "Ìkún fífúyẹ́ àti àwọn ìlà etí papọ̀."
     ],
     "inst_h": "Fífi sórí ní ìṣẹ́jú méjì.",
     "steps": [

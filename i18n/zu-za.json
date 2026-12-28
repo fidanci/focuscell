@@ -11,14 +11,14 @@
     "SameAsRow": "Njengomugqa",
     "OpacityLabel": "Ukungabonisi",
     "ModeLabel": "Bonisa",
-    "ShortcutLabel": "Isinqamuleli (Ctrl+Shift+Q)",
-    "ShortcutTip": "Uma kuvuliwe, i-Ctrl+Shift+Q ivula noma ivale ukugqamisa. Kushiye kuvaliwe uma omunye umyalo usebenzisa lezi zinkinobho.",
+    "ShortcutLabel": "Isinqamuleli",
+    "ShortcutTip": "Khetha okhiye abavula futhi bavale ukugqamisa. Uma kukhethwe okukodwa, i-Ctrl+Shift+M ishintsha okubonisiwe kanti i-Ctrl+Shift+C ishintsha umbala.",
     "AutoUpdateLabel": "Buyekeza ngokuzenzakalela",
     "AutoUpdateTip": "Uma kuvuliwe, kuhlolwa inguqulo entsha ku-GitHub kanye ngosuku. Inguqulo enesiginesha evumelekile iyalandwa futhi iqala ukusebenza uma i-Excel iqala ngokulandelayo.",
     "UpdatePending": "I-v{0} ifakiwe futhi izoqala ukusebenza uma i-Excel iqala ngokulandelayo.",
     "VersionLine": "Inguqulo efakiwe: v{0}",
     "ResetLabel": "Setha kabusha",
-    "ResetTip": "Ibuyisela umbala, ukungabonisi nokubonisa okuzenzakalelayo.",
+    "ResetTip": "Kubuyisela zonke izilungiselelo zokubukeka kokuzenzakalelayo. Amashidi nezincwadi zokusebenza ozivalile zihlala zivaliwe.",
     "ModeBoth": "Umugqa nekholomu",
     "ModeRow": "Umugqa kuphela",
     "ModeColumn": "Ikholomu kuphela",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Ibonisa ukugqamisa kuphela lapho Thola futhi Ushintshe kuvuliwe.",
     "HeadingsLabel": "Gqamisa izihloko",
     "HeadingsTip": "Iphinde igqamise uhlamvu lwekholomu nenombolo yomugqa weseli esebenzayo ezihlokweni.",
+    "StyleFillLines": "Gcwalisa nemigqa",
+    "StyleDim": "Fiphaza okunye",
+    "ThicknessLabel": "Ubukhulu",
+    "HighVisibilityLabel": "Ukubonakala okuphezulu",
+    "HighVisibilityTip": "Ukubukeka okubonakala kakhulu ngokuchofoza okukodwa: ukungabonisi okuqinile, umngcele weseli omkhulu nezihloko ezigqanyisiwe.",
+    "SheetColorLabel": "Umbala waleli shidi...",
+    "SheetColorTip": "Khetha umbala osetshenziswa kuleli shidi kuphela. Kugcinwa kule khompyutha, hhayi encwadini yokusebenza.",
+    "ClearSheetColorLabel": "Susa umbala weshidi",
+    "FlashLabel": "Khanyisa uma kugxuma",
+    "FlashTip": "Uma iseli elisebenzayo ligxuma kude (Ctrl+umcibisholo, Iya ku, Thola), indandatho emfushane ibonisa lapho lifike khona.",
+    "EditingLabel": "Fihla ngesikhathi sokuhlela",
+    "EditingTip": "Kufihla ukugqamisa ngenkathi uthayipha eselini.",
+    "DataOnlyLabel": "Ngaphakathi kwedatha kuphela",
+    "DataOnlyTip": "Imigqa iyama emaphethelweni ethebula noma edatha ezungeze iseli elisebenzayo.",
+    "Thickness": [
+      "Kuncane",
+      "Okuphakathi",
+      "Kukhulu"
+    ],
+    "Shortcut": [
+      "Kuvaliwe",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Kancane",
       "Okujwayelekile (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Izici",
-    "feat_eyebrow": "Okusha ku-v1.1",
+    "feat_eyebrow": "Okusha ku-v1.1–1.2",
     "feat_h": "Kwenze kube ngokwakho.",
     "feat_p": "Konke kuthebhu ye-FocusCell, kuvaliwe uze ukuvule, futhi kusheshe ngokufanayo.",
     "feat": [
@@ -174,7 +199,10 @@
       "Cisha ukugqamisa eshidini elilodwa noma encwadini yonke yokusebenza. Amafayela alondoloziwe ayakukhumbula.",
       "Khetha ibanga futhi wonke umugqa nekholomu kulo kuzogqanyiswa.",
       "Ukugqamisa kuvela kuphela lapho Thola futhi Ushintshe kuvuliwe, ngakho umphumela ngamunye uyagqama.",
-      "Uhlamvu lwekholomu nenombolo yomugqa weseli esebenzayo nakho kuyagqanyiswa."
+      "Uhlamvu lwekholomu nenombolo yomugqa weseli esebenzayo nakho kuyagqanyiswa.",
+      "Imigqa emincane, emaphakathi noma ewugqinsi, ebonakala kalula kunoma yisiphi isikrini.",
+      "Konke okungaphandle komugqa nekholomu kuba mnyama.",
+      "Ukugcwalisa okulula nemigqa yemiphetho ndawonye."
     ],
     "inst_h": "Kufakwa emizuzwini emibili.",
     "steps": [

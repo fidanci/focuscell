@@ -11,14 +11,14 @@
     "SameAsRow": "Samme som række",
     "OpacityLabel": "Uigennemsigtighed",
     "ModeLabel": "Vis",
-    "ShortcutLabel": "Genvejstast (Ctrl+Skift+Q)",
-    "ShortcutTip": "Når den er slået til, slår Ctrl+Skift+Q fremhævningen til eller fra. Lad den være slået fra, hvis en anden kommando bruger disse taster.",
+    "ShortcutLabel": "Genvejstast",
+    "ShortcutTip": "Vælg de taster, der slår fremhævningen til og fra. Mens en er valgt, skifter Ctrl+Skift+M det viste og Ctrl+Skift+C farven.",
     "AutoUpdateLabel": "Opdater automatisk",
     "AutoUpdateTip": "Når den er slået til, tjekkes GitHub én gang om dagen for en ny version. En version med gyldig signatur hentes og træder i kraft, næste gang Excel starter.",
     "UpdatePending": "v{0} er installeret og træder i kraft, næste gang Excel starter.",
     "VersionLine": "Installeret version: v{0}",
     "ResetLabel": "Nulstil",
-    "ResetTip": "Gendanner standardfarve, -uigennemsigtighed og -visning.",
+    "ResetTip": "Sætter alle udseendeindstillinger tilbage til standard. Ark og projektmapper, du har slået fra, forbliver slået fra.",
     "ModeBoth": "Række og kolonne",
     "ModeRow": "Kun række",
     "ModeColumn": "Kun kolonne",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Viser kun fremhævningen, mens Søg og erstat er åben.",
     "HeadingsLabel": "Fremhæv overskrifter",
     "HeadingsTip": "Fremhæver også den aktive celles kolonnebogstav og rækkenummer i overskrifterne.",
+    "StyleFillLines": "Fyld og linjer",
+    "StyleDim": "Dæmp resten",
+    "ThicknessLabel": "Tykkelse",
+    "HighVisibilityLabel": "Høj synlighed",
+    "HighVisibilityTip": "Det mest synlige udseende med ét klik: stærk uigennemsigtighed, tyk cellekant og fremhævede overskrifter.",
+    "SheetColorLabel": "Farve til dette ark...",
+    "SheetColorTip": "Vælg en farve, der kun bruges på dette ark. Gemmes på denne computer, ikke i projektmappen.",
+    "ClearSheetColorLabel": "Fjern arkfarve",
+    "FlashLabel": "Blink ved spring",
+    "FlashTip": "Når den aktive celle springer langt (Ctrl+pil, Gå til, Søg), viser en kort ring, hvor den landede.",
+    "EditingLabel": "Skjul under redigering",
+    "EditingTip": "Skjuler fremhævningen, mens du skriver i en celle.",
+    "DataOnlyLabel": "Kun inden for dataene",
+    "DataOnlyTip": "Båndene stopper ved kanterne af tabellen eller dataene omkring den aktive celle.",
+    "Thickness": [
+      "Tynd",
+      "Mellem",
+      "Tyk"
+    ],
+    "Shortcut": [
+      "Fra",
+      "Ctrl+Skift+Q",
+      "Ctrl+Skift+H",
+      "Ctrl+Skift+Y"
+    ],
     "Opacity": [
       "Let",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funktioner",
-    "feat_eyebrow": "Nyt i v1.1",
+    "feat_eyebrow": "Nyt i v1.1–1.2",
     "feat_h": "Gør det til dit eget.",
     "feat_p": "Alt sammen på fanen FocusCell, slået fra, indtil du slår det til, og lige så hurtigt.",
     "feat": [
@@ -174,7 +199,10 @@
       "Slå fremhævningen fra på ét ark eller i en hel projektmappe. Gemte filer husker det.",
       "Markér et område, og alle dets rækker og kolonner fremhæves.",
       "Fremhævningen vises kun, mens Søg og erstat er åben, så hvert fund springer i øjnene.",
-      "Den aktive celles kolonnebogstav og rækkenummer fremhæves også."
+      "Den aktive celles kolonnebogstav og rækkenummer fremhæves også.",
+      "Tynde, mellemtykke eller tykke linjer, der er lette at se på enhver skærm.",
+      "Alt uden for rækken og kolonnen bliver mørkt.",
+      "En let udfyldning og kantlinjer på én gang."
     ],
     "inst_h": "Installeret på to minutter.",
     "steps": [

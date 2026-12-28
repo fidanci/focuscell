@@ -11,14 +11,14 @@
     "SameAsRow": "Sətirlə eyni",
     "OpacityLabel": "Qeyri-şəffaflıq",
     "ModeLabel": "Göstər",
-    "ShortcutLabel": "Qısayol (Ctrl+Shift+Q)",
-    "ShortcutTip": "Aktiv olduqda Ctrl+Shift+Q vurğulamanı yandırır və ya söndürür. Bu düymələrdən başqa əmr istifadə edirsə, onu söndürülmüş saxlayın.",
+    "ShortcutLabel": "Qısayol",
+    "ShortcutTip": "Vurğunu yandırıb-söndürən düymələri seçin. Biri seçiləndə Ctrl+Shift+M göstərilən hissəni, Ctrl+Shift+C isə rəngi dəyişir.",
     "AutoUpdateLabel": "Avtomatik yenilə",
     "AutoUpdateTip": "Aktiv olduqda gündə bir dəfə GitHub-da yeni versiya yoxlanılır. İmzası etibarlı olan versiya endirilir və Excel növbəti dəfə açılanda qüvvəyə minir.",
     "UpdatePending": "v{0} quraşdırıldı və Excel növbəti dəfə açılanda qüvvəyə minəcək.",
     "VersionLine": "Quraşdırılmış versiya: v{0}",
     "ResetLabel": "Sıfırla",
-    "ResetTip": "Defolt rəngi, qeyri-şəffaflığı və görünüşü bərpa edir.",
+    "ResetTip": "Bütün görünüş ayarlarını standarta qaytarır. Söndürdüyünüz vərəqlər və iş kitabları söndürülü qalır.",
     "ModeBoth": "Sətir və sütun",
     "ModeRow": "Yalnız sətir",
     "ModeColumn": "Yalnız sütun",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Vurğunu yalnız Tap və Əvəz et açıq olanda göstərir.",
     "HeadingsLabel": "Başlıqları vurğula",
     "HeadingsTip": "Başlıqlarda aktiv xananın sütun hərfini və sətir nömrəsini də vurğulayır.",
+    "StyleFillLines": "Doldurma və xətlər",
+    "StyleDim": "Qalanını tutqunlaşdır",
+    "ThicknessLabel": "Qalınlıq",
+    "HighVisibilityLabel": "Yüksək görünürlük",
+    "HighVisibilityTip": "Bir kliklə ən görünən görünüş: güclü qeyri-şəffaflıq, qalın xana haşiyəsi və vurğulanmış başlıqlar.",
+    "SheetColorLabel": "Bu vərəq üçün rəng...",
+    "SheetColorTip": "Yalnız bu vərəqdə istifadə olunan rəng seçin. İş kitabında deyil, bu kompüterdə saxlanılır.",
+    "ClearSheetColorLabel": "Vərəq rəngini sil",
+    "FlashLabel": "Sıçrayışda parılda",
+    "FlashTip": "Aktiv xana uzağa sıçrayanda (Ctrl+ox, Keç, Tap) qısa bir halqa onun harada dayandığını göstərir.",
+    "EditingLabel": "Redaktə zamanı gizlət",
+    "EditingTip": "Xanaya yazarkən vurğunu gizlədir.",
+    "DataOnlyLabel": "Yalnız verilənlər daxilində",
+    "DataOnlyTip": "Zolaqlar aktiv xananın ətrafındakı cədvəlin və ya verilənlərin kənarında dayanır.",
+    "Thickness": [
+      "Nazik",
+      "Orta",
+      "Qalın"
+    ],
+    "Shortcut": [
+      "Söndürülüb",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Zəif",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Xüsusiyyətlər",
-    "feat_eyebrow": "v1.1-də yeni",
+    "feat_eyebrow": "v1.1–1.2-də yeni",
     "feat_h": "Özünüzə uyğunlaşdırın.",
     "feat_p": "Hamısı FocusCell tabındadır, siz açana qədər söndürülüdür və sürət eynidir.",
     "feat": [
@@ -174,7 +199,10 @@
       "Vurğunu bir vərəqdə və ya bütün iş kitabında söndürün. Saxlanmış fayllar bunu yadda saxlayır.",
       "Bir diapazon seçin, içindəki bütün sətir və sütunlar vurğulansın.",
       "Vurğu yalnız Tap və Əvəz et açıq olanda görünür, hər tapılan xana dərhal seçilir.",
-      "Aktiv xananın sütun hərfi və sətir nömrəsi də vurğulanır."
+      "Aktiv xananın sütun hərfi və sətir nömrəsi də vurğulanır.",
+      "İncə, orta və ya qalın xətlər, istənilən ekranda asanlıqla görünür.",
+      "Sətir və sütundan kənarda qalan hər yer qaralır.",
+      "Yüngül doldurma və kənar xətləri birlikdə."
     ],
     "inst_h": "İki dəqiqəyə quraşdırılır.",
     "steps": [

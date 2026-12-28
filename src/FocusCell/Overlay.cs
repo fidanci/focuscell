@@ -8,8 +8,10 @@ namespace FocusCell
     /// <summary>
     /// The crosshair: semi-transparent, click-through windows around the active cell. The Fill style
     /// uses four (left and right of it on its row, above and below it in its column), the Lines style
-    /// four thin ones along the edges of the row and the column, the cell border four more, and two
-    /// cover the column letter and the row number in the headings.
+    /// four thin ones along the edges of the row and the column, the cell border four more, two
+    /// cover the column letter and the row number in the headings, and four draw the ring that
+    /// flashes around the cell after a jump. The Dim style draws the four corners outside the row and
+    /// the column in the fill windows.
     /// Nothing touches the workbook.
     ///
     /// Each band is a per-pixel-alpha layered window updated with UpdateLayeredWindow: position,
@@ -20,7 +22,7 @@ namespace FocusCell
     internal sealed class Overlay : IDisposable
     {
         /// <summary>How many windows the overlay has; <see cref="Show"/> takes one rectangle for each.</summary>
-        public const int Count = 14;
+        public const int Count = 18;
 
         private readonly Band[] _bands = new Band[Count];
         private IntPtr _owner;
@@ -32,6 +34,9 @@ namespace FocusCell
 
         /// <summary>Sets the color and opacity of window <paramref name="index"/>.</summary>
         public void SetColor(int index, int rgb, byte alpha) => _bands[index].SetColor(rgb, alpha);
+
+        /// <summary>Fades window <paramref name="index"/> as a whole: 255 shows it as colored, 0 not at all.</summary>
+        public void SetFade(int index, byte fade) => _bands[index].SetFade(fade);
 
         /// <summary>Shows one rectangle in screen pixels per window; empty ones are hidden.</summary>
         public void Show(IntPtr owner, RECT[] rects)
@@ -90,6 +95,7 @@ namespace FocusCell
             private RECT _rect;
             private bool _visible;
             private int _pixel; // premultiplied 0xAARRGGBB
+            private byte _fade = 255;
             private IntPtr _dc, _bitmap, _oldBitmap, _bits;
             private int _bitmapWidth, _bitmapHeight;
 
@@ -130,6 +136,13 @@ namespace FocusCell
                 if (_visible) Update(_rect, resize: true);
             }
 
+            public void SetFade(byte fade)
+            {
+                if (fade == _fade) return;
+                _fade = fade;
+                if (_visible) Update(_rect, resize: true);
+            }
+
             public void Place(RECT r)
             {
                 if (r.IsEmpty)
@@ -155,7 +168,7 @@ namespace FocusCell
                 EnsureBitmap(r.Width, r.Height);
                 var size = new SIZE { cx = r.Width, cy = r.Height };
                 var source = new POINT();
-                var blend = new BLENDFUNCTION { BlendOp = 0, SourceConstantAlpha = 255, AlphaFormat = 1 }; // AC_SRC_OVER, AC_SRC_ALPHA
+                var blend = new BLENDFUNCTION { BlendOp = 0, SourceConstantAlpha = _fade, AlphaFormat = 1 }; // AC_SRC_OVER, AC_SRC_ALPHA
                 UpdateLayeredWindow(Handle, IntPtr.Zero, ref position, ref size, _dc, ref source, 0, ref blend, ULW_ALPHA);
             }
 

@@ -170,6 +170,15 @@ h2{margin:0 0 12px;font-weight:800;font-size:clamp(30px,5.4vw,48px);line-height:
 .fcard .sw0{fill:var(--line)}.fcard .sw1{fill:var(--surface)}
 .fcard .dl{fill:var(--surface);stroke:var(--faint);stroke-width:.8}.fcard .dlt{fill:var(--sheetHead)}.fcard .dli{fill:var(--sheet);stroke:var(--line);stroke-width:.8}
 .fcard .mg{fill:none;stroke:var(--faint);stroke-width:1}
+.fcard .bs{fill:var(--accent);opacity:.5}
+.fcard .lnk{stroke:var(--accent);stroke-width:3.2;fill:none}
+.fcard .dm{fill:#000;opacity:.42}
+.fcard .v{fill:var(--cellInk);font:600 6px Inter,system-ui,sans-serif;text-anchor:middle}
+.fcard .cr{fill:var(--cellInk)}
+.fcard .rg{fill:none;stroke:var(--accent);stroke-width:1.4;opacity:.75}
+.fcard .rg2{fill:none;stroke:var(--accent);stroke-width:1;opacity:.35}
+.fcard .tu{fill:#3b82f6}
+.fcard .kb{fill:var(--ink);font:600 6px "JetBrains Mono",monospace;text-anchor:middle}
 .install{padding-top:72px;padding-bottom:72px}
 .install h2{margin-bottom:36px}
 .steps{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;list-style:none;margin:0;padding:0}

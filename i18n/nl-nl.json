@@ -11,14 +11,14 @@
     "SameAsRow": "Zelfde als rij",
     "OpacityLabel": "Dekking",
     "ModeLabel": "Weergeven",
-    "ShortcutLabel": "Sneltoets (Ctrl+Shift+Q)",
-    "ShortcutTip": "Als dit is ingeschakeld, schakelt Ctrl+Shift+Q de markering in of uit. Laat dit uit als een andere opdracht deze toetsen gebruikt.",
+    "ShortcutLabel": "Sneltoets",
+    "ShortcutTip": "Kies de toetsen die de markering in- en uitschakelen. Zolang er een gekozen is, wisselt Ctrl+Shift+M wat wordt getoond en Ctrl+Shift+C de kleur.",
     "AutoUpdateLabel": "Automatisch bijwerken",
     "AutoUpdateTip": "Als dit is ingeschakeld, wordt één keer per dag op GitHub gecontroleerd of er een nieuwe versie is. Een versie met een geldige handtekening wordt gedownload en werkt de volgende keer dat Excel start.",
     "UpdatePending": "v{0} is geïnstalleerd en werkt de volgende keer dat Excel start.",
     "VersionLine": "Geïnstalleerde versie: v{0}",
     "ResetLabel": "Opnieuw instellen",
-    "ResetTip": "Zet de standaardkleur, -dekking en -weergave terug.",
+    "ResetTip": "Zet alle weergave-instellingen terug naar de standaard. Bladen en werkmappen die u hebt uitgezet, blijven uit.",
     "ModeBoth": "Rij en kolom",
     "ModeRow": "Alleen rij",
     "ModeColumn": "Alleen kolom",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Toont de markering alleen zolang Zoeken en vervangen open is.",
     "HeadingsLabel": "Koppen markeren",
     "HeadingsTip": "Markeert ook de kolomletter en het rijnummer van de actieve cel in de koppen.",
+    "StyleFillLines": "Opvulling en lijnen",
+    "StyleDim": "De rest dimmen",
+    "ThicknessLabel": "Dikte",
+    "HighVisibilityLabel": "Hoge zichtbaarheid",
+    "HighVisibilityTip": "Het meest zichtbare uiterlijk met één klik: sterke dekking, een dikke celrand en gemarkeerde koppen.",
+    "SheetColorLabel": "Kleur voor dit blad...",
+    "SheetColorTip": "Kies een kleur die alleen op dit blad wordt gebruikt. Opgeslagen op deze computer, niet in de werkmap.",
+    "ClearSheetColorLabel": "Bladkleur verwijderen",
+    "FlashLabel": "Flits bij sprong",
+    "FlashTip": "Als de actieve cel ver springt (Ctrl+pijl, Ga naar, Zoeken), toont een korte ring waar hij terechtkwam.",
+    "EditingLabel": "Verbergen tijdens bewerken",
+    "EditingTip": "Verbergt de markering terwijl u in een cel typt.",
+    "DataOnlyLabel": "Alleen binnen de gegevens",
+    "DataOnlyTip": "De banden stoppen bij de randen van de tabel of gegevens rond de actieve cel.",
+    "Thickness": [
+      "Dun",
+      "Gemiddeld",
+      "Dik"
+    ],
+    "Shortcut": [
+      "Uit",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Licht",
       "Normaal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Functies",
-    "feat_eyebrow": "Nieuw in v1.1",
+    "feat_eyebrow": "Nieuw in v1.1–1.2",
     "feat_h": "Helemaal naar wens.",
     "feat_p": "Alles op het tabblad FocusCell, uit tot u het aanzet, en net zo snel.",
     "feat": [
@@ -174,7 +199,10 @@
       "Zet de markering uit op één blad of in een hele werkmap. Opgeslagen bestanden onthouden dat.",
       "Selecteer een bereik en alle rijen en kolommen erin worden gemarkeerd.",
       "De markering verschijnt alleen zolang Zoeken en vervangen open is, zodat elke treffer opvalt.",
-      "Ook de kolomletter en het rijnummer van de actieve cel worden gemarkeerd."
+      "Ook de kolomletter en het rijnummer van de actieve cel worden gemarkeerd.",
+      "Dunne, middelgrote of dikke lijnen, goed te zien op elk scherm.",
+      "Alles buiten de rij en de kolom wordt donker.",
+      "Een lichte opvulling en randlijnen tegelijk."
     ],
     "inst_h": "In twee minuten geïnstalleerd.",
     "steps": [

@@ -11,14 +11,14 @@
     "SameAsRow": "Igual à linha",
     "OpacityLabel": "Opacidade",
     "ModeLabel": "Mostrar",
-    "ShortcutLabel": "Atalho (Ctrl+Shift+Q)",
-    "ShortcutTip": "Quando ativado, Ctrl+Shift+Q ativa ou desativa o realce. Deixe desativado se outro comando utilizar estas teclas.",
+    "ShortcutLabel": "Atalho",
+    "ShortcutTip": "Escolha as teclas que ativam e desativam o realce. Enquanto houver uma escolhida, Ctrl+Shift+M muda o que é mostrado e Ctrl+Shift+C a cor.",
     "AutoUpdateLabel": "Atualizar automaticamente",
     "AutoUpdateTip": "Quando ativado, procura uma nova versão no GitHub uma vez por dia. Uma versão com assinatura válida é transferida e entra em vigor da próxima vez que o Excel for iniciado.",
     "UpdatePending": "A v{0} está instalada e entra em vigor da próxima vez que o Excel for iniciado.",
     "VersionLine": "Versão instalada: v{0}",
     "ResetLabel": "Repor",
-    "ResetTip": "Repõe a cor, a opacidade e a apresentação predefinidas.",
+    "ResetTip": "Repõe todas as definições de aspeto nas predefinições. As folhas e livros que desativou continuam desativados.",
     "ModeBoth": "Linha e coluna",
     "ModeRow": "Apenas linha",
     "ModeColumn": "Apenas coluna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Mostra o realce apenas enquanto Localizar e Substituir estiver aberto.",
     "HeadingsLabel": "Realçar cabeçalhos",
     "HeadingsTip": "Também realça a letra da coluna e o número da linha da célula ativa nos cabeçalhos.",
+    "StyleFillLines": "Preenchimento e linhas",
+    "StyleDim": "Escurecer o resto",
+    "ThicknessLabel": "Espessura",
+    "HighVisibilityLabel": "Alta visibilidade",
+    "HighVisibilityTip": "O aspeto mais visível com um clique: opacidade forte, limite de célula grosso e cabeçalhos realçados.",
+    "SheetColorLabel": "Cor para esta folha...",
+    "SheetColorTip": "Escolha uma cor usada apenas nesta folha. Guardado neste computador, não no livro.",
+    "ClearSheetColorLabel": "Remover cor da folha",
+    "FlashLabel": "Piscar ao saltar",
+    "FlashTip": "Quando a célula ativa salta para longe (Ctrl+seta, Ir Para, Localizar), um anel breve mostra onde parou.",
+    "EditingLabel": "Ocultar durante a edição",
+    "EditingTip": "Oculta o realce enquanto escreve numa célula.",
+    "DataOnlyLabel": "Apenas dentro dos dados",
+    "DataOnlyTip": "As faixas param nas margens da tabela ou dos dados à volta da célula ativa.",
+    "Thickness": [
+      "Fina",
+      "Média",
+      "Grossa"
+    ],
+    "Shortcut": [
+      "Desativado",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Ligeira",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funcionalidades",
-    "feat_eyebrow": "Novo na v1.1",
+    "feat_eyebrow": "Novo na v1.1–1.2",
     "feat_h": "À sua medida.",
     "feat_p": "Tudo no separador FocusCell, desativado até o ativar, e igualmente rápido.",
     "feat": [
@@ -174,7 +199,10 @@
       "Desative o realce numa folha ou num livro inteiro. Os ficheiros guardados lembram-se disso.",
       "Selecione um intervalo e todas as suas linhas e colunas ficam realçadas.",
       "O realce só aparece enquanto Localizar e Substituir estiver aberto, para que cada resultado se destaque.",
-      "A letra da coluna e o número da linha da célula ativa também ficam realçados."
+      "A letra da coluna e o número da linha da célula ativa também ficam realçados.",
+      "Linhas finas, médias ou grossas, fáceis de ver em qualquer ecrã.",
+      "Tudo o que está fora da linha e da coluna fica escuro.",
+      "Um preenchimento suave e linhas de limite em conjunto."
     ],
     "inst_h": "Instala-se em dois minutos.",
     "steps": [

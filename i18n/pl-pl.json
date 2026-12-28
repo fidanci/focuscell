@@ -11,14 +11,14 @@
     "SameAsRow": "Jak wiersz",
     "OpacityLabel": "Krycie",
     "ModeLabel": "Pokaż",
-    "ShortcutLabel": "Skrót (Ctrl+Shift+Q)",
-    "ShortcutTip": "Gdy ta opcja jest włączona, Ctrl+Shift+Q włącza lub wyłącza wyróżnienie. Pozostaw ją wyłączoną, jeśli tych klawiszy używa inne polecenie.",
+    "ShortcutLabel": "Skrót",
+    "ShortcutTip": "Wybierz klawisze, które włączają i wyłączają wyróżnienie. Gdy któryś jest wybrany, Ctrl+Shift+M zmienia to, co jest pokazywane, a Ctrl+Shift+C kolor.",
     "AutoUpdateLabel": "Aktualizuj automatycznie",
     "AutoUpdateTip": "Gdy ta opcja jest włączona, raz dziennie sprawdza w serwisie GitHub, czy jest nowa wersja. Wersja z prawidłowym podpisem jest pobierana i zaczyna działać przy następnym uruchomieniu programu Excel.",
     "UpdatePending": "Zainstalowano v{0}. Zacznie działać przy następnym uruchomieniu programu Excel.",
     "VersionLine": "Zainstalowana wersja: v{0}",
     "ResetLabel": "Resetuj",
-    "ResetTip": "Przywraca domyślny kolor, krycie i sposób wyświetlania.",
+    "ResetTip": "Przywraca domyślne wszystkie ustawienia wyglądu. Wyłączone arkusze i skoroszyty pozostają wyłączone.",
     "ModeBoth": "Wiersz i kolumna",
     "ModeRow": "Tylko wiersz",
     "ModeColumn": "Tylko kolumna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Pokazuje wyróżnienie tylko wtedy, gdy okno Znajdowanie i zamienianie jest otwarte.",
     "HeadingsLabel": "Wyróżnij nagłówki",
     "HeadingsTip": "Wyróżnia też literę kolumny i numer wiersza aktywnej komórki w nagłówkach.",
+    "StyleFillLines": "Wypełnienie i linie",
+    "StyleDim": "Przyciemnij resztę",
+    "ThicknessLabel": "Grubość",
+    "HighVisibilityLabel": "Wysoka widoczność",
+    "HighVisibilityTip": "Najbardziej widoczny wygląd jednym kliknięciem: mocne krycie, grube obramowanie komórki i wyróżnione nagłówki.",
+    "SheetColorLabel": "Kolor dla tego arkusza...",
+    "SheetColorTip": "Wybierz kolor używany tylko w tym arkuszu. Zapisywane na tym komputerze, nie w skoroszycie.",
+    "ClearSheetColorLabel": "Usuń kolor arkusza",
+    "FlashLabel": "Błysk przy skoku",
+    "FlashTip": "Gdy aktywna komórka przeskoczy daleko (Ctrl+strzałka, Przejdź do, Znajdź), krótki pierścień pokazuje, gdzie się znalazła.",
+    "EditingLabel": "Ukryj podczas edycji",
+    "EditingTip": "Ukrywa wyróżnienie podczas wpisywania w komórce.",
+    "DataOnlyLabel": "Tylko w obrębie danych",
+    "DataOnlyTip": "Pasy kończą się na krawędziach tabeli lub danych wokół aktywnej komórki.",
+    "Thickness": [
+      "Cienka",
+      "Średnia",
+      "Gruba"
+    ],
+    "Shortcut": [
+      "Wyłączony",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Lekkie",
       "Normalne (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funkcje",
-    "feat_eyebrow": "Nowość w v1.1",
+    "feat_eyebrow": "Nowość w v1.1–1.2",
     "feat_h": "Dopasuj do siebie.",
     "feat_p": "Wszystko na karcie FocusCell, wyłączone, dopóki nie włączysz, i tak samo szybkie.",
     "feat": [
@@ -174,7 +199,10 @@
       "Wyłącz wyróżnienie w jednym arkuszu lub w całym skoroszycie. Zapisane pliki to zapamiętują.",
       "Zaznacz zakres, a wszystkie jego wiersze i kolumny zostaną wyróżnione.",
       "Wyróżnienie pojawia się tylko wtedy, gdy okno Znajdowanie i zamienianie jest otwarte, więc każdy wynik się wyróżnia.",
-      "Wyróżniane są też litera kolumny i numer wiersza aktywnej komórki."
+      "Wyróżniane są też litera kolumny i numer wiersza aktywnej komórki.",
+      "Cienkie, średnie lub grube linie, dobrze widoczne na każdym ekranie.",
+      "Wszystko poza wierszem i kolumną zostaje przyciemnione.",
+      "Delikatne wypełnienie i linie krawędzi jednocześnie."
     ],
     "inst_h": "Instalacja w dwie minuty.",
     "steps": [

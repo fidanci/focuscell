@@ -11,14 +11,14 @@
     "SameAsRow": "Siq'i hina",
     "OpacityLabel": "Mana rikukuq kay",
     "ModeLabel": "Rikuchiy",
-    "ShortcutLabel": "Utqhay ñan (Ctrl+Shift+Q)",
-    "ShortcutTip": "Hap'ichisqa kaptin, Ctrl+Shift+Q rikuchiyta hap'ichin utaq wañuchin. Wañusqata saqiy, huk kamachiy kay llavekunata llamk'achiptin.",
+    "ShortcutLabel": "Utqhay ñan",
+    "ShortcutTip": "Riqsichiyta hap’ichiq wañuchiq tecla-kunata akllay. Hukta akllasqa kashaptin, Ctrl+Shift+M rikuchisqata, Ctrl+Shift+C llimp’itapas t’ikran.",
     "AutoUpdateLabel": "Kikillanmanta musuqchay",
     "AutoUpdateTip": "Hap'ichisqa kaptin, sapa p'unchaw huk kuti GitHub-pi musuq versionta maskhan. Allin silq'usqa version uraykachikun, hamuq kuti Excel qallariptin llamk'ayta qallarin.",
     "UpdatePending": "v{0} churasqañam, hamuq kuti Excel qallariptin llamk'ayta qallarinqa.",
     "VersionLine": "Churasqa version: v{0}",
     "ResetLabel": "Kaqmanta churay",
-    "ResetTip": "Ñawpaq llimp'ita, mana rikukuq kayta, rikuchiytawan kutichin.",
+    "ResetTip": "Llapan rikch’ay churasqakunata ñawpaq kaqman kutichin. Wañuchisqayki raphikuna librokunapas wañusqallam qhepanku.",
     "ModeBoth": "Siq'i, sayaq siq'iwan",
     "ModeRow": "Siq'illa",
     "ModeColumn": "Sayaq siq'illa",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Riqsichiyta rikuchin Maskay hinallataq Rantiy kichasqa kachkaptinlla.",
     "HeadingsLabel": "Umalliqkunata riqsichiy",
     "HeadingsTip": "Umalliqkunapi llamk'achkaq celdap sayaq siq'in qillqanta siq'inpa yupayninta ima riqsichin.",
+    "StyleFillLines": "Hunt’achiy siq’ikunawan",
+    "StyleDim": "Wakinta tutayachiy",
+    "ThicknessLabel": "Rakhu kay",
+    "HighVisibilityLabel": "Ancha rikukuq",
+    "HighVisibilityTip": "Huk ñit’iyllawan aswan rikukuq rikch’ay: kallpasapa mana qhawakuq, rakhu celdap patan, riqsichisqa umachakunapas.",
+    "SheetColorLabel": "Kay raphipaq llimp’i...",
+    "SheetColorTip": "Kay raphillapi llamk’achinapaq llimp’ita akllay. Kay computadorapi waqaychakun, manan llamk’ana librupichu.",
+    "ClearSheetColorLabel": "Raphip llimp’inta qichuy",
+    "FlashLabel": "Phinkiypi k’anchay",
+    "FlashTip": "Ruraq celda karuman phinkiptin (Ctrl+wach’i, Riy, Maskhay), huk uchuy muyu rikuchin maypi samarisqanta.",
+    "EditingLabel": "Allichashaspa pakay",
+    "EditingTip": "Celdapi qillqashaspa riqsichiyta pakan.",
+    "DataOnlyLabel": "Willakuykuna ukhullapi",
+    "DataOnlyTip": "Siq’ikunaqa ruraq celdap muyuriqninpi tablap utaq willakuykunap patanpi sayanku.",
+    "Thickness": [
+      "Ñañu",
+      "Chawpi",
+      "Rakhu"
+    ],
+    "Shortcut": [
+      "Wañuchisqa",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Llamp'u",
       "Sapan (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Atiykuna",
-    "feat_eyebrow": "Musuq v1.1-pi",
+    "feat_eyebrow": "Musuq v1.1–1.2-pi",
     "feat_h": "Munasqaykiman hina ruway.",
     "feat_p": "Llapan FocusCell nisqapi kachkan, mana hap'ichiptiykiqa wañusqa, utqaylla kaqllataq.",
     "feat": [
@@ -174,7 +199,10 @@
       "Riqsichiyta huk raphipi utaq llapan llamk'ana qillqapi wañuchiy. Waqaychasqa willañiqikunaqa yuyarinmi.",
       "Huk k'itita akllay, llapan siq'inkuna sayaq siq'inkuna ima riqsichisqa kanqa.",
       "Riqsichiyqa Maskay hinallataq Rantiy kichasqa kachkaptinlla rikukun, chhaynapi sapa tarisqa rikhurin.",
-      "Llamk'achkaq celdap sayaq siq'in qillqan siq'inpa yupayninpas riqsichisqa kan."
+      "Llamk'achkaq celdap sayaq siq'in qillqan siq'inpa yupayninpas riqsichisqa kan.",
+      "Ñañu, chawpi utaq raku siq'ikuna, mayqin pantallapipas allinta rikukun.",
+      "Siq'iwan sayaq siq'iwan hawanpi tukuy imapas tutayan.",
+      "Llamp'u hunt'achiywan patapi siq'ikunawan kuska."
     ],
     "inst_h": "Iskay minutupi churasqa.",
     "steps": [

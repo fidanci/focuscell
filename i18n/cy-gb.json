@@ -11,14 +11,14 @@
     "SameAsRow": "Yr un fath â'r rhes",
     "OpacityLabel": "Didreiddedd",
     "ModeLabel": "Dangos",
-    "ShortcutLabel": "Llwybr byr (Ctrl+Shift+Q)",
-    "ShortcutTip": "Pan fydd ymlaen, mae Ctrl+Shift+Q yn troi'r amlygu ymlaen neu i ffwrdd. Gadewch ef i ffwrdd os yw gorchymyn arall yn defnyddio'r bysellau hyn.",
+    "ShortcutLabel": "Llwybr byr",
+    "ShortcutTip": "Dewiswch yr allweddi sy’n troi’r amlygu ymlaen ac i ffwrdd. Tra bo un wedi’i dewis, mae Ctrl+Shift+M yn newid yr hyn a ddangosir a Ctrl+Shift+C y lliw.",
     "AutoUpdateLabel": "Diweddaru'n awtomatig",
     "AutoUpdateTip": "Pan fydd ymlaen, mae'n chwilio am fersiwn newydd ar GitHub unwaith y dydd. Mae fersiwn â llofnod dilys yn cael ei llwytho i lawr ac yn dod i rym y tro nesaf y bydd Excel yn cychwyn.",
     "UpdatePending": "Mae v{0} wedi'i gosod a bydd yn dod i rym y tro nesaf y bydd Excel yn cychwyn.",
     "VersionLine": "Fersiwn wedi'i gosod: v{0}",
     "ResetLabel": "Ailosod",
-    "ResetTip": "Yn adfer y lliw, y didreiddedd a'r dangosiad rhagosodedig.",
+    "ResetTip": "Yn dychwelyd pob gosodiad golwg i’r rhagosodiad. Mae dalennau a llyfrau gwaith a drowyd i ffwrdd yn aros i ffwrdd.",
     "ModeBoth": "Rhes a cholofn",
     "ModeRow": "Rhes yn unig",
     "ModeColumn": "Colofn yn unig",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Dangos yr amlygu dim ond tra bo Canfod a Disodli ar agor.",
     "HeadingsLabel": "Amlygu penawdau",
     "HeadingsTip": "Hefyd yn amlygu llythyren colofn a rhif rhes y gell weithredol yn y penawdau.",
+    "StyleFillLines": "Llenwi a llinellau",
+    "StyleDim": "Pylu’r gweddill",
+    "ThicknessLabel": "Trwch",
+    "HighVisibilityLabel": "Gwelededd uchel",
+    "HighVisibilityTip": "Yr olwg fwyaf gweladwy gydag un clic: didreiddedd cryf, ffin cell drwchus a phenawdau wedi’u hamlygu.",
+    "SheetColorLabel": "Lliw ar gyfer y ddalen hon...",
+    "SheetColorTip": "Dewiswch liw a ddefnyddir ar y ddalen hon yn unig. Wedi’i gadw ar y cyfrifiadur hwn, nid yn y llyfr gwaith.",
+    "ClearSheetColorLabel": "Tynnu lliw’r ddalen",
+    "FlashLabel": "Fflachio wrth neidio",
+    "FlashTip": "Pan fydd y gell weithredol yn neidio’n bell (Ctrl+saeth, Mynd i, Canfod), mae cylch byr yn dangos lle glaniodd.",
+    "EditingLabel": "Cuddio wrth olygu",
+    "EditingTip": "Yn cuddio’r amlygu tra byddwch yn teipio mewn cell.",
+    "DataOnlyLabel": "O fewn y data yn unig",
+    "DataOnlyTip": "Mae’r bandiau’n stopio wrth ymylon y tabl neu’r data o amgylch y gell weithredol.",
+    "Thickness": [
+      "Tenau",
+      "Canolig",
+      "Trwchus"
+    ],
+    "Shortcut": [
+      "I ffwrdd",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Ysgafn",
       "Arferol (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Nodweddion",
-    "feat_eyebrow": "Newydd yn v1.1",
+    "feat_eyebrow": "Newydd yn v1.1–1.2",
     "feat_h": "Gwnewch e'n eiddo i chi.",
     "feat_p": "Y cyfan ar y tab FocusCell, i ffwrdd nes i chi eu troi ymlaen, a'r un mor gyflym.",
     "feat": [
@@ -174,7 +199,10 @@
       "Diffoddwch yr amlygu ar un ddalen neu mewn llyfr gwaith cyfan. Mae ffeiliau sydd wedi'u cadw yn cofio hynny.",
       "Dewiswch ystod ac mae pob rhes a cholofn ynddi'n cael eu hamlygu.",
       "Dim ond tra bo Canfod a Disodli ar agor y mae'r amlygu'n ymddangos, felly mae pob canlyniad yn sefyll allan.",
-      "Mae llythyren colofn a rhif rhes y gell weithredol yn cael eu hamlygu hefyd."
+      "Mae llythyren colofn a rhif rhes y gell weithredol yn cael eu hamlygu hefyd.",
+      "Llinellau tenau, canolig neu drwchus, hawdd eu gweld ar unrhyw sgrin.",
+      "Mae popeth y tu allan i'r rhes a'r golofn yn tywyllu.",
+      "Llenwad ysgafn a llinellau ymyl gyda'i gilydd."
     ],
     "inst_h": "Wedi'i osod mewn dwy funud.",
     "steps": [

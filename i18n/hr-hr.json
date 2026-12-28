@@ -11,14 +11,14 @@
     "SameAsRow": "Kao redak",
     "OpacityLabel": "Neprozirnost",
     "ModeLabel": "Prikaži",
-    "ShortcutLabel": "Tipkovni prečac (Ctrl+Shift+Q)",
-    "ShortcutTip": "Kada je uključeno, Ctrl+Shift+Q uključuje ili isključuje isticanje. Ostavite isključeno ako te tipke koristi neka druga naredba.",
+    "ShortcutLabel": "Tipkovni prečac",
+    "ShortcutTip": "Odaberite tipke koje uključuju i isključuju isticanje. Dok je jedna odabrana, Ctrl+Shift+M mijenja ono što se prikazuje, a Ctrl+Shift+C boju.",
     "AutoUpdateLabel": "Automatski ažuriraj",
     "AutoUpdateTip": "Kada je uključeno, jednom dnevno na GitHubu provjerava ima li nove verzije. Verzija s valjanim potpisom preuzima se i počinje vrijediti pri sljedećem pokretanju Excela.",
     "UpdatePending": "Verzija v{0} je instalirana i počinje vrijediti pri sljedećem pokretanju Excela.",
     "VersionLine": "Instalirana verzija: v{0}",
     "ResetLabel": "Vrati zadano",
-    "ResetTip": "Vraća zadanu boju, neprozirnost i prikaz.",
+    "ResetTip": "Vraća sve postavke izgleda na zadane. Listovi i radne knjige koje ste isključili ostaju isključeni.",
     "ModeBoth": "Redak i stupac",
     "ModeRow": "Samo redak",
     "ModeColumn": "Samo stupac",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Prikazuje isticanje samo dok je otvoreno Traženje i zamjena.",
     "HeadingsLabel": "Istakni zaglavlja",
     "HeadingsTip": "Ističe i slovo stupca i broj retka aktivne ćelije u zaglavljima.",
+    "StyleFillLines": "Ispuna i crte",
+    "StyleDim": "Zatamni ostatak",
+    "ThicknessLabel": "Debljina",
+    "HighVisibilityLabel": "Visoka vidljivost",
+    "HighVisibilityTip": "Najvidljiviji izgled jednim klikom: jaka neprozirnost, debeli obrub ćelije i istaknuta zaglavlja.",
+    "SheetColorLabel": "Boja za ovaj list...",
+    "SheetColorTip": "Odaberite boju koja se koristi samo na ovom listu. Sprema se na ovo računalo, ne u radnu knjigu.",
+    "ClearSheetColorLabel": "Ukloni boju lista",
+    "FlashLabel": "Bljesak pri skoku",
+    "FlashTip": "Kada aktivna ćelija skoči daleko (Ctrl+strelica, Idi na, Traži), kratak prsten pokazuje gdje je stala.",
+    "EditingLabel": "Sakrij tijekom uređivanja",
+    "EditingTip": "Skriva isticanje dok tipkate u ćeliju.",
+    "DataOnlyLabel": "Samo unutar podataka",
+    "DataOnlyTip": "Trake se zaustavljaju na rubovima tablice ili podataka oko aktivne ćelije.",
+    "Thickness": [
+      "Tanka",
+      "Srednja",
+      "Debela"
+    ],
+    "Shortcut": [
+      "Isključeno",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Blago",
       "Normalno (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Značajke",
-    "feat_eyebrow": "Novo u v1.1",
+    "feat_eyebrow": "Novo u v1.1–1.2",
     "feat_h": "Prilagodite ga sebi.",
     "feat_p": "Sve je na kartici FocusCell, isključeno dok ga ne uključite, i jednako brzo.",
     "feat": [
@@ -174,7 +199,10 @@
       "Isključite isticanje na jednom listu ili u cijeloj radnoj knjizi. Spremljene datoteke to pamte.",
       "Odaberite raspon i svaki redak i stupac u njemu bit će istaknut.",
       "Isticanje se prikazuje samo dok je otvoreno Traženje i zamjena, pa se svaki rezultat ističe.",
-      "Slovo stupca i broj retka aktivne ćelije također se ističu."
+      "Slovo stupca i broj retka aktivne ćelije također se ističu.",
+      "Tanke, srednje ili debele crte, lako uočljive na svakom zaslonu.",
+      "Sve izvan retka i stupca se zatamni.",
+      "Blaga ispuna i rubne crte zajedno."
     ],
     "inst_h": "Instalirano za dvije minute.",
     "steps": [

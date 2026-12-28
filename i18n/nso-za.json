@@ -11,14 +11,14 @@
   "SameAsRow": "Bjalo ka mothaladi",
   "OpacityLabel": "Go se bonagale",
   "ModeLabel": "Bontšha",
-  "ShortcutLabel": "Kgaoletšo (Ctrl+Shift+Q)",
-  "ShortcutTip": "Ge e butšwe, Ctrl+Shift+Q e bulela goba e tima go gatelela. E tlogele e timilwe ge taelo ye nngwe e šomiša dikonopo tše.",
+  "ShortcutLabel": "Kgaoletšo",
+  "ShortcutTip": "Kgetha dinotlelo tšeo di bulago le go tima kgatelelo. Ge e nngwe e kgethilwe, Ctrl+Shift+M e fetoša seo se bontšhwago gomme Ctrl+Shift+C e fetoša mmala.",
   "AutoUpdateLabel": "Mpshafatša ka go itiragalela",
   "AutoUpdateTip": "Ge e butšwe, e lekola GitHub gatee ka letšatši go hwetša phetolelo ye mpsha. Phetolelo yeo e nago le mosaeno wo o nepagetšego e a laolwa gomme e thoma go šoma ge Excel e thoma gape.",
   "UpdatePending": "v{0} e tsentšwe gomme e tla thoma go šoma ge Excel e thoma gape.",
   "VersionLine": "Phetolelo ye e tsentšwego: v{0}",
   "ResetLabel": "Beakanya gape",
-  "ResetTip": "E bušetša mmala, go se bonagale le pontšho tša tlwaelo.",
+  "ResetTip": "E bušetša dipeakanyo ka moka tša ponagalo go tša tlwaelo. Matlakala le dipuku tša mošomo tšeo o di timilego di dula di timilwe.",
   "ModeBoth": "Mothaladi le kholomo",
   "ModeRow": "Mothaladi fela",
   "ModeColumn": "Kholomo fela",
@@ -38,6 +38,31 @@
   "SearchOnlyTip": "E bontšha go gatelela fela ge Hwetša le Tšeela legato e bulegile.",
   "HeadingsLabel": "Gatelela dihlogo",
   "HeadingsTip": "E gatelela gape le tlhaka ya kholomo le nomoro ya mothaladi wa sele ye e šomago dihlogong.",
+  "StyleFillLines": "Tlatšo le methaladi",
+  "StyleDim": "Fifatša tše dingwe",
+  "ThicknessLabel": "Bokoto",
+  "HighVisibilityLabel": "Pono ya godimo",
+  "HighVisibilityTip": "Ponagalo ye e bonagalago kudu ka go kgotla gatee: go se bonagale mo go tiilego, mollwane wa sele wo mokoto le dihlogo tše di gatelelwago.",
+  "SheetColorLabel": "Mmala wa letlakala le...",
+  "SheetColorTip": "Kgetha mmala wo o šomišwago letlakaleng le fela. O bolokwa khomphutheng ye, e sego pukung ya mošomo.",
+  "ClearSheetColorLabel": "Tloša mmala wa letlakala",
+  "FlashLabel": "Phatšima ge e tlola",
+  "FlashTip": "Ge sele ye e šomago e tlolela kgole (Ctrl+mosebe, Eya go, Hwetša), sedikologo se sekopana se bontšha moo e fihlilego.",
+  "EditingLabel": "Uta ge o lokiša",
+  "EditingTip": "E uta kgatelelo ge o tlanya ka seleng.",
+  "DataOnlyLabel": "Ka gare ga data fela",
+  "DataOnlyTip": "Mekgahlo e ema mafelelong a tafola goba data yeo e dikologilego sele ye e šomago.",
+  "Thickness": [
+   "Sesesane",
+   "Magareng",
+   "Sekoto"
+  ],
+  "Shortcut": [
+   "Go timilwe",
+   "Ctrl+Shift+Q",
+   "Ctrl+Shift+H",
+   "Ctrl+Shift+Y"
+  ],
   "Opacity": [
    "Bonolo",
    "Tlwaelegilego (Excel)",
@@ -164,7 +189,7 @@
    ]
   ],
   "feat_nav": "Dikarolo",
-  "feat_eyebrow": "Tše mpsha go v1.1",
+  "feat_eyebrow": "Tše mpsha go v1.1–1.2",
   "feat_h": "Dira gore e be ya gago.",
   "feat_p": "Ka moka di thepe ya FocusCell, di timilwe go fihla o di tima, gomme di sa le lebelo.",
   "feat": [
@@ -174,7 +199,10 @@
     "Tima go gatelela letlakaleng le tee goba pukung ya mošomo ka moka. Difaele tše bolokilwego di a gopola.",
     "Kgetha mokgahlo gomme mothaladi le kholomo ye nngwe le ye nngwe ka go wona di a gatelelwa.",
     "Go gatelela go tšwelela fela ge Hwetša le Tšeela legato e bulegile, ka fao sephetho se sengwe le se sengwe se a bonala.",
-    "Tlhaka ya kholomo le nomoro ya mothaladi wa sele ye e šomago le tšona di a gatelelwa."
+    "Tlhaka ya kholomo le nomoro ya mothaladi wa sele ye e šomago le tšona di a gatelelwa.",
+    "Methaladi ye mesesane, ya magareng goba ye metenya, e bonagala gabonolo sekirining le ge e le sefe.",
+    "Tšohle tše di lego ka ntle ga mothaladi le kholomo di a fifala.",
+    "Tlatšo ye bofefo le methaladi ya mathoko mmogo."
   ],
   "inst_h": "E tsenywa ka metsotso ye mebedi.",
   "steps": [

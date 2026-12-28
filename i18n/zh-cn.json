@@ -11,14 +11,14 @@
     "SameAsRow": "与行相同",
     "OpacityLabel": "不透明度",
     "ModeLabel": "显示",
-    "ShortcutLabel": "快捷键 (Ctrl+Shift+Q)",
-    "ShortcutTip": "启用后，按 Ctrl+Shift+Q 可打开或关闭突出显示。如果其他命令使用这些键，请不要启用。",
+    "ShortcutLabel": "快捷键",
+    "ShortcutTip": "选择用于打开和关闭突出显示的按键。选定后，Ctrl+Shift+M 切换显示内容，Ctrl+Shift+C 切换颜色。",
     "AutoUpdateLabel": "自动更新",
     "AutoUpdateTip": "启用后，每天在 GitHub 上检查一次新版本。签名验证通过的新版本会被下载，并在下次启动 Excel 时生效。",
     "UpdatePending": "v{0} 已安装，将在下次启动 Excel 时生效。",
     "VersionLine": "已安装版本: v{0}",
     "ResetLabel": "重置",
-    "ResetTip": "恢复默认的颜色、不透明度和显示方式。",
+    "ResetTip": "将所有外观设置恢复为默认值。已关闭的工作表和工作簿保持关闭。",
     "ModeBoth": "行和列",
     "ModeRow": "仅行",
     "ModeColumn": "仅列",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "仅在“查找和替换”打开时显示突出显示。",
     "HeadingsLabel": "突出显示标题",
     "HeadingsTip": "同时突出显示标题中活动单元格的列标和行号。",
+    "StyleFillLines": "填充和线条",
+    "StyleDim": "调暗其余部分",
+    "ThicknessLabel": "粗细",
+    "HighVisibilityLabel": "高可见度",
+    "HighVisibilityTip": "一键获得最醒目的外观：较高的不透明度、粗单元格边框和突出显示的标题。",
+    "SheetColorLabel": "此工作表的颜色...",
+    "SheetColorTip": "选择仅在此工作表上使用的颜色。设置保存在此计算机上，而不是工作簿中。",
+    "ClearSheetColorLabel": "删除工作表颜色",
+    "FlashLabel": "跳转时闪烁",
+    "FlashTip": "活动单元格跳得较远时（Ctrl+箭头键、定位、查找），会有一个短暂的圆环显示它停在哪里。",
+    "EditingLabel": "编辑时隐藏",
+    "EditingTip": "在单元格中键入时隐藏突出显示。",
+    "DataOnlyLabel": "仅限数据区域",
+    "DataOnlyTip": "色带在活动单元格周围的表格或数据边缘处停止。",
+    "Thickness": [
+      "细",
+      "中",
+      "粗"
+    ],
+    "Shortcut": [
+      "关闭",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "浅",
       "正常 (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "功能",
-    "feat_eyebrow": "v1.1 新增",
+    "feat_eyebrow": "v1.1–1.2 新增",
     "feat_h": "随心定制。",
     "feat_p": "全部位于 FocusCell 选项卡，在你打开之前默认关闭，速度依旧。",
     "feat": [
@@ -174,7 +199,10 @@
       "在某个工作表或整个工作簿中关闭突出显示，已保存的文件会记住这一设置。",
       "选择一个区域，其中的所有行和列都会突出显示。",
       "仅在“查找和替换”打开时显示突出显示，每个找到的单元格都一目了然。",
-      "活动单元格的列标和行号也会突出显示。"
+      "活动单元格的列标和行号也会突出显示。",
+      "细、中、粗三种线条，在任何屏幕上都清晰可见。",
+      "行和列以外的所有区域都会变暗。",
+      "浅色填充与边缘线条同时显示。"
     ],
     "inst_h": "两分钟完成安装。",
     "steps": [

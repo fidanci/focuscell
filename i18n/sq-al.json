@@ -11,14 +11,14 @@
     "SameAsRow": "Si rreshti",
     "OpacityLabel": "Opaciteti",
     "ModeLabel": "Shfaq",
-    "ShortcutLabel": "Shkurtore (Ctrl+Shift+Q)",
-    "ShortcutTip": "Kur është aktive, Ctrl+Shift+Q aktivizon ose çaktivizon theksimin. Lëre joaktive nëse këta tastë i përdor një komandë tjetër.",
+    "ShortcutLabel": "Shkurtore",
+    "ShortcutTip": "Zgjidhni tastet që e ndezin dhe e fikin theksimin. Kur është zgjedhur një, Ctrl+Shift+M ndryshon atë që shfaqet dhe Ctrl+Shift+C ngjyrën.",
     "AutoUpdateLabel": "Përditëso automatikisht",
     "AutoUpdateTip": "Kur është aktive, kontrollon një herë në ditë në GitHub për një version të ri. Versioni me nënshkrim të vlefshëm shkarkohet dhe hyn në fuqi herën tjetër që niset Excel.",
     "UpdatePending": "Versioni v{0} u instalua dhe hyn në fuqi herën tjetër që niset Excel.",
     "VersionLine": "Versioni i instaluar: v{0}",
     "ResetLabel": "Rivendos",
-    "ResetTip": "Rikthen ngjyrën, opacitetin dhe shfaqjen e parazgjedhur.",
+    "ResetTip": "Kthen çdo cilësim të pamjes te parazgjedhja. Fletët dhe librat e punës që keni fikur mbeten të fikur.",
     "ModeBoth": "Rreshti dhe kolona",
     "ModeRow": "Vetëm rreshti",
     "ModeColumn": "Vetëm kolona",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Shfaq theksimin vetëm kur Gjej dhe zëvendëso është i hapur.",
     "HeadingsLabel": "Thekso titujt",
     "HeadingsTip": "Thekson gjithashtu shkronjën e kolonës dhe numrin e rreshtit të qelizës aktive në tituj.",
+    "StyleFillLines": "Mbushje dhe vija",
+    "StyleDim": "Erreso pjesën tjetër",
+    "ThicknessLabel": "Trashësia",
+    "HighVisibilityLabel": "Dukshmëri e lartë",
+    "HighVisibilityTip": "Pamja më e dukshme me një klikim: patejdukshmëri e fortë, kufi i trashë i qelizës dhe tituj të theksuar.",
+    "SheetColorLabel": "Ngjyrë për këtë fletë...",
+    "SheetColorTip": "Zgjidhni një ngjyrë që përdoret vetëm në këtë fletë. Ruhet në këtë kompjuter, jo në librin e punës.",
+    "ClearSheetColorLabel": "Hiq ngjyrën e fletës",
+    "FlashLabel": "Ndriço pas kërcimit",
+    "FlashTip": "Kur qeliza aktive kërcen larg (Ctrl+shigjetë, Shko te, Gjej), një unazë e shkurtër tregon ku ndaloi.",
+    "EditingLabel": "Fshihe gjatë redaktimit",
+    "EditingTip": "Fsheh theksimin ndërsa shkruani në një qelizë.",
+    "DataOnlyLabel": "Vetëm brenda të dhënave",
+    "DataOnlyTip": "Shiritat ndalojnë te skajet e tabelës ose të të dhënave rreth qelizës aktive.",
+    "Thickness": [
+      "E hollë",
+      "Mesatare",
+      "E trashë"
+    ],
+    "Shortcut": [
+      "Joaktive",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "I lehtë",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Veçoritë",
-    "feat_eyebrow": "E re në v1.1",
+    "feat_eyebrow": "E re në v1.1–1.2",
     "feat_h": "Bëje sipas teje.",
     "feat_p": "Të gjitha në skedën FocusCell, të çaktivizuara derisa t'i aktivizosh, dhe po aq të shpejta.",
     "feat": [
@@ -174,7 +199,10 @@
       "Çaktivizo theksimin në një fletë ose në një libër pune të tërë. Skedarët e ruajtur e mbajnë mend.",
       "Përzgjidh një gamë dhe çdo rresht e kolonë e saj theksohet.",
       "Theksimi shfaqet vetëm kur Gjej dhe zëvendëso është i hapur, kështu çdo rezultat dallohet.",
-      "Theksohen edhe shkronja e kolonës dhe numri i rreshtit të qelizës aktive."
+      "Theksohen edhe shkronja e kolonës dhe numri i rreshtit të qelizës aktive.",
+      "Vija të holla, të mesme ose të trasha, që shihen lehtë në çdo ekran.",
+      "Gjithçka jashtë rreshtit dhe kolonës errësohet.",
+      "Një mbushje e lehtë dhe vija anësore së bashku."
     ],
     "inst_h": "Instaluar për dy minuta.",
     "steps": [

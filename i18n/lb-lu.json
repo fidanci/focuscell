@@ -11,14 +11,14 @@
     "SameAsRow": "Wéi d'Zeil",
     "OpacityLabel": "Deckkraaft",
     "ModeLabel": "Weisen",
-    "ShortcutLabel": "Ofkiirzung (Ctrl+Shift+Q)",
-    "ShortcutTip": "Wann et ageschalt ass, schalt Ctrl+Shift+Q d'Ervirhiewung un oder aus. Loosst et ausgeschalt, wann en anere Befeel dës Tasten benotzt.",
+    "ShortcutLabel": "Ofkiirzung",
+    "ShortcutTip": "Wielt d’Tasten, déi d’Markéierung an- an ausschalten. Soulaang eng gewielt ass, wiesselt Ctrl+Shift+M dat Gewisent an Ctrl+Shift+C d’Faarf.",
     "AutoUpdateLabel": "Automatesch aktualiséieren",
     "AutoUpdateTip": "Wann et ageschalt ass, gëtt eemol am Dag op GitHub no enger neier Versioun gesicht. Eng Versioun mat gëlteger Ënnerschrëft gëtt erofgelueden a gëllt vum nächste Start vun Excel un.",
     "UpdatePending": "v{0} ass installéiert a gëllt vum nächste Start vun Excel un.",
     "VersionLine": "Installéiert Versioun: v{0}",
     "ResetLabel": "Zrécksetzen",
-    "ResetTip": "Stellt d'Standardfaarf, -deckkraaft an -usiicht erëm hier.",
+    "ResetTip": "Setzt all Astellunge vun der Usiicht op de Standard zréck. Blieder an Aarbechtsmappen, déi Dir ausgeschalt hutt, bleiwen aus.",
     "ModeBoth": "Zeil a Kolonn",
     "ModeRow": "Just Zeil",
     "ModeColumn": "Just Kolonn",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Weist d'Markéierung just, soulaang „Sichen an Ersetzen“ op ass.",
     "HeadingsLabel": "Iwwerschrëften markéieren",
     "HeadingsTip": "Markéiert och de Kolonnebuschtaf an d'Zeilennummer vun der aktiver Zell an den Iwwerschrëften.",
+    "StyleFillLines": "Fëllung a Linnen",
+    "StyleDim": "De Rescht däischter maachen",
+    "ThicknessLabel": "Déckt",
+    "HighVisibilityLabel": "Héich Visibilitéit",
+    "HighVisibilityTip": "Déi opfällegst Usiicht mat engem Klick: staark Deckkraaft, en décke Zellrumm a markéiert Iwwerschrëften.",
+    "SheetColorLabel": "Faarf fir dëst Blat...",
+    "SheetColorTip": "Wielt eng Faarf, déi just op dësem Blat benotzt gëtt. Op dësem Computer gespäichert, net an der Aarbechtsmapp.",
+    "ClearSheetColorLabel": "Blatfaarf ewechhuelen",
+    "FlashLabel": "Opblëtze beim Sprangen",
+    "FlashTip": "Wann déi aktiv Zell wäit spréngt (Ctrl+Feil, Goen op, Sichen), weist e kuerze Rank, wou se gelant ass.",
+    "EditingLabel": "Beim Änneren verstoppen",
+    "EditingTip": "Verstoppt d’Markéierung, während Dir an eng Zell tippt.",
+    "DataOnlyLabel": "Just bannent den Donnéeën",
+    "DataOnlyTip": "D’Bänner stoppen un de Rändere vun der Tabell oder den Donnéeën ronderëm déi aktiv Zell.",
+    "Thickness": [
+      "Dënn",
+      "Mëttel",
+      "Déck"
+    ],
+    "Shortcut": [
+      "Aus",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Liicht",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funktiounen",
-    "feat_eyebrow": "Nei an der v1.1",
+    "feat_eyebrow": "Nei an der v1.1–1.2",
     "feat_h": "Maacht et no Ärem Goût.",
     "feat_p": "Alles um Tab FocusCell, aus, bis Dir et uschalt, an esou séier wéi ëmmer.",
     "feat": [
@@ -174,7 +199,10 @@
       "Schalt d'Markéierung op engem Blat oder an engem ganze Classeur aus. Gespäichert Fichieren erënnere sech drun.",
       "Markéiert e Beräich an all seng Zeilen a Kolonne ginn ervirgehuewen.",
       "D'Markéierung erschéngt just, soulaang „Sichen an Ersetzen“ op ass, sou fält all Treffer op.",
-      "De Kolonnebuschtaf an d'Zeilennummer vun der aktiver Zell ginn och markéiert."
+      "De Kolonnebuschtaf an d'Zeilennummer vun der aktiver Zell ginn och markéiert.",
+      "Dënn, mëttel oder déck Linnen, op all Bildschierm gutt ze gesinn.",
+      "Alles ausserhalb vun der Zeil an der Kolonn gëtt däischter.",
+      "Eng liicht Fëllung a Randlinnen zesummen."
     ],
     "inst_h": "An zwou Minutten installéiert.",
     "steps": [

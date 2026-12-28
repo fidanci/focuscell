@@ -11,14 +11,14 @@
     "SameAsRow": "Ōrite ki te rārangi",
     "OpacityLabel": "Pūataata-kore",
     "ModeLabel": "Whakaatu",
-    "ShortcutLabel": "Pokatata (Ctrl+Shift+Q)",
-    "ShortcutTip": "Ina whakakāngia, ka whakakā, ka whakaweto rānei a Ctrl+Shift+Q i te miramira. Waiho kia weto mēnā ka whakamahia ēnei pātuhi e tētahi atu tono.",
+    "ShortcutLabel": "Pokatata",
+    "ShortcutTip": "Kōwhiria ngā pātuhi hei whakakā, hei whakaweto i te miramira. I te wā kua kōwhiria tētahi, ka huri a Ctrl+Shift+M i te mea e whakaaturia ana, ā, ka huri a Ctrl+Shift+C i te tae.",
     "AutoUpdateLabel": "Whakahou aunoa",
     "AutoUpdateTip": "Ina whakakāngia, ka tirohia a GitHub kotahi ia rā mō tētahi putanga hou. Ka tikiake te putanga he waitohu tika tōna, ā, ka whai mana ā te wā ka tīmata anō a Excel.",
     "UpdatePending": "Kua tāutaina a v{0}, ā, ka whai mana ā te wā ka tīmata anō a Excel.",
     "VersionLine": "Putanga kua tāutaina: v{0}",
     "ResetLabel": "Tautuhi anō",
-    "ResetTip": "Ka whakahoki i te tae, te pūataata-kore me te whakaaturanga taunoa.",
+    "ResetTip": "Ka whakahoki i ngā tautuhinga āhua katoa ki te taunoa. Ka noho weto ngā rau me ngā pukamahi i whakawetoa e koe.",
     "ModeBoth": "Rārangi me te tīwae",
     "ModeRow": "Rārangi anake",
     "ModeColumn": "Tīwae anake",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Me whakaatu te miramira ina tuwhera a Kimihia me te Whakakapi anake.",
     "HeadingsLabel": "Miramira i ngā upoko",
     "HeadingsTip": "Ka miramira anō i te reta tīwae me te nama rārangi o te pūtau hohe i ngā upoko.",
+    "StyleFillLines": "Whakakī me ngā rārangi",
+    "StyleDim": "Whakapōuri te toenga",
+    "ThicknessLabel": "Mātotoru",
+    "HighVisibilityLabel": "Kitea nuitia",
+    "HighVisibilityTip": "Te āhua tino kitea mā te pāwhiri kotahi: pūataata-kore kaha, taitapa pūtau mātotoru me ngā pane kua miramiratia.",
+    "SheetColorLabel": "Tae mō tēnei rau...",
+    "SheetColorTip": "Kōwhiria he tae mō tēnei rau anake. Ka tiakina ki tēnei rorohiko, kaua ki te pukamahi.",
+    "ClearSheetColorLabel": "Tango i te tae rau",
+    "FlashLabel": "Kōrapa i te peke",
+    "FlashTip": "Ka peke tawhiti te pūtau hohe (Ctrl+pere, Haere ki, Kimi), ka whakaatu tētahi porowhita poto i te wāhi i tau ai.",
+    "EditingLabel": "Huna i te wā whakatika",
+    "EditingTip": "Ka huna i te miramira i a koe e pato ana i tētahi pūtau.",
+    "DataOnlyLabel": "I roto anake i ngā raraunga",
+    "DataOnlyTip": "Ka mutu ngā rīpene ki ngā tapa o te ripanga, o ngā raraunga rānei e karapoti ana i te pūtau hohe.",
+    "Thickness": [
+      "Kikokore",
+      "Waenga",
+      "Mātotoru"
+    ],
+    "Shortcut": [
+      "Weto",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Māmā",
       "Noa (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Ngā āhuatanga",
-    "feat_eyebrow": "Hou i te v1.1",
+    "feat_eyebrow": "Hou i te v1.1–1.2",
     "feat_h": "Whakaritea kia rite ki a koe.",
     "feat_p": "Kei te ripa FocusCell katoa, kua weto kia whakakā rā anō e koe, ā, he tere tonu.",
     "feat": [
@@ -174,7 +199,10 @@
       "Whakawetohia te miramira i tētahi rau, i tētahi pukamahi katoa rānei. Ka maumahara ngā kōnae kua tiakina.",
       "Tīpakohia tētahi awhe, ā, ka miramira ia rārangi me ia tīwae o roto.",
       "Ka puta te miramira ina tuwhera a Kimihia me te Whakakapi anake, nā reira ka kitea ia hua.",
-      "Ka miramira anō te reta tīwae me te nama rārangi o te pūtau hohe."
+      "Ka miramira anō te reta tīwae me te nama rārangi o te pūtau hohe.",
+      "He rārangi angiangi, waenga, mātotoru rānei, he māmā te kite i ngā mata katoa.",
+      "Ka pōuri ngā mea katoa i waho o te rārangi me te tīwae.",
+      "He whakakī māmā me ngā rārangi taitapa i te wā kotahi."
     ],
     "inst_h": "Ka tāutahia i roto i ngā meneti e rua.",
     "steps": [

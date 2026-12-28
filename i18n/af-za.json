@@ -11,14 +11,14 @@
     "SameAsRow": "Dieselfde as ry",
     "OpacityLabel": "Ondeursigtigheid",
     "ModeLabel": "Wys",
-    "ShortcutLabel": "Kortpad (Ctrl+Shift+Q)",
-    "ShortcutTip": "Wanneer dit aan is, skakel Ctrl+Shift+Q die uitligting aan of af. Laat dit af as 'n ander opdrag hierdie sleutels gebruik.",
+    "ShortcutLabel": "Kortpad",
+    "ShortcutTip": "Kies die sleutels wat die uitlig aan- en afskakel. Terwyl een gekies is, verander Ctrl+Shift+M wat gewys word en Ctrl+Shift+C die kleur.",
     "AutoUpdateLabel": "Dateer outomaties op",
     "AutoUpdateTip": "Wanneer dit aan is, word GitHub een keer per dag vir 'n nuwe weergawe nagegaan. 'n Weergawe met 'n geldige handtekening word afgelaai en tree in werking die volgende keer dat Excel begin.",
     "UpdatePending": "v{0} is geïnstalleer en tree in werking die volgende keer dat Excel begin.",
     "VersionLine": "Geïnstalleerde weergawe: v{0}",
     "ResetLabel": "Stel terug",
-    "ResetTip": "Stel die verstekkleur, -ondeursigtigheid en -vertoning terug.",
+    "ResetTip": "Stel elke voorkominstelling terug na die verstek. Blaaie en werkboeke wat jy afgeskakel het, bly af.",
     "ModeBoth": "Ry en kolom",
     "ModeRow": "Slegs ry",
     "ModeColumn": "Slegs kolom",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Wys die uitlig net terwyl Soek en Vervang oop is.",
     "HeadingsLabel": "Lig opskrifte uit",
     "HeadingsTip": "Lig ook die aktiewe sel se kolomletter en rynommer in die opskrifte uit.",
+    "StyleFillLines": "Vul en lyne",
+    "StyleDim": "Verdof die res",
+    "ThicknessLabel": "Dikte",
+    "HighVisibilityLabel": "Hoë sigbaarheid",
+    "HighVisibilityTip": "Die mees sigbare voorkoms met een klik: sterk ondeursigtigheid, ’n dik selrand en uitgeligte opskrifte.",
+    "SheetColorLabel": "Kleur vir hierdie blad...",
+    "SheetColorTip": "Kies ’n kleur wat net op hierdie blad gebruik word. Op hierdie rekenaar gestoor, nie in die werkboek nie.",
+    "ClearSheetColorLabel": "Verwyder bladkleur",
+    "FlashLabel": "Flits by sprong",
+    "FlashTip": "Wanneer die aktiewe sel ver spring (Ctrl+pyltjie, Gaan na, Soek), wys ’n kort ring waar dit beland het.",
+    "EditingLabel": "Versteek tydens wysiging",
+    "EditingTip": "Versteek die uitlig terwyl jy in ’n sel tik.",
+    "DataOnlyLabel": "Net binne die data",
+    "DataOnlyTip": "Die bande stop by die rande van die tabel of data rondom die aktiewe sel.",
+    "Thickness": [
+      "Dun",
+      "Medium",
+      "Dik"
+    ],
+    "Shortcut": [
+      "Af",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Lig",
       "Normaal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Kenmerke",
-    "feat_eyebrow": "Nuut in v1.1",
+    "feat_eyebrow": "Nuut in v1.1–1.2",
     "feat_h": "Maak dit joune.",
     "feat_p": "Alles op die FocusCell-oortjie, af totdat jy dit aanskakel, en net so vinnig.",
     "feat": [
@@ -174,7 +199,10 @@
       "Skakel die uitlig af op een blad of in 'n hele werkboek. Gestoorde lêers onthou dit.",
       "Kies 'n reeks en elke ry en kolom daarin word uitgelig.",
       "Die uitlig verskyn net terwyl Soek en Vervang oop is, sodat elke treffer uitstaan.",
-      "Die aktiewe sel se kolomletter en rynommer word ook uitgelig."
+      "Die aktiewe sel se kolomletter en rynommer word ook uitgelig.",
+      "Dun, middeldik of dik lyne, maklik om op enige skerm te sien.",
+      "Alles buite die ry en die kolom word donker.",
+      "'n Ligte vulling en randlyne saam."
     ],
     "inst_h": "Geïnstalleer in twee minute.",
     "steps": [

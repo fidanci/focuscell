@@ -99,7 +99,31 @@ namespace FocusCell
         public static string BookOffLabel => T(KBookOffLabel);
         public static string BookOffTip => T(KBookOffTip);
         public static string StyleLabel => T(KStyleLabel);
-        public static string Style(HighlightStyle style) => T(style == HighlightStyle.Lines ? KStyleLines : KStyleFill);
+        public static string Style(HighlightStyle style)
+        {
+            switch (style)
+            {
+                case HighlightStyle.Lines: return T(KStyleLines);
+                case HighlightStyle.FillAndLines: return T(KStyleFillLines);
+                case HighlightStyle.Dim: return T(KStyleDim);
+                default: return T(KStyleFill);
+            }
+        }
+
+        public static string ThicknessLabel => T(KThicknessLabel);
+        public static string Thickness(int index) => T(KThickness0 + index);
+        public static string Shortcut(ShortcutKey key) => T(KShortcut0 + (int)key);
+        public static string HighVisibilityLabel => T(KHighVisibilityLabel);
+        public static string HighVisibilityTip => T(KHighVisibilityTip);
+        public static string SheetColorLabel => T(KSheetColorLabel);
+        public static string SheetColorTip => T(KSheetColorTip);
+        public static string ClearSheetColorLabel => T(KClearSheetColorLabel);
+        public static string FlashLabel => T(KFlashLabel);
+        public static string FlashTip => T(KFlashTip);
+        public static string EditingLabel => T(KEditingLabel);
+        public static string EditingTip => T(KEditingTip);
+        public static string DataOnlyLabel => T(KDataOnlyLabel);
+        public static string DataOnlyTip => T(KDataOnlyTip);
         public static string HeadingsLabel => T(KHeadingsLabel);
         public static string HeadingsTip => T(KHeadingsTip);
         public static string AlwaysLabel => T(KAlwaysLabel);

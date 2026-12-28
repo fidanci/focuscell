@@ -11,14 +11,14 @@
     "SameAsRow": "Bħar-ringiela",
     "OpacityLabel": "Opaċità",
     "ModeLabel": "Uri",
-    "ShortcutLabel": "Shortcut (Ctrl+Shift+Q)",
-    "ShortcutTip": "Meta tkun mixgħula, Ctrl+Shift+Q jixgħel jew jitfi l-enfasi. Ħalliha mitfija jekk kmand ieħor juża dawn iċ-ċwievet.",
+    "ShortcutLabel": "Shortcut",
+    "ShortcutTip": "Agħżel iċ-ċwievet li jixgħelu u jitfu l-enfasi. Sakemm wieħed ikun magħżul, Ctrl+Shift+M ibiddel x’jintwera u Ctrl+Shift+C il-kulur.",
     "AutoUpdateLabel": "Aġġorna awtomatikament",
     "AutoUpdateTip": "Meta tkun mixgħula, tiċċekkja GitHub darba kuljum għal verżjoni ġdida. Verżjoni b'firma valida titniżżel u tidħol fis-seħħ id-darba li jmiss li jinfetaħ l-Excel.",
     "UpdatePending": "Il-v{0} ġiet installata u tidħol fis-seħħ id-darba li jmiss li jinfetaħ l-Excel.",
     "VersionLine": "Verżjoni installata: v{0}",
     "ResetLabel": "Irrisettja",
-    "ResetTip": "Terġa' ġġib il-kulur, l-opaċità u l-wiri awtomatiċi.",
+    "ResetTip": "Iġib kull issettjar tad-dehra lura għall-predefinit. Il-folji u l-workbooks li tfejt jibqgħu mitfija.",
     "ModeBoth": "Ringiela u kolonna",
     "ModeRow": "Ringiela biss",
     "ModeColumn": "Kolonna biss",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Juri l-enfasi biss waqt li Sib u Ibdel ikun miftuħ.",
     "HeadingsLabel": "Enfasizza l-intestaturi",
     "HeadingsTip": "Jenfasizza wkoll l-ittra tal-kolonna u n-numru tar-ringiela taċ-ċella attiva fl-intestaturi.",
+    "StyleFillLines": "Mili u linji",
+    "StyleDim": "Dallam il-bqija",
+    "ThicknessLabel": "Ħxuna",
+    "HighVisibilityLabel": "Viżibbiltà għolja",
+    "HighVisibilityTip": "L-aktar dehra viżibbli bi klikk wieħed: opaċità qawwija, bordura taċ-ċella ħoxna u intestaturi enfasizzati.",
+    "SheetColorLabel": "Kulur għal din il-folja...",
+    "SheetColorTip": "Agħżel kulur li jintuża f’din il-folja biss. Issalvat f’dan il-kompjuter, mhux fil-workbook.",
+    "ClearSheetColorLabel": "Neħħi l-kulur tal-folja",
+    "FlashLabel": "Teptip mal-qabża",
+    "FlashTip": "Meta ċ-ċella attiva taqbeż ’il bogħod (Ctrl+vleġġa, Mur għal, Sib), ċirku qasir juri fejn waslet.",
+    "EditingLabel": "Aħbi waqt l-editjar",
+    "EditingTip": "Jaħbi l-enfasi waqt li tittajpja f’ċella.",
+    "DataOnlyLabel": "Fid-dejta biss",
+    "DataOnlyTip": "Il-faxex jieqfu fit-truf tat-tabella jew tad-dejta madwar iċ-ċella attiva.",
+    "Thickness": [
+      "Rqiqa",
+      "Medja",
+      "Ħoxna"
+    ],
+    "Shortcut": [
+      "Mitfi",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Ħafifa",
       "Normali (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Karatteristiċi",
-    "feat_eyebrow": "Ġdid fil-v1.1",
+    "feat_eyebrow": "Ġdid fil-v1.1–1.2",
     "feat_h": "Agħmlu tiegħek.",
     "feat_p": "Kollox fit-tab FocusCell, mitfi sakemm tixgħelu, u veloċi daqs qabel.",
     "feat": [
@@ -174,7 +199,10 @@
       "Itfi l-enfasi f'folja waħda jew f'ktieb tax-xogħol sħiħ. Il-fajls salvati jiftakruh.",
       "Agħżel firxa u kull ringiela u kolonna fiha jiġu enfasizzati.",
       "L-enfasi tidher biss waqt li Sib u Ibdel ikun miftuħ, għalhekk kull riżultat jispikka.",
-      "L-ittra tal-kolonna u n-numru tar-ringiela taċ-ċella attiva jiġu enfasizzati wkoll."
+      "L-ittra tal-kolonna u n-numru tar-ringiela taċ-ċella attiva jiġu enfasizzati wkoll.",
+      "Linji rqaq, medji jew ħoxnin, faċli tarahom fuq kull skrin.",
+      "Kollox barra r-ringiela u l-kolonna jiskura.",
+      "Mili ħafif u linji tat-tarf flimkien."
     ],
     "inst_h": "Installat f'żewġ minuti.",
     "steps": [

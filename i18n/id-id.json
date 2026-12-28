@@ -11,14 +11,14 @@
     "SameAsRow": "Sama dengan baris",
     "OpacityLabel": "Opasitas",
     "ModeLabel": "Tampilkan",
-    "ShortcutLabel": "Pintasan (Ctrl+Shift+Q)",
-    "ShortcutTip": "Jika aktif, Ctrl+Shift+Q mengaktifkan atau menonaktifkan sorotan. Biarkan nonaktif jika perintah lain menggunakan tombol ini.",
+    "ShortcutLabel": "Pintasan",
+    "ShortcutTip": "Pilih tombol yang menyalakan dan mematikan sorotan. Selama salah satunya dipilih, Ctrl+Shift+M mengganti yang ditampilkan dan Ctrl+Shift+C mengganti warna.",
     "AutoUpdateLabel": "Perbarui secara otomatis",
     "AutoUpdateTip": "Jika aktif, memeriksa versi baru di GitHub sekali sehari. Versi dengan tanda tangan yang valid akan diunduh dan berlaku saat Excel dijalankan berikutnya.",
     "UpdatePending": "v{0} sudah terinstal dan berlaku saat Excel dijalankan berikutnya.",
     "VersionLine": "Versi terinstal: v{0}",
     "ResetLabel": "Atur Ulang",
-    "ResetTip": "Mengembalikan warna, opasitas, dan tampilan default.",
+    "ResetTip": "Mengembalikan semua pengaturan tampilan ke default. Lembar dan buku kerja yang Anda nonaktifkan tetap nonaktif.",
     "ModeBoth": "Baris dan kolom",
     "ModeRow": "Baris saja",
     "ModeColumn": "Kolom saja",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Tampilkan sorotan hanya saat Temukan dan Ganti terbuka.",
     "HeadingsLabel": "Sorot judul",
     "HeadingsTip": "Juga menyorot huruf kolom dan nomor baris sel aktif di judul.",
+    "StyleFillLines": "Isian dan garis",
+    "StyleDim": "Redupkan sisanya",
+    "ThicknessLabel": "Ketebalan",
+    "HighVisibilityLabel": "Visibilitas tinggi",
+    "HighVisibilityTip": "Tampilan paling terlihat dengan satu klik: opasitas kuat, batas sel tebal, dan judul yang disorot.",
+    "SheetColorLabel": "Warna untuk lembar ini...",
+    "SheetColorTip": "Pilih warna yang hanya digunakan di lembar ini. Disimpan di komputer ini, bukan di buku kerja.",
+    "ClearSheetColorLabel": "Hapus warna lembar",
+    "FlashLabel": "Kilatan saat melompat",
+    "FlashTip": "Saat sel aktif melompat jauh (Ctrl+panah, Buka, Temukan), cincin singkat menunjukkan tempat ia berhenti.",
+    "EditingLabel": "Sembunyikan saat mengedit",
+    "EditingTip": "Menyembunyikan sorotan saat Anda mengetik di sel.",
+    "DataOnlyLabel": "Hanya di dalam data",
+    "DataOnlyTip": "Pita berhenti di tepi tabel atau data di sekitar sel aktif.",
+    "Thickness": [
+      "Tipis",
+      "Sedang",
+      "Tebal"
+    ],
+    "Shortcut": [
+      "Nonaktif",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Ringan",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Fitur",
-    "feat_eyebrow": "Baru di v1.1",
+    "feat_eyebrow": "Baru di v1.1–1.2",
     "feat_h": "Sesuaikan dengan Anda.",
     "feat_p": "Semuanya di tab FocusCell, mati sampai Anda menyalakannya, dan tetap secepat biasa.",
     "feat": [
@@ -174,7 +199,10 @@
       "Matikan sorotan di satu lembar atau di seluruh buku kerja. File yang disimpan mengingatnya.",
       "Pilih rentang dan semua baris serta kolomnya tersorot.",
       "Sorotan hanya muncul saat Temukan dan Ganti terbuka, sehingga setiap hasil menonjol.",
-      "Huruf kolom dan nomor baris sel aktif juga tersorot."
+      "Huruf kolom dan nomor baris sel aktif juga tersorot.",
+      "Garis tipis, sedang, atau tebal, mudah dilihat di layar mana pun.",
+      "Semua yang berada di luar baris dan kolom menjadi gelap.",
+      "Isian tipis dan garis tepi sekaligus."
     ],
     "inst_h": "Terpasang dalam dua menit.",
     "steps": [

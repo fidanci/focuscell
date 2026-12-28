@@ -11,14 +11,14 @@
     "SameAsRow": "Satr kabi",
     "OpacityLabel": "Xiralik",
     "ModeLabel": "Ko'rsatish",
-    "ShortcutLabel": "Tezkor tugma (Ctrl+Shift+Q)",
-    "ShortcutTip": "Yoqilganda Ctrl+Shift+Q ajratishni yoqadi yoki o'chiradi. Bu tugmalarni boshqa buyruq ishlatsa, o'chiq qoldiring.",
+    "ShortcutLabel": "Tezkor tugma",
+    "ShortcutTip": "Ajratishni yoqib-oʻchiradigan tugmalarni tanlang. Biri tanlanganda Ctrl+Shift+M koʻrsatiladigan narsani, Ctrl+Shift+C esa rangni almashtiradi.",
     "AutoUpdateLabel": "Avtomatik yangilash",
     "AutoUpdateTip": "Yoqilganda kuniga bir marta GitHub'da yangi versiya tekshiriladi. Imzosi haqiqiy versiya yuklab olinadi va Excel keyingi safar ishga tushganda kuchga kiradi.",
     "UpdatePending": "v{0} o'rnatildi va Excel keyingi safar ishga tushganda kuchga kiradi.",
     "VersionLine": "O'rnatilgan versiya: v{0}",
     "ResetLabel": "Asliga qaytarish",
-    "ResetTip": "Standart rang, xiralik va ko'rinishni tiklaydi.",
+    "ResetTip": "Barcha koʻrinish sozlamalarini standartga qaytaradi. Siz oʻchirgan varaqlar va ish kitoblari oʻchiqligicha qoladi.",
     "ModeBoth": "Satr va ustun",
     "ModeRow": "Faqat satr",
     "ModeColumn": "Faqat ustun",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Ajratishni faqat Topish va almashtirish ochiq boʻlganda koʻrsatadi.",
     "HeadingsLabel": "Sarlavhalarni ajratish",
     "HeadingsTip": "Sarlavhalarda faol katakning ustun harfi va satr raqamini ham ajratadi.",
+    "StyleFillLines": "Toʻldirish va chiziqlar",
+    "StyleDim": "Qolganini xiralashtirish",
+    "ThicknessLabel": "Qalinlik",
+    "HighVisibilityLabel": "Yuqori koʻrinuvchanlik",
+    "HighVisibilityTip": "Bir bosishda eng koʻzga tashlanadigan koʻrinish: kuchli shaffof emaslik, qalin katak chegarasi va ajratilgan sarlavhalar.",
+    "SheetColorLabel": "Bu varaq uchun rang...",
+    "SheetColorTip": "Faqat shu varaqda ishlatiladigan rangni tanlang. Ish kitobida emas, shu kompyuterda saqlanadi.",
+    "ClearSheetColorLabel": "Varaq rangini olib tashlash",
+    "FlashLabel": "Sakrashda chaqnash",
+    "FlashTip": "Faol katak uzoqqa sakraganda (Ctrl+strelka, Oʻtish, Topish) qisqa halqa uning qayerga borganini koʻrsatadi.",
+    "EditingLabel": "Tahrirlashda yashirish",
+    "EditingTip": "Katakka yozayotganingizda ajratishni yashiradi.",
+    "DataOnlyLabel": "Faqat maʼlumotlar ichida",
+    "DataOnlyTip": "Tasmalar faol katak atrofidagi jadval yoki maʼlumotlar chetida toʻxtaydi.",
+    "Thickness": [
+      "Ingichka",
+      "Oʻrtacha",
+      "Qalin"
+    ],
+    "Shortcut": [
+      "Oʻchiq",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Yengil",
       "Oddiy (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Imkoniyatlar",
-    "feat_eyebrow": "v1.1 da yangi",
+    "feat_eyebrow": "v1.1–1.2 da yangi",
     "feat_h": "Oʻzingizga moslang.",
     "feat_p": "Hammasi FocusCell varagʻida, siz yoqmaguningizcha oʻchiq va avvalgidek tez.",
     "feat": [
@@ -174,7 +199,10 @@
       "Ajratishni bitta varaqda yoki butun ish kitobida oʻchiring. Saqlangan fayllar buni eslab qoladi.",
       "Diapazonni tanlang, uning barcha satr va ustunlari ajratiladi.",
       "Ajratish faqat Topish va almashtirish ochiq boʻlganda koʻrinadi, shuning uchun har bir natija koʻzga tashlanadi.",
-      "Faol katakning ustun harfi va satr raqami ham ajratiladi."
+      "Faol katakning ustun harfi va satr raqami ham ajratiladi.",
+      "Ingichka, o‘rtacha yoki qalin chiziqlar, istalgan ekranda oson ko‘rinadi.",
+      "Qator va ustundan tashqaridagi hamma narsa qorayadi.",
+      "Yengil to‘ldirish va chet chiziqlari birgalikda."
     ],
     "inst_h": "Ikki daqiqada o‘rnatiladi.",
     "steps": [

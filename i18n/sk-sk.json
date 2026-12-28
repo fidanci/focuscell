@@ -11,14 +11,14 @@
     "SameAsRow": "Ako riadok",
     "OpacityLabel": "Nepriehľadnosť",
     "ModeLabel": "Zobraziť",
-    "ShortcutLabel": "Klávesová skratka (Ctrl+Shift+Q)",
-    "ShortcutTip": "Keď je táto možnosť zapnutá, Ctrl+Shift+Q zapína a vypína zvýraznenie. Nechajte ju vypnutú, ak tieto klávesy používa iný príkaz.",
+    "ShortcutLabel": "Klávesová skratka",
+    "ShortcutTip": "Vyberte klávesy, ktoré zvýraznenie zapínajú a vypínajú. Kým je niektorý vybratý, Ctrl+Shift+M mení, čo sa zobrazuje, a Ctrl+Shift+C farbu.",
     "AutoUpdateLabel": "Aktualizovať automaticky",
     "AutoUpdateTip": "Keď je táto možnosť zapnutá, raz denne sa na GitHube hľadá nová verzia. Verzia s platným podpisom sa stiahne a začne platiť pri ďalšom spustení Excelu.",
     "UpdatePending": "Verzia v{0} je nainštalovaná a začne platiť pri ďalšom spustení Excelu.",
     "VersionLine": "Nainštalovaná verzia: v{0}",
     "ResetLabel": "Obnoviť predvolené",
-    "ResetTip": "Obnoví predvolenú farbu, nepriehľadnosť a zobrazenie.",
+    "ResetTip": "Vráti všetky nastavenia vzhľadu na predvolené. Hárky a zošity, ktoré ste vypli, zostanú vypnuté.",
     "ModeBoth": "Riadok a stĺpec",
     "ModeRow": "Len riadok",
     "ModeColumn": "Len stĺpec",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Zvýraznenie sa zobrazí iba pri otvorenom dialógovom okne Hľadať a nahradiť.",
     "HeadingsLabel": "Zvýrazniť hlavičky",
     "HeadingsTip": "Zvýrazní aj písmeno stĺpca a číslo riadka aktívnej bunky v hlavičkách.",
+    "StyleFillLines": "Výplň a čiary",
+    "StyleDim": "Stlmiť zvyšok",
+    "ThicknessLabel": "Hrúbka",
+    "HighVisibilityLabel": "Vysoká viditeľnosť",
+    "HighVisibilityTip": "Najviditeľnejší vzhľad jedným kliknutím: silná nepriehľadnosť, hrubé orámovanie bunky a zvýraznené hlavičky.",
+    "SheetColorLabel": "Farba pre tento hárok...",
+    "SheetColorTip": "Vyberte farbu, ktorá sa použije len na tomto hárku. Uložené v tomto počítači, nie v zošite.",
+    "ClearSheetColorLabel": "Odstrániť farbu hárka",
+    "FlashLabel": "Záblesk pri skoku",
+    "FlashTip": "Keď aktívna bunka skočí ďaleko (Ctrl+šípka, Prejsť na, Nájsť), krátky krúžok ukáže, kam sa dostala.",
+    "EditingLabel": "Skryť pri úpravách",
+    "EditingTip": "Skryje zvýraznenie, kým píšete do bunky.",
+    "DataOnlyLabel": "Len v rámci údajov",
+    "DataOnlyTip": "Pásy končia na okrajoch tabuľky alebo údajov okolo aktívnej bunky.",
+    "Thickness": [
+      "Tenká",
+      "Stredná",
+      "Hrubá"
+    ],
+    "Shortcut": [
+      "Vypnuté",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Slabé",
       "Normálne (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funkcie",
-    "feat_eyebrow": "Novinky vo v1.1",
+    "feat_eyebrow": "Novinky vo v1.1–1.2",
     "feat_h": "Prispôsobte si ho.",
     "feat_p": "Všetko na karte FocusCell, vypnuté, kým ho nezapnete, a rovnako rýchle.",
     "feat": [
@@ -174,7 +199,10 @@
       "Vypnite zvýraznenie na jednom hárku alebo v celom zošite. Uložené súbory si to pamätajú.",
       "Vyberte rozsah a zvýraznia sa všetky jeho riadky a stĺpce.",
       "Zvýraznenie sa zobrazí iba pri otvorenom dialógovom okne Hľadať a nahradiť, takže každá zhoda vynikne.",
-      "Zvýrazní sa aj písmeno stĺpca a číslo riadka aktívnej bunky."
+      "Zvýrazní sa aj písmeno stĺpca a číslo riadka aktívnej bunky.",
+      "Tenké, stredné alebo hrubé čiary, dobre viditeľné na každej obrazovke.",
+      "Všetko mimo riadka a stĺpca stmavne.",
+      "Jemná výplň a okrajové čiary naraz."
     ],
     "inst_h": "Inštalácia za dve minúty.",
     "steps": [

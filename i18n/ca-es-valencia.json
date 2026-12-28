@@ -11,14 +11,14 @@
     "SameAsRow": "Igual que la fila",
     "OpacityLabel": "Opacitat",
     "ModeLabel": "Mostra",
-    "ShortcutLabel": "Drecera (Ctrl+Maj+Q)",
-    "ShortcutTip": "Quan està activat, Ctrl+Maj+Q activa o desactiva el ressaltat. Deixeu-lo desactivat si una altra ordre utilitza estes tecles.",
+    "ShortcutLabel": "Drecera",
+    "ShortcutTip": "Trieu les tecles que activen i desactiven el ressaltat. Mentres n’hi ha una triada, Ctrl+Maj+M canvia què es mostra i Ctrl+Maj+C el color.",
     "AutoUpdateLabel": "Actualitza automàticament",
     "AutoUpdateTip": "Quan està activat, comprova una vegada al dia si hi ha una versió nova en GitHub. Una versió amb una signatura vàlida es baixa i entra en vigor la pròxima vegada que s'inicia l'Excel.",
     "UpdatePending": "La v{0} està instal·lada i entrarà en vigor la pròxima vegada que s'inicie l'Excel.",
     "VersionLine": "Versió instal·lada: v{0}",
     "ResetLabel": "Restablix",
-    "ResetTip": "Restaura el color, l'opacitat i la visualització per defecte.",
+    "ResetTip": "Torna tots els paràmetres d’aspecte als valors per defecte. Els fulls i llibres que heu desactivat continuen desactivats.",
     "ModeBoth": "Fila i columna",
     "ModeRow": "Només la fila",
     "ModeColumn": "Només la columna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Mostra el ressaltat només mentre Cerca i substitueix està obert.",
     "HeadingsLabel": "Ressalta els encapçalaments",
     "HeadingsTip": "També ressalta la lletra de columna i el número de fila de la cel·la activa als encapçalaments.",
+    "StyleFillLines": "Emplenament i línies",
+    "StyleDim": "Enfosquix la resta",
+    "ThicknessLabel": "Grossària",
+    "HighVisibilityLabel": "Alta visibilitat",
+    "HighVisibilityTip": "L’aspecte més visible amb un clic: opacitat forta, vora de cel·la grossa i capçaleres ressaltades.",
+    "SheetColorLabel": "Color per a este full...",
+    "SheetColorTip": "Trieu un color que només s’utilitze en este full. Es guarda en este ordinador, no en el llibre.",
+    "ClearSheetColorLabel": "Suprimix el color del full",
+    "FlashLabel": "Centelleig en saltar",
+    "FlashTip": "Quan la cel·la activa salta lluny (Ctrl+fletxa, Ves a, Busca), un anell breu mostra on ha anat a parar.",
+    "EditingLabel": "Amaga mentres s’edita",
+    "EditingTip": "Amaga el ressaltat mentres escriviu en una cel·la.",
+    "DataOnlyLabel": "Només dins de les dades",
+    "DataOnlyTip": "Les bandes s’aturen a les vores de la taula o de les dades que envolten la cel·la activa.",
+    "Thickness": [
+      "Prim",
+      "Mitjà",
+      "Gros"
+    ],
+    "Shortcut": [
+      "Desactivada",
+      "Ctrl+Maj+Q",
+      "Ctrl+Maj+H",
+      "Ctrl+Maj+Y"
+    ],
     "Opacity": [
       "Suau",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funcions",
-    "feat_eyebrow": "Novetats de la v1.1",
+    "feat_eyebrow": "Novetats de la v1.1–1.2",
     "feat_h": "Fes-lo teu.",
     "feat_p": "Tot en la pestanya FocusCell, desactivat fins que ho actives, i igual de ràpid.",
     "feat": [
@@ -174,7 +199,10 @@
       "Desactiva el ressaltat en un full o en tot un llibre. Els fitxers guardats ho recorden.",
       "Selecciona un rang i es ressalten totes les seues files i columnes.",
       "El ressaltat només apareix mentre Cerca i substitueix està obert, i cada coincidència destaca.",
-      "També es ressalten la lletra de columna i el número de fila de la cel·la activa."
+      "També es ressalten la lletra de columna i el número de fila de la cel·la activa.",
+      "Línies primes, mitjanes o gruixudes, fàcils de veure en qualsevol pantalla.",
+      "Tot el que queda fora de la fila i la columna s'enfosqueix.",
+      "Un emplenament suau i línies de vora alhora."
     ],
     "inst_h": "Instal·lat en dos minuts.",
     "steps": [

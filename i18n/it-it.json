@@ -11,14 +11,14 @@
     "SameAsRow": "Come la riga",
     "OpacityLabel": "Opacità",
     "ModeLabel": "Mostra",
-    "ShortcutLabel": "Scelta rapida (CTRL+MAIUSC+Q)",
-    "ShortcutTip": "Se attivata, CTRL+MAIUSC+Q attiva o disattiva l'evidenziazione. Lasciarla disattivata se un altro comando usa questi tasti.",
+    "ShortcutLabel": "Scelta rapida",
+    "ShortcutTip": "Scegli i tasti che attivano e disattivano l’evidenziazione. Quando ne è scelto uno, CTRL+MAIUSC+M cambia ciò che viene mostrato e CTRL+MAIUSC+C il colore.",
     "AutoUpdateLabel": "Aggiorna automaticamente",
     "AutoUpdateTip": "Se attivata, verifica una volta al giorno su GitHub se c'è una nuova versione. Una versione con firma valida viene scaricata e diventa effettiva al successivo avvio di Excel.",
     "UpdatePending": "La v{0} è installata e diventerà effettiva al successivo avvio di Excel.",
     "VersionLine": "Versione installata: v{0}",
     "ResetLabel": "Reimposta",
-    "ResetTip": "Ripristina colore, opacità e visualizzazione predefiniti.",
+    "ResetTip": "Riporta tutte le impostazioni dell’aspetto ai valori predefiniti. I fogli e le cartelle di lavoro disattivati restano disattivati.",
     "ModeBoth": "Riga e colonna",
     "ModeRow": "Solo riga",
     "ModeColumn": "Solo colonna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Mostra l'evidenziazione solo quando Trova e sostituisci è aperto.",
     "HeadingsLabel": "Evidenzia intestazioni",
     "HeadingsTip": "Evidenzia anche la lettera di colonna e il numero di riga della cella attiva nelle intestazioni.",
+    "StyleFillLines": "Riempimento e linee",
+    "StyleDim": "Oscura il resto",
+    "ThicknessLabel": "Spessore",
+    "HighVisibilityLabel": "Alta visibilità",
+    "HighVisibilityTip": "L’aspetto più visibile con un clic: opacità elevata, bordo cella spesso e intestazioni evidenziate.",
+    "SheetColorLabel": "Colore per questo foglio...",
+    "SheetColorTip": "Scegli un colore usato solo in questo foglio. Salvato su questo computer, non nella cartella di lavoro.",
+    "ClearSheetColorLabel": "Rimuovi colore del foglio",
+    "FlashLabel": "Lampeggia al salto",
+    "FlashTip": "Quando la cella attiva salta lontano (CTRL+freccia, Vai a, Trova), un breve anello mostra dove è arrivata.",
+    "EditingLabel": "Nascondi durante la modifica",
+    "EditingTip": "Nasconde l’evidenziazione mentre digiti in una cella.",
+    "DataOnlyLabel": "Solo all’interno dei dati",
+    "DataOnlyTip": "Le bande si fermano ai bordi della tabella o dei dati intorno alla cella attiva.",
+    "Thickness": [
+      "Sottile",
+      "Medio",
+      "Spesso"
+    ],
+    "Shortcut": [
+      "Disattivato",
+      "CTRL+MAIUSC+Q",
+      "CTRL+MAIUSC+H",
+      "CTRL+MAIUSC+Y"
+    ],
     "Opacity": [
       "Leggera",
       "Normale (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funzioni",
-    "feat_eyebrow": "Novità della v1.1",
+    "feat_eyebrow": "Novità della v1.1–1.2",
     "feat_h": "Fallo tuo.",
     "feat_p": "Tutto nella scheda FocusCell, disattivato finché non lo attivi, e altrettanto veloce.",
     "feat": [
@@ -174,7 +199,10 @@
       "Disattiva l'evidenziazione in un foglio o in un'intera cartella di lavoro. I file salvati lo ricordano.",
       "Seleziona un intervallo e tutte le sue righe e colonne vengono evidenziate.",
       "L'evidenziazione compare solo quando Trova e sostituisci è aperto, così ogni risultato risalta.",
-      "Vengono evidenziati anche la lettera di colonna e il numero di riga della cella attiva."
+      "Vengono evidenziati anche la lettera di colonna e il numero di riga della cella attiva.",
+      "Linee sottili, medie o spesse, facili da vedere su qualsiasi schermo.",
+      "Tutto ciò che sta fuori dalla riga e dalla colonna si scurisce.",
+      "Un riempimento leggero e linee sui bordi insieme."
     ],
     "inst_h": "Si installa in due minuti.",
     "steps": [

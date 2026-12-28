@@ -11,14 +11,14 @@
     "SameAsRow": "Dị ka ahịrị",
     "OpacityLabel": "Opacity",
     "ModeLabel": "Gosi",
-    "ShortcutLabel": "Ụzọ mkpirisi (Ctrl+Shift+Q)",
-    "ShortcutTip": "Mgbe agbanyere ya, Ctrl+Shift+Q na-agbanye ma ọ bụ na-agbanyụ mmụke. Hapụ ya ka ọ gbanyụọ ma ọ bụrụ na iwu ọzọ na-eji igodo ndị a.",
+    "ShortcutLabel": "Ụzọ mkpirisi",
+    "ShortcutTip": "Họrọ igodo ndị na-agbanye ma na-agbanyụ mmụke. Mgbe a họọrọ otu, Ctrl+Shift+M na-agbanwe ihe a na-egosi, Ctrl+Shift+C na-agbanwe agba.",
     "AutoUpdateLabel": "Melite ozugbo",
     "AutoUpdateTip": "Mgbe agbanyere ya, ọ na-elele GitHub otu ugboro kwa ụbọchị maka ụdị ọhụrụ. A na-ebudata ụdị nwere mbinye aka ziri ezi, ọ na-amalite ọrụ oge ọzọ Excel malitere.",
     "UpdatePending": "Etinyela v{0}, ọ ga-amalite ọrụ oge ọzọ Excel malitere.",
     "VersionLine": "Ụdị etinyere: v{0}",
     "ResetLabel": "Tọgharịa",
-    "ResetTip": "Na-eweghachi agba, opacity na ngosipụta ndabara.",
+    "ResetTip": "Na-eweghachi ntọala ọdịdị niile na ndabara. Mpempe na akwụkwọ ọrụ ị gbanyụrụ ka na-agbanyụ.",
     "ModeBoth": "Ahịrị na kọlụm",
     "ModeRow": "Naanị ahịrị",
     "ModeColumn": "Naanị kọlụm",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Na-egosi nkọwapụta naanị mgbe Chọta ma Dochie meghere.",
     "HeadingsLabel": "Kọwapụta isiokwu",
     "HeadingsTip": "Na-akọwapụtakwa mkpụrụedemede kọlụm na nọmba ahịrị nke sel na-arụ ọrụ n'isiokwu.",
+    "StyleFillLines": "Mejupụta na ahịrị",
+    "StyleDim": "Mee ndị ọzọ ka ha gbaa ọchịchịrị",
+    "ThicknessLabel": "Ọkpụrụkpụ",
+    "HighVisibilityLabel": "Ịhụ nke ọma",
+    "HighVisibilityTip": "Ọdịdị kacha pụta ìhè n’otu pịa: opacity siri ike, ókè sel buru ibu na isiokwu e mere ka ha pụta.",
+    "SheetColorLabel": "Agba maka mpempe a...",
+    "SheetColorTip": "Họrọ agba a ga-eji naanị na mpempe a. A na-echekwa ya na kọmputa a, ọ bụghị n’akwụkwọ ọrụ.",
+    "ClearSheetColorLabel": "Wepụ agba mpempe",
+    "FlashLabel": "Mee ka ọ chakee mgbe ọ wụrụ",
+    "FlashTip": "Mgbe sel na-arụ ọrụ wụrụ ebe dị anya (Ctrl+akụ, Gaa na, Chọta), obere mgbanaka na-egosi ebe ọ rutere.",
+    "EditingLabel": "Zoo mgbe a na-edezi",
+    "EditingTip": "Na-ezo mmụke mgbe ị na-ede n’ime sel.",
+    "DataOnlyLabel": "Naanị n’ime data",
+    "DataOnlyTip": "Eriri ndị ahụ na-akwụsị n’akụkụ tebụl ma ọ bụ data gbara sel na-arụ ọrụ gburugburu.",
+    "Thickness": [
+      "Dị gịrịgịrị",
+      "Etiti",
+      "Dị oke"
+    ],
+    "Shortcut": [
+      "Gbanyụọ",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Dị nro",
       "Nkịtị (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Njirimara",
-    "feat_eyebrow": "Ọhụrụ na v1.1",
+    "feat_eyebrow": "Ọhụrụ na v1.1–1.2",
     "feat_h": "Mee ka ọ bụrụ nke gị.",
     "feat_p": "Ha niile dị na taabụ FocusCell, gbanyụọ ruo mgbe ị gbanyere ha, ma dịkwa ọsọ otu ahụ.",
     "feat": [
@@ -174,7 +199,10 @@
       "Gbanyụọ nkọwapụta n'otu mpempe akwụkwọ ma ọ bụ n'akwụkwọ ọrụ dum. Faịlụ echekwara na-echeta ya.",
       "Họrọ oke, ahịrị na kọlụm ọ bụla dị n'ime ya ga-apụta ìhè.",
       "Nkọwapụta na-apụta naanị mgbe Chọta ma Dochie meghere, ka nsonaazụ ọ bụla pụta ìhè.",
-      "Mkpụrụedemede kọlụm na nọmba ahịrị nke sel na-arụ ọrụ na-apụtakwa ìhè."
+      "Mkpụrụedemede kọlụm na nọmba ahịrị nke sel na-arụ ọrụ na-apụtakwa ìhè.",
+      "Ahịrị dị gịrịgịrị, nke etiti ma ọ bụ nke buru ibu, dị mfe ịhụ na ihuenyo ọ bụla.",
+      "Ihe niile dị n'èzí ahịrị na kọlụm na-agba ọchịchịrị.",
+      "Mmejupụta dị nro na ahịrị ọnụ n'otu oge."
     ],
     "inst_h": "Awụnyere ya na nkeji abụọ.",
     "steps": [

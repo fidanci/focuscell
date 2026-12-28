@@ -11,14 +11,14 @@
     "SameAsRow": "與列相同",
     "OpacityLabel": "不透明度",
     "ModeLabel": "顯示",
-    "ShortcutLabel": "快速鍵 (Ctrl+Shift+Q)",
-    "ShortcutTip": "開啟後，按 Ctrl+Shift+Q 可開啟或關閉醒目提示。如果其他命令使用這些按鍵，請保持關閉。",
+    "ShortcutLabel": "快速鍵",
+    "ShortcutTip": "選擇用來開啟和關閉醒目提示的按鍵。選定後，Ctrl+Shift+M 切換顯示內容，Ctrl+Shift+C 切換色彩。",
     "AutoUpdateLabel": "自動更新",
     "AutoUpdateTip": "開啟後，每天會在 GitHub 上檢查一次新版本。簽章驗證通過的新版本會下載下來，並在下次啟動 Excel 時生效。",
     "UpdatePending": "v{0} 已安裝，將在下次啟動 Excel 時生效。",
     "VersionLine": "已安裝版本: v{0}",
     "ResetLabel": "重設",
-    "ResetTip": "還原預設的色彩、不透明度和顯示方式。",
+    "ResetTip": "將所有外觀設定還原為預設值。已關閉的工作表和活頁簿會保持關閉。",
     "ModeBoth": "列和欄",
     "ModeRow": "僅列",
     "ModeColumn": "僅欄",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "只在「尋找及取代」開啟時顯示醒目提示。",
     "HeadingsLabel": "醒目提示標題",
     "HeadingsTip": "同時醒目提示標題中作用中儲存格的欄名和列號。",
+    "StyleFillLines": "填滿和線條",
+    "StyleDim": "調暗其餘部分",
+    "ThicknessLabel": "粗細",
+    "HighVisibilityLabel": "高可見度",
+    "HighVisibilityTip": "一鍵取得最醒目的外觀：較高的不透明度、粗儲存格框線和醒目提示的標題。",
+    "SheetColorLabel": "此工作表的色彩...",
+    "SheetColorTip": "選擇只在此工作表上使用的色彩。設定儲存在這部電腦上，而不是活頁簿中。",
+    "ClearSheetColorLabel": "移除工作表色彩",
+    "FlashLabel": "跳躍時閃爍",
+    "FlashTip": "作用儲存格跳得較遠時（Ctrl+方向鍵、到、尋找），會有一個短暫的圓環顯示它停在哪裡。",
+    "EditingLabel": "編輯時隱藏",
+    "EditingTip": "在儲存格中輸入時隱藏醒目提示。",
+    "DataOnlyLabel": "僅限資料範圍",
+    "DataOnlyTip": "色帶會在作用儲存格周圍的表格或資料邊緣停止。",
+    "Thickness": [
+      "細",
+      "中",
+      "粗"
+    ],
+    "Shortcut": [
+      "關閉",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "淡",
       "一般 (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "功能",
-    "feat_eyebrow": "v1.1 新增",
+    "feat_eyebrow": "v1.1–1.2 新增",
     "feat_h": "隨心自訂。",
     "feat_p": "全部位於 FocusCell 索引標籤，在您開啟前預設關閉，速度依舊。",
     "feat": [
@@ -174,7 +199,10 @@
       "在某個工作表或整本活頁簿中關閉醒目提示，已儲存的檔案會記住此設定。",
       "選取一個範圍，其中所有的列與欄都會醒目提示。",
       "僅在「尋找及取代」開啟時顯示醒目提示，每個找到的儲存格都一目了然。",
-      "作用中儲存格的欄名和列號也會醒目提示。"
+      "作用中儲存格的欄名和列號也會醒目提示。",
+      "細、中、粗三種線條，在任何螢幕上都清楚可見。",
+      "列與欄以外的所有區域都會變暗。",
+      "淺色填滿與邊緣線條同時顯示。"
     ],
     "inst_h": "兩分鐘完成安裝。",
     "steps": [

@@ -11,14 +11,14 @@
     "SameAsRow": "Ca rândul",
     "OpacityLabel": "Opacitate",
     "ModeLabel": "Afișare",
-    "ShortcutLabel": "Comandă rapidă (Ctrl+Shift+Q)",
-    "ShortcutTip": "Când este activată, Ctrl+Shift+Q activează sau dezactivează evidențierea. Lăsați-o dezactivată dacă o altă comandă folosește aceste taste.",
+    "ShortcutLabel": "Comandă rapidă",
+    "ShortcutTip": "Alegeți tastele care activează și dezactivează evidențierea. Cât timp una este aleasă, Ctrl+Shift+M schimbă ce se afișează, iar Ctrl+Shift+C culoarea.",
     "AutoUpdateLabel": "Actualizare automată",
     "AutoUpdateTip": "Când este activată, verifică o dată pe zi pe GitHub dacă există o versiune nouă. O versiune cu semnătură validă este descărcată și intră în vigoare la următoarea pornire a Excel.",
     "UpdatePending": "Versiunea v{0} este instalată și intră în vigoare la următoarea pornire a Excel.",
     "VersionLine": "Versiune instalată: v{0}",
     "ResetLabel": "Resetare",
-    "ResetTip": "Restabilește culoarea, opacitatea și afișarea implicite.",
+    "ResetTip": "Readuce toate setările de aspect la valorile implicite. Foile și registrele de lucru dezactivate rămân dezactivate.",
     "ModeBoth": "Rând și coloană",
     "ModeRow": "Doar rândul",
     "ModeColumn": "Doar coloana",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Afișează evidențierea doar cât timp Găsire și înlocuire este deschisă.",
     "HeadingsLabel": "Evidențiază titlurile",
     "HeadingsTip": "Evidențiază și litera coloanei și numărul rândului celulei active în titluri.",
+    "StyleFillLines": "Umplere și linii",
+    "StyleDim": "Întunecă restul",
+    "ThicknessLabel": "Grosime",
+    "HighVisibilityLabel": "Vizibilitate ridicată",
+    "HighVisibilityTip": "Aspectul cel mai vizibil cu un clic: opacitate puternică, bordură groasă a celulei și anteturi evidențiate.",
+    "SheetColorLabel": "Culoare pentru această foaie...",
+    "SheetColorTip": "Alegeți o culoare folosită doar în această foaie. Salvat pe acest computer, nu în registrul de lucru.",
+    "ClearSheetColorLabel": "Elimină culoarea foii",
+    "FlashLabel": "Clipire la salt",
+    "FlashTip": "Când celula activă sare departe (Ctrl+săgeată, Salt la, Găsire), un inel scurt arată unde a ajuns.",
+    "EditingLabel": "Ascunde în timpul editării",
+    "EditingTip": "Ascunde evidențierea în timp ce tastați într-o celulă.",
+    "DataOnlyLabel": "Doar în interiorul datelor",
+    "DataOnlyTip": "Benzile se opresc la marginile tabelului sau ale datelor din jurul celulei active.",
+    "Thickness": [
+      "Subțire",
+      "Medie",
+      "Groasă"
+    ],
+    "Shortcut": [
+      "Dezactivat",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Slabă",
       "Normală (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funcții",
-    "feat_eyebrow": "Nou în v1.1",
+    "feat_eyebrow": "Nou în v1.1–1.2",
     "feat_h": "Pe gustul tău.",
     "feat_p": "Toate în fila FocusCell, dezactivate până le activezi, și la fel de rapide.",
     "feat": [
@@ -174,7 +199,10 @@
       "Dezactivează evidențierea într-o foaie sau într-un registru de lucru întreg. Fișierele salvate își amintesc.",
       "Selectează o zonă și toate rândurile și coloanele ei sunt evidențiate.",
       "Evidențierea apare doar cât timp Găsire și înlocuire este deschisă, așa că fiecare rezultat iese în evidență.",
-      "Litera coloanei și numărul rândului celulei active sunt și ele evidențiate."
+      "Litera coloanei și numărul rândului celulei active sunt și ele evidențiate.",
+      "Linii subțiri, medii sau groase, ușor de văzut pe orice ecran.",
+      "Tot ce este în afara rândului și a coloanei se întunecă.",
+      "O umplere ușoară și linii de margine împreună."
     ],
     "inst_h": "Instalat în două minute.",
     "steps": [

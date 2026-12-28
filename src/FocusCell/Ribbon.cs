@@ -13,7 +13,12 @@ namespace FocusCell
         private static readonly int[] Colors = { Settings.DefaultColor, 0x0078D4, 0x00B7C3, 0x8764B8, 0xE3008C, 0xE81123, 0xFF8C00, 0xFFC000 };
         private static readonly byte[] Opacities = { 38, Settings.DefaultAlpha, 80, 110 };
         private static readonly HighlightMode[] Modes = { HighlightMode.Both, HighlightMode.Row, HighlightMode.Column };
-        private static readonly HighlightStyle[] Styles = { HighlightStyle.Fill, HighlightStyle.Lines };
+        private static readonly HighlightStyle[] Styles = { HighlightStyle.Fill, HighlightStyle.Lines, HighlightStyle.FillAndLines, HighlightStyle.Dim };
+        private static readonly LineThickness[] Thicknesses = { LineThickness.Thin, LineThickness.Medium, LineThickness.Thick };
+        private static readonly ShortcutKey[] Shortcuts = { ShortcutKey.None, ShortcutKey.CtrlShiftQ, ShortcutKey.CtrlShiftH, ShortcutKey.CtrlShiftY };
+
+        /// <summary>The palette color after this one (the first after a custom color).</summary>
+        internal static int NextColor(int rgb) => Colors[(Array.IndexOf(Colors, rgb) + 1) % Colors.Length];
 
         public override string GetCustomUI(string ribbonId) => @"
 <customUI xmlns='http://schemas.microsoft.com/office/2006/01/customui' onLoad='OnLoad'>
@@ -36,6 +41,9 @@ namespace FocusCell
                    getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
                    getItemImage='GetItemImage' getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect'>
             <button id='MoreColors' getLabel='GetLabel' imageMso='FontColorMoreColorsDialog' onAction='OnMoreColors' />
+            <button id='SheetColor' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getEnabled='GetEnabled' onAction='OnMoreColors' />
+            <button id='ClearSheetColor' getLabel='GetLabel' getEnabled='GetEnabled' onAction='OnClearSheetColor' />
           </gallery>
           <gallery id='ColumnColorGallery' size='large' columns='3' itemWidth='16' itemHeight='16'
                    getImage='GetImage' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
@@ -52,6 +60,15 @@ namespace FocusCell
           <dropDown id='StyleDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
                     getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
                     getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <dropDown id='ThicknessDropDown' getLabel='GetLabel' sizeString='WWWWWWWWWWWW'
+                    getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
+                    getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <dropDown id='ShortcutDropDown' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    sizeString='WWWWWWWWWWWW'
+                    getItemCount='GetItemCount' getItemID='GetItemId' getItemLabel='GetItemLabel'
+                    getSelectedItemIndex='GetSelectedIndex' onAction='OnSelect' />
+          <button id='HighVisibility' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                  getImage='GetImage' onAction='OnHighVisibility' />
           <checkBox id='SheetOffCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' getEnabled='GetEnabled' onAction='OnToggle' />
           <checkBox id='BookOffCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
@@ -62,7 +79,11 @@ namespace FocusCell
                     getPressed='GetPressed' onAction='OnToggle' />
           <checkBox id='CellBorderCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
-          <checkBox id='ShortcutCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+          <checkBox id='FlashCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
+          <checkBox id='EditingCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
+          <checkBox id='DataOnlyCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
           <button id='ResetLook' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                   imageMso='Undo' onAction='OnReset' />
@@ -110,6 +131,14 @@ namespace FocusCell
                 case "ColorGallery": return Strings.ColorLabel;
                 case "MoreColors":
                 case "MoreColumnColors": return Strings.MoreColors;
+                case "SheetColor": return Strings.SheetColorLabel;
+                case "ClearSheetColor": return Strings.ClearSheetColorLabel;
+                case "ThicknessDropDown": return Strings.ThicknessLabel;
+                case "ShortcutDropDown": return Strings.ShortcutLabel;
+                case "HighVisibility": return Strings.HighVisibilityLabel;
+                case "FlashCheck": return Strings.FlashLabel;
+                case "EditingCheck": return Strings.EditingLabel;
+                case "DataOnlyCheck": return Strings.DataOnlyLabel;
                 case "ColumnColorGallery": return Strings.ColumnColorLabel;
                 case "OpacityDropDown": return Strings.OpacityLabel;
                 case "ModeDropDown": return Strings.ModeLabel;
@@ -122,7 +151,6 @@ namespace FocusCell
                 case "SheetOffCheck": return Strings.SheetOffLabel;
                 case "BookOffCheck": return Strings.BookOffLabel;
                 case "ResetLook": return Strings.ResetLabel;
-                case "ShortcutCheck": return Strings.ShortcutLabel;
                 case "AutoUpdateCheck": return Strings.AutoUpdateLabel;
                 default: return string.Empty;
             }
@@ -142,7 +170,12 @@ namespace FocusCell
                 case "SearchOnlyItem": return Strings.SearchOnlyTip;
                 case "SheetOffCheck": return Strings.SheetOffTip;
                 case "BookOffCheck": return Strings.BookOffTip;
-                case "ShortcutCheck": return Strings.ShortcutTip;
+                case "ShortcutDropDown": return Strings.ShortcutTip;
+                case "SheetColor": return Strings.SheetColorTip;
+                case "HighVisibility": return Strings.HighVisibilityTip;
+                case "FlashCheck": return Strings.FlashTip;
+                case "EditingCheck": return Strings.EditingTip;
+                case "DataOnlyCheck": return Strings.DataOnlyTip;
                 case "AutoUpdateCheck": return AutoUpdateTip();
                 default: return string.Empty;
             }
@@ -154,6 +187,7 @@ namespace FocusCell
             {
                 case "ColorGallery": return Icons.Swatch(Settings.Color, 32);
                 case "ColumnColorGallery": return Icons.Swatch(Settings.EffectiveColumnColor, 32);
+                case "HighVisibility": return Icons.Crosshair(Settings.Color, Settings.EffectiveColumnColor, Settings.HighVisibilityAlpha);
                 default: return Icons.Crosshair(Settings.Color, Settings.EffectiveColumnColor, Settings.Alpha);
             }
         }
@@ -162,7 +196,9 @@ namespace FocusCell
         {
             switch (control.Id)
             {
-                case "ShortcutCheck": return Settings.Shortcut;
+                case "FlashCheck": return Settings.Flash;
+                case "EditingCheck": return Settings.HideWhileEditing;
+                case "DataOnlyCheck": return Settings.DataOnly;
                 case "AutoUpdateCheck": return Settings.AutoUpdate;
                 case "CellBorderCheck": return Settings.CellBorder;
                 case "SelectionCheck": return Settings.WholeSelection;
@@ -177,11 +213,19 @@ namespace FocusCell
             }
         }
 
-        /// <summary>The off check boxes need a worksheet; the sheet one is moot while the workbook is off.</summary>
+        /// <summary>
+        /// The off check boxes and the sheet color need a worksheet; the sheet one is moot while the
+        /// workbook is off, and a sheet color can only be removed from a sheet that has one.
+        /// </summary>
         public bool GetEnabled(IRibbonControl control)
         {
-            if (!ActiveSheet(out string book, out _)) return false;
-            return control.Id != "SheetOffCheck" || !Exclusions.Current.IsWorkbookOff(book);
+            if (!ActiveSheet(out string book, out string sheet)) return false;
+            switch (control.Id)
+            {
+                case "SheetOffCheck": return !Exclusions.Current.IsWorkbookOff(book);
+                case "ClearSheetColor": return SheetColors.Current.Get(book, sheet) != SheetColors.None;
+                default: return true;
+            }
         }
 
         private static bool ActiveSheet(out string book, out string sheet)
@@ -219,6 +263,7 @@ namespace FocusCell
         {
             _ui?.InvalidateControl("SheetOffCheck");
             _ui?.InvalidateControl("BookOffCheck");
+            _ui?.InvalidateControl("ColorGallery");
         }
 
         private static string AutoUpdateTip()
@@ -237,6 +282,8 @@ namespace FocusCell
                 case "ColumnColorGallery": return Colors.Length + 1; // "Same as row" first
                 case "OpacityDropDown": return Opacities.Length;
                 case "StyleDropDown": return Styles.Length;
+                case "ThicknessDropDown": return Thicknesses.Length;
+                case "ShortcutDropDown": return Shortcuts.Length;
                 default: return Modes.Length;
             }
         }
@@ -251,6 +298,8 @@ namespace FocusCell
                 case "ColumnColorGallery": return index == 0 ? Strings.SameAsRow : Strings.Color(index - 1);
                 case "OpacityDropDown": return Strings.Opacity(index);
                 case "StyleDropDown": return Strings.Style(Styles[index]);
+                case "ThicknessDropDown": return Strings.Thickness(index);
+                case "ShortcutDropDown": return Strings.Shortcut(Shortcuts[index]);
                 default: return Strings.Mode(Modes[index]);
             }
         }
@@ -272,6 +321,8 @@ namespace FocusCell
                     return i < 0 ? -1 : i + 1;
                 case "OpacityDropDown": return Math.Max(0, Array.IndexOf(Opacities, Settings.Alpha));
                 case "StyleDropDown": return Math.Max(0, Array.IndexOf(Styles, Settings.Style));
+                case "ThicknessDropDown": return Math.Max(0, Array.IndexOf(Thicknesses, Settings.Thickness));
+                case "ShortcutDropDown": return Math.Max(0, Array.IndexOf(Shortcuts, Settings.Shortcut));
                 default: return Math.Max(0, Array.IndexOf(Modes, Settings.Mode));
             }
         }
@@ -280,7 +331,9 @@ namespace FocusCell
         {
             switch (control.Id)
             {
-                case "ShortcutCheck": Settings.SetShortcut(pressed); break;
+                case "FlashCheck": Settings.SetFlash(pressed); break;
+                case "EditingCheck": Settings.SetHideWhileEditing(pressed); break;
+                case "DataOnlyCheck": Settings.SetDataOnly(pressed); break;
                 case "AutoUpdateCheck": Settings.SetAutoUpdate(pressed); break;
                 case "CellBorderCheck": Settings.SetCellBorder(pressed); break;
                 case "SelectionCheck": Settings.SetWholeSelection(pressed); break;
@@ -303,24 +356,109 @@ namespace FocusCell
                 case "ColumnColorGallery": Settings.SetColumnColor(index == 0 ? Settings.SameAsRow : Colors[index - 1]); break;
                 case "OpacityDropDown": Settings.SetAlpha(Opacities[index]); break;
                 case "StyleDropDown": Settings.SetStyle(Styles[index]); break;
+                case "ThicknessDropDown": Settings.SetThickness(Thicknesses[index]); break;
+                case "ShortcutDropDown": Settings.SetShortcut(Shortcuts[index]); break;
                 default: Settings.SetMode(Modes[index]); break;
             }
             Changed();
         }
 
+        /// <summary>
+        /// The color dialog for the highlight, the column or the active sheet. The overlay shows each
+        /// color as it is picked; Cancel brings back the one before.
+        /// </summary>
         public void OnMoreColors(IRibbonControl control)
         {
-            bool column = control.Id == "MoreColumnColors";
+            bool column = control.Id == "MoreColumnColors", sheetOnly = control.Id == "SheetColor";
+            string book = null, sheet = null;
+            bool saved = false;
             int c = column ? Settings.EffectiveColumnColor : Settings.Color;
-            using (var dialog = new ColorDialog { FullOpen = true, AnyColor = true })
+            if (sheetOnly)
+            {
+                if (!ActiveSheet(out book, out sheet, out saved)) return;
+                int own = SheetColors.Current.Get(book, sheet);
+                if (own != SheetColors.None) c = own;
+            }
+            Controller controller = Controller.Instance;
+            void Preview(int rgb)
+            {
+                if (sheetOnly || !column) controller?.Preview(rgb, sheetOnly || Settings.ColumnColor == Settings.SameAsRow ? rgb : SheetColors.None);
+                else controller?.Preview(SheetColors.None, rgb);
+            }
+            int picked;
+            using (var dialog = new PreviewColorDialog(Preview))
             {
                 dialog.Color = System.Drawing.Color.FromArgb((c >> 16) & 0xFF, (c >> 8) & 0xFF, c & 0xFF);
-                if (dialog.ShowDialog(new ExcelWindow()) != DialogResult.OK) return;
-                int rgb = (dialog.Color.R << 16) | (dialog.Color.G << 8) | dialog.Color.B;
-                if (column) Settings.SetColumnColor(rgb);
-                else Settings.SetColor(rgb);
+                bool ok = dialog.ShowDialog(new ExcelWindow()) == DialogResult.OK;
+                controller?.EndPreview();
+                if (!ok) return;
+                picked = (dialog.Color.R << 16) | (dialog.Color.G << 8) | dialog.Color.B;
             }
+            if (sheetOnly) SheetColors.Current.Set(book, saved, sheet, picked);
+            else if (column) Settings.SetColumnColor(picked);
+            else Settings.SetColor(picked);
             Changed();
+        }
+
+        public void OnClearSheetColor(IRibbonControl control)
+        {
+            if (!ActiveSheet(out string book, out string sheet, out bool saved)) return;
+            SheetColors.Current.Set(book, saved, sheet, SheetColors.None);
+            Changed();
+        }
+
+        public void OnHighVisibility(IRibbonControl control)
+        {
+            Settings.HighVisibility();
+            Changed();
+        }
+
+        private static bool ActiveSheet(out string book, out string sheet, out bool saved)
+        {
+            book = sheet = null;
+            saved = false;
+            try
+            {
+                if (Controller.Instance == null || !Controller.Instance.TryGetActiveSheet(out var wb, out sheet)) return false;
+                book = wb.FullName;
+                saved = wb.Path.Length > 0;
+                return true;
+            }
+            catch (COMException)
+            {
+                return false; // Excel busy
+            }
+        }
+
+        /// <summary>
+        /// The standard color dialog, reporting each color as the user picks it: picking a swatch or
+        /// typing fills the Red, Green and Blue boxes, so a change in any of them is a new color.
+        /// </summary>
+        private sealed class PreviewColorDialog : ColorDialog
+        {
+            private const int WM_COMMAND = 0x0111, EN_CHANGE = 0x0300, IdRed = 706, IdGreen = 707, IdBlue = 708;
+            private readonly Action<int> _preview;
+
+            public PreviewColorDialog(Action<int> preview)
+            {
+                _preview = preview;
+                FullOpen = true;
+                AnyColor = true;
+            }
+
+            protected override IntPtr HookProc(IntPtr hWnd, int msg, IntPtr wparam, IntPtr lparam)
+            {
+                long w = wparam.ToInt64();
+                int id = (int)(w & 0xFFFF);
+                if (msg == WM_COMMAND && ((w >> 16) & 0xFFFF) == EN_CHANGE && id >= IdRed && id <= IdBlue)
+                {
+                    int r = NativeMethods.GetDlgItemInt(hWnd, IdRed, out bool okR, false);
+                    int g = NativeMethods.GetDlgItemInt(hWnd, IdGreen, out bool okG, false);
+                    int b = NativeMethods.GetDlgItemInt(hWnd, IdBlue, out bool okB, false);
+                    if (okR && okG && okB && r <= 255 && g <= 255 && b <= 255) _preview((r << 16) | (g << 8) | b);
+                }
+                return base.HookProc(hWnd, msg, wparam, lparam);
+            }
         }
 
         public void OnReset(IRibbonControl control)

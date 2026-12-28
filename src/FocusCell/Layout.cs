@@ -14,6 +14,8 @@ namespace FocusCell
         public RECT Cell;
         /// <summary>The cell's column letter and row number in the sheet's headings.</summary>
         public RECT ColumnHeading, RowHeading;
+        /// <summary>The whole cells area on screen, once placed.</summary>
+        public RECT Area;
     }
 
     /// <summary>
@@ -69,6 +71,7 @@ namespace FocusCell
             {
                 Left = Fit(b.Left), Right = Fit(b.Right), Top = Fit(b.Top), Bottom = Fit(b.Bottom),
                 Row = Fit(b.Row), Column = Fit(b.Column), Cell = Fit(b.Cell),
+                Area = cells,
             };
         }
 
@@ -76,18 +79,52 @@ namespace FocusCell
         /// The headings of the row and the column, from bands already on the screen: the column
         /// letter above the column band, up to the top of the grid window, and the row number beside
         /// the row band, on the left (on the right for a right-to-left sheet). With headings hidden the
-        /// bands start at the window's edge and these come out empty.
+        /// bands start at the window's edge and these come out empty. The headings reach the cells
+        /// area, not the band, which may stop short of it (<see cref="Settings.DataOnly"/>).
         /// </summary>
         public static Bands Headings(Bands b, RECT client, bool rightToLeft)
         {
             if (!b.Column.IsEmpty)
-                b.ColumnHeading = new RECT(b.Column.Left, client.Top, b.Column.Right, b.Column.Top);
+                b.ColumnHeading = new RECT(b.Column.Left, client.Top, b.Column.Right, b.Area.Top);
             if (!b.Row.IsEmpty)
                 b.RowHeading = rightToLeft
-                    ? new RECT(b.Row.Right, b.Row.Top, client.Right, b.Row.Bottom)
-                    : new RECT(client.Left, b.Row.Top, b.Row.Left, b.Row.Bottom);
+                    ? new RECT(b.Area.Right, b.Row.Top, client.Right, b.Row.Bottom)
+                    : new RECT(client.Left, b.Row.Top, b.Area.Left, b.Row.Bottom);
             return b;
         }
+
+        /// <summary>
+        /// The Dim style: the parts of the cells area outside the row and the column, as up to four
+        /// rectangles. With both shown these are the four corners; with one, the two sides of it.
+        /// Nothing is dimmed when neither is on screen.
+        /// </summary>
+        public static RECT[] Dim(RECT area, RECT row, RECT column)
+        {
+            var parts = new RECT[4];
+            if (area.IsEmpty) return parts;
+            if (!row.IsEmpty && !column.IsEmpty)
+            {
+                parts[0] = new RECT(area.Left, area.Top, column.Left, row.Top);
+                parts[1] = new RECT(column.Right, area.Top, area.Right, row.Top);
+                parts[2] = new RECT(area.Left, row.Bottom, column.Left, area.Bottom);
+                parts[3] = new RECT(column.Right, row.Bottom, area.Right, area.Bottom);
+            }
+            else if (!row.IsEmpty)
+            {
+                parts[0] = new RECT(area.Left, area.Top, area.Right, row.Top);
+                parts[1] = new RECT(area.Left, row.Bottom, area.Right, area.Bottom);
+            }
+            else if (!column.IsEmpty)
+            {
+                parts[0] = new RECT(area.Left, area.Top, column.Left, area.Bottom);
+                parts[1] = new RECT(column.Right, area.Top, area.Right, area.Bottom);
+            }
+            for (int i = 0; i < parts.Length; i++) parts[i] = parts[i].Intersect(area);
+            return parts;
+        }
+
+        /// <summary>A rectangle grown by <paramref name="by"/> pixels on every side.</summary>
+        public static RECT Inflate(RECT r, int by) => new RECT(r.Left - by, r.Top - by, r.Right + by, r.Bottom + by);
 
         /// <summary>
         /// The Lines style: two lines along the long edges of the row (top, bottom) and two along

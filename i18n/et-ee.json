@@ -11,14 +11,14 @@
     "SameAsRow": "Sama mis rida",
     "OpacityLabel": "Läbipaistmatus",
     "ModeLabel": "Kuva",
-    "ShortcutLabel": "Kiirklahv (Ctrl+Shift+Q)",
-    "ShortcutTip": "Kui see on sees, lülitab Ctrl+Shift+Q esiletõstu sisse või välja. Jätke see välja, kui neid klahve kasutab mõni muu käsk.",
+    "ShortcutLabel": "Kiirklahv",
+    "ShortcutTip": "Valige klahvid, mis esiletõstu sisse ja välja lülitavad. Kui üks on valitud, muudab Ctrl+Shift+M kuvatavat ja Ctrl+Shift+C värvi.",
     "AutoUpdateLabel": "Värskenda automaatselt",
     "AutoUpdateTip": "Kui see on sees, kontrollitakse kord päevas GitHubist, kas on uus versioon. Kehtiva allkirjaga versioon laaditakse alla ja hakkab kehtima Exceli järgmisel käivitamisel.",
     "UpdatePending": "Versioon v{0} on installitud ja hakkab kehtima Exceli järgmisel käivitamisel.",
     "VersionLine": "Installitud versioon: v{0}",
     "ResetLabel": "Lähtesta",
-    "ResetTip": "Taastab vaikimisi värvi, läbipaistmatuse ja kuva.",
+    "ResetTip": "Taastab kõigi välimuse sätete vaikeväärtused. Väljalülitatud lehed ja töövihikud jäävad välja.",
     "ModeBoth": "Rida ja veerg",
     "ModeRow": "Ainult rida",
     "ModeColumn": "Ainult veerg",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Näitab esiletõstu ainult siis, kui Otsing ja asendus on avatud.",
     "HeadingsLabel": "Tõsta päised esile",
     "HeadingsTip": "Tõstab päistes esile ka aktiivse lahtri veerutähe ja reanumbri.",
+    "StyleFillLines": "Täide ja jooned",
+    "StyleDim": "Tumenda ülejäänu",
+    "ThicknessLabel": "Paksus",
+    "HighVisibilityLabel": "Kõrge nähtavus",
+    "HighVisibilityTip": "Kõige nähtavam välimus ühe klõpsuga: tugev läbipaistmatus, paks lahtri ääris ja esile tõstetud päised.",
+    "SheetColorLabel": "Värv selle lehe jaoks...",
+    "SheetColorTip": "Valige värv, mida kasutatakse ainult sellel lehel. Salvestatakse sellesse arvutisse, mitte töövihikusse.",
+    "ClearSheetColorLabel": "Eemalda lehe värv",
+    "FlashLabel": "Välgatus hüppel",
+    "FlashTip": "Kui aktiivne lahter hüppab kaugele (Ctrl+nool, Mine, Otsi), näitab lühike rõngas, kuhu see jõudis.",
+    "EditingLabel": "Peida redigeerimise ajal",
+    "EditingTip": "Peidab esiletõstu, kui lahtrisse kirjutate.",
+    "DataOnlyLabel": "Ainult andmete piires",
+    "DataOnlyTip": "Ribad peatuvad aktiivset lahtrit ümbritseva tabeli või andmete servades.",
+    "Thickness": [
+      "Õhuke",
+      "Keskmine",
+      "Paks"
+    ],
+    "Shortcut": [
+      "Väljas",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Kerge",
       "Tavaline (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funktsioonid",
-    "feat_eyebrow": "Uus versioonis v1.1",
+    "feat_eyebrow": "Uus versioonis v1.1–1.2",
     "feat_h": "Tehke see enda omaks.",
     "feat_p": "Kõik on vahekaardil FocusCell, välja lülitatud, kuni need sisse lülitate, ja sama kiired.",
     "feat": [
@@ -174,7 +199,10 @@
       "Lülitage esiletõst välja ühel lehel või terves töövihikus. Salvestatud failid jätavad selle meelde.",
       "Valige vahemik ja kõik selle read ja veerud tõstetakse esile.",
       "Esiletõst ilmub ainult siis, kui Otsing ja asendus on avatud, nii et iga vaste paistab silma.",
-      "Esile tõstetakse ka aktiivse lahtri veerutäht ja reanumber."
+      "Esile tõstetakse ka aktiivse lahtri veerutäht ja reanumber.",
+      "Õhukesed, keskmised või paksud jooned, mida on igal ekraanil lihtne näha.",
+      "Kõik väljaspool rida ja veergu muutub tumedaks.",
+      "Kerge täide ja servajooned koos."
     ],
     "inst_h": "Paigaldatud kahe minutiga.",
     "steps": [

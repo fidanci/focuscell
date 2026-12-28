@@ -11,14 +11,14 @@
     "SameAsRow": "Wie Zeile",
     "OpacityLabel": "Deckkraft",
     "ModeLabel": "Anzeigen",
-    "ShortcutLabel": "Tastenkombination (Strg+Umschalt+Q)",
-    "ShortcutTip": "Wenn aktiviert, schaltet Strg+Umschalt+Q die Hervorhebung ein oder aus. Lassen Sie diese Option deaktiviert, wenn ein anderer Befehl diese Tasten verwendet.",
+    "ShortcutLabel": "Tastenkombination",
+    "ShortcutTip": "Wählen Sie die Tasten, die die Hervorhebung ein- und ausschalten. Solange eine gewählt ist, wechselt Strg+Umschalt+M die Anzeige und Strg+Umschalt+C die Farbe.",
     "AutoUpdateLabel": "Automatisch aktualisieren",
     "AutoUpdateTip": "Wenn aktiviert, wird einmal täglich auf GitHub nach einer neuen Version gesucht. Eine Version mit gültiger Signatur wird heruntergeladen und beim nächsten Start von Excel wirksam.",
     "UpdatePending": "v{0} ist installiert und wird beim nächsten Start von Excel wirksam.",
     "VersionLine": "Installierte Version: v{0}",
     "ResetLabel": "Zurücksetzen",
-    "ResetTip": "Stellt Standardfarbe, Deckkraft und Anzeige wieder her.",
+    "ResetTip": "Setzt alle Darstellungseinstellungen auf den Standard zurück. Ausgeschaltete Blätter und Arbeitsmappen bleiben aus.",
     "ModeBoth": "Zeile und Spalte",
     "ModeRow": "Nur Zeile",
     "ModeColumn": "Nur Spalte",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Zeigt die Hervorhebung nur, solange „Suchen und Ersetzen“ geöffnet ist.",
     "HeadingsLabel": "Überschriften hervorheben",
     "HeadingsTip": "Hebt auch den Spaltenbuchstaben und die Zeilennummer der aktiven Zelle in den Überschriften hervor.",
+    "StyleFillLines": "Füllung und Linien",
+    "StyleDim": "Rest abdunkeln",
+    "ThicknessLabel": "Stärke",
+    "HighVisibilityLabel": "Hohe Sichtbarkeit",
+    "HighVisibilityTip": "Die auffälligste Darstellung mit einem Klick: starke Deckkraft, dicker Zellrahmen und hervorgehobene Überschriften.",
+    "SheetColorLabel": "Farbe für dieses Blatt...",
+    "SheetColorTip": "Wählen Sie eine Farbe, die nur auf diesem Blatt verwendet wird. Wird auf diesem Computer gespeichert, nicht in der Arbeitsmappe.",
+    "ClearSheetColorLabel": "Blattfarbe entfernen",
+    "FlashLabel": "Aufblitzen beim Springen",
+    "FlashTip": "Springt die aktive Zelle weit (Strg+Pfeil, Gehe zu, Suchen), zeigt ein kurzer Ring, wo sie gelandet ist.",
+    "EditingLabel": "Beim Bearbeiten ausblenden",
+    "EditingTip": "Blendet die Hervorhebung aus, während Sie in eine Zelle tippen.",
+    "DataOnlyLabel": "Nur innerhalb der Daten",
+    "DataOnlyTip": "Die Bänder enden an den Rändern der Tabelle oder der Daten um die aktive Zelle.",
+    "Thickness": [
+      "Dünn",
+      "Mittel",
+      "Dick"
+    ],
+    "Shortcut": [
+      "Aus",
+      "Strg+Umschalt+Q",
+      "Strg+Umschalt+H",
+      "Strg+Umschalt+Y"
+    ],
     "Opacity": [
       "Leicht",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funktionen",
-    "feat_eyebrow": "Neu in v1.1",
+    "feat_eyebrow": "Neu in v1.1–1.2",
     "feat_h": "Ganz nach Ihrem Geschmack.",
     "feat_p": "Alles auf der Registerkarte FocusCell, aus, bis Sie es einschalten, und genauso schnell.",
     "feat": [
@@ -174,7 +199,10 @@
       "Schalten Sie die Hervorhebung auf einem Blatt oder in einer ganzen Arbeitsmappe aus. Gespeicherte Dateien merken sich das.",
       "Markieren Sie einen Bereich, und alle seine Zeilen und Spalten werden hervorgehoben.",
       "Die Hervorhebung erscheint nur, solange „Suchen und Ersetzen“ geöffnet ist, sodass jeder Treffer ins Auge fällt.",
-      "Auch der Spaltenbuchstabe und die Zeilennummer der aktiven Zelle werden hervorgehoben."
+      "Auch der Spaltenbuchstabe und die Zeilennummer der aktiven Zelle werden hervorgehoben.",
+      "Dünne, mittlere oder dicke Linien, auf jedem Bildschirm gut zu sehen.",
+      "Alles außerhalb der Zeile und Spalte wird abgedunkelt.",
+      "Eine leichte Füllung und Randlinien zusammen."
     ],
     "inst_h": "In zwei Minuten installiert.",
     "steps": [

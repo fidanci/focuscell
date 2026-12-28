@@ -22,13 +22,26 @@ FEAT_ID = 'ozellikler'  # sits in the menu after 'neden'
 # The features section: one card per option, titled with the option's own name on the ribbon (so it
 # reads exactly as in Excel), with a small drawing of a sheet that shows what the option does.
 # Drawing units: a 14-wide row-number column, a 12-high column-letter row, then 6 x 4 cells of 21.
-FEATURES = ['column', 'lines', 'border', 'off', 'selection', 'search', 'headings']
+FEATURES = ['column', 'lines', 'border', 'off', 'selection', 'search', 'headings',
+            'hivis', 'thickness', 'sheetcolor', 'dim', 'filllines', 'flash', 'editing', 'dataonly', 'shortcut']
+# Cards whose ribbon option already has a tooltip use it as their text; the rest take the next entry of 'feat'.
+TIPS = {'hivis': 'HighVisibilityTip', 'sheetcolor': 'SheetColorTip', 'flash': 'FlashTip', 'editing': 'EditingTip',
+        'dataonly': 'DataOnlyTip', 'shortcut': 'ShortcutTip'}
 
 
 def ribbon_title(kind, r):
     return {'column': r['ColumnColorLabel'], 'lines': f"{r['StyleLabel']}: {r['StyleLines']}",
             'border': r['CellBorderLabel'], 'off': r['SheetOffLabel'], 'selection': r['SelectionLabel'],
-            'search': r['SearchOnlyLabel'], 'headings': r['HeadingsLabel']}[kind]
+            'search': r['SearchOnlyLabel'], 'headings': r['HeadingsLabel'], 'hivis': r['HighVisibilityLabel'],
+            'thickness': r['ThicknessLabel'], 'sheetcolor': r['SheetColorLabel'].rstrip('.…'),
+            'dim': f"{r['StyleLabel']}: {r['StyleDim']}", 'filllines': f"{r['StyleLabel']}: {r['StyleFillLines']}",
+            'flash': r['FlashLabel'], 'editing': r['EditingLabel'], 'dataonly': r['DataOnlyLabel'],
+            'shortcut': r['ShortcutLabel']}[kind]
+
+
+def descriptions(t):
+    texts = iter(t['feat'])
+    return [t['_ribbon'][TIPS[k]] if k in TIPS else next(texts) for k in FEATURES]
 
 
 def drawing(kind):
@@ -39,15 +52,40 @@ def drawing(kind):
     s = ['<rect class="bg" width="140" height="96"/>', f'<rect class="hd" width="140" height="{y0}"/>', f'<rect class="hd" width="{x0}" height="96"/>']
     if kind == 'headings':
         s += [f'<rect class="hh" x="{cx}" width="{w}" height="{y0}"/>', f'<rect class="hh" y="{cy}" width="{x0}" height="{h}"/>']
-    if kind in ('column', 'border', 'selection', 'search', 'headings'):
-        s += [f'<rect class="b" x="{x0}" y="{cy}" width="{140 - x0}" height="{h}"/>',
-              f'<rect class="{"b2" if kind == "column" else "b"}" x="{cx}" y="{y0}" width="{w}" height="{96 - y0}"/>']
+    if kind == 'hivis':
+        s += [f'<rect class="hh" x="{cx}" width="{w}" height="{y0}"/>', f'<rect class="hh" y="{cy}" width="{x0}" height="{h}"/>']
+    if kind in ('column', 'border', 'selection', 'search', 'headings', 'hivis', 'filllines', 'flash', 'shortcut', 'sheetcolor'):
+        row = 'b2' if kind == 'sheetcolor' else 'bs' if kind == 'hivis' else 'b'
+        col = 'b2' if kind in ('column', 'sheetcolor') else 'bs' if kind == 'hivis' else 'b'
+        s += [f'<rect class="{row}" x="{x0}" y="{cy}" width="{140 - x0}" height="{h}"/>',
+              f'<rect class="{col}" x="{cx}" y="{y0}" width="{w}" height="{96 - y0}"/>']
+    if kind == 'dataonly':  # the bands stop at the edges of the data, B1:E3
+        s += [f'<rect class="b" x="{x0 + cw}" y="{cy}" width="{4 * cw}" height="{h}"/>',
+              f'<rect class="b" x="{cx}" y="{y0}" width="{w}" height="{3 * cw}"/>']
     s += [f'<path class="gl" d="{"".join(f"M{x0 + i * cw} 0V96" for i in range(6))}{"".join(f"M0 {y0 + j * cw}H140" for j in range(4))}"/>']
     s += [f'<text class="t" x="{x0 + i * cw + cw / 2}" y="9">{"ABCDEF"[i]}</text>' for i in range(6)]
     s += [f'<text class="t" x="7" y="{y0 + j * cw + 13.5}">{j + 1}</text>' for j in range(4)]
-    if kind == 'lines':
-        s += [f'<path class="ln" d="M{x0} {cy}H140M{x0} {cy + h}H140M{cx} {y0}V96M{cx + w} {y0}V96"/>']
-    s += [f'<rect class="{"bd" if kind == "border" else "sel"}" x="{cx}" y="{cy}" width="{w}" height="{h}"/>']
+    if kind in ('lines', 'filllines', 'thickness'):
+        s += [f'<path class="{"lnk" if kind == "thickness" else "ln"}" d="M{x0} {cy}H140M{x0} {cy + h}H140M{cx} {y0}V96M{cx + w} {y0}V96"/>']
+    if kind == 'dim':  # everything but the row and the column goes dark
+        s += [f'<text class="v" x="{x0 + i * cw + cw / 2}" y="{y0 + j * cw + 13.5}">{(i * 37 + j * 53) % 290 + 10}</text>'
+              for j in range(4) for i in range(6)]
+        s += [f'<rect class="dm" x="{x}" y="{y}" width="{ww}" height="{hh}"/>' for x, y, ww, hh in
+              ((x0, y0, cx - x0, cy - y0), (cx + w, y0, 140 - cx - w, cy - y0), (x0, cy + h, cx - x0, 96 - cy - h), (cx + w, cy + h, 140 - cx - w, 96 - cy - h))]
+    if kind == 'dataonly':
+        s += [f'<text class="v" x="{x0 + i * cw + cw / 2}" y="{y0 + j * cw + 13.5}">{n}</text>'
+              for j, row in enumerate(((120, 85, 42, 310), (64, 97, 18, 205), (33, 71, 150, 9))) for i, n in enumerate(row, 1)]
+    if kind == 'editing':  # typing in the cell: no bands, the text and the caret
+        s += [f'<text class="v" x="{cx + 3}" y="{cy + 13.5}" style="text-anchor:start">125</text>', f'<rect class="cr" x="{cx + 15}" y="{cy + 6}" width=".8" height="9"/>']
+    s += [f'<rect class="{"bd" if kind in ("border", "hivis") else "sel"}" x="{cx}" y="{cy}" width="{w}" height="{h}"/>']
+    if kind == 'flash':  # the ring that shrinks onto the cell after a jump
+        s += [f'<rect class="rg" x="{cx - 5}" y="{cy - 5}" width="{w + 10}" height="{h + 10}" rx="2"/>',
+              f'<rect class="rg2" x="{cx - 11}" y="{cy - 11}" width="{w + 22}" height="{h + 22}" rx="3"/>']
+    if kind == 'sheetcolor':  # sheet tabs, the active one underlined in its own color
+        s += ['<rect class="dlt" x="88" y="80" width="22" height="11" rx="2"/><rect class="dl" x="112" y="80" width="22" height="11" rx="2"/>',
+              '<rect class="tu" x="91" y="89" width="16" height="1.6"/><text class="t" x="99" y="87.5">Q1</text><text class="t" x="123" y="87.5">Q2</text>']
+    if kind == 'shortcut':  # the key chip
+        s += ['<rect class="dl" x="84" y="77" width="52" height="14" rx="3"/><text class="kb" x="110" y="86.5">Ctrl+Shift+Q</text>']
     if kind == 'off':  # the highlight switch, turned off
         s += ['<rect class="sw0" x="98" y="64" width="34" height="20" rx="10"/><circle class="sw1" cx="108" cy="74" r="7"/>']
     if kind == 'search':  # the Find and Replace dialog
@@ -174,7 +212,7 @@ def body(code, t, slug, langs, slug_of):
     items = list(zip(IDS, t['nav']))
     items.insert(IDS.index('neden') + 1, (FEAT_ID, t['feat_nav']))
     nav = ''.join(f'<a href="#{i}">{E(x)}</a>' for i, x in items)
-    feats = ''.join(f'<div class="fcard">{drawing(k)}<h3>{E(ribbon_title(k, t["_ribbon"]))}</h3><p>{E(d)}</p></div>' for k, d in zip(FEATURES, t['feat']))
+    feats = ''.join(f'<div class="fcard">{drawing(k)}<h3>{E(ribbon_title(k, t["_ribbon"]))}</h3><p>{E(d)}</p></div>' for k, d in zip(FEATURES, descriptions(t)))
     sw = ''.join(f'<button type="button" class="sw" data-v="{v}" aria-label="{E(x)}" aria-pressed="{str(i == 0).lower()}" style="background:{h}"></button>' for i, (v, x, h) in enumerate(zip(SW, t['colors'], HEX)))
     ops = ''.join(f'<button type="button" class="seg" data-g="op" data-v="{i}" aria-pressed="{str(i == 1).lower()}">{E(o)}</button>' for i, o in enumerate(t['ops']))
     modes = ''.join(f'<button type="button" class="seg" data-g="mode" data-v="{v}" aria-pressed="{str(i == 0).lower()}">{E(m)}</button>' for i, (v, m) in enumerate(zip(['both', 'row', 'col'], t['modes'])))

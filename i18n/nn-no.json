@@ -11,14 +11,14 @@
     "SameAsRow": "Same som rad",
     "OpacityLabel": "Gjennomsiktigheit",
     "ModeLabel": "Vis",
-    "ShortcutLabel": "Snarveg (Ctrl+Skift+Q)",
-    "ShortcutTip": "Når ho er på, slår Ctrl+Skift+Q uthevinga av eller på. La ho vere av dersom ein annan kommando brukar desse tastane.",
+    "ShortcutLabel": "Snarveg",
+    "ShortcutTip": "Vel tastane som slår uthevinga av og på. Medan ein er vald, byter Ctrl+Skift+M det som vert vist og Ctrl+Skift+C fargen.",
     "AutoUpdateLabel": "Oppdater automatisk",
     "AutoUpdateTip": "Når ho er på, vert GitHub sjekka éin gong om dagen for ein ny versjon. Ein versjon med gyldig signatur vert lasta ned og teken i bruk neste gong Excel startar.",
     "UpdatePending": "v{0} er installert og vert teken i bruk neste gong Excel startar.",
     "VersionLine": "Installert versjon: v{0}",
     "ResetLabel": "Tilbakestill",
-    "ResetTip": "Gjenopprettar standard farge, gjennomsiktigheit og vising.",
+    "ResetTip": "Tilbakestiller alle utsjånadsinnstillingar til standard. Ark og arbeidsbøker du har slått av, held fram med å vere av.",
     "ModeBoth": "Rad og kolonne",
     "ModeRow": "Berre rad",
     "ModeColumn": "Berre kolonne",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Viser uthevinga berre medan Søk og erstatt er open.",
     "HeadingsLabel": "Uthev overskrifter",
     "HeadingsTip": "Uthevar òg kolonnebokstaven og radnummeret til den aktive cella i overskriftene.",
+    "StyleFillLines": "Fyll og linjer",
+    "StyleDim": "Demp resten",
+    "ThicknessLabel": "Tjukkleik",
+    "HighVisibilityLabel": "Høg synlegheit",
+    "HighVisibilityTip": "Den mest synlege utsjånaden med eitt klikk: sterk dekkevne, tjukk cellekantlinje og utheva overskrifter.",
+    "SheetColorLabel": "Farge for dette arket...",
+    "SheetColorTip": "Vel ein farge som berre vert brukt på dette arket. Lagra på denne datamaskina, ikkje i arbeidsboka.",
+    "ClearSheetColorLabel": "Fjern arkfarge",
+    "FlashLabel": "Blink ved hopp",
+    "FlashTip": "Når den aktive cella hoppar langt (Ctrl+pil, Gå til, Søk), viser ein kort ring kvar ho hamna.",
+    "EditingLabel": "Gøym under redigering",
+    "EditingTip": "Gøymer uthevinga medan du skriv i ei celle.",
+    "DataOnlyLabel": "Berre innanfor dataa",
+    "DataOnlyTip": "Banda stoppar ved kantane av tabellen eller dataa rundt den aktive cella.",
+    "Thickness": [
+      "Tynn",
+      "Middels",
+      "Tjukk"
+    ],
+    "Shortcut": [
+      "Av",
+      "Ctrl+Skift+Q",
+      "Ctrl+Skift+H",
+      "Ctrl+Skift+Y"
+    ],
     "Opacity": [
       "Lett",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funksjonar",
-    "feat_eyebrow": "Nytt i v1.1",
+    "feat_eyebrow": "Nytt i v1.1–1.2",
     "feat_h": "Gjer det til ditt.",
     "feat_p": "Alt på fana FocusCell, av til du slår det på, og like raskt.",
     "feat": [
@@ -174,7 +199,10 @@
       "Slå av uthevinga på eitt ark eller i ei heil arbeidsbok. Lagra filer hugsar det.",
       "Merk eit område, og alle radene og kolonnane i det blir utheva.",
       "Uthevinga blir vist berre medan Søk og erstatt er open, så kvart treff skil seg ut.",
-      "Kolonnebokstaven og radnummeret til den aktive cella blir òg utheva."
+      "Kolonnebokstaven og radnummeret til den aktive cella blir òg utheva.",
+      "Tynne, middels eller tjukke linjer som er lette å sjå på alle skjermar.",
+      "Alt utanfor rada og kolonnen blir mørkt.",
+      "Ei lett fylling og kantlinjer saman."
     ],
     "inst_h": "Installert på to minutt.",
     "steps": [

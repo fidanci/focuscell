@@ -11,14 +11,14 @@
     "SameAsRow": "Kā rindai",
     "OpacityLabel": "Necaurredzamība",
     "ModeLabel": "Rādīt",
-    "ShortcutLabel": "Īsinājumtaustiņš (Ctrl+Shift+Q)",
-    "ShortcutTip": "Ja ieslēgts, Ctrl+Shift+Q ieslēdz vai izslēdz izcelšanu. Atstājiet izslēgtu, ja šos taustiņus izmanto cita komanda.",
+    "ShortcutLabel": "Īsinājumtaustiņš",
+    "ShortcutTip": "Izvēlieties taustiņus, kas ieslēdz un izslēdz izcēlumu. Kamēr kāds ir izvēlēts, Ctrl+Shift+M maina rādīto un Ctrl+Shift+C krāsu.",
     "AutoUpdateLabel": "Atjaunināt automātiski",
     "AutoUpdateTip": "Ja ieslēgts, reizi dienā GitHub pārbauda, vai ir jauna versija. Versija ar derīgu parakstu tiek lejupielādēta un stājas spēkā nākamajā Excel startēšanas reizē.",
     "UpdatePending": "Versija v{0} ir instalēta un stāsies spēkā nākamajā Excel startēšanas reizē.",
     "VersionLine": "Instalētā versija: v{0}",
     "ResetLabel": "Atiestatīt",
-    "ResetTip": "Atjauno noklusējuma krāsu, necaurredzamību un attēlojumu.",
+    "ResetTip": "Atjauno visus izskata iestatījumus uz noklusējuma vērtībām. Izslēgtās lapas un darbgrāmatas paliek izslēgtas.",
     "ModeBoth": "Rinda un kolonna",
     "ModeRow": "Tikai rinda",
     "ModeColumn": "Tikai kolonna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Rāda izcēlumu tikai tad, kad ir atvērts logs “Atrast un aizstāt”.",
     "HeadingsLabel": "Izcelt virsrakstus",
     "HeadingsTip": "Virsrakstos izceļ arī aktīvās šūnas kolonnas burtu un rindas numuru.",
+    "StyleFillLines": "Aizpildījums un līnijas",
+    "StyleDim": "Aptumšot pārējo",
+    "ThicknessLabel": "Biezums",
+    "HighVisibilityLabel": "Augsta redzamība",
+    "HighVisibilityTip": "Visredzamākais izskats ar vienu klikšķi: liela necaurredzamība, bieza šūnas apmale un izceltas virsrakstu joslas.",
+    "SheetColorLabel": "Krāsa šai lapai...",
+    "SheetColorTip": "Izvēlieties krāsu, ko izmanto tikai šajā lapā. Saglabāts šajā datorā, nevis darbgrāmatā.",
+    "ClearSheetColorLabel": "Noņemt lapas krāsu",
+    "FlashLabel": "Uzzibsnis lēcienā",
+    "FlashTip": "Kad aktīvā šūna aizlec tālu (Ctrl+bultiņa, Pāriet uz, Atrast), īss gredzens parāda, kur tā nonāca.",
+    "EditingLabel": "Paslēpt rediģēšanas laikā",
+    "EditingTip": "Paslēpj izcēlumu, kamēr rakstāt šūnā.",
+    "DataOnlyLabel": "Tikai datu robežās",
+    "DataOnlyTip": "Joslas apstājas pie tabulas vai datu malām ap aktīvo šūnu.",
+    "Thickness": [
+      "Plāns",
+      "Vidējs",
+      "Biezs"
+    ],
+    "Shortcut": [
+      "Izslēgts",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Viegla",
       "Parasta (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Iespējas",
-    "feat_eyebrow": "Jaunums v1.1",
+    "feat_eyebrow": "Jaunums v1.1–1.2",
     "feat_h": "Pielāgojiet sev.",
     "feat_p": "Viss cilnē FocusCell, izslēgts, līdz to ieslēdzat, un tikpat ātrs.",
     "feat": [
@@ -174,7 +199,10 @@
       "Izslēdziet izcēlumu vienā lapā vai visā darbgrāmatā. Saglabātie faili to atceras.",
       "Atlasiet diapazonu, un visas tā rindas un kolonnas tiks izceltas.",
       "Izcēlums parādās tikai tad, kad ir atvērts logs “Atrast un aizstāt”, tāpēc katrs rezultāts izceļas.",
-      "Tiek izcelts arī aktīvās šūnas kolonnas burts un rindas numurs."
+      "Tiek izcelts arī aktīvās šūnas kolonnas burts un rindas numurs.",
+      "Plānas, vidējas vai biezas līnijas, labi redzamas jebkurā ekrānā.",
+      "Viss ārpus rindas un kolonnas kļūst tumšs.",
+      "Viegls aizpildījums un malu līnijas kopā."
     ],
     "inst_h": "Instalēts divās minūtēs.",
     "steps": [

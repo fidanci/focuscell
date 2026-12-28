@@ -11,14 +11,14 @@
     "SameAsRow": "Samma som rad",
     "OpacityLabel": "Opacitet",
     "ModeLabel": "Visa",
-    "ShortcutLabel": "Kortkommando (Ctrl+Skift+Q)",
-    "ShortcutTip": "När det är på slår Ctrl+Skift+Q på eller av markeringen. Låt det vara av om ett annat kommando använder de här tangenterna.",
+    "ShortcutLabel": "Kortkommando",
+    "ShortcutTip": "Välj tangenterna som slår på och av markeringen. Medan en är vald byter Ctrl+Skift+M det som visas och Ctrl+Skift+C färgen.",
     "AutoUpdateLabel": "Uppdatera automatiskt",
     "AutoUpdateTip": "När det är på söker FocusCell efter en ny version på GitHub en gång om dagen. En version med giltig signatur laddas ned och börjar gälla nästa gång Excel startas.",
     "UpdatePending": "v{0} är installerad och börjar gälla nästa gång Excel startas.",
     "VersionLine": "Installerad version: v{0}",
     "ResetLabel": "Återställ",
-    "ResetTip": "Återställer standardfärg, opacitet och visning.",
+    "ResetTip": "Återställer alla utseendeinställningar till standard. Blad och arbetsböcker som du har stängt av förblir avstängda.",
     "ModeBoth": "Rad och kolumn",
     "ModeRow": "Endast rad",
     "ModeColumn": "Endast kolumn",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Visar markeringen bara medan Sök och ersätt är öppet.",
     "HeadingsLabel": "Markera rubriker",
     "HeadingsTip": "Markerar även den aktiva cellens kolumnbokstav och radnummer i rubrikerna.",
+    "StyleFillLines": "Fyllning och linjer",
+    "StyleDim": "Dämpa resten",
+    "ThicknessLabel": "Tjocklek",
+    "HighVisibilityLabel": "Hög synlighet",
+    "HighVisibilityTip": "Det mest synliga utseendet med ett klick: stark täckning, tjock cellkantlinje och markerade rubriker.",
+    "SheetColorLabel": "Färg för det här bladet...",
+    "SheetColorTip": "Välj en färg som bara används på det här bladet. Sparas på den här datorn, inte i arbetsboken.",
+    "ClearSheetColorLabel": "Ta bort bladfärg",
+    "FlashLabel": "Blinka vid hopp",
+    "FlashTip": "När den aktiva cellen hoppar långt (Ctrl+pil, Gå till, Sök) visar en kort ring var den hamnade.",
+    "EditingLabel": "Dölj vid redigering",
+    "EditingTip": "Döljer markeringen medan du skriver i en cell.",
+    "DataOnlyLabel": "Bara inom data",
+    "DataOnlyTip": "Banden stannar vid kanterna av tabellen eller data runt den aktiva cellen.",
+    "Thickness": [
+      "Tunn",
+      "Mellan",
+      "Tjock"
+    ],
+    "Shortcut": [
+      "Av",
+      "Ctrl+Skift+Q",
+      "Ctrl+Skift+H",
+      "Ctrl+Skift+Y"
+    ],
     "Opacity": [
       "Lätt",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funktioner",
-    "feat_eyebrow": "Nytt i v1.1",
+    "feat_eyebrow": "Nytt i v1.1–1.2",
     "feat_h": "Gör det till ditt.",
     "feat_p": "Allt på fliken FocusCell, avstängt tills du slår på det, och lika snabbt.",
     "feat": [
@@ -174,7 +199,10 @@
       "Stäng av markeringen på ett blad eller i en hel arbetsbok. Sparade filer kommer ihåg det.",
       "Markera ett område så markeras alla dess rader och kolumner.",
       "Markeringen visas bara medan Sök och ersätt är öppet, så varje träff sticker ut.",
-      "Även den aktiva cellens kolumnbokstav och radnummer markeras."
+      "Även den aktiva cellens kolumnbokstav och radnummer markeras.",
+      "Tunna, mellantjocka eller tjocka linjer som syns bra på alla skärmar.",
+      "Allt utanför raden och kolumnen blir mörkt.",
+      "En lätt fyllning och kantlinjer tillsammans."
     ],
     "inst_h": "Installerat på två minuter.",
     "steps": [

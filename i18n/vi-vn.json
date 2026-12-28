@@ -11,14 +11,14 @@
     "SameAsRow": "Giống hàng",
     "OpacityLabel": "Độ mờ đục",
     "ModeLabel": "Hiển thị",
-    "ShortcutLabel": "Phím tắt (Ctrl+Shift+Q)",
-    "ShortcutTip": "Khi bật, Ctrl+Shift+Q sẽ bật hoặc tắt tô sáng. Hãy để tắt nếu một lệnh khác dùng các phím này.",
+    "ShortcutLabel": "Phím tắt",
+    "ShortcutTip": "Chọn phím bật và tắt tô sáng. Khi đã chọn một phím, Ctrl+Shift+M đổi nội dung được hiển thị và Ctrl+Shift+C đổi màu.",
     "AutoUpdateLabel": "Tự động cập nhật",
     "AutoUpdateTip": "Khi bật, kiểm tra phiên bản mới trên GitHub mỗi ngày một lần. Phiên bản có chữ ký hợp lệ sẽ được tải xuống và có hiệu lực vào lần khởi động Excel tiếp theo.",
     "UpdatePending": "Đã cài đặt v{0}, phiên bản này có hiệu lực vào lần khởi động Excel tiếp theo.",
     "VersionLine": "Phiên bản đã cài đặt: v{0}",
     "ResetLabel": "Đặt lại",
-    "ResetTip": "Khôi phục màu, độ mờ đục và cách hiển thị mặc định.",
+    "ResetTip": "Đưa mọi thiết đặt giao diện về mặc định. Các trang tính và sổ làm việc bạn đã tắt vẫn tắt.",
     "ModeBoth": "Hàng và cột",
     "ModeRow": "Chỉ hàng",
     "ModeColumn": "Chỉ cột",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Chỉ hiện tô sáng khi Tìm và Thay thế đang mở.",
     "HeadingsLabel": "Tô sáng đầu đề",
     "HeadingsTip": "Cũng tô sáng chữ cái cột và số hàng của ô hiện hoạt trong đầu đề.",
+    "StyleFillLines": "Tô và đường kẻ",
+    "StyleDim": "Làm tối phần còn lại",
+    "ThicknessLabel": "Độ dày",
+    "HighVisibilityLabel": "Dễ thấy nhất",
+    "HighVisibilityTip": "Giao diện dễ thấy nhất chỉ với một lần bấm: độ mờ đục cao, viền ô dày và tiêu đề được tô sáng.",
+    "SheetColorLabel": "Màu cho trang tính này...",
+    "SheetColorTip": "Chọn màu chỉ dùng trên trang tính này. Được lưu trên máy tính này, không lưu trong sổ làm việc.",
+    "ClearSheetColorLabel": "Loại bỏ màu trang tính",
+    "FlashLabel": "Nhấp nháy khi nhảy",
+    "FlashTip": "Khi ô hiện hoạt nhảy xa (Ctrl+mũi tên, Đi Tới, Tìm), một vòng tròn ngắn cho biết ô dừng ở đâu.",
+    "EditingLabel": "Ẩn khi chỉnh sửa",
+    "EditingTip": "Ẩn phần tô sáng khi bạn đang nhập vào ô.",
+    "DataOnlyLabel": "Chỉ trong vùng dữ liệu",
+    "DataOnlyTip": "Các dải dừng ở mép bảng hoặc dữ liệu quanh ô hiện hoạt.",
+    "Thickness": [
+      "Mỏng",
+      "Trung bình",
+      "Dày"
+    ],
+    "Shortcut": [
+      "Tắt",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Nhạt",
       "Bình thường (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Tính năng",
-    "feat_eyebrow": "Mới trong v1.1",
+    "feat_eyebrow": "Mới trong v1.1–1.2",
     "feat_h": "Theo cách của bạn.",
     "feat_p": "Tất cả nằm trên tab FocusCell, tắt cho đến khi bạn bật, và vẫn nhanh như vậy.",
     "feat": [
@@ -174,7 +199,10 @@
       "Tắt tô sáng trên một trang tính hoặc cả sổ làm việc. Tệp đã lưu sẽ nhớ thiết lập này.",
       "Chọn một phạm vi và mọi hàng, cột trong đó đều được tô sáng.",
       "Tô sáng chỉ xuất hiện khi Tìm và Thay thế đang mở, nên mỗi kết quả đều nổi bật.",
-      "Chữ cái cột và số hàng của ô hiện hoạt cũng được tô sáng."
+      "Chữ cái cột và số hàng của ô hiện hoạt cũng được tô sáng.",
+      "Đường mảnh, vừa hoặc đậm, dễ thấy trên mọi màn hình.",
+      "Mọi thứ bên ngoài hàng và cột đều tối đi.",
+      "Tô màu nhạt và đường viền cùng lúc."
     ],
     "inst_h": "Cài đặt trong hai phút.",
     "steps": [

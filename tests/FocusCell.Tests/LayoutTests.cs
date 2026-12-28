@@ -228,6 +228,60 @@ namespace FocusCell.Tests
         }
 
         [TestMethod]
+        public void Headings_DataOnly_ReachTheCellsAreaNotTheBand()
+        {
+            // The bands stop at the data (columns from x=154, rows from y=309), the headings do not.
+            var data = new RECT(154, 309, 2560, 1378);
+            var b = Layout.Place(Layout.Split(data, 282, 346, true, 489, 509, true), false, 0, Area);
+            b = Layout.Headings(b, Client, false);
+            AreEqual(new RECT(154, 489, 282, 509), b.Left);
+            AreEqual(new RECT(282, 249, 346, 269), b.ColumnHeading);
+            AreEqual(new RECT(0, 489, 26, 509), b.RowHeading);
+        }
+
+        [TestMethod]
+        public void Dim_BothShown_FourCornersOutsideTheCross()
+        {
+            var b = Layout.Place(Layout.Split(Area, 282, 346, true, 489, 509, true), false, 0, Area);
+            RECT[] parts = Layout.Dim(b.Area, b.Row, b.Column);
+            AreEqual(new RECT(26, 269, 282, 489), parts[0]);
+            AreEqual(new RECT(346, 269, 2560, 489), parts[1]);
+            AreEqual(new RECT(26, 509, 282, 1378), parts[2]);
+            AreEqual(new RECT(346, 509, 2560, 1378), parts[3]);
+        }
+
+        [TestMethod]
+        public void Dim_RowOnly_AboveAndBelow()
+        {
+            var b = Layout.Place(Layout.Split(Area, 282, 346, true, 489, 509, true), false, 0, Area);
+            RECT[] parts = Layout.Dim(b.Area, b.Row, default);
+            AreEqual(new RECT(26, 269, 2560, 489), parts[0]);
+            AreEqual(new RECT(26, 509, 2560, 1378), parts[1]);
+            Assert.IsTrue(parts[2].IsEmpty && parts[3].IsEmpty);
+        }
+
+        [TestMethod]
+        public void Dim_CellInTheFirstColumn_NoEmptyCorners()
+        {
+            var b = Layout.Place(Layout.Split(Area, 26, 90, true, 489, 509, true), false, 0, Area);
+            RECT[] parts = Layout.Dim(b.Area, b.Row, b.Column);
+            Assert.IsTrue(parts[0].IsEmpty && parts[2].IsEmpty, "nothing left of the first column");
+            AreEqual(new RECT(90, 269, 2560, 489), parts[1]);
+        }
+
+        [TestMethod]
+        public void Dim_NothingOnScreen_NothingDimmed()
+        {
+            foreach (var r in Layout.Dim(Area, default, default)) Assert.IsTrue(r.IsEmpty);
+        }
+
+        [TestMethod]
+        public void Inflate_GrowsEverySide()
+        {
+            AreEqual(new RECT(272, 479, 356, 519), Layout.Inflate(new RECT(282, 489, 346, 509), 10));
+        }
+
+        [TestMethod]
         public void Headings_ColumnScrolledAway_OnlyRowNumber()
         {
             var b = Layout.Place(Layout.Split(Area, 0, 0, false, 489, 509, true), false, 0, Area);

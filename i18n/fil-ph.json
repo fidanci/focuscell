@@ -11,14 +11,14 @@
     "SameAsRow": "Kapareho ng row",
     "OpacityLabel": "Opacity",
     "ModeLabel": "Ipakita",
-    "ShortcutLabel": "Shortcut (Ctrl+Shift+Q)",
-    "ShortcutTip": "Kapag naka-on, ino-on o ino-off ng Ctrl+Shift+Q ang highlight. Iwanang naka-off kung may ibang command na gumagamit ng mga key na ito.",
+    "ShortcutLabel": "Shortcut",
+    "ShortcutTip": "Piliin ang mga key na nag-o-on at nag-o-off ng highlight. Habang may napili, binabago ng Ctrl+Shift+M ang ipinapakita at ng Ctrl+Shift+C ang kulay.",
     "AutoUpdateLabel": "Awtomatikong i-update",
     "AutoUpdateTip": "Kapag naka-on, tumitingin ito sa GitHub ng bagong bersyon isang beses bawat araw. Dina-download ang bersyong may wastong lagda at gagana ito sa susunod na pagbukas ng Excel.",
     "UpdatePending": "Naka-install na ang v{0} at gagana ito sa susunod na pagbukas ng Excel.",
     "VersionLine": "Naka-install na bersyon: v{0}",
     "ResetLabel": "I-reset",
-    "ResetTip": "Ibinabalik ang default na kulay, opacity at pagpapakita.",
+    "ResetTip": "Ibinabalik sa default ang lahat ng setting ng hitsura. Nananatiling naka-off ang mga sheet at workbook na in-off mo.",
     "ModeBoth": "Row at column",
     "ModeRow": "Row lang",
     "ModeColumn": "Column lang",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Ipakita lang ang highlight habang nakabukas ang Hanapin at Palitan.",
     "HeadingsLabel": "I-highlight ang mga heading",
     "HeadingsTip": "Ini-highlight din ang titik ng column at numero ng row ng aktibong cell sa mga heading.",
+    "StyleFillLines": "Fill at mga linya",
+    "StyleDim": "Padilimin ang iba",
+    "ThicknessLabel": "Kapal",
+    "HighVisibilityLabel": "Mataas na visibility",
+    "HighVisibilityTip": "Ang pinakakita na hitsura sa isang click: malakas na opacity, makapal na border ng cell at naka-highlight na mga heading.",
+    "SheetColorLabel": "Kulay para sa sheet na ito...",
+    "SheetColorTip": "Pumili ng kulay na gagamitin lang sa sheet na ito. Naka-save sa computer na ito, hindi sa workbook.",
+    "ClearSheetColorLabel": "Alisin ang kulay ng sheet",
+    "FlashLabel": "Kumislap sa pagtalon",
+    "FlashTip": "Kapag lumayo ang talon ng aktibong cell (Ctrl+arrow, Go To, Find), may maikling singsing na nagpapakita kung saan ito napunta.",
+    "EditingLabel": "Itago habang nag-e-edit",
+    "EditingTip": "Itinatago ang highlight habang nagta-type ka sa cell.",
+    "DataOnlyLabel": "Sa loob lang ng data",
+    "DataOnlyTip": "Humihinto ang mga band sa gilid ng table o data sa paligid ng aktibong cell.",
+    "Thickness": [
+      "Manipis",
+      "Katamtaman",
+      "Makapal"
+    ],
+    "Shortcut": [
+      "Naka-off",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Mahina",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Mga feature",
-    "feat_eyebrow": "Bago sa v1.1",
+    "feat_eyebrow": "Bago sa v1.1–1.2",
     "feat_h": "Gawin mo itong iyo.",
     "feat_p": "Lahat nasa tab na FocusCell, nakapatay hanggang buksan mo, at kasimbilis pa rin.",
     "feat": [
@@ -174,7 +199,10 @@
       "Patayin ang highlight sa isang sheet o sa buong workbook. Natatandaan ito ng mga naka-save na file.",
       "Pumili ng range at mai-highlight ang lahat ng row at column nito.",
       "Lumalabas lang ang highlight habang nakabukas ang Hanapin at Palitan, kaya litaw ang bawat resulta.",
-      "Nai-highlight din ang titik ng column at numero ng row ng aktibong cell."
+      "Nai-highlight din ang titik ng column at numero ng row ng aktibong cell.",
+      "Manipis, katamtaman o makapal na linya, madaling makita sa anumang screen.",
+      "Dumidilim ang lahat ng nasa labas ng row at column.",
+      "Magaang fill at mga linya sa gilid nang sabay."
     ],
     "inst_h": "Naka-install sa loob ng dalawang minuto.",
     "steps": [

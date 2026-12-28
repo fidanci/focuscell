@@ -11,14 +11,14 @@
     "SameAsRow": "Igual que la fila",
     "OpacityLabel": "Opacidad",
     "ModeLabel": "Mostrar",
-    "ShortcutLabel": "Método abreviado (Ctrl+Mayús+Q)",
-    "ShortcutTip": "Si está activado, Ctrl+Mayús+Q activa o desactiva el resaltado. Déjalo desactivado si otro comando usa estas teclas.",
+    "ShortcutLabel": "Método abreviado",
+    "ShortcutTip": "Elige las teclas que activan y desactivan el resaltado. Mientras haya una elegida, Ctrl+Mayús+M cambia lo que se muestra y Ctrl+Mayús+C el color.",
     "AutoUpdateLabel": "Actualizar automáticamente",
     "AutoUpdateTip": "Si está activado, busca una versión nueva en GitHub una vez al día. Una versión con firma válida se descarga y se aplica la próxima vez que se inicie Excel.",
     "UpdatePending": "La v{0} está instalada y se aplicará la próxima vez que se inicie Excel.",
     "VersionLine": "Versión instalada: v{0}",
     "ResetLabel": "Restablecer",
-    "ResetTip": "Restaura el color, la opacidad y la visualización predeterminados.",
+    "ResetTip": "Regresa todos los ajustes de aspecto a sus valores predeterminados. Las hojas y libros que desactivaste siguen desactivados.",
     "ModeBoth": "Fila y columna",
     "ModeRow": "Solo fila",
     "ModeColumn": "Solo columna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Muestra el resaltado solo mientras Buscar y reemplazar está abierto.",
     "HeadingsLabel": "Resaltar encabezados",
     "HeadingsTip": "También resalta la letra de columna y el número de fila de la celda activa en los encabezados.",
+    "StyleFillLines": "Relleno y líneas",
+    "StyleDim": "Oscurecer el resto",
+    "ThicknessLabel": "Grosor",
+    "HighVisibilityLabel": "Alta visibilidad",
+    "HighVisibilityTip": "El aspecto más visible con un clic: opacidad alta, borde de celda grueso y encabezados resaltados.",
+    "SheetColorLabel": "Color para esta hoja...",
+    "SheetColorTip": "Elige un color que solo se use en esta hoja. Se guarda en esta computadora, no en el libro.",
+    "ClearSheetColorLabel": "Quitar el color de la hoja",
+    "FlashLabel": "Destello al saltar",
+    "FlashTip": "Cuando la celda activa salta lejos (Ctrl+flecha, Ir a, Buscar), un anillo breve muestra dónde quedó.",
+    "EditingLabel": "Ocultar al editar",
+    "EditingTip": "Oculta el resaltado mientras escribes en una celda.",
+    "DataOnlyLabel": "Solo dentro de los datos",
+    "DataOnlyTip": "Las bandas se detienen en los bordes de la tabla o de los datos que rodean la celda activa.",
+    "Thickness": [
+      "Delgado",
+      "Medio",
+      "Grueso"
+    ],
+    "Shortcut": [
+      "Desactivado",
+      "Ctrl+Mayús+Q",
+      "Ctrl+Mayús+H",
+      "Ctrl+Mayús+Y"
+    ],
     "Opacity": [
       "Suave",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funciones",
-    "feat_eyebrow": "Novedades de la v1.1",
+    "feat_eyebrow": "Novedades de la v1.1–1.2",
     "feat_h": "Hazlo tuyo.",
     "feat_p": "Todo en la pestaña FocusCell, desactivado hasta que lo actives, e igual de rápido.",
     "feat": [
@@ -174,7 +199,10 @@
       "Desactiva el resaltado en una hoja o en todo un libro. Los archivos guardados lo recuerdan.",
       "Selecciona un rango y se resaltan todas sus filas y columnas.",
       "El resaltado solo aparece mientras Buscar y reemplazar está abierto, así cada coincidencia destaca.",
-      "También se resaltan la letra de columna y el número de fila de la celda activa."
+      "También se resaltan la letra de columna y el número de fila de la celda activa.",
+      "Líneas delgadas, medianas o gruesas, fáciles de ver en cualquier pantalla.",
+      "Todo lo que queda fuera de la fila y la columna se oscurece.",
+      "Un relleno suave y líneas de borde al mismo tiempo."
     ],
     "inst_h": "Se instala en dos minutos.",
     "steps": [

@@ -11,14 +11,14 @@
     "SameAsRow": "Sama kuin rivi",
     "OpacityLabel": "Peittävyys",
     "ModeLabel": "Näytä",
-    "ShortcutLabel": "Pikanäppäin (Ctrl+Vaihto+Q)",
-    "ShortcutTip": "Kun tämä on käytössä, Ctrl+Vaihto+Q ottaa korostuksen käyttöön tai poistaa sen käytöstä. Jätä tämä pois käytöstä, jos jokin muu komento käyttää näitä näppäimiä.",
+    "ShortcutLabel": "Pikanäppäin",
+    "ShortcutTip": "Valitse näppäimet, jotka ottavat korostuksen käyttöön ja poistavat sen. Kun jokin on valittuna, Ctrl+Vaihto+M vaihtaa näytettävää ja Ctrl+Vaihto+C väriä.",
     "AutoUpdateLabel": "Päivitä automaattisesti",
     "AutoUpdateTip": "Kun tämä on käytössä, GitHubista tarkistetaan kerran päivässä, onko uutta versiota. Kelvollisella allekirjoituksella varustettu versio ladataan, ja se tulee voimaan, kun Excel käynnistetään seuraavan kerran.",
     "UpdatePending": "v{0} on asennettu ja tulee voimaan, kun Excel käynnistetään seuraavan kerran.",
     "VersionLine": "Asennettu versio: v{0}",
     "ResetLabel": "Palauta",
-    "ResetTip": "Palauttaa oletusvärin, -peittävyyden ja -näkymän.",
+    "ResetTip": "Palauttaa kaikki ulkoasuasetukset oletuksiin. Poistamasi taulukot ja työkirjat pysyvät poissa käytöstä.",
     "ModeBoth": "Rivi ja sarake",
     "ModeRow": "Vain rivi",
     "ModeColumn": "Vain sarake",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Näyttää korostuksen vain, kun Etsi ja korvaa on auki.",
     "HeadingsLabel": "Korosta otsikot",
     "HeadingsTip": "Korostaa otsikoissa myös aktiivisen solun sarakekirjaimen ja rivinumeron.",
+    "StyleFillLines": "Täyttö ja viivat",
+    "StyleDim": "Himmennä muut",
+    "ThicknessLabel": "Paksuus",
+    "HighVisibilityLabel": "Hyvä näkyvyys",
+    "HighVisibilityTip": "Näkyvin ulkoasu yhdellä napsautuksella: vahva peittävyys, paksu solun reuna ja korostetut otsikot.",
+    "SheetColorLabel": "Väri tälle taulukolle...",
+    "SheetColorTip": "Valitse väri, jota käytetään vain tässä taulukossa. Tallennetaan tähän tietokoneeseen, ei työkirjaan.",
+    "ClearSheetColorLabel": "Poista taulukon väri",
+    "FlashLabel": "Välähdys hypyssä",
+    "FlashTip": "Kun aktiivinen solu hyppää kauas (Ctrl+nuoli, Siirry, Etsi), lyhyt rengas näyttää, mihin se päätyi.",
+    "EditingLabel": "Piilota muokattaessa",
+    "EditingTip": "Piilottaa korostuksen, kun kirjoitat soluun.",
+    "DataOnlyLabel": "Vain tietojen sisällä",
+    "DataOnlyTip": "Raidat päättyvät aktiivista solua ympäröivän taulukon tai tietojen reunoihin.",
+    "Thickness": [
+      "Ohut",
+      "Keskikokoinen",
+      "Paksu"
+    ],
+    "Shortcut": [
+      "Ei käytössä",
+      "Ctrl+Vaihto+Q",
+      "Ctrl+Vaihto+H",
+      "Ctrl+Vaihto+Y"
+    ],
     "Opacity": [
       "Kevyt",
       "Normaali (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Ominaisuudet",
-    "feat_eyebrow": "Uutta versiossa 1.1",
+    "feat_eyebrow": "Uutta versiossa 1.1–1.2",
     "feat_h": "Tee siitä omasi.",
     "feat_p": "Kaikki FocusCell-välilehdellä, pois päältä kunnes otat ne käyttöön, ja yhtä nopeita.",
     "feat": [
@@ -174,7 +199,10 @@
       "Poista korostus käytöstä yhdessä taulukossa tai koko työkirjassa. Tallennetut tiedostot muistavat sen.",
       "Valitse alue, niin kaikki sen rivit ja sarakkeet korostetaan.",
       "Korostus näkyy vain, kun Etsi ja korvaa on auki, joten jokainen osuma erottuu.",
-      "Myös aktiivisen solun sarakekirjain ja rivinumero korostetaan."
+      "Myös aktiivisen solun sarakekirjain ja rivinumero korostetaan.",
+      "Ohuet, keskipaksut tai paksut viivat, jotka näkyvät hyvin jokaisella näytöllä.",
+      "Kaikki rivin ja sarakkeen ulkopuolella tummuu.",
+      "Kevyt täyttö ja reunaviivat yhdessä."
     ],
     "inst_h": "Asennettu kahdessa minuutissa.",
     "steps": [

@@ -11,14 +11,14 @@
   "SameAsRow": "Sama seperti baris",
   "OpacityLabel": "Kelegapan",
   "ModeLabel": "Tunjukkan",
-  "ShortcutLabel": "Pintasan (Ctrl+Shift+Q)",
-  "ShortcutTip": "Apabila dihidupkan, Ctrl+Shift+Q menghidupkan atau mematikan serlahan. Biarkan dimatikan jika arahan lain menggunakan kekunci ini.",
+  "ShortcutLabel": "Pintasan",
+  "ShortcutTip": "Pilih kekunci yang menghidupkan dan mematikan serlahan. Semasa satu dipilih, Ctrl+Shift+M menukar apa yang ditunjukkan dan Ctrl+Shift+C menukar warna.",
   "AutoUpdateLabel": "Kemas kini secara automatik",
   "AutoUpdateTip": "Apabila dihidupkan, menyemak versi baharu di GitHub sekali sehari. Versi dengan tandatangan yang sah dimuat turun dan berkuat kuasa apabila Excel dimulakan seterusnya.",
   "UpdatePending": "v{0} telah dipasang dan berkuat kuasa apabila Excel dimulakan seterusnya.",
   "VersionLine": "Versi yang dipasang: v{0}",
   "ResetLabel": "Set Semula",
-  "ResetTip": "Memulihkan warna, kelegapan dan paparan lalai.",
+  "ResetTip": "Mengembalikan semua tetapan rupa kepada lalai. Helaian dan buku kerja yang anda matikan kekal mati.",
   "ModeBoth": "Baris dan lajur",
   "ModeRow": "Baris sahaja",
   "ModeColumn": "Lajur sahaja",
@@ -38,6 +38,31 @@
   "SearchOnlyTip": "Tunjukkan serlahan hanya semasa Cari dan Ganti dibuka.",
   "HeadingsLabel": "Serlahkan tajuk",
   "HeadingsTip": "Turut menyerlahkan huruf lajur dan nombor baris sel aktif dalam tajuk.",
+  "StyleFillLines": "Isian dan garisan",
+  "StyleDim": "Malapkan selebihnya",
+  "ThicknessLabel": "Ketebalan",
+  "HighVisibilityLabel": "Keterlihatan tinggi",
+  "HighVisibilityTip": "Rupa paling jelas dengan satu klik: kelegapan kuat, sempadan sel tebal dan pengepala yang diserlahkan.",
+  "SheetColorLabel": "Warna untuk helaian ini...",
+  "SheetColorTip": "Pilih warna yang digunakan pada helaian ini sahaja. Disimpan pada komputer ini, bukan dalam buku kerja.",
+  "ClearSheetColorLabel": "Alih keluar warna helaian",
+  "FlashLabel": "Kilat apabila melompat",
+  "FlashTip": "Apabila sel aktif melompat jauh (Ctrl+anak panah, Pergi ke, Cari), gelang ringkas menunjukkan tempat ia berhenti.",
+  "EditingLabel": "Sembunyikan semasa mengedit",
+  "EditingTip": "Menyembunyikan serlahan semasa anda menaip dalam sel.",
+  "DataOnlyLabel": "Hanya dalam data",
+  "DataOnlyTip": "Jalur berhenti di tepi jadual atau data di sekeliling sel aktif.",
+  "Thickness": [
+   "Nipis",
+   "Sederhana",
+   "Tebal"
+  ],
+  "Shortcut": [
+   "Mati",
+   "Ctrl+Shift+Q",
+   "Ctrl+Shift+H",
+   "Ctrl+Shift+Y"
+  ],
   "Opacity": [
    "Ringan",
    "Biasa (Excel)",
@@ -164,7 +189,7 @@
    ]
   ],
   "feat_nav": "Ciri",
-  "feat_eyebrow": "Baharu dalam v1.1",
+  "feat_eyebrow": "Baharu dalam v1.1–1.2",
   "feat_h": "Jadikan milik anda.",
   "feat_p": "Semuanya dalam tab FocusCell, mati sehingga anda menghidupkannya, dan tetap sepantas itu.",
   "feat": [
@@ -174,7 +199,10 @@
     "Matikan serlahan pada satu helaian atau dalam seluruh buku kerja. Fail yang disimpan mengingatinya.",
     "Pilih julat dan setiap baris dan lajur di dalamnya diserlahkan.",
     "Serlahan hanya muncul semasa Cari dan Ganti dibuka, jadi setiap hasil menonjol.",
-    "Huruf lajur dan nombor baris sel aktif turut diserlahkan."
+    "Huruf lajur dan nombor baris sel aktif turut diserlahkan.",
+    "Garisan nipis, sederhana atau tebal, mudah dilihat pada mana-mana skrin.",
+    "Semua yang berada di luar baris dan lajur menjadi gelap.",
+    "Isian lembut dan garisan tepi serentak."
   ],
   "inst_h": "Dipasang dalam dua minit.",
   "steps": [

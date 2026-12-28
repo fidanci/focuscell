@@ -112,6 +112,12 @@ namespace FocusCell
         public static extern bool IsWindowVisible(IntPtr hWnd);
 
         [DllImport("user32.dll")]
+        public static extern bool IsWindow(IntPtr hWnd);
+
+        [DllImport("user32.dll")]
+        public static extern int GetDlgItemInt(IntPtr dialog, int id, out bool translated, bool signed);
+
+        [DllImport("user32.dll")]
         public static extern bool IsWindowEnabled(IntPtr hWnd);
 
         public const uint GW_OWNER = 4;

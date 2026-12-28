@@ -11,14 +11,14 @@
     "SameAsRow": "Igual ca fila",
     "OpacityLabel": "Opacidade",
     "ModeLabel": "Mostrar",
-    "ShortcutLabel": "Atallo (Ctrl+Maiús+Q)",
-    "ShortcutTip": "Cando está activado, Ctrl+Maiús+Q activa ou desactiva o resaltado. Déixao desactivado se outro comando usa estas teclas.",
+    "ShortcutLabel": "Atallo",
+    "ShortcutTip": "Escolla as teclas que activan e desactivan o resaltado. Mentres haxa unha escollida, Ctrl+Maiús+M cambia o que se mostra e Ctrl+Maiús+C a cor.",
     "AutoUpdateLabel": "Actualizar automaticamente",
     "AutoUpdateTip": "Cando está activado, comproba unha vez ao día se hai unha versión nova en GitHub. Unha versión cunha sinatura válida descárgase e entra en vigor a próxima vez que se inicie Excel.",
     "UpdatePending": "A v{0} está instalada e entrará en vigor a próxima vez que se inicie Excel.",
     "VersionLine": "Versión instalada: v{0}",
     "ResetLabel": "Restablecer",
-    "ResetTip": "Restaura a cor, a opacidade e a visualización predefinidas.",
+    "ResetTip": "Devolve todos os axustes de aspecto aos predeterminados. As follas e libros que desactivou seguen desactivados.",
     "ModeBoth": "Fila e columna",
     "ModeRow": "Só fila",
     "ModeColumn": "Só columna",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Mostra o realce só mentres Buscar e substituír está aberto.",
     "HeadingsLabel": "Realzar encabezados",
     "HeadingsTip": "Tamén realza a letra de columna e o número de fila da cela activa nos encabezados.",
+    "StyleFillLines": "Recheo e liñas",
+    "StyleDim": "Escurecer o resto",
+    "ThicknessLabel": "Grosor",
+    "HighVisibilityLabel": "Alta visibilidade",
+    "HighVisibilityTip": "O aspecto máis visible cun clic: opacidade forte, bordo da cela groso e cabeceiras resaltadas.",
+    "SheetColorLabel": "Cor para esta folla...",
+    "SheetColorTip": "Escolla unha cor que se use só nesta folla. Gárdase neste computador, non no libro.",
+    "ClearSheetColorLabel": "Quitar a cor da folla",
+    "FlashLabel": "Destello ao saltar",
+    "FlashTip": "Cando a cela activa salta lonxe (Ctrl+frecha, Ir a, Buscar), un anel breve mostra onde quedou.",
+    "EditingLabel": "Ocultar mentres se edita",
+    "EditingTip": "Oculta o resaltado mentres escribe nunha cela.",
+    "DataOnlyLabel": "Só dentro dos datos",
+    "DataOnlyTip": "As bandas detéñense nos bordos da táboa ou dos datos arredor da cela activa.",
+    "Thickness": [
+      "Fino",
+      "Medio",
+      "Groso"
+    ],
+    "Shortcut": [
+      "Desactivado",
+      "Ctrl+Maiús+Q",
+      "Ctrl+Maiús+H",
+      "Ctrl+Maiús+Y"
+    ],
     "Opacity": [
       "Suave",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Funcións",
-    "feat_eyebrow": "Novidades da v1.1",
+    "feat_eyebrow": "Novidades da v1.1–1.2",
     "feat_h": "Faino teu.",
     "feat_p": "Todo na lapela FocusCell, desactivado ata que o actives, e igual de rápido.",
     "feat": [
@@ -174,7 +199,10 @@
       "Desactiva o realce nunha folla ou en todo un libro. Os ficheiros gardados lémbrano.",
       "Selecciona un intervalo e realzanse todas as súas filas e columnas.",
       "O realce só aparece mentres Buscar e substituír está aberto, así cada coincidencia destaca.",
-      "Tamén se realzan a letra de columna e o número de fila da cela activa."
+      "Tamén se realzan a letra de columna e o número de fila da cela activa.",
+      "Liñas finas, medianas ou grosas, doadas de ver en calquera pantalla.",
+      "Todo o que queda fóra da fila e da columna escurece.",
+      "Un recheo suave e liñas de bordo á vez."
     ],
     "inst_h": "Instalado en dous minutos.",
     "steps": [

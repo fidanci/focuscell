@@ -11,14 +11,14 @@
     "SameAsRow": "Same as row",
     "OpacityLabel": "Opacity",
     "ModeLabel": "Show",
-    "ShortcutLabel": "Shortcut (Ctrl+Shift+Q)",
-    "ShortcutTip": "When on, Ctrl+Shift+Q turns the highlight on or off. Leave it off if another command uses these keys.",
+    "ShortcutLabel": "Shortcut",
+    "ShortcutTip": "Choose the keys that turn the highlight on and off. While one is chosen, Ctrl+Shift+M changes what is shown and Ctrl+Shift+C the colour.",
     "AutoUpdateLabel": "Update automatically",
     "AutoUpdateTip": "When on, checks GitHub for a new version once a day. A version whose signature checks out is downloaded and takes effect the next time Excel starts.",
     "UpdatePending": "v{0} is installed and takes effect the next time Excel starts.",
     "VersionLine": "Installed version: v{0}",
     "ResetLabel": "Reset",
-    "ResetTip": "Restores the default colour, opacity and display.",
+    "ResetTip": "Returns every look setting to its default. Sheets and workbooks you turned off stay off.",
     "ModeBoth": "Row and column",
     "ModeRow": "Row only",
     "ModeColumn": "Column only",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Show the highlight only while Find and Replace is open.",
     "HeadingsLabel": "Highlight headings",
     "HeadingsTip": "Also highlights the active cell's column letter and row number in the headings.",
+    "StyleFillLines": "Fill and lines",
+    "StyleDim": "Dim the rest",
+    "ThicknessLabel": "Thickness",
+    "HighVisibilityLabel": "High Visibility",
+    "HighVisibilityTip": "The most visible look in one click: strong opacity, a thick cell border and highlighted headings.",
+    "SheetColorLabel": "Colour for This Sheet...",
+    "SheetColorTip": "Pick a colour used only on this sheet. Saved on this computer, not in the workbook.",
+    "ClearSheetColorLabel": "Remove Sheet Colour",
+    "FlashLabel": "Flash on jump",
+    "FlashTip": "When the active cell jumps far (Ctrl+arrow, Go To, Find), a short ring shows where it landed.",
+    "EditingLabel": "Hide while editing",
+    "EditingTip": "Hides the highlight while you type in a cell.",
+    "DataOnlyLabel": "Only within the data",
+    "DataOnlyTip": "The bands stop at the edges of the table or data around the active cell.",
+    "Thickness": [
+      "Thin",
+      "Medium",
+      "Thick"
+    ],
+    "Shortcut": [
+      "Off",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Light",
       "Normal (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Features",
-    "feat_eyebrow": "New in v1.1",
+    "feat_eyebrow": "New in v1.1–1.2",
     "feat_h": "Make it yours.",
     "feat_p": "All on the FocusCell tab, off until you turn them on, and just as fast.",
     "feat": [
@@ -174,7 +199,10 @@
       "Turn the highlight off on one sheet or in a whole workbook. Saved files remember it.",
       "Select a range and every row and column in it lights up.",
       "The highlight appears only while Find and Replace is open, so every match stands out.",
-      "The column letter and row number of the active cell light up too."
+      "The column letter and row number of the active cell light up too.",
+      "Thin, medium or thick lines, easy to see on any screen.",
+      "Everything outside the row and the column goes dark.",
+      "A light fill and edge lines together."
     ],
     "inst_h": "Installs in two minutes.",
     "steps": [

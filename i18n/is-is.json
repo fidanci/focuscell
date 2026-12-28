@@ -11,14 +11,14 @@
     "SameAsRow": "Eins og lína",
     "OpacityLabel": "Ógegnsæi",
     "ModeLabel": "Sýna",
-    "ShortcutLabel": "Flýtilykill (Ctrl+Shift+Q)",
-    "ShortcutTip": "Þegar kveikt er á þessu kveikir eða slekkur Ctrl+Shift+Q á áherslunni. Hafðu slökkt á þessu ef önnur skipun notar þessa lykla.",
+    "ShortcutLabel": "Flýtilykill",
+    "ShortcutTip": "Veldu takkana sem kveikja og slökkva á áherslunni. Á meðan einn er valinn skiptir Ctrl+Shift+M um það sem sést og Ctrl+Shift+C um lit.",
     "AutoUpdateLabel": "Uppfæra sjálfkrafa",
     "AutoUpdateTip": "Þegar kveikt er á þessu er leitað að nýrri útgáfu á GitHub einu sinni á dag. Útgáfa með gildri undirskrift er sótt og tekur gildi næst þegar Excel er ræst.",
     "UpdatePending": "Útgáfa v{0} er uppsett og tekur gildi næst þegar Excel er ræst.",
     "VersionLine": "Uppsett útgáfa: v{0}",
     "ResetLabel": "Endurstilla",
-    "ResetTip": "Endurheimtir sjálfgefinn lit, ógegnsæi og birtingu.",
+    "ResetTip": "Færir allar útlitsstillingar aftur í sjálfgefið. Síður og vinnubækur sem þú slökktir á haldast slökktar.",
     "ModeBoth": "Lína og dálkur",
     "ModeRow": "Aðeins lína",
     "ModeColumn": "Aðeins dálkur",
@@ -38,6 +38,31 @@
     "SearchOnlyTip": "Sýnir áhersluna aðeins á meðan Leita og skipta út er opið.",
     "HeadingsLabel": "Auðkenna fyrirsagnir",
     "HeadingsTip": "Auðkennir einnig dálkstaf og línunúmer virka hólfsins í fyrirsögnunum.",
+    "StyleFillLines": "Fylling og línur",
+    "StyleDim": "Deyfa restina",
+    "ThicknessLabel": "Þykkt",
+    "HighVisibilityLabel": "Mikill sýnileiki",
+    "HighVisibilityTip": "Sýnilegasta útlitið með einum smelli: sterk ógegnsæi, þykkur hólfsjaðar og áherslumerktar fyrirsagnir.",
+    "SheetColorLabel": "Litur fyrir þessa síðu...",
+    "SheetColorTip": "Veldu lit sem er aðeins notaður á þessari síðu. Vistað í þessari tölvu, ekki í vinnubókinni.",
+    "ClearSheetColorLabel": "Fjarlægja lit síðu",
+    "FlashLabel": "Blikk við stökk",
+    "FlashTip": "Þegar virka hólfið stekkur langt (Ctrl+ör, Fara í, Finna) sýnir stuttur hringur hvar það lenti.",
+    "EditingLabel": "Fela við breytingar",
+    "EditingTip": "Felur áhersluna á meðan þú skrifar í hólf.",
+    "DataOnlyLabel": "Aðeins innan gagnanna",
+    "DataOnlyTip": "Böndin stoppa við jaðra töflunnar eða gagnanna í kringum virka hólfið.",
+    "Thickness": [
+      "Mjó",
+      "Miðlungs",
+      "Þykk"
+    ],
+    "Shortcut": [
+      "Slökkt",
+      "Ctrl+Shift+Q",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+Y"
+    ],
     "Opacity": [
       "Létt",
       "Venjulegt (Excel)",
@@ -164,7 +189,7 @@
       ]
     ],
     "feat_nav": "Eiginleikar",
-    "feat_eyebrow": "Nýtt í v1.1",
+    "feat_eyebrow": "Nýtt í v1.1–1.2",
     "feat_h": "Gerðu það að þínu.",
     "feat_p": "Allt á flipanum FocusCell, slökkt þar til þú kveikir á því, og jafnhratt.",
     "feat": [
@@ -174,7 +199,10 @@
       "Slökktu á áherslunni á einni síðu eða í heilli vinnubók. Vistaðar skrár muna það.",
       "Veldu svið og allar línur og dálkar þess fá áherslu.",
       "Áherslan birtist aðeins á meðan Leita og skipta út er opið, svo hver niðurstaða stendur upp úr.",
-      "Dálkstafur og línunúmer virka hólfsins fá líka áherslu."
+      "Dálkstafur og línunúmer virka hólfsins fá líka áherslu.",
+      "Mjóar, miðlungs eða þykkar línur sem sjást vel á hvaða skjá sem er.",
+      "Allt utan línunnar og dálksins dökknar.",
+      "Létt fylling og jaðarlínur saman."
     ],
     "inst_h": "Uppsett á tveimur mínútum.",
     "steps": [

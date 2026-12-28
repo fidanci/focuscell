@@ -10,6 +10,7 @@ namespace FocusCell
         {
             Settings.Load();
             Exclusions.Load();
+            SheetColors.Load();
             Log.Write("AutoOpen " + Updater.CurrentVersion);
             Updater.Start();
             // Wait until Excel is ready for object-model calls before hooking events.
@@ -31,16 +32,38 @@ namespace FocusCell
             Ribbon.Invalidate();
         }
 
+        /// <summary>Shows the next of row and column, row only, column only (Ctrl+Shift+M).</summary>
+        [ExcelCommand(Name = "FocusCell.NextMode")]
+        public static void NextMode()
+        {
+            Settings.SetMode((HighlightMode)(((int)Settings.Mode + 1) % 3));
+            Settings.SetEnabled(true);
+            Controller.Instance?.ApplySettings();
+            Ribbon.Invalidate();
+        }
+
+        /// <summary>Moves the highlight to the next color of the palette (Ctrl+Shift+C).</summary>
+        [ExcelCommand(Name = "FocusCell.NextColor")]
+        public static void NextColor()
+        {
+            Settings.SetColor(Ribbon.NextColor(Settings.Color));
+            Settings.SetEnabled(true);
+            Controller.Instance?.ApplySettings();
+            Ribbon.Invalidate();
+        }
+
 #if DEBUG
         /// <summary>Dev builds only: brings the FocusCell tab to the front for UI checks.</summary>
         [ExcelCommand(Name = "FocusCell.Dev.ShowTab")]
         public static void ShowTab() => Ribbon.ActivateTab();
 
-        /// <summary>Dev builds only: re-reads the settings from the registry, for scripted demos.</summary>
+        /// <summary>Dev builds only: re-reads the settings from the registry, for scripted demos and tests.</summary>
         [ExcelCommand(Name = "FocusCell.Dev.Reload")]
         public static void Reload()
         {
             Settings.Load();
+            Exclusions.Load();
+            SheetColors.Load();
             Controller.Instance?.ApplySettings();
             Ribbon.Invalidate();
         }
