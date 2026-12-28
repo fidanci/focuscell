@@ -172,7 +172,8 @@ Mac için Excel, Excel'in web sürümü ve WPS Office desteklenmez.
 |---|---|
 | Microsoft 365, 64 bit | Test edildi |
 | Microsoft 365, 32 bit | Dosyası hazır, henüz test edilmedi |
-| Excel 2007–2021 ve 2024 | Bu sürümler için yazıldı, henüz test edilmedi |
+| Office LTSC 2024 (Excel 2408), 64 bit | Test edildi |
+| Excel 2007–2021 | Bu sürümler için yazıldı, henüz test edilmedi |
 
 FocusCell'i başka bir sürümde denediyseniz sonucu [Issues](https://github.com/fidanci/focuscell/issues) sayfasında paylaşın; tabloya eklenecektir.
 
@@ -357,7 +358,8 @@ Microsoft Excel for Windows 2007 and later, 32-bit and 64-bit. Mac, Excel for th
 |---|---|
 | Microsoft 365, 64-bit | Tested |
 | Microsoft 365, 32-bit | Builds, not tested yet |
-| Excel 2007–2021, 2024 | Written to support them, not tested yet |
+| Office LTSC 2024 (Excel 2408), 64-bit | Tested |
+| Excel 2007–2021 | Written to support them, not tested yet |
 
 If you have tried it on another version, please share the result on the [Issues](https://github.com/fidanci/focuscell/issues) page so the table can be updated.
 
