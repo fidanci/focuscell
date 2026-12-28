@@ -1,16 +1,34 @@
 # FocusCell
 
-> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. The interface follows Excel's display language (105 languages, every full and partial Excel language).
+> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. The interface follows Excel's display language (105 languages, every full and partial Excel language). Latest version: 1.2.0.
 
 Key facts:
 
 - The highlight is drawn as a separate overlay window, so the workbook is never changed: no formatting, conditional formatting, names or VBA, and Undo history is kept.
-- Measured on Excel 365 (64-bit), the highlight follows a new selection in about 12 ms (median), versus about 35 ms for Excel's built-in Focus Cell feature.
-- It has its own ribbon tab (on/off, color, opacity, row/column/both) and an optional Ctrl+Shift+Q shortcut, off by default.
-- It updates itself from GitHub Releases, and only installs files whose RSA signature checks out.
+- No formulas, no macros and no F9: unlike the common conditional formatting trick with CELL("row") and CELL("col"), which only updates when the sheet recalculates, the highlight follows every selection at once and works in .xlsx files.
+- Measured on Excel 365 (64-bit), the highlight follows a new selection in about 12 ms (median), versus about 35 ms for Excel's built-in Focus Cell feature. Excel's Focus Cell is only in Microsoft 365; FocusCell also works in Excel 2007, 2010, 2013, 2016, 2019, 2021 and Office LTSC 2024.
 - It is a free alternative to Kutools for Excel's Reading Layout, LocalizeXL and ZenCel.
 - Not supported: Excel for Mac, Excel for the web, WPS Office.
 - Install: download FocusCell64.xll (64-bit Office) or FocusCell32.xll (32-bit Office), move it to a permanent folder, unblock it in file Properties, then add it in Excel via File > Options > Add-ins > Excel Add-ins > Go > Browse. No administrator rights are needed.
+
+Options on its own "FocusCell" ribbon tab:
+
+- Highlight on or off, always or only while Find and Replace is open.
+- Color (any color, with a live preview), a separate column color, and a color for each sheet.
+- Opacity: Light, Normal (Excel), Strong, Very strong.
+- Show the row and column, the row only, or the column only.
+- Style: Fill, Lines, Fill and lines, or Dim the rest (everything outside the row and column goes dark).
+- Line and border thickness: Thin, Medium, Thick.
+- High Visibility: the most visible look in one click.
+- Off on this sheet, or off in this workbook (remembered in saved files).
+- Whole selection: highlights every row and column of a multi-cell selection.
+- Highlight headings (column letter and row number), and a colored border around the active cell.
+- Flash on jump: a short ring where the active cell lands after Ctrl+arrow, Go To or Find.
+- Hide while editing a cell, and Only within the data (the bands stop at the edges of the table).
+- Keyboard shortcut to toggle it (Ctrl+Shift+Q, Ctrl+Shift+H or Ctrl+Shift+Y; off by default), plus Ctrl+Shift+M to switch between row and column, row only and column only.
+- Reset to defaults, and automatic updates.
+
+Automatic updates: it checks GitHub Releases at most once a day and only installs files whose RSA signature checks out. It never goes back to an older version, and nothing about the user is sent.
 
 ## Links
 

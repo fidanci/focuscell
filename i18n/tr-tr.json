@@ -134,7 +134,9 @@
     "faq_hint": "Cevabı okumak için bir satıra tıklayın.",
     "faq": [
       ["Excel'de aktif hücrenin satırı ve sütunu nasıl vurgulanır?", "FocusCell'i yukarıdaki gibi kurun. Seçili hücrenin satırını ve sütununu bütün dosyalarda, dosyayı değiştirmeden vurgular. Excel 365'te Görünüm sekmesinde Odak Hücresi özelliği de vardır; FocusCell ondan hızlıdır ve Excel 2007–2021'de de çalışır."],
+      ["Satır ve sütunu koşullu biçimlendirme ya da VBA olmadan vurgulayabilir miyim?", "Evet. HÜCRE() formülüyle yapılan yöntem yalnızca sayfa yeniden hesaplanınca güncellenir; bunu düzelten makro da Geri Al geçmişini siler. FocusCell ikisine de ihtiyaç duymaz: her seçimi anında takip eder."],
       ["Ücretsiz mi?", "Evet. FocusCell, MIT lisansıyla ücretsiz ve açık kaynaklıdır."],
+      ["Kutools Okuma Düzeni'nin ücretsiz bir alternatifi var mı?", "Evet. FocusCell; Kutools for Excel'in Reading Layout özelliğine, LocalizeXL'e ve ZenCel'e ücretsiz, açık kaynaklı bir alternatiftir."],
       ["Dosyamı değiştirir mi?", "Hayır. Dosyaya hiçbir şey yazılmaz: biçimlendirme, koşullu biçimlendirme, ad ya da makro eklenmez. Geri Al geçmişi korunur."],
       ["Vurguyu özelleştirebilir miyim?", "Evet. FocusCell sekmesinden satıra ve sütuna ayrı renk verebilir, dolgu yerine ince çizgiler seçebilir, etkin hücreye çerçeve ekleyebilir ve başlıkları vurgulayabilirsiniz. Vurguyu tek bir sayfada ya da dosyada kapatabilir veya yalnızca Bul ve Değiştir açıkken gösterebilirsiniz."],
       ["Hangi Excel sürümlerinde çalışır?", "Windows için Excel 2007 ve sonrası, Microsoft 365 dahil, 32 ve 64 bit. Mac için Excel, web için Excel ve WPS Office desteklenmez."],

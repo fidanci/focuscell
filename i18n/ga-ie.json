@@ -239,8 +239,16 @@
         "Suiteáil FocusCell mar a thaispeántar thuas. Aibhsíonn sé ró agus colún na cille roghnaithe i ngach leabhar oibre gan an comhad a athrú. Tá gné ionsuite ag Excel 365 ar an táb Amharc freisin; tá FocusCell níos tapúla agus oibríonn sé in Excel 2007–2021 freisin."
       ],
       [
+        "An féidir liom an tsraith agus an colún a aibhsiú gan formáidiú coinníollach ná VBA?",
+        "Is féidir. Ní nuashonraítear an cleas foirmle le CELL() ach nuair a athríomhtar an bhileog, agus glanann an macra a réitíonn é seo stair Cealaigh. Níl ceachtar acu ag teastáil ó FocusCell: leanann sé gach roghnú láithreach."
+      ],
+      [
         "An bhfuil sé saor in aisce?",
         "Tá. Tá FocusCell saor in aisce agus foinse oscailte faoi cheadúnas MIT."
+      ],
+      [
+        "An bhfuil rogha eile saor in aisce ar leagan amach léitheoireachta Kutools?",
+        "Tá. Is rogha eile saor in aisce, foinse oscailte é FocusCell ar Reading Layout Kutools for Excel, ar LocalizeXL agus ar ZenCel."
       ],
       [
         "An athraíonn sé mo leabhar oibre?",

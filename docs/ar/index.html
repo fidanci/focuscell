@@ -272,10 +272,26 @@
     },
     {
      "@type": "Question",
+     "name": "هل يمكنني تمييز الصف والعمود دون تنسيق شرطي أو VBA؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "نعم. حيلة الصيغة CELL() لا تتحدث إلا عند إعادة حساب الورقة، والماكرو الذي يعالج ذلك يمسح سجل التراجع. لا يحتاج FocusCell إلى أي منهما: فهو يتبع كل تحديد فورًا."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "هل هو مجاني؟",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "نعم. FocusCell مجاني ومفتوح المصدر بموجب ترخيص MIT."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "هل يوجد بديل مجاني لتخطيط القراءة في Kutools؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "نعم. FocusCell بديل مجاني ومفتوح المصدر لميزة Reading Layout في Kutools for Excel ولـ LocalizeXL وZenCel."
      }
     },
     {
@@ -405,7 +421,7 @@
   <div class="fq">
     <div class="fq-bar"><span class="ref" id="fq-ref">B2</span><i>fx</i><span class="val" id="fq-val"></span></div>
     <div class="fq-head" aria-hidden="true"><span></span><span>A · السؤال</span><span class="b">B · الإجابة</span></div>
-    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">كيف أميّز الصف والعمود النشطين في Excel؟</h3><p class="fq-a">ثبّت FocusCell كما هو موضح أعلاه. يميّز صف الخلية المحددة وعمودها في كل المصنفات دون تغيير الملف. يتضمن Excel 365 أيضاً ميزة مضمّنة في علامة التبويب «عرض»؛ لكن FocusCell أسرع ويعمل كذلك في Excel 2007–2021.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">هل هو مجاني؟</h3><p class="fq-a">نعم. FocusCell مجاني ومفتوح المصدر بموجب ترخيص MIT.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">هل يغيّر المصنف؟</h3><p class="fq-a">لا. لا يُكتب أي شيء في الملف: لا تنسيق ولا تنسيق شرطي ولا أسماء ولا VBA. ويُحفظ سجل التراجع.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">هل يمكنني تخصيص التمييز؟</h3><p class="fq-a">نعم. من علامة التبويب FocusCell يمكنك إعطاء الصف والعمود لونين مختلفين، واستخدام خطوط رفيعة بدل التعبئة، وإضافة حد حول الخلية النشطة وتمييز العناوين. ويمكنك أيضًا إيقاف التمييز في ورقة واحدة أو في ملف واحد، أو إظهاره فقط أثناء فتح البحث والاستبدال.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">ما إصدارات Excel المدعومة؟</h3><p class="fq-a">Excel لـ Windows 2007 والإصدارات الأحدث، بما فيها Microsoft 365، بإصدارَي 32 و64 بت. لا يدعم Excel لـ Mac وExcel للويب وWPS Office.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">هل التحديث التلقائي آمن؟</h3><p class="fq-a">يُوقَّع كل إصدار بمفتاح محفوظ على حاسوب المطوّر فقط. لا يُثبَّت أبداً ملف لا يطابق توقيعه، ولا تعود الوظيفة الإضافية إلى إصدار أقدم. يُطلب من GitHub رقم أحدث إصدار فقط، ولا يُرسل أي شيء عنك.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">كيف أزيل تثبيته؟</h3><p class="fq-a">ملف ← خيارات ← الوظائف الإضافية ← وظائف Excel الإضافية ← انتقال، ثم ألغِ تحديد FocusCell واحذف الملف.</p></div>
+    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">كيف أميّز الصف والعمود النشطين في Excel؟</h3><p class="fq-a">ثبّت FocusCell كما هو موضح أعلاه. يميّز صف الخلية المحددة وعمودها في كل المصنفات دون تغيير الملف. يتضمن Excel 365 أيضاً ميزة مضمّنة في علامة التبويب «عرض»؛ لكن FocusCell أسرع ويعمل كذلك في Excel 2007–2021.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">هل يمكنني تمييز الصف والعمود دون تنسيق شرطي أو VBA؟</h3><p class="fq-a">نعم. حيلة الصيغة CELL() لا تتحدث إلا عند إعادة حساب الورقة، والماكرو الذي يعالج ذلك يمسح سجل التراجع. لا يحتاج FocusCell إلى أي منهما: فهو يتبع كل تحديد فورًا.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">هل هو مجاني؟</h3><p class="fq-a">نعم. FocusCell مجاني ومفتوح المصدر بموجب ترخيص MIT.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">هل يوجد بديل مجاني لتخطيط القراءة في Kutools؟</h3><p class="fq-a">نعم. FocusCell بديل مجاني ومفتوح المصدر لميزة Reading Layout في Kutools for Excel ولـ LocalizeXL وZenCel.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">هل يغيّر المصنف؟</h3><p class="fq-a">لا. لا يُكتب أي شيء في الملف: لا تنسيق ولا تنسيق شرطي ولا أسماء ولا VBA. ويُحفظ سجل التراجع.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">هل يمكنني تخصيص التمييز؟</h3><p class="fq-a">نعم. من علامة التبويب FocusCell يمكنك إعطاء الصف والعمود لونين مختلفين، واستخدام خطوط رفيعة بدل التعبئة، وإضافة حد حول الخلية النشطة وتمييز العناوين. ويمكنك أيضًا إيقاف التمييز في ورقة واحدة أو في ملف واحد، أو إظهاره فقط أثناء فتح البحث والاستبدال.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">ما إصدارات Excel المدعومة؟</h3><p class="fq-a">Excel لـ Windows 2007 والإصدارات الأحدث، بما فيها Microsoft 365، بإصدارَي 32 و64 بت. لا يدعم Excel لـ Mac وExcel للويب وWPS Office.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">9</span><h3 class="fq-q">هل التحديث التلقائي آمن؟</h3><p class="fq-a">يُوقَّع كل إصدار بمفتاح محفوظ على حاسوب المطوّر فقط. لا يُثبَّت أبداً ملف لا يطابق توقيعه، ولا تعود الوظيفة الإضافية إلى إصدار أقدم. يُطلب من GitHub رقم أحدث إصدار فقط، ولا يُرسل أي شيء عنك.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">10</span><h3 class="fq-q">كيف أزيل تثبيته؟</h3><p class="fq-a">ملف ← خيارات ← الوظائف الإضافية ← وظائف Excel الإضافية ← انتقال، ثم ألغِ تحديد FocusCell واحذف الملف.</p></div>
   </div>
   <p class="hint">انقر فوق صف لقراءة الإجابة.</p>
 </section>

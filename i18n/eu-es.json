@@ -239,8 +239,16 @@
         "Instalatu FocusCell goian adierazi bezala. Hautatutako gelaxkaren errenkada eta zutabea nabarmentzen ditu liburu guztietan, fitxategia aldatu gabe. Excel 365-ek funtzio integratu bat ere badu Ikusi fitxan; FocusCell azkarragoa da eta Excel 2007–2021-en ere badabil."
       ],
       [
+        "Errenkada eta zutabea nabarmendu ditzaket baldintzapeko formaturik edo VBArik gabe?",
+        "Bai. CELL() formularen trikimailua orria berriro kalkulatzen denean bakarrik eguneratzen da, eta hori konpontzen duen makroak Desegin historia ezabatzen du. FocusCell-ek ez du bat ere behar: hautapen bakoitza berehala jarraitzen du."
+      ],
+      [
         "Doakoa da?",
         "Bai. FocusCell doakoa eta kode irekikoa da, MIT lizentziarekin."
+      ],
+      [
+        "Ba al dago Kutools-en irakurketa-diseinuaren doako alternatibarik?",
+        "Bai. FocusCell Kutools for Excel-en Reading Layout, LocalizeXL eta ZenCel-en doako eta kode irekiko alternatiba da."
       ],
       [
         "Nire liburua aldatzen du?",

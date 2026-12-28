@@ -239,8 +239,16 @@
         "Instale o FocusCell como mostrado acima. Realça a linha e a coluna da célula selecionada em todos os livros, sem alterar o ficheiro. O Excel 365 também tem uma funcionalidade nativa no separador Ver; o FocusCell é mais rápido e também funciona no Excel 2007–2021."
       ],
       [
+        "Posso realçar a linha e a coluna sem formatação condicional nem VBA?",
+        "Sim. O truque com a fórmula CÉL() só é atualizado quando a folha é recalculada, e a macro que resolve isto apaga o histórico de Anular. O FocusCell não precisa de nenhum dos dois: acompanha cada seleção de imediato."
+      ],
+      [
         "É gratuito?",
         "Sim. O FocusCell é gratuito e de código aberto, sob a licença MIT."
+      ],
+      [
+        "Existe uma alternativa gratuita ao esquema de leitura do Kutools?",
+        "Sim. O FocusCell é uma alternativa gratuita e de código aberto ao Reading Layout do Kutools for Excel, ao LocalizeXL e ao ZenCel."
       ],
       [
         "Altera o meu livro?",

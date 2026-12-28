@@ -239,8 +239,16 @@
         "Installa FocusCell come mostrato sopra. Evidenzia la riga e la colonna della cella selezionata in ogni cartella di lavoro, senza modificare il file. Excel 365 ha anche una funzione integrata nella scheda Visualizza; FocusCell è più veloce e funziona anche in Excel 2007–2021."
       ],
       [
+        "Posso evidenziare riga e colonna senza formattazione condizionale né VBA?",
+        "Sì. Il trucco con la formula CELLA() si aggiorna solo quando il foglio viene ricalcolato, e la macro che lo risolve cancella la cronologia di Annulla. FocusCell non ha bisogno di nessuno dei due: segue ogni selezione all'istante."
+      ],
+      [
         "È gratuito?",
         "Sì. FocusCell è gratuito e open source con licenza MIT."
+      ],
+      [
+        "Esiste un'alternativa gratuita al layout di lettura di Kutools?",
+        "Sì. FocusCell è un'alternativa gratuita e open source al Reading Layout di Kutools for Excel, a LocalizeXL e a ZenCel."
       ],
       [
         "Modifica la mia cartella di lavoro?",

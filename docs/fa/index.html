@@ -272,10 +272,26 @@
     },
     {
      "@type": "Question",
+     "name": "آیا می‌توانم سطر و ستون را بدون قالب‌بندی شرطی یا VBA برجسته کنم؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بله. ترفند فرمول CELL() فقط وقتی برگه دوباره محاسبه شود به‌روز می‌شود و ماکرویی که این را درست می‌کند تاریخچهٔ واگرد را پاک می‌کند. FocusCell به هیچ‌کدام نیاز ندارد: هر انتخاب را فوراً دنبال می‌کند."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "رایگان است؟",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "بله. FocusCell رایگان و متن‌باز با مجوز MIT است."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا جایگزین رایگانی برای چیدمان خواندن Kutools وجود دارد؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بله. FocusCell جایگزینی رایگان و متن‌باز برای Reading Layout در Kutools for Excel، برای LocalizeXL و برای ZenCel است."
      }
     },
     {
@@ -405,7 +421,7 @@
   <div class="fq">
     <div class="fq-bar"><span class="ref" id="fq-ref">B2</span><i>fx</i><span class="val" id="fq-val"></span></div>
     <div class="fq-head" aria-hidden="true"><span></span><span>A · پرسش</span><span class="b">B · پاسخ</span></div>
-    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">چطور سطر و ستون فعال را در Excel برجسته کنم؟</h3><p class="fq-a">FocusCell را طبق مراحل بالا نصب کنید. سطر و ستون سلول انتخاب‌شده را در همه کارپوشه‌ها برجسته می‌کند، بدون تغییر فایل. Excel 365 در زبانه View یک قابلیت داخلی هم دارد؛ FocusCell سریع‌تر است و در Excel 2007–2021 هم کار می‌کند.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">رایگان است؟</h3><p class="fq-a">بله. FocusCell رایگان و متن‌باز با مجوز MIT است.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">کارپوشه‌ام را تغییر می‌دهد؟</h3><p class="fq-a">خیر. چیزی در فایل نوشته نمی‌شود: نه قالب، نه قالب‌بندی شرطی، نه نام و نه VBA. تاریخچه واگرد حفظ می‌شود.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">آیا می‌توانم برجسته‌سازی را سفارشی کنم؟</h3><p class="fq-a">بله. در زبانهٔ FocusCell می‌توانید به سطر و ستون رنگ‌های جداگانه بدهید، به جای پُرکردن از خطوط نازک استفاده کنید، دور سلول فعال کادر بکشید و سرعنوان‌ها را برجسته کنید. همچنین می‌توانید برجسته‌سازی را در یک برگه یا یک فایل خاموش کنید، یا آن را فقط وقتی «یافتن و جایگزینی» باز است نشان دهید.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">کدام نسخه‌های Excel پشتیبانی می‌شوند؟</h3><p class="fq-a">Excel برای Windows نسخه 2007 و بعد، از جمله Microsoft 365، در 32 و 64 بیتی. Excel برای Mac، Excel برای وب و WPS Office پشتیبانی نمی‌شوند.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">آیا به‌روزرسانی خودکار امن است؟</h3><p class="fq-a">هر نسخه با کلیدی امضا می‌شود که فقط روی رایانه توسعه‌دهنده است. فایلی که امضایش مطابقت نداشته باشد هرگز نصب نمی‌شود و افزونه هرگز به نسخه قدیمی‌تر برنمی‌گردد. فقط شماره آخرین نسخه از GitHub پرسیده می‌شود؛ هیچ اطلاعاتی درباره شما ارسال نمی‌شود.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">چطور حذفش کنم؟</h3><p class="fq-a">File ← Options ← Add-ins ← Excel Add-ins ← Go، تیک FocusCell را بردارید و سپس فایل را حذف کنید.</p></div>
+    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">چطور سطر و ستون فعال را در Excel برجسته کنم؟</h3><p class="fq-a">FocusCell را طبق مراحل بالا نصب کنید. سطر و ستون سلول انتخاب‌شده را در همه کارپوشه‌ها برجسته می‌کند، بدون تغییر فایل. Excel 365 در زبانه View یک قابلیت داخلی هم دارد؛ FocusCell سریع‌تر است و در Excel 2007–2021 هم کار می‌کند.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">آیا می‌توانم سطر و ستون را بدون قالب‌بندی شرطی یا VBA برجسته کنم؟</h3><p class="fq-a">بله. ترفند فرمول CELL() فقط وقتی برگه دوباره محاسبه شود به‌روز می‌شود و ماکرویی که این را درست می‌کند تاریخچهٔ واگرد را پاک می‌کند. FocusCell به هیچ‌کدام نیاز ندارد: هر انتخاب را فوراً دنبال می‌کند.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">رایگان است؟</h3><p class="fq-a">بله. FocusCell رایگان و متن‌باز با مجوز MIT است.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">آیا جایگزین رایگانی برای چیدمان خواندن Kutools وجود دارد؟</h3><p class="fq-a">بله. FocusCell جایگزینی رایگان و متن‌باز برای Reading Layout در Kutools for Excel، برای LocalizeXL و برای ZenCel است.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">کارپوشه‌ام را تغییر می‌دهد؟</h3><p class="fq-a">خیر. چیزی در فایل نوشته نمی‌شود: نه قالب، نه قالب‌بندی شرطی، نه نام و نه VBA. تاریخچه واگرد حفظ می‌شود.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">آیا می‌توانم برجسته‌سازی را سفارشی کنم؟</h3><p class="fq-a">بله. در زبانهٔ FocusCell می‌توانید به سطر و ستون رنگ‌های جداگانه بدهید، به جای پُرکردن از خطوط نازک استفاده کنید، دور سلول فعال کادر بکشید و سرعنوان‌ها را برجسته کنید. همچنین می‌توانید برجسته‌سازی را در یک برگه یا یک فایل خاموش کنید، یا آن را فقط وقتی «یافتن و جایگزینی» باز است نشان دهید.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">کدام نسخه‌های Excel پشتیبانی می‌شوند؟</h3><p class="fq-a">Excel برای Windows نسخه 2007 و بعد، از جمله Microsoft 365، در 32 و 64 بیتی. Excel برای Mac، Excel برای وب و WPS Office پشتیبانی نمی‌شوند.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">9</span><h3 class="fq-q">آیا به‌روزرسانی خودکار امن است؟</h3><p class="fq-a">هر نسخه با کلیدی امضا می‌شود که فقط روی رایانه توسعه‌دهنده است. فایلی که امضایش مطابقت نداشته باشد هرگز نصب نمی‌شود و افزونه هرگز به نسخه قدیمی‌تر برنمی‌گردد. فقط شماره آخرین نسخه از GitHub پرسیده می‌شود؛ هیچ اطلاعاتی درباره شما ارسال نمی‌شود.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">10</span><h3 class="fq-q">چطور حذفش کنم؟</h3><p class="fq-a">File ← Options ← Add-ins ← Excel Add-ins ← Go، تیک FocusCell را بردارید و سپس فایل را حذف کنید.</p></div>
   </div>
   <p class="hint">برای خواندن پاسخ روی یک سطر کلیک کنید.</p>
 </section>

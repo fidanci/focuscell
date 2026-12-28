@@ -239,8 +239,16 @@
         "Instal·la FocusCell com s'indica més amunt. Ressalta la fila i la columna de la cel·la seleccionada en tots els llibres, sense canviar el fitxer. L'Excel 365 també té una funció integrada a la pestanya Visualització; FocusCell és més ràpid i també funciona a l'Excel 2007–2021."
       ],
       [
+        "Puc ressaltar la fila i la columna sense format condicional ni VBA?",
+        "Sí. El truc amb la fórmula CELL() només s'actualitza quan el full es torna a calcular, i la macro que ho soluciona esborra l'historial de Desfés. El FocusCell no necessita cap de les dues coses: segueix cada selecció a l'instant."
+      ],
+      [
         "És gratuït?",
         "Sí. FocusCell és gratuït i de codi obert, amb llicència MIT."
+      ],
+      [
+        "Hi ha una alternativa gratuïta a la disposició de lectura del Kutools?",
+        "Sí. El FocusCell és una alternativa gratuïta i de codi obert al Reading Layout del Kutools for Excel, al LocalizeXL i al ZenCel."
       ],
       [
         "Canvia el meu llibre?",

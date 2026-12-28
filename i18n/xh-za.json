@@ -239,8 +239,16 @@
         "Faka i-FocusCell njengoko kubonisiwe ngasentla. Iqaqambisa umqolo nekholam yeseli ekhethiweyo kuyo yonke incwadi yomsebenzi ngaphandle kokutshintsha ifayile. I-Excel 365 nayo inesixhobo esakhelwe ngaphakathi kwithebhu ethi Jonga; i-FocusCell iyakhawuleza kwaye isebenza nakwi-Excel 2007–2021."
       ],
       [
+        "Ngaba ndingawuqaqambisa umqolo nekholamu ngaphandle kofomatho olunemiqathango okanye i-VBA?",
+        "Ewe. Iqhinga lefomyula ye-CELL() lihlaziywa kuphela xa iphepha libalwa kwakhona, kwaye imakhro elilungisa oku icima imbali yokuRhoxisa. I-FocusCell ayidingi nanye kuzo: ilandela lonke ukhetho ngoko nangoko."
+      ],
+      [
         "Ingaba isimahla?",
         "Ewe. I-FocusCell isimahla kwaye ingumthombo ovulekileyo phantsi kwelayisensi ye-MIT."
+      ],
+      [
+        "Ngaba ikhona enye indlela yasimahla endaweni yoyilo lokufunda lweKutools?",
+        "Ewe. I-FocusCell yenye indlela yasimahla, yomthombo ovulekileyo, endaweni ye-Reading Layout ye-Kutools for Excel, i-LocalizeXL ne-ZenCel."
       ],
       [
         "Ingaba iyayitshintsha incwadi yam yomsebenzi?",

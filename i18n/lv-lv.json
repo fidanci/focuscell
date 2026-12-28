@@ -239,8 +239,16 @@
         "Instalējiet FocusCell, kā parādīts augstāk. Tā izceļ atlasītās šūnas rindu un kolonnu visās darbgrāmatās, nemainot failu. Excel 365 cilnē Skats ir arī iebūvēta funkcija; FocusCell ir ātrāka un darbojas arī Excel 2007–2021."
       ],
       [
+        "Vai varu iezīmēt rindu un kolonnu bez nosacījumformatēšanas vai VBA?",
+        "Jā. Formulas CELL() triks atjauninās tikai tad, kad lapa tiek pārrēķināta, un makro, kas to labo, izdzēš atsaukšanas vēsturi. FocusCell nevajag ne vienu, ne otru: tas uzreiz seko katrai atlasei."
+      ],
+      [
         "Vai tā ir bezmaksas?",
         "Jā. FocusCell ir bezmaksas un atvērtā pirmkoda ar MIT licenci."
+      ],
+      [
+        "Vai ir bezmaksas alternatīva Kutools lasīšanas izkārtojumam?",
+        "Jā. FocusCell ir bezmaksas atvērtā koda alternatīva Kutools for Excel funkcijai Reading Layout, LocalizeXL un ZenCel."
       ],
       [
         "Vai tā maina manu darbgrāmatu?",

@@ -239,8 +239,16 @@
         "Pasang FocusCell seperti di atas. Add-in ini menyorot baris dan kolom sel yang dipilih di setiap buku kerja tanpa mengubah file. Excel 365 juga punya fitur bawaan di tab Tampilan; FocusCell lebih cepat dan juga berjalan di Excel 2007–2021."
       ],
       [
+        "Bisakah saya menyorot baris dan kolom tanpa pemformatan bersyarat atau VBA?",
+        "Bisa. Trik rumus CELL() hanya diperbarui saat lembar dihitung ulang, dan makro yang mengatasinya menghapus riwayat Urungkan. FocusCell tidak memerlukan keduanya: ia langsung mengikuti setiap pilihan."
+      ],
+      [
         "Apakah gratis?",
         "Ya. FocusCell gratis dan sumber terbuka dengan lisensi MIT."
+      ],
+      [
+        "Adakah alternatif gratis untuk tata letak baca Kutools?",
+        "Ada. FocusCell adalah alternatif gratis dan sumber terbuka untuk Reading Layout dari Kutools for Excel, LocalizeXL, dan ZenCel."
       ],
       [
         "Apakah buku kerja saya diubah?",

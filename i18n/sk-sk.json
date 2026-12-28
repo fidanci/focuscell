@@ -239,8 +239,16 @@
         "Nainštalujte FocusCell podľa návodu vyššie. Zvýrazní riadok a stĺpec vybratej bunky vo všetkých zošitoch bez zmeny súboru. Excel 365 má aj vstavanú funkciu na karte Zobraziť; FocusCell je rýchlejší a funguje aj v Exceli 2007–2021."
       ],
       [
+        "Môžem zvýrazniť riadok a stĺpec bez podmieneného formátovania alebo VBA?",
+        "Áno. Trik so vzorcom CELL() sa aktualizuje len pri prepočte hárka a makro, ktoré to rieši, maže históriu Späť. FocusCell nepotrebuje ani jedno: sleduje každý výber okamžite."
+      ],
+      [
         "Je zadarmo?",
         "Áno. FocusCell je zadarmo a s otvoreným kódom pod licenciou MIT."
+      ],
+      [
+        "Existuje bezplatná alternatíva k rozloženiu na čítanie z Kutools?",
+        "Áno. FocusCell je bezplatná open-source alternatíva k Reading Layout z Kutools for Excel, k LocalizeXL a k ZenCel."
       ],
       [
         "Mení môj zošit?",

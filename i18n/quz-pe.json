@@ -239,8 +239,16 @@
         "Hawapi rikuchisqa hina FocusCellta churay. Sapa llamk'ana p'anqapi akllasqa ch'uspaq siqanta kurkuntawan k'anchachin, willañiqita mana tikraspa. Excel 365pa Qhaway t'aqanpipas ukhupi kaq rurana kallantaq; FocusCellqa aswan utqaymi, Excel 2007–2021pipas llamk'allantaq."
       ],
       [
+        "¿Atikuchu siq'ita, siq'iwanta ima kayninta formatonnaqlla otaq VBA-nnaqlla qhawachiyta?",
+        "Arí. CELL() fórmulawan ruwasqaqa hojata yapamanta yupaqtinlla musuqyakun, chayta allichaq macrotaq Deshacer willakuyta pichan. FocusCell-qa manan mayqentapas munanchu: sapa akllasqata chaylla qatipan."
+      ],
+      [
         "¿Mana qullqiyuqchu?",
         "Arí. FocusCellqa MIT saqiy ukhupi mana qullqiyuq, kichasqa pukyuyuqmi."
+      ],
+      [
+        "¿Kanchu Kutools ñawinchana churasqanpa mana qolqeyoq rantinnin?",
+        "Arí. FocusCell-qa mana qolqeyoq, kichasqa pukyuyoq rantin: Kutools for Excel-pa Reading Layout-ninpaq, LocalizeXL-paq, ZenCel-paqpas."
       ],
       [
         "¿Llamk'ana p'anqayta tikranchu?",

@@ -239,8 +239,16 @@
         "Paigalda FocusCell, nagu ülal näidatud. See tõstab kõigis töövihikutes esile valitud lahtri rea ja veeru, faili muutmata. Excel 365-l on ka sisseehitatud funktsioon vahekaardil Vaade; FocusCell on kiirem ja töötab ka Excel 2007–2021-s."
       ],
       [
+        "Kas saan rea ja veeru esile tõsta ilma tingimusvorminduse või VBA-ta?",
+        "Jah. Valemi CELL() nipp värskendub ainult siis, kui leht arvutatakse ümber, ja seda parandav makro kustutab tagasivõtmise ajaloo. FocusCell ei vaja kumbagi: see järgib iga valikut kohe."
+      ],
+      [
         "Kas see on tasuta?",
         "Jah. FocusCell on tasuta ja avatud lähtekoodiga MIT-litsentsi all."
+      ],
+      [
+        "Kas Kutoolsi lugemispaigutusele on tasuta alternatiivi?",
+        "Jah. FocusCell on tasuta avatud lähtekoodiga alternatiiv Kutools for Exceli Reading Layoutile, LocalizeXL-ile ja ZenCelile."
       ],
       [
         "Kas see muudab mu töövihikut?",

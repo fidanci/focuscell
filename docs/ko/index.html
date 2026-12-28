@@ -272,10 +272,26 @@
     },
     {
      "@type": "Question",
+     "name": "조건부 서식이나 VBA 없이 행과 열을 강조할 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "예. CELL() 수식을 쓰는 방법은 시트가 다시 계산될 때만 업데이트되고, 이를 해결하는 매크로는 실행 취소 기록을 지웁니다. FocusCell은 둘 다 필요 없으며 모든 선택을 즉시 따라갑니다."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "무료인가요?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "네. FocusCell은 MIT 라이선스의 무료 오픈 소스입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kutools 읽기 레이아웃의 무료 대안이 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "예. FocusCell은 Kutools for Excel의 Reading Layout, LocalizeXL, ZenCel을 대신할 수 있는 무료 오픈 소스 도구입니다."
      }
     },
     {
@@ -405,7 +421,7 @@
   <div class="fq">
     <div class="fq-bar"><span class="ref" id="fq-ref">B2</span><i>fx</i><span class="val" id="fq-val"></span></div>
     <div class="fq-head" aria-hidden="true"><span></span><span>A · 질문</span><span class="b">B · 답변</span></div>
-    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">Excel에서 활성 행과 열을 강조 표시하려면?</h3><p class="fq-a">위 단계대로 FocusCell을 설치하세요. 파일을 변경하지 않고 모든 통합 문서에서 선택한 셀의 행과 열을 강조 표시합니다. Excel 365의 [보기] 탭에도 기본 제공 기능이 있지만 FocusCell이 더 빠르며 Excel 2007–2021에서도 작동합니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">무료인가요?</h3><p class="fq-a">네. FocusCell은 MIT 라이선스의 무료 오픈 소스입니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">통합 문서가 변경되나요?</h3><p class="fq-a">아니요. 파일에는 아무것도 기록되지 않습니다. 서식, 조건부 서식, 이름, VBA가 없습니다. 실행 취소 기록도 유지됩니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">강조를 원하는 대로 바꿀 수 있나요?</h3><p class="fq-a">네. [FocusCell] 탭에서 행과 열에 서로 다른 색을 지정하고, 채우기 대신 얇은 선을 사용하고, 활성 셀에 테두리를 추가하고, 머리글을 강조할 수 있습니다. 특정 시트나 파일에서만 강조를 끄거나 [찾기 및 바꾸기]가 열려 있을 때만 표시할 수도 있습니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">어떤 Excel 버전을 지원하나요?</h3><p class="fq-a">Windows용 Excel 2007 이상(Microsoft 365 포함)의 32비트 및 64비트 버전입니다. Mac용 Excel, 웹용 Excel, WPS Office는 지원하지 않습니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">자동 업데이트는 안전한가요?</h3><p class="fq-a">각 버전은 개발자의 컴퓨터에만 보관된 키로 서명됩니다. 서명이 맞지 않는 파일은 절대 설치되지 않으며, 이전 버전으로 되돌아가지도 않습니다. GitHub에는 최신 버전 번호만 요청하며 사용자에 관한 정보는 전송되지 않습니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">제거하려면?</h3><p class="fq-a">파일 → 옵션 → 추가 기능 → Excel 추가 기능 → 이동에서 FocusCell 선택을 해제한 뒤 파일을 삭제합니다.</p></div>
+    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">Excel에서 활성 행과 열을 강조 표시하려면?</h3><p class="fq-a">위 단계대로 FocusCell을 설치하세요. 파일을 변경하지 않고 모든 통합 문서에서 선택한 셀의 행과 열을 강조 표시합니다. Excel 365의 [보기] 탭에도 기본 제공 기능이 있지만 FocusCell이 더 빠르며 Excel 2007–2021에서도 작동합니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">조건부 서식이나 VBA 없이 행과 열을 강조할 수 있나요?</h3><p class="fq-a">예. CELL() 수식을 쓰는 방법은 시트가 다시 계산될 때만 업데이트되고, 이를 해결하는 매크로는 실행 취소 기록을 지웁니다. FocusCell은 둘 다 필요 없으며 모든 선택을 즉시 따라갑니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">무료인가요?</h3><p class="fq-a">네. FocusCell은 MIT 라이선스의 무료 오픈 소스입니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">Kutools 읽기 레이아웃의 무료 대안이 있나요?</h3><p class="fq-a">예. FocusCell은 Kutools for Excel의 Reading Layout, LocalizeXL, ZenCel을 대신할 수 있는 무료 오픈 소스 도구입니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">통합 문서가 변경되나요?</h3><p class="fq-a">아니요. 파일에는 아무것도 기록되지 않습니다. 서식, 조건부 서식, 이름, VBA가 없습니다. 실행 취소 기록도 유지됩니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">강조를 원하는 대로 바꿀 수 있나요?</h3><p class="fq-a">네. [FocusCell] 탭에서 행과 열에 서로 다른 색을 지정하고, 채우기 대신 얇은 선을 사용하고, 활성 셀에 테두리를 추가하고, 머리글을 강조할 수 있습니다. 특정 시트나 파일에서만 강조를 끄거나 [찾기 및 바꾸기]가 열려 있을 때만 표시할 수도 있습니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">어떤 Excel 버전을 지원하나요?</h3><p class="fq-a">Windows용 Excel 2007 이상(Microsoft 365 포함)의 32비트 및 64비트 버전입니다. Mac용 Excel, 웹용 Excel, WPS Office는 지원하지 않습니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">9</span><h3 class="fq-q">자동 업데이트는 안전한가요?</h3><p class="fq-a">각 버전은 개발자의 컴퓨터에만 보관된 키로 서명됩니다. 서명이 맞지 않는 파일은 절대 설치되지 않으며, 이전 버전으로 되돌아가지도 않습니다. GitHub에는 최신 버전 번호만 요청하며 사용자에 관한 정보는 전송되지 않습니다.</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">10</span><h3 class="fq-q">제거하려면?</h3><p class="fq-a">파일 → 옵션 → 추가 기능 → Excel 추가 기능 → 이동에서 FocusCell 선택을 해제한 뒤 파일을 삭제합니다.</p></div>
   </div>
   <p class="hint">행을 클릭하면 답변이 표시됩니다.</p>
 </section>

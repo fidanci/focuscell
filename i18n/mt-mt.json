@@ -239,8 +239,16 @@
         "Installa FocusCell kif muri hawn fuq. Jenfasizza r-ringiela u l-kolonna taċ-ċella magħżula f'kull workbook mingħajr ma jbiddel il-fajl. Excel 365 għandu wkoll funzjoni integrata fit-tab Dehra; FocusCell huwa aktar mgħaġġel u jaħdem ukoll f'Excel 2007–2021."
       ],
       [
+        "Nista nenfasizza r-ringiela u l-kolonna mingħajr ifformattjar kundizzjonali jew VBA?",
+        "Iva. Il-trikk bil-formula CELL() jaġġorna biss meta l-folja terġa' tiġi kkalkulata, u l-makro li jirranġa dan iħassar l-istorja ta' Ħassar l-azzjoni. FocusCell m'għandux bżonn l-ebda waħda minnhom: isegwi kull għażla mill-ewwel."
+      ],
+      [
         "Huwa b'xejn?",
         "Iva. FocusCell huwa b'xejn u b'sors miftuħ taħt il-liċenzja MIT."
+      ],
+      [
+        "Hemm alternattiva b'xejn għat-tqassim tal-qari ta' Kutools?",
+        "Iva. FocusCell hija alternattiva b'xejn u ta' sors miftuħ għar-Reading Layout ta' Kutools for Excel, għal LocalizeXL u għal ZenCel."
       ],
       [
         "Ibiddel il-workbook tiegħi?",

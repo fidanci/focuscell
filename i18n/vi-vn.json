@@ -239,8 +239,16 @@
         "Cài FocusCell như hướng dẫn ở trên. Nó tô sáng hàng và cột của ô đã chọn trong mọi sổ làm việc mà không thay đổi tệp. Excel 365 cũng có tính năng tích hợp trên tab Dạng xem; FocusCell nhanh hơn và chạy được cả trên Excel 2007–2021."
       ],
       [
+        "Tôi có thể tô sáng hàng và cột mà không cần định dạng có điều kiện hay VBA không?",
+        "Có. Mẹo dùng công thức CELL() chỉ cập nhật khi trang tính được tính lại, còn macro khắc phục điều đó lại xóa lịch sử Hoàn tác. FocusCell không cần cả hai: nó theo từng lựa chọn ngay lập tức."
+      ],
+      [
         "Có miễn phí không?",
         "Có. FocusCell miễn phí và mã nguồn mở theo giấy phép MIT."
+      ],
+      [
+        "Có lựa chọn miễn phí nào thay cho bố cục đọc của Kutools không?",
+        "Có. FocusCell là lựa chọn miễn phí, mã nguồn mở thay cho Reading Layout của Kutools for Excel, LocalizeXL và ZenCel."
       ],
       [
         "Nó có thay đổi sổ làm việc của tôi không?",

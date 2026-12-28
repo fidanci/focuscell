@@ -239,8 +239,16 @@
         "I-install ang FocusCell gaya ng nasa itaas. Hina-highlight nito ang row at column ng napiling cell sa bawat workbook nang hindi binabago ang file. May built-in na feature din ang Excel 365 sa View tab; mas mabilis ang FocusCell at gumagana rin sa Excel 2007–2021."
       ],
       [
+        "Puwede ko bang i-highlight ang row at column nang walang conditional formatting o VBA?",
+        "Oo. Ang trick na may formula na CELL() ay nag-a-update lang kapag nire-recalculate ang sheet, at binubura ng macro na umaayos dito ang history ng Undo. Hindi kailangan ng FocusCell ang alinman: sinusundan nito agad ang bawat pagpili."
+      ],
+      [
         "Libre ba ito?",
         "Oo. Libre at open source ang FocusCell sa ilalim ng MIT license."
+      ],
+      [
+        "May libreng alternatibo ba sa Reading Layout ng Kutools?",
+        "Oo. Ang FocusCell ay libre at open-source na alternatibo sa Reading Layout ng Kutools for Excel, sa LocalizeXL at sa ZenCel."
       ],
       [
         "Binabago ba nito ang workbook ko?",

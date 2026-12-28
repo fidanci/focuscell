@@ -239,8 +239,16 @@
         "Telepítse a FocusCellt a fenti módon. Minden munkafüzetben kiemeli a kijelölt cella sorát és oszlopát, a fájl módosítása nélkül. Az Excel 365 Nézet lapján beépített funkció is van; a FocusCell gyorsabb, és az Excel 2007–2021-ben is működik."
       ],
       [
+        "Kiemelhetem a sort és az oszlopot feltételes formázás vagy VBA nélkül?",
+        "Igen. A CELLA() képletes trükk csak a munkalap újraszámolásakor frissül, az ezt javító makró pedig törli a Visszavonás előzményeit. A FocusCellnek egyik sem kell: azonnal követ minden kijelölést."
+      ],
+      [
         "Ingyenes?",
         "Igen. A FocusCell ingyenes és nyílt forráskódú, MIT-licenccel."
+      ],
+      [
+        "Van ingyenes alternatívája a Kutools olvasási elrendezésének?",
+        "Igen. A FocusCell ingyenes, nyílt forráskódú alternatívája a Kutools for Excel Reading Layout funkciójának, a LocalizeXL-nek és a ZenCelnek."
       ],
       [
         "Módosítja a munkafüzetemet?",

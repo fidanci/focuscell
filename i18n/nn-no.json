@@ -239,8 +239,16 @@
         "Installer FocusCell som vist ovanfor. Han uthevar rada og kolonnen til den merkte cella i alle arbeidsbøker, utan å endre fila. Excel 365 har òg ein innebygd funksjon på fana Vis; FocusCell er raskare og verkar òg i Excel 2007–2021."
       ],
       [
+        "Kan eg utheva rad og kolonne utan vilkårsstyrt formatering eller VBA?",
+        "Ja. Formeltrikset med CELLE() blir berre oppdatert når arket blir rekna ut på nytt, og makroen som løyser det, slettar historikken for Angre. FocusCell treng ingen av delane: det følgjer kvart utval med ein gong."
+      ],
+      [
         "Er det gratis?",
         "Ja. FocusCell er gratis og har open kjeldekode under MIT-lisensen."
+      ],
+      [
+        "Finst det eit gratis alternativ til leseoppsettet i Kutools?",
+        "Ja. FocusCell er eit gratis alternativ med open kjeldekode til Reading Layout i Kutools for Excel, til LocalizeXL og til ZenCel."
       ],
       [
         "Endrar det arbeidsboka mi?",

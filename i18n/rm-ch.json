@@ -239,8 +239,16 @@
         "Installai FocusCell sco mussà survart. El marca la lingia e la colonna da la cellula tschernida en mintga cudesch da lavur senza midar la datoteca. Excel 365 ha er ina funcziun integrada sin il register Vista; FocusCell è pli svelt e funcziunescha er en Excel 2007–2021."
       ],
       [
+        "Poss jau accentuar la lingia e la colonna senza formataziun cundiziunada u VBA?",
+        "Gea. Il trick cun la formla CELL() vegn actualisà mo cura che il fegl vegn recalculà, e la macro che schlia quai stizza l'istorgia da Revocar. FocusCell na dovra nagin dals dus: el suonda immediat mintga selecziun."
+      ],
+      [
         "È quai gratuit?",
         "Gea. FocusCell è gratuit ed open source sut la licenza MIT."
+      ],
+      [
+        "Datti ina alternativa gratuita al layout da lectura da Kutools?",
+        "Gea. FocusCell è ina alternativa gratuita ed open source al Reading Layout da Kutools for Excel, a LocalizeXL ed a ZenCel."
       ],
       [
         "Mida quai mes cudesch da lavur?",

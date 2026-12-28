@@ -239,8 +239,16 @@
         "Tāutahia a FocusCell pērā i te mea kua whakaaturia i runga. Ka miramira i te rārangi me te tīwae o te pūtau i tīpakohia i ia pukamahi me te kore e huri i te kōnae. He āhuatanga hoki o roto i a Excel 365 i te ripa Tirohanga; he tere ake a FocusCell, ā, ka mahi hoki i Excel 2007–2021."
       ],
       [
+        "Ka taea e au te miramira i te rārangi me te tīwae me te kore whakahōputu herenga, VBA rānei?",
+        "Āe. Ka whakahōu noa te tinihanga tātai CELL() ina tātaihia anōtia te rau, ā, ka ūkuia e te mākoro e whakatika ana i tēnei te hītori Wetekia. Kāore e hiahiatia ana e FocusCell tētahi: ka whai tonu ia i ia tīpakonga."
+      ],
+      [
         "He kore utu?",
         "Āe. He kore utu, he puna tuwhera hoki a FocusCell i raro i te raihana MIT."
+      ],
+      [
+        "He kōwhiringa utu-kore anō rānei hei whakakapi i te tahora pānui o Kutools?",
+        "Āe. He kōwhiringa utu-kore, puna tuwhera a FocusCell hei whakakapi i te Reading Layout o Kutools for Excel, i a LocalizeXL me ZenCel."
       ],
       [
         "Ka hurihia e ia taku pukamahi?",

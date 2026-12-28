@@ -239,8 +239,16 @@
         "Instaloni FocusCell si më sipër. Thekson rreshtin dhe shtyllën e qelizës së përzgjedhur në çdo libër pune, pa e ndryshuar skedarin. Excel 365 ka edhe një funksion të integruar në skedën Pamja; FocusCell është më i shpejtë dhe punon edhe në Excel 2007–2021."
       ],
       [
+        "A mund ta theksoj rreshtin dhe kolonën pa formatim të kushtëzuar ose VBA?",
+        "Po. Truku me formulën CELL() përditësohet vetëm kur fleta rillogaritet, dhe makroja që e rregullon këtë fshin historikun e Zhbërjes. FocusCell nuk ka nevojë për asnjërën: e ndjek menjëherë çdo përzgjedhje."
+      ],
+      [
         "A është falas?",
         "Po. FocusCell është falas dhe me burim të hapur, me licencën MIT."
+      ],
+      [
+        "A ka një alternativë falas për paraqitjen e leximit të Kutools?",
+        "Po. FocusCell është një alternativë falas me burim të hapur për Reading Layout të Kutools for Excel, për LocalizeXL dhe për ZenCel."
       ],
       [
         "A e ndryshon librin tim të punës?",

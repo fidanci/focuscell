@@ -239,8 +239,16 @@
         "Gosodwch FocusCell fel y dangosir uchod. Mae'n amlygu rhes a cholofn y gell a ddewiswyd ym mhob llyfr gwaith heb newid y ffeil. Mae gan Excel 365 nodwedd adeiledig ar y tab Gwedd hefyd; mae FocusCell yn gyflymach ac yn gweithio yn Excel 2007–2021 hefyd."
       ],
       [
+        "Alla i amlygu'r rhes a'r golofn heb fformatio amodol na VBA?",
+        "Gallwch. Dim ond pan fydd y daflen yn ailgyfrifo y mae'r tric fformiwla gyda CELL() yn diweddaru, ac mae'r macro sy'n trwsio hyn yn clirio hanes Dadwneud. Nid oes angen y naill na'r llall ar FocusCell: mae'n dilyn pob dewis ar unwaith."
+      ],
+      [
         "Ydy e am ddim?",
         "Ydy. Mae FocusCell am ddim ac yn god agored o dan drwydded MIT."
+      ],
+      [
+        "Oes dewis arall am ddim yn lle cynllun darllen Kutools?",
+        "Oes. Mae FocusCell yn ddewis arall am ddim, ffynhonnell agored, yn lle Reading Layout Kutools for Excel, LocalizeXL a ZenCel."
       ],
       [
         "Ydy e'n newid fy llyfr gwaith?",

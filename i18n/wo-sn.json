@@ -239,8 +239,16 @@
         "Sampal FocusCell ni ñu ko wone ci kaw. Dafay leeral rëdd ak kolon bu kaaraange bi ñu tànn ci téereb liggéey bu nekk te du soppi fisie bi. Excel 365 am na itam jumtukaay ci biir ci onglet Xool; FocusCell moo gën a gaaw te dafay dox itam ci Excel 2007–2021."
       ],
       [
+        "Ndax mën naa leeral rëdd bi ak kolonn bi te jëfandikoowul formatage conditionnel walla VBA?",
+        "Waaw. Pexe formule CELL() bi dafay yees rekk bu feuille bi ñu ko waññaatee, te macro biy defar loolu dafay far jaar-jaaru Neenal. FocusCell soxlawul benn ci ñoom: dafay topp bépp tànn ci saa si."
+      ],
+      [
         "Ndax amul fay?",
         "Waaw. FocusCell amul fay te kood bi ubbeeku na ci lisãs MIT."
+      ],
+      [
+        "Am na ndax beneen lu ñu mënti jëfandikoo ci dara ngir wuutu mbiru jàng bu Kutools?",
+        "Waaw. FocusCell mooy beneen lu ñu mënti jëfandikoo ci dara, code bu ubbeeku, ngir wuutu Reading Layout bu Kutools for Excel, LocalizeXL ak ZenCel."
       ],
       [
         "Ndax dafay soppi sama téereb liggéey?",

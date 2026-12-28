@@ -239,8 +239,16 @@
         "Installeer FocusCell zoals hierboven. Het markeert de rij en kolom van de geselecteerde cel in elke werkmap, zonder het bestand te wijzigen. Excel 365 heeft ook een ingebouwde functie op het tabblad Beeld; FocusCell is sneller en werkt ook in Excel 2007–2021."
       ],
       [
+        "Kan ik rij en kolom markeren zonder voorwaardelijke opmaak of VBA?",
+        "Ja. De formuletruc met CEL() werkt alleen bij als het blad opnieuw wordt berekend, en de macro die dat oplost wist de geschiedenis van Ongedaan maken. FocusCell heeft geen van beide nodig: het volgt elke selectie meteen."
+      ],
+      [
         "Is het gratis?",
         "Ja. FocusCell is gratis en opensource onder de MIT-licentie."
+      ],
+      [
+        "Is er een gratis alternatief voor de leesweergave van Kutools?",
+        "Ja. FocusCell is een gratis opensource-alternatief voor de Reading Layout van Kutools for Excel, voor LocalizeXL en voor ZenCel."
       ],
       [
         "Wijzigt het mijn werkmap?",

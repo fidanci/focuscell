@@ -239,8 +239,16 @@
     "Injiza FocusCell nk'uko byerekanywe haruguru. Igaragaza umurongo n'inkingi by'akazu katoranyijwe muri buri gitabo cy'akazi idahinduye dosiye. Excel 365 nayo ifite igikoresho cyubatswe kuri tabu ya Kureba; FocusCell irihuta kandi ikora no muri Excel 2007–2021."
    ],
    [
+    "Nshobora kugaragaza umurongo n'inkingi ntakoresheje imiterere ishingiye ku ngingo cyangwa VBA?",
+    "Yego. Uburyo bwa formula CELL() buvugururwa gusa iyo urupapuro rwongeye kubarwa, kandi macro ibikemura isiba amateka yo Gusubiza inyuma. FocusCell ntikeneye na kimwe muri byo: ikurikira buri hitamo ako kanya."
+   ],
+   [
     "Ni ubuntu?",
     "Yego. FocusCell ni ubuntu kandi ifite kode ifunguye munsi y'uruhushya rwa MIT."
+   ],
+   [
+    "Hari ubundi buryo bw'ubuntu busimbura imiterere yo gusoma ya Kutools?",
+    "Yego. FocusCell ni uburyo bw'ubuntu kandi bufunguye busimbura Reading Layout ya Kutools for Excel, LocalizeXL na ZenCel."
    ],
    [
     "Ihindura igitabo cyanjye cy'akazi?",

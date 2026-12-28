@@ -239,8 +239,16 @@
         "Zainstaluj FocusCell, jak pokazano powyżej. Wyróżnia wiersz i kolumnę zaznaczonej komórki w każdym skoroszycie, bez zmieniania pliku. Excel 365 ma też wbudowaną funkcję na karcie Widok; FocusCell jest szybszy i działa także w Excelu 2007–2021."
       ],
       [
+        "Czy mogę wyróżnić wiersz i kolumnę bez formatowania warunkowego i VBA?",
+        "Tak. Sztuczka z formułą KOMÓRKA() odświeża się tylko po ponownym przeliczeniu arkusza, a makro, które to naprawia, czyści historię Cofnij. FocusCell nie potrzebuje żadnego z nich: od razu podąża za każdym zaznaczeniem."
+      ],
+      [
         "Czy jest darmowy?",
         "Tak. FocusCell jest darmowy i ma otwarty kod na licencji MIT."
+      ],
+      [
+        "Czy istnieje darmowa alternatywa dla układu do czytania z Kutools?",
+        "Tak. FocusCell to darmowa alternatywa open source dla Reading Layout z Kutools for Excel, dla LocalizeXL i dla ZenCel."
       ],
       [
         "Czy zmienia mój skoroszyt?",

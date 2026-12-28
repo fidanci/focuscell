@@ -239,8 +239,16 @@
         "FocusCell-i ýokardaky ýaly gurnaň. Ol faýly üýtgetmän her iş kitabynda saýlanan öýjügiň setirini we sütünini tapawutlandyrýar. Excel 365-iň Görnüş bölüminde içki aýratynlyk hem bar; FocusCell has çalt we Excel 2007–2021-de hem işleýär."
       ],
       [
+        "Setiri we sütüni şertli formatlamasyz ýa-da VBA-syz bellemek bolarmy?",
+        "Hawa. CELL() formulasy bilen edilýän usul diňe sahypa täzeden hasaplananda täzelenýär, muny düzedýän makros bolsa Yzyna al taryhyny pozýar. FocusCell-e olaryň hiç biri gerek däl: ol her saýlawy derrew yzarlaýar."
+      ],
+      [
         "Bu mugtmy?",
         "Hawa. FocusCell MIT ygtyýarnamasy bilen mugt we açyk çeşmeli."
+      ],
+      [
+        "Kutools-yň okamak ýerleşişiniň mugt alternatiwasy barmy?",
+        "Hawa. FocusCell Kutools for Excel-iň Reading Layout funksiýasyna, LocalizeXL-e we ZenCel-e mugt, açyk çeşmeli alternatiwadyr."
       ],
       [
         "Iş kitabymy üýtgedýärmi?",

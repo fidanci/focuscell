@@ -239,8 +239,16 @@
         "Installez FocusCell comme indiqué ci-dessus. Il met en surbrillance la ligne et la colonne de la cellule sélectionnée dans tous les classeurs, sans modifier le fichier. Excel 365 offre aussi une fonction intégrée dans l'onglet Affichage; FocusCell est plus rapide et fonctionne aussi dans Excel 2007–2021."
       ],
       [
+        "Puis-je mettre en surbrillance la ligne et la colonne sans mise en forme conditionnelle ni VBA?",
+        "Oui. L'astuce avec la formule CELLULE() ne se met à jour que lorsque la feuille est recalculée, et la macro qui corrige cela efface l'historique d'annulation. FocusCell n'a besoin ni de l'un ni de l'autre : il suit chaque sélection immédiatement."
+      ],
+      [
         "Est-ce gratuit?",
         "Oui. FocusCell est gratuit et à code source ouvert, sous licence MIT."
+      ],
+      [
+        "Existe-t-il une solution gratuite pour remplacer le mode Lecture de Kutools?",
+        "Oui. FocusCell est une solution gratuite et à code source ouvert qui remplace le Reading Layout de Kutools for Excel, LocalizeXL et ZenCel."
       ],
       [
         "Est-ce que ça modifie mon classeur?",

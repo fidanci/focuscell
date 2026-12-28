@@ -239,8 +239,16 @@
         "Instale o FocusCell como mostrado acima. Ele realça a linha e a coluna da célula selecionada em todas as pastas de trabalho, sem alterar o arquivo. O Excel 365 também tem um recurso nativo na guia Exibir; o FocusCell é mais rápido e também funciona no Excel 2007–2021."
       ],
       [
+        "Posso destacar a linha e a coluna sem formatação condicional nem VBA?",
+        "Sim. O truque com a fórmula CÉL() só atualiza quando a planilha é recalculada, e a macro que corrige isso apaga o histórico de Desfazer. O FocusCell não precisa de nenhum dos dois: ele acompanha cada seleção na hora."
+      ],
+      [
         "É gratuito?",
         "Sim. O FocusCell é gratuito e de código aberto, sob a licença MIT."
+      ],
+      [
+        "Existe uma alternativa gratuita ao layout de leitura do Kutools?",
+        "Sim. O FocusCell é uma alternativa gratuita e de código aberto ao Reading Layout do Kutools for Excel, ao LocalizeXL e ao ZenCel."
       ],
       [
         "Ele altera minha pasta de trabalho?",

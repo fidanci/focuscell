@@ -239,8 +239,16 @@
         "Įdiekite FocusCell, kaip parodyta aukščiau. Jis paryškina pažymėto langelio eilutę ir stulpelį visose darbaknygėse, nekeisdamas failo. „Excel 365“ skirtuke Rodinys yra ir įtaisyta funkcija; FocusCell greitesnis ir veikia ir „Excel 2007–2021“."
       ],
       [
+        "Ar galiu paryškinti eilutę ir stulpelį be sąlyginio formatavimo ar VBA?",
+        "Taip. Formulės CELL() gudrybė atsinaujina tik tada, kai lapas perskaičiuojamas, o tai taisanti makrokomanda ištrina anuliavimo istoriją. FocusCell nereikia nė vieno: jis iškart seka kiekvieną žymėjimą."
+      ],
+      [
         "Ar jis nemokamas?",
         "Taip. FocusCell nemokamas ir atvirojo kodo pagal MIT licenciją."
+      ],
+      [
+        "Ar yra nemokama Kutools skaitymo maketo alternatyva?",
+        "Taip. FocusCell yra nemokama atvirojo kodo alternatyva Kutools for Excel funkcijai Reading Layout, LocalizeXL ir ZenCel."
       ],
       [
         "Ar jis keičia mano darbaknygę?",

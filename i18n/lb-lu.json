@@ -239,8 +239,16 @@
         "Installéiert FocusCell wéi uewe gewisen. Et hieft d'Zeil an d'Kolonn vun der gewielter Zell an all Aarbechtsmapp ervir, ouni de Fichier ze änneren. Excel 365 huet och eng agebaute Funktioun um Tab Usiicht; FocusCell ass méi séier a leeft och an Excel 2007–2021."
       ],
       [
+        "Kann ech Zeil a Kolonn ouni bedéngt Formatéierung oder VBA ervirhiewen?",
+        "Jo. Den Formeltrick mat CELL() aktualiséiert sech nëmmen, wann d'Blat nei berechent gëtt, an de Makro, deen dat behieft, läscht d'Réckgängeg-Historique. FocusCell brauch keen dovun: et follegt all Auswiel direkt."
+      ],
+      [
         "Ass et gratis?",
         "Jo. FocusCell ass gratis an Open Source ënner der MIT-Lizenz."
+      ],
+      [
+        "Gëtt et eng gratis Alternativ zum Liesloyout vu Kutools?",
+        "Jo. FocusCell ass eng gratis Open-Source-Alternativ zum Reading Layout vu Kutools for Excel, zu LocalizeXL an zu ZenCel."
       ],
       [
         "Ännert et meng Aarbechtsmapp?",

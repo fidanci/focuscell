@@ -272,10 +272,26 @@
     },
     {
      "@type": "Question",
+     "name": "क्या मैं सशर्त स्वरूपण या VBA के बिना पंक्ति और कॉलम हाइलाइट कर सकता हूँ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ। CELL() सूत्र वाला तरीका तभी अपडेट होता है जब शीट फिर से गणना करती है, और इसे ठीक करने वाला मैक्रो पूर्ववत का इतिहास मिटा देता है। FocusCell को दोनों की ज़रूरत नहीं: यह हर चयन के साथ तुरंत चलता है।"
+     }
+    },
+    {
+     "@type": "Question",
      "name": "क्या यह मुफ़्त है?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "हाँ। FocusCell MIT लाइसेंस के तहत मुफ़्त और ओपन सोर्स है।"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "क्या Kutools के रीडिंग लेआउट का कोई मुफ़्त विकल्प है?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "हाँ। FocusCell, Kutools for Excel के Reading Layout, LocalizeXL और ZenCel का मुफ़्त, ओपन-सोर्स विकल्प है।"
      }
     },
     {
@@ -405,7 +421,7 @@
   <div class="fq">
     <div class="fq-bar"><span class="ref" id="fq-ref">B2</span><i>fx</i><span class="val" id="fq-val"></span></div>
     <div class="fq-head" aria-hidden="true"><span></span><span>A · सवाल</span><span class="b">B · जवाब</span></div>
-    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">Excel में सक्रिय पंक्ति और कॉलम को हाइलाइट कैसे करें?</h3><p class="fq-a">ऊपर बताए अनुसार FocusCell इंस्टॉल करें। यह फ़ाइल बदले बिना हर वर्कबुक में चुने गए सेल की पंक्ति और कॉलम को हाइलाइट करता है। Excel 365 में दृश्य टैब पर एक अंतर्निहित सुविधा भी है; FocusCell तेज़ है और Excel 2007–2021 में भी चलता है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">क्या यह मुफ़्त है?</h3><p class="fq-a">हाँ। FocusCell MIT लाइसेंस के तहत मुफ़्त और ओपन सोर्स है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">क्या यह मेरी वर्कबुक बदलता है?</h3><p class="fq-a">नहीं। फ़ाइल में कुछ नहीं लिखा जाता: न फ़ॉर्मेटिंग, न सशर्त फ़ॉर्मेटिंग, न नाम, न VBA। पूर्ववत इतिहास बना रहता है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">क्या मैं हाइलाइट को अपने हिसाब से बदल सकता हूँ?</h3><p class="fq-a">हाँ। FocusCell टैब में आप पंक्ति और स्तंभ को अलग-अलग रंग दे सकते हैं, भराव की जगह पतली रेखाएँ चुन सकते हैं, सक्रिय कक्ष के चारों ओर बॉर्डर जोड़ सकते हैं और शीर्षक हाइलाइट कर सकते हैं। आप किसी एक शीट या फ़ाइल में हाइलाइट बंद भी कर सकते हैं, या उसे केवल ढूँढें और बदलें खुला होने पर दिखा सकते हैं।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">कौन-से Excel संस्करण समर्थित हैं?</h3><p class="fq-a">Windows के लिए Excel 2007 और बाद के संस्करण, Microsoft 365 सहित, 32 और 64-बिट। Mac के लिए Excel, वेब के लिए Excel और WPS Office समर्थित नहीं हैं।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">क्या स्वचालित अपडेट सुरक्षित है?</h3><p class="fq-a">हर संस्करण पर एक ऐसी कुंजी से हस्ताक्षर होता है जो केवल डेवलपर के कंप्यूटर पर है। गलत हस्ताक्षर वाली फ़ाइल कभी इंस्टॉल नहीं होती, और ऐड-इन कभी पुराने संस्करण पर वापस नहीं जाता। GitHub से केवल नवीनतम संस्करण संख्या माँगी जाती है; आपके बारे में कुछ नहीं भेजा जाता।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">इसे अनइंस्टॉल कैसे करें?</h3><p class="fq-a">फ़ाइल → विकल्प → ऐड-इन → Excel ऐड-इन → जाएँ, FocusCell का चेक हटाएँ, फिर फ़ाइल हटा दें।</p></div>
+    <div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">2</span><h3 class="fq-q">Excel में सक्रिय पंक्ति और कॉलम को हाइलाइट कैसे करें?</h3><p class="fq-a">ऊपर बताए अनुसार FocusCell इंस्टॉल करें। यह फ़ाइल बदले बिना हर वर्कबुक में चुने गए सेल की पंक्ति और कॉलम को हाइलाइट करता है। Excel 365 में दृश्य टैब पर एक अंतर्निहित सुविधा भी है; FocusCell तेज़ है और Excel 2007–2021 में भी चलता है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">3</span><h3 class="fq-q">क्या मैं सशर्त स्वरूपण या VBA के बिना पंक्ति और कॉलम हाइलाइट कर सकता हूँ?</h3><p class="fq-a">हाँ। CELL() सूत्र वाला तरीका तभी अपडेट होता है जब शीट फिर से गणना करती है, और इसे ठीक करने वाला मैक्रो पूर्ववत का इतिहास मिटा देता है। FocusCell को दोनों की ज़रूरत नहीं: यह हर चयन के साथ तुरंत चलता है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">4</span><h3 class="fq-q">क्या यह मुफ़्त है?</h3><p class="fq-a">हाँ। FocusCell MIT लाइसेंस के तहत मुफ़्त और ओपन सोर्स है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">5</span><h3 class="fq-q">क्या Kutools के रीडिंग लेआउट का कोई मुफ़्त विकल्प है?</h3><p class="fq-a">हाँ। FocusCell, Kutools for Excel के Reading Layout, LocalizeXL और ZenCel का मुफ़्त, ओपन-सोर्स विकल्प है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">6</span><h3 class="fq-q">क्या यह मेरी वर्कबुक बदलता है?</h3><p class="fq-a">नहीं। फ़ाइल में कुछ नहीं लिखा जाता: न फ़ॉर्मेटिंग, न सशर्त फ़ॉर्मेटिंग, न नाम, न VBA। पूर्ववत इतिहास बना रहता है।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">7</span><h3 class="fq-q">क्या मैं हाइलाइट को अपने हिसाब से बदल सकता हूँ?</h3><p class="fq-a">हाँ। FocusCell टैब में आप पंक्ति और स्तंभ को अलग-अलग रंग दे सकते हैं, भराव की जगह पतली रेखाएँ चुन सकते हैं, सक्रिय कक्ष के चारों ओर बॉर्डर जोड़ सकते हैं और शीर्षक हाइलाइट कर सकते हैं। आप किसी एक शीट या फ़ाइल में हाइलाइट बंद भी कर सकते हैं, या उसे केवल ढूँढें और बदलें खुला होने पर दिखा सकते हैं।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">8</span><h3 class="fq-q">कौन-से Excel संस्करण समर्थित हैं?</h3><p class="fq-a">Windows के लिए Excel 2007 और बाद के संस्करण, Microsoft 365 सहित, 32 और 64-बिट। Mac के लिए Excel, वेब के लिए Excel और WPS Office समर्थित नहीं हैं।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">9</span><h3 class="fq-q">क्या स्वचालित अपडेट सुरक्षित है?</h3><p class="fq-a">हर संस्करण पर एक ऐसी कुंजी से हस्ताक्षर होता है जो केवल डेवलपर के कंप्यूटर पर है। गलत हस्ताक्षर वाली फ़ाइल कभी इंस्टॉल नहीं होती, और ऐड-इन कभी पुराने संस्करण पर वापस नहीं जाता। GitHub से केवल नवीनतम संस्करण संख्या माँगी जाती है; आपके बारे में कुछ नहीं भेजा जाता।</p></div><div class="fq-row" role="button" tabindex="0" aria-expanded="false"><span class="fq-n">10</span><h3 class="fq-q">इसे अनइंस्टॉल कैसे करें?</h3><p class="fq-a">फ़ाइल → विकल्प → ऐड-इन → Excel ऐड-इन → जाएँ, FocusCell का चेक हटाएँ, फिर फ़ाइल हटा दें।</p></div>
   </div>
   <p class="hint">जवाब पढ़ने के लिए किसी पंक्ति पर क्लिक करें।</p>
 </section>

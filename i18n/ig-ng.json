@@ -239,8 +239,16 @@
         "Wụnye FocusCell dị ka e gosiri n'elu. Ọ na-eme ka ahịrị na kọlụm nke cell a họọrọ pụta ìhè n'akwụkwọ ọrụ ọ bụla n'agbanweghị faịlụ ahụ. Excel 365 nwekwara atụmatụ dị n'ime ya na taabụ Nlele; FocusCell dị ngwa karị ma na-arụkwa ọrụ na Excel 2007–2021."
       ],
       [
+        "Enwere m ike ime ka ahịrị na kọlụm pụta ìhè na-enweghị nhazi nwere ọnọdụ ma ọ bụ VBA?",
+        "Ee. Aghụghọ usoro CELL() na-emelite naanị mgbe a gbakọrọ mpempe ahụ ọzọ, macro na-edozi nke a na-ehichapụ akụkọ Mwepụ. FocusCell achọghị nke ọ bụla: ọ na-eso nhọrọ ọ bụla ozugbo."
+      ],
+      [
         "Ọ bụ n'efu?",
         "Ee. FocusCell bụ n'efu ma mepee emepe n'okpuru ikike MIT."
+      ],
+      [
+        "Ọ nwere ihe ọzọ n'efu dochie nhazi ọgụgụ Kutools?",
+        "Ee. FocusCell bụ ihe ọzọ n'efu, nke isi mmalite ya mepere emepe, dochie Reading Layout nke Kutools for Excel, LocalizeXL na ZenCel."
       ],
       [
         "Ọ na-agbanwe akwụkwọ ọrụ m?",

@@ -239,8 +239,16 @@
         "Asenna FocusCell yllä kuvatulla tavalla. Se korostaa valitun solun rivin ja sarakkeen kaikissa työkirjoissa muuttamatta tiedostoa. Excel 365:n Näytä-välilehdellä on myös sisäinen toiminto; FocusCell on nopeampi ja toimii myös Excel 2007–2021:ssä."
       ],
       [
+        "Voinko korostaa rivin ja sarakkeen ilman ehdollista muotoilua tai VBA:ta?",
+        "Voit. SOLU()-kaavaan perustuva kikka päivittyy vain, kun taulukko lasketaan uudelleen, ja sen korjaava makro tyhjentää Kumoa-historian. FocusCell ei tarvitse kumpaakaan: se seuraa jokaista valintaa heti."
+      ],
+      [
         "Onko se ilmainen?",
         "Kyllä. FocusCell on ilmainen ja avointa lähdekoodia MIT-lisenssillä."
+      ],
+      [
+        "Onko Kutoolsin lukuasettelulle ilmaista vaihtoehtoa?",
+        "On. FocusCell on ilmainen avoimen lähdekoodin vaihtoehto Kutools for Excelin Reading Layoutille, LocalizeXL:lle ja ZenCelille."
       ],
       [
         "Muuttaako se työkirjaani?",

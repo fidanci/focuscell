@@ -239,8 +239,16 @@
         "Installer FocusCell som vist ovenfor. Det fremhæver rækken og kolonnen for den markerede celle i alle projektmapper uden at ændre filen. Excel 365 har også en indbygget funktion under fanen Vis; FocusCell er hurtigere og virker også i Excel 2007–2021."
       ],
       [
+        "Kan jeg fremhæve række og kolonne uden betinget formatering eller VBA?",
+        "Ja. Formeltricket med CELLE() opdateres kun, når arket genberegnes, og makroen, der løser det, sletter historikken for Fortryd. FocusCell behøver ingen af delene: det følger hver markering med det samme."
+      ],
+      [
         "Er det gratis?",
         "Ja. FocusCell er gratis og open source under MIT-licensen."
+      ],
+      [
+        "Findes der et gratis alternativ til læselayoutet i Kutools?",
+        "Ja. FocusCell er et gratis open source-alternativ til Reading Layout i Kutools for Excel, til LocalizeXL og til ZenCel."
       ],
       [
         "Ændrer det min projektmappe?",

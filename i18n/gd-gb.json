@@ -239,8 +239,16 @@
     "Stàlaich FocusCell mar a chithear gu h-àrd. Nì e soilleireachadh air sreath is colbh na cealla a thagh thu anns gach leabhar-obrach gun am faidhle atharrachadh. Tha gleus togte aig Excel 365 air an taba Sealladh cuideachd; tha FocusCell nas luaithe agus obraichidh e ann an Excel 2007–2021 cuideachd."
    ],
    [
+    "An urrainn dhomh an t-sreath is an colbh a shoillseachadh gun fhòrmatadh cumhach no VBA?",
+    "'S urrainn. Chan ùraich an cleas foirmle le CELL() ach nuair a thèid an duilleag ath-àireamhachadh, agus glanaidh am macro a chàiricheas seo eachdraidh Neo-dhèan. Chan fheum FocusCell aon dhiubh: leanaidh e gach taghadh sa bhad."
+   ],
+   [
     "A bheil e an-asgaidh?",
     "Tha. Tha FocusCell an-asgaidh 's le còd fosgailte fo cheadachas MIT."
+   ],
+   [
+    "A bheil roghainn eile an-asgaidh ann an àite co-dhealbhachd leughaidh Kutools?",
+    "Tha. 'S e roghainn eile an-asgaidh le bun-tùs fosgailte a th' ann am FocusCell an àite Reading Layout aig Kutools for Excel, LocalizeXL agus ZenCel."
    ],
    [
     "An atharraich e an leabhar-obrach agam?",

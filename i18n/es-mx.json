@@ -239,8 +239,16 @@
         "Instala FocusCell como se indica arriba. Resalta la fila y la columna de la celda seleccionada en todos los libros, sin cambiar el archivo. Excel 365 también tiene una función integrada en la pestaña Vista; FocusCell es más rápido y también funciona en Excel 2007–2021."
       ],
       [
+        "¿Puedo resaltar la fila y la columna sin formato condicional ni VBA?",
+        "Sí. El truco con la fórmula CELDA() solo se actualiza cuando la hoja se vuelve a calcular, y la macro que lo soluciona borra el historial de Deshacer. FocusCell no necesita ninguno de los dos: sigue cada selección al instante."
+      ],
+      [
         "¿Es gratis?",
         "Sí. FocusCell es gratuito y de código abierto, con licencia MIT."
+      ],
+      [
+        "¿Hay una alternativa gratuita al diseño de lectura de Kutools?",
+        "Sí. FocusCell es una alternativa gratuita y de código abierto al Reading Layout de Kutools for Excel, a LocalizeXL y a ZenCel."
       ],
       [
         "¿Cambia mi libro?",

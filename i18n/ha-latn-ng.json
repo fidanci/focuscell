@@ -239,8 +239,16 @@
         "Shigar da FocusCell kamar yadda aka nuna a sama. Yana haskaka layi da shafi na tantanin da aka zaɓa a kowane littafin aiki ba tare da canza fayil ba. Excel 365 ma yana da fasali a ciki a shafin Duba; FocusCell ya fi sauri kuma yana aiki a Excel 2007–2021."
       ],
       [
+        "Zan iya haskaka layi da shafi ba tare da tsara mai sharaɗi ko VBA ba?",
+        "Eh. Dabarar CELL() tana sabuntawa ne kawai idan aka sake lissafin takardar, kuma macro da ke gyara hakan yana share tarihin Sokewa. FocusCell ba ya bukatar ko daya: yana bin kowane zabi nan take."
+      ],
+      [
         "Kyauta ne?",
         "Eh. FocusCell kyauta ne kuma mai buɗaɗɗen tushe ƙarƙashin lasisin MIT."
+      ],
+      [
+        "Akwai madadin kyauta ga tsarin karatu na Kutools?",
+        "Eh. FocusCell madadi ne na kyauta, mai bude tushe, ga Reading Layout na Kutools for Excel, LocalizeXL da ZenCel."
       ],
       [
         "Yana canza littafin aikina?",

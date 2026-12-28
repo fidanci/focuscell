@@ -239,8 +239,16 @@
     "Pasang FocusCell seperti di atas. Tambahan ini menyerlahkan baris dan lajur sel yang dipilih di setiap buku kerja tanpa mengubah fail. Excel 365 juga mempunyai ciri terbina dalam di tab Paparan; FocusCell lebih pantas dan juga berfungsi di Excel 2007–2021."
    ],
    [
+    "Bolehkah saya menyerlahkan baris dan lajur tanpa pemformatan bersyarat atau VBA?",
+    "Boleh. Helah formula CELL() hanya dikemas kini apabila helaian dikira semula, dan makro yang membetulkannya memadamkan sejarah Buat Asal. FocusCell tidak memerlukan kedua-duanya: ia mengikut setiap pilihan dengan serta-merta."
+   ],
+   [
     "Adakah percuma?",
     "Ya. FocusCell percuma dan sumber terbuka dengan lesen MIT."
+   ],
+   [
+    "Adakah alternatif percuma kepada susun atur bacaan Kutools?",
+    "Ada. FocusCell ialah alternatif percuma dan sumber terbuka kepada Reading Layout dalam Kutools for Excel, LocalizeXL dan ZenCel."
    ],
    [
     "Adakah buku kerja saya diubah?",

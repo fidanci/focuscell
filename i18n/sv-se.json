@@ -239,8 +239,16 @@
         "Installera FocusCell enligt ovan. Det markerar raden och kolumnen för den markerade cellen i alla arbetsböcker utan att ändra filen. Excel 365 har också en inbyggd funktion på fliken Visa; FocusCell är snabbare och fungerar även i Excel 2007–2021."
       ],
       [
+        "Kan jag markera rad och kolumn utan villkorsstyrd formatering eller VBA?",
+        "Ja. Formeltricket med CELL() uppdateras bara när bladet beräknas om, och makrot som löser det rensar historiken för Ångra. FocusCell behöver inget av dem: det följer varje markering direkt."
+      ],
+      [
         "Är det gratis?",
         "Ja. FocusCell är gratis och har öppen källkod under MIT-licensen."
+      ],
+      [
+        "Finns det ett gratis alternativ till läslayouten i Kutools?",
+        "Ja. FocusCell är ett gratis alternativ med öppen källkod till Reading Layout i Kutools for Excel, till LocalizeXL och till ZenCel."
       ],
       [
         "Ändrar det min arbetsbok?",

@@ -239,8 +239,16 @@
     "Tsenya FocusCell bjalo ka ge go bontšhitšwe ka godimo. E gatelela mothaladi le kholomo ya sele ye e kgethilwego pukung ye nngwe le ye nngwe ya mošomo ntle le go fetoša faele. Excel 365 le yona e na le sedirišwa seo se agilwego ka gare go thepe ya Pono; FocusCell e a akgofa gomme e šoma le go Excel 2007–2021."
    ],
    [
+    "Na nka gatelela mothaladi le kholomo ntle le go fomata ka mabaka goba VBA?",
+    "Ee. Leano la fomula ya CELL() le mpshafatšwa fela ge letlakala le balwa gape, gomme macro yeo e e lokišago e phumola histori ya Dirolla. FocusCell ga e hloke le ge e le efe: e latela kgetho ye nngwe le ye nngwe gateetee."
+   ],
+   [
     "Na ke ya mahala?",
     "Ee. FocusCell ke ya mahala ebile ke mothopo wo o bulegilego ka fase ga laesense ya MIT."
+   ],
+   [
+    "Na go na le kgetho ya mahala go tšea legato la peakanyo ya go bala ya Kutools?",
+    "Ee. FocusCell ke kgetho ya mahala ya mothopo wo o bulegilego go tšea legato la Reading Layout ya Kutools for Excel, LocalizeXL le ZenCel."
    ],
    [
     "Na e fetoša puku ya ka ya mošomo?",

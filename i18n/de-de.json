@@ -239,8 +239,16 @@
         "Installieren Sie FocusCell wie oben gezeigt. Es hebt in jeder Arbeitsmappe Zeile und Spalte der ausgewählten Zelle hervor, ohne die Datei zu ändern. Excel 365 hat auf der Registerkarte „Ansicht“ auch eine eingebaute Fokuszelle; FocusCell ist schneller und funktioniert auch in Excel 2007–2021."
       ],
       [
+        "Kann ich Zeile und Spalte ohne bedingte Formatierung oder VBA hervorheben?",
+        "Ja. Der Formeltrick mit ZELLE() aktualisiert sich nur, wenn das Blatt neu berechnet wird, und das Makro, das dies behebt, löscht den Rückgängig-Verlauf. FocusCell braucht beides nicht: Es folgt jeder Auswahl sofort."
+      ],
+      [
         "Ist es kostenlos?",
         "Ja. FocusCell ist kostenlos und Open Source unter der MIT-Lizenz."
+      ],
+      [
+        "Gibt es eine kostenlose Alternative zum Leselayout von Kutools?",
+        "Ja. FocusCell ist eine kostenlose Open-Source-Alternative zum Reading Layout von Kutools for Excel, zu LocalizeXL und zu ZenCel."
       ],
       [
         "Ändert es meine Arbeitsmappe?",

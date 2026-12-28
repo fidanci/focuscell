@@ -239,8 +239,16 @@
         "Instalați FocusCell ca mai sus. Evidențiază rândul și coloana celulei selectate în orice registru de lucru, fără a modifica fișierul. Excel 365 are și o funcție încorporată în fila Vizualizare; FocusCell este mai rapid și funcționează și în Excel 2007–2021."
       ],
       [
+        "Pot evidenția rândul și coloana fără formatare condiționată sau VBA?",
+        "Da. Trucul cu formula CELL() se actualizează doar când foaia este recalculată, iar macrocomanda care rezolvă asta șterge istoricul Anulare. FocusCell nu are nevoie de niciuna: urmărește imediat fiecare selecție."
+      ],
+      [
         "Este gratuit?",
         "Da. FocusCell este gratuit și open source, sub licența MIT."
+      ],
+      [
+        "Există o alternativă gratuită la aspectul de citire din Kutools?",
+        "Da. FocusCell este o alternativă gratuită și open-source la Reading Layout din Kutools for Excel, la LocalizeXL și la ZenCel."
       ],
       [
         "Îmi modifică registrul de lucru?",

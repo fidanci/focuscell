@@ -239,8 +239,16 @@
         "Nainstalujte FocusCell podle návodu výše. Zvýrazní řádek a sloupec vybrané buňky ve všech sešitech, aniž by měnil soubor. Excel 365 má také vestavěnou funkci na kartě Zobrazení; FocusCell je rychlejší a funguje i v Excelu 2007–2021."
       ],
       [
+        "Můžu zvýraznit řádek a sloupec bez podmíněného formátování nebo VBA?",
+        "Ano. Trik se vzorcem POLÍČKO() se aktualizuje jen při přepočtu listu a makro, které to řeší, maže historii Zpět. FocusCell nepotřebuje ani jedno: sleduje každý výběr okamžitě."
+      ],
+      [
         "Je zdarma?",
         "Ano. FocusCell je zdarma a s otevřeným kódem pod licencí MIT."
+      ],
+      [
+        "Existuje bezplatná alternativa k rozložení pro čtení z Kutools?",
+        "Ano. FocusCell je bezplatná open-source alternativa k Reading Layout z Kutools for Excel, k LocalizeXL a k ZenCel."
       ],
       [
         "Mění můj sešit?",

@@ -239,8 +239,16 @@
         "按上面的步骤安装 FocusCell。它会在所有工作簿中突出显示所选单元格的行和列，且不修改文件。Excel 365 的“视图”选项卡中也有内置功能；FocusCell 更快，并且也支持 Excel 2007–2021。"
       ],
       [
+        "不用条件格式或 VBA 能否突出显示行和列？",
+        "能。用 CELL() 公式的方法只有在工作表重新计算时才会更新，而解决这个问题的宏会清空撤销记录。FocusCell 两者都不需要：它会立即跟随每次选择。"
+      ],
+      [
         "免费吗？",
         "是的。FocusCell 免费且开源，采用 MIT 许可证。"
+      ],
+      [
+        "Kutools 的阅读布局有免费的替代品吗？",
+        "有。FocusCell 是 Kutools for Excel 的 Reading Layout、LocalizeXL 和 ZenCel 的免费开源替代品。"
       ],
       [
         "会修改我的工作簿吗？",

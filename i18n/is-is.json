@@ -239,8 +239,16 @@
         "Settu FocusCell upp eins og sýnt er hér að ofan. Það auðkennir línu og dálk valda hólfsins í öllum vinnubókum án þess að breyta skránni. Excel 365 hefur líka innbyggðan eiginleika á flipanum Skoða; FocusCell er hraðvirkara og virkar líka í Excel 2007–2021."
       ],
       [
+        "Get ég auðkennt línu og dálk án skilyrts sniðs eða VBA?",
+        "Já. Formúlubragðið með CELL() uppfærist aðeins þegar blaðið er endurreiknað, og fjölvinn sem lagar það hreinsar afturköllunarferilinn. FocusCell þarf hvorugt: það fylgir hverju vali strax."
+      ],
+      [
         "Er það ókeypis?",
         "Já. FocusCell er ókeypis og opinn hugbúnaður með MIT-leyfi."
+      ],
+      [
+        "Er til ókeypis valkostur við lestraruppsetningu Kutools?",
+        "Já. FocusCell er ókeypis valkostur með opnum kóða við Reading Layout í Kutools for Excel, LocalizeXL og ZenCel."
       ],
       [
         "Breytir það vinnubókinni minni?",

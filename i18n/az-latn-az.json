@@ -239,8 +239,16 @@
         "FocusCell-i yuxarıdakı kimi quraşdırın. O, faylı dəyişmədən hər iş kitabında seçilmiş xananın sətrini və sütununu vurğulayır. Excel 365-in Görünüş tabında daxili funksiya da var; FocusCell daha sürətlidir və Excel 2007–2021-də də işləyir."
       ],
       [
+        "Sətri və sütunu şərti formatlaşdırma və ya VBA olmadan vurğulaya bilərəmmi?",
+        "Bəli. CELL() düsturu ilə edilən üsul yalnız vərəq yenidən hesablananda yenilənir, bunu düzəldən makro isə Geri al tarixçəsini silir. FocusCell bunların heç birinə ehtiyac duymur: hər seçimi dərhal izləyir."
+      ],
+      [
         "Pulsuzdurmu?",
         "Bəli. FocusCell MIT lisenziyası ilə pulsuz və açıq mənbəlidir."
+      ],
+      [
+        "Kutools-un oxu düzümünün pulsuz alternativi varmı?",
+        "Bəli. FocusCell Kutools for Excel-in Reading Layout funksiyasına, LocalizeXL-ə və ZenCel-ə pulsuz, açıq mənbəli alternativdir."
       ],
       [
         "İş kitabımı dəyişirmi?",

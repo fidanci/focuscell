@@ -239,8 +239,16 @@
         "Install FocusCell as shown above. It highlights the row and column of the selected cell in every workbook, without changing the file. Excel 365 also has a built-in Focus Cell feature on the View tab; FocusCell is faster and also works in Excel 2007–2021."
       ],
       [
+        "Can I highlight the row and column without conditional formatting or VBA?",
+        "Yes. The formula trick with CELL() only updates when the sheet recalculates, and the macro that fixes this clears Undo. FocusCell needs neither: it follows every selection at once."
+      ],
+      [
         "Is it free?",
         "Yes. FocusCell is free and open source under the MIT license."
+      ],
+      [
+        "Is there a free alternative to Kutools Reading Layout?",
+        "Yes. FocusCell is a free, open-source alternative to the Reading Layout of Kutools for Excel, LocalizeXL and ZenCel."
       ],
       [
         "Does it change my workbook?",

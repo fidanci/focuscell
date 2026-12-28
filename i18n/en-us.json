@@ -134,7 +134,9 @@
     "faq_hint": "Click a row to read its answer.",
     "faq": [
       ["How do I highlight the active row and column in Excel?", "Install FocusCell as shown above. It highlights the row and column of the selected cell in every workbook, without changing the file. Excel 365 also has a built-in Focus Cell feature on the View tab; FocusCell is faster and also works in Excel 2007–2021."],
+      ["Can I highlight the row and column without conditional formatting or VBA?", "Yes. The formula trick with CELL() only updates when the sheet recalculates, and the macro that fixes this clears Undo. FocusCell needs neither: it follows every selection at once."],
       ["Is it free?", "Yes. FocusCell is free and open source under the MIT license."],
+      ["Is there a free alternative to Kutools Reading Layout?", "Yes. FocusCell is a free, open-source alternative to the Reading Layout of Kutools for Excel, LocalizeXL and ZenCel."],
       ["Does it change my workbook?", "No. Nothing is written to the file: no formatting, conditional formatting, names or VBA. Undo history is kept."],
       ["Can I customize the highlight?", "Yes. On the FocusCell tab you can give the row and the column their own colors, use thin lines instead of a fill, add a border around the active cell and highlight the headings. You can also turn the highlight off on one sheet or in one file, or show it only while Find and Replace is open."],
       ["Which Excel versions are supported?", "Excel for Windows 2007 and later, including Microsoft 365, in 32-bit and 64-bit. Excel for Mac, Excel for the web and WPS Office are not supported."],

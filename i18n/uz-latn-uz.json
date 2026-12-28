@@ -239,8 +239,16 @@
         "FocusCell’ni yuqoridagidek o‘rnating. U faylni o‘zgartirmasdan har bir ish kitobida tanlangan katakning satri va ustunini ajratib ko‘rsatadi. Excel 365’ning Ko‘rinish yorlig‘ida ichki funksiya ham bor; FocusCell tezroq va Excel 2007–2021’da ham ishlaydi."
       ],
       [
+        "Satr va ustunni shartli formatlashsiz yoki VBA’siz ajratib ko‘rsata olamanmi?",
+        "Ha. CELL() formulasi bilan qilinadigan usul faqat varaq qayta hisoblanganda yangilanadi, buni tuzatadigan makros esa Bekor qilish tarixini o‘chiradi. FocusCell’ga ularning hech biri kerak emas: u har bir tanlovni darhol kuzatadi."
+      ],
+      [
         "Bu bepulmi?",
         "Ha. FocusCell MIT litsenziyasi ostida bepul va ochiq kodli."
+      ],
+      [
+        "Kutools o‘qish tartibining bepul muqobili bormi?",
+        "Ha. FocusCell Kutools for Excel’dagi Reading Layout, LocalizeXL va ZenCel uchun bepul, ochiq kodli muqobildir."
       ],
       [
         "Ish kitobimni o‘zgartiradimi?",

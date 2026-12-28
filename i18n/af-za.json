@@ -239,8 +239,16 @@
         "Installeer FocusCell soos hierbo gewys. Dit lig die gekose sel se ry en kolom in elke werkboek uit sonder om die lêer te verander. Excel 365 het ook 'n ingeboude funksie op die Aansig-oortjie; FocusCell is vinniger en werk ook in Excel 2007–2021."
       ],
       [
+        "Kan ek die ry en kolom uitlig sonder voorwaardelike formatering of VBA?",
+        "Ja. Die formuletruuk met CELL() werk net by wanneer die blad herbereken word, en die makro wat dit regmaak, vee die Ontdoen-geskiedenis uit. FocusCell het geen van die twee nodig nie: dit volg elke keuse dadelik."
+      ],
+      [
         "Is dit gratis?",
         "Ja. FocusCell is gratis en oopbron onder die MIT-lisensie."
+      ],
+      [
+        "Is daar 'n gratis alternatief vir Kutools se leesuitleg?",
+        "Ja. FocusCell is 'n gratis oopbron-alternatief vir die Reading Layout van Kutools for Excel, vir LocalizeXL en vir ZenCel."
       ],
       [
         "Verander dit my werkboek?",

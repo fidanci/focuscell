@@ -239,8 +239,16 @@
         "Instalirajte FocusCell kao što je prikazano gore. Ističe red i kolonu izabrane ćelije u svim radnim sveskama, bez menjanja datoteke. Excel 365 ima i ugrađenu funkciju na kartici Prikaz; FocusCell je brži i radi i u Excelu 2007–2021."
       ],
       [
+        "Mogu li da istaknem red i kolonu bez uslovnog oblikovanja ili VBA?",
+        "Da. Trik sa formulom CELL() osvežava se samo kada se list ponovo izračuna, a makro koji to rešava briše istoriju opozivanja. FocusCell ne treba ni jedno ni drugo: odmah prati svaki izbor."
+      ],
+      [
         "Da li je besplatan?",
         "Da. FocusCell je besplatan i otvorenog koda pod MIT licencom."
+      ],
+      [
+        "Postoji li besplatna alternativa rasporedu za čitanje iz Kutools-a?",
+        "Da. FocusCell je besplatna alternativa otvorenog koda za Reading Layout iz Kutools for Excel, za LocalizeXL i za ZenCel."
       ],
       [
         "Da li menja moju radnu svesku?",

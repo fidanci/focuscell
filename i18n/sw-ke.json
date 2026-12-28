@@ -239,8 +239,16 @@
         "Sakinisha FocusCell kama inavyoonyeshwa hapo juu. Huangazia safu mlalo na safu wima ya kisanduku ulichochagua katika kila kitabu cha kazi bila kubadilisha faili. Excel 365 pia ina kipengele kilichojengwa ndani kwenye kichupo cha Mwonekano; FocusCell ni ya haraka zaidi na hufanya kazi pia katika Excel 2007–2021."
       ],
       [
+        "Je, naweza kuangazia safu mlalo na safu wima bila uumbizaji wa masharti au VBA?",
+        "Ndiyo. Mbinu ya fomula ya CELL() husasishwa tu laha inapokokotolewa upya, na makro inayorekebisha hilo hufuta historia ya Tendua. FocusCell haihitaji chochote kati ya hivyo: hufuata kila uteuzi papo hapo."
+      ],
+      [
         "Je, ni bure?",
         "Ndiyo. FocusCell ni bure na ya msimbo huria chini ya leseni ya MIT."
+      ],
+      [
+        "Je, kuna mbadala wa bure wa mpangilio wa kusoma wa Kutools?",
+        "Ndiyo. FocusCell ni mbadala wa bure, wa chanzo huria, wa Reading Layout ya Kutools for Excel, LocalizeXL na ZenCel."
       ],
       [
         "Je, inabadilisha kitabu changu cha kazi?",
