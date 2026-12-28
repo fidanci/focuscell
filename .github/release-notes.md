@@ -1,12 +1,15 @@
-**What's new:** you can now shape the highlight to fit the way you work. All of these are on the FocusCell tab and off until you turn them on:
+**What's new:** ten options that make the highlight easier to see and quicker to use. All of them are on the FocusCell tab:
 
-- **Column Color:** a different color for the column than for the row.
-- **Style → Lines:** thin lines along the row and the column instead of a fill, so cell colors stay as they are.
-- **Cell border:** a colored border around the active cell.
-- **Off on this sheet / Off in this workbook:** turn the highlight off where you do not want it. Saved files remember it.
-- **Whole selection:** when you select several cells, all their rows and columns are highlighted.
-- **Only while searching** (under the Highlight button): the highlight appears only while Find and Replace is open, so every match stands out.
-- **Highlight headings:** the active cell's column letter and row number are highlighted too.
+- **Thickness** (Thin, Medium, Thick) and **High Visibility:** the most visible look in one click — strong opacity, a thick cell border and highlighted headings.
+- **Color for This Sheet:** give each sheet its own color. **Remove Sheet Color** goes back to the main color.
+- **Style → Fill and lines:** a light fill and edge lines together.
+- **Style → Dim the rest:** everything outside the row and the column goes dark.
+- **Flash on jump:** after Ctrl+arrow, Go To or Find, a short ring shows where the cell landed.
+- **Hide while editing:** the highlight steps aside while you type in a cell.
+- **Only within the data:** the bands stop at the edges of the table around the active cell.
+- **Shortcut:** choose Off, Ctrl+Shift+Q, H or Y. While one is chosen, Ctrl+Shift+M switches between row and column, row only and column only, and Ctrl+Shift+C moves to the next color.
+- **Live preview:** the color you pick in the color dialog shows on the highlight at once; Cancel brings the old one back.
+- The highlight now stays visible when another window is in front of Excel.
 
 If you have v1.0.2 or later, this update installs itself. If you have v1.0.0 or v1.0.1, install this version by hand once (same steps as the first install).
 
@@ -18,15 +21,18 @@ Installation steps (Turkish and English) are in the [README](https://github.com/
 
 ---
 
-**Yenilikler:** Vurguyu artık çalışma şeklinize göre ayarlayabilirsiniz. Hepsi FocusCell sekmesindedir ve siz açana kadar kapalıdır:
+**Yenilikler:** Vurguyu daha kolay görmenizi ve daha hızlı kullanmanızı sağlayan on seçenek. Hepsi FocusCell sekmesindedir:
 
-- **Sütun Rengi:** sütuna satırdan farklı bir renk.
-- **Stil → Çizgiler:** satırı ve sütunu boyamak yerine kenarlarına ince çizgi; hücre renkleri değişmez.
-- **Hücre çerçevesi:** etkin hücrenin çevresine renkli bir çerçeve.
-- **Bu sayfada kapalı / Bu çalışma kitabında kapalı:** vurguyu istemediğiniz yerde kapatın. Kayıtlı dosyalarda bu hatırlanır.
-- **Seçimin tamamı:** birden çok hücre seçtiğinizde bütün satırları ve sütunları vurgulanır.
-- **Yalnızca aramada** (Vurgula düğmesinin menüsünde): vurgu yalnızca Bul ve Değiştir açıkken görünür; bulunan her hücre hemen göze çarpar.
-- **Başlıkları vurgula:** etkin hücrenin sütun harfi ve satır numarası da vurgulanır.
+- **Kalınlık** (İnce, Orta, Kalın) ve **Yüksek Görünürlük:** tek tıkla en belirgin görünüm; güçlü opaklık, kalın hücre çerçevesi ve vurgulu başlıklar.
+- **Bu Sayfa İçin Renk:** her sayfaya kendi rengini verin. **Sayfa Rengini Kaldır** ana renge döndürür.
+- **Stil → Dolgu ve Çizgiler:** hafif bir dolgu ve kenar çizgileri bir arada.
+- **Stil → Gerisini karart:** satır ve sütun dışındaki her yer kararır.
+- **Atlamada parlat:** Ctrl+ok, Git ya da Bul ile atlayınca kısa bir halka hücrenin nereye geldiğini gösterir.
+- **Düzenlerken gizle:** hücreye yazarken vurgu çekilir.
+- **Yalnızca veri alanında:** bantlar etkin hücrenin çevresindeki tablonun kenarında durur.
+- **Kısayol:** Kapalı, Ctrl+Shift+Q, H ya da Y seçin. Kısayol seçiliyken Ctrl+Shift+M satır ve sütun, yalnızca satır ve yalnızca sütun arasında geçiş yapar; Ctrl+Shift+C sonraki renge geçer.
+- **Canlı önizleme:** renk penceresinde seçtiğiniz renk vurguda hemen görünür; İptal eski rengi geri getirir.
+- Excel'in önünde başka bir pencere açıkken de vurgu görünür kalır.
 
 v1.0.2 veya sonrasını kullanıyorsanız bu güncelleme kendiliğinden kurulur. v1.0.0 veya v1.0.1 kullanıyorsanız bu sürümü bir kez elle kurun (ilk kurulumla aynı adımlar).
 
