@@ -308,6 +308,7 @@ def body(code, t, slug, langs, slug_of):
 <footer class="wrap"><span>FocusCell · {E(t['foot'][0])}</span><a href="{GH}">{E(t['foot'][1])}</a><a href="{GH}/releases">{E(t['foot'][2])}</a><a href="{GH}/issues/new/choose">{E(t['foot'][3])}</a></footer>
 <script src="{prefix}langs.js?v={VER['langs.js']}" defer></script>
 <script src="{prefix}site.js?v={VER['site.js']}" defer></script>
+<script data-goatcounter="https://focuscell.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 '''
