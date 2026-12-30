@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Chỉ hiện tô sáng khi Tìm và Thay thế đang mở.",
     "HeadingsLabel": "Tô sáng đầu đề",
     "HeadingsTip": "Cũng tô sáng chữ cái cột và số hàng của ô hiện hoạt trong đầu đề.",
+    "LabelsLabel": "Nhãn tiêu đề",
+    "LabelsTip": "Hiển thị tiêu đề cột và tên hàng của ô hiện hoạt trong các nhãn nhỏ khi chúng bị cuộn ra khỏi màn hình.",
     "StyleFillLines": "Tô và đường kẻ",
     "StyleDim": "Làm tối phần còn lại",
     "ThicknessLabel": "Độ dày",

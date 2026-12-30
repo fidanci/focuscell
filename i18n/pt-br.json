@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Mostra o realce apenas enquanto Localizar e Substituir estiver aberto.",
     "HeadingsLabel": "Realçar títulos",
     "HeadingsTip": "Também realça a letra da coluna e o número da linha da célula ativa nos títulos.",
+    "LabelsLabel": "Rótulos de cabeçalho",
+    "LabelsTip": "Mostra o cabeçalho da coluna e o nome da linha da célula ativa em pequenos rótulos quando saem da tela.",
     "StyleFillLines": "Preenchimento e linhas",
     "StyleDim": "Escurecer o resto",
     "ThicknessLabel": "Espessura",

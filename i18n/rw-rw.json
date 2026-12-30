@@ -38,6 +38,8 @@
   "SearchOnlyTip": "Igaragaza gusa iyo Shakisha kandi Usimbuze ifunguye.",
   "HeadingsLabel": "Garagaza imitwe",
   "HeadingsTip": "Igaragaza kandi inyuguti y'inkingi n'umubare w'umurongo by'akazu gakora mu mitwe.",
+  "LabelsLabel": "Ibirango by'imitwe",
+  "LabelsTip": "Yerekana umutwe w'inkingi n'izina ry'umurongo by'akazu gakora mu birango bito iyo byavuye kuri ekarani.",
   "StyleFillLines": "Kuzuza n’imirongo",
   "StyleDim": "Kwijimisha ibindi",
   "ThicknessLabel": "Ubunini",

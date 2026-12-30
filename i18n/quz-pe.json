@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Riqsichiyta rikuchin Maskay hinallataq Rantiy kichasqa kachkaptinlla.",
     "HeadingsLabel": "Umalliqkunata riqsichiy",
     "HeadingsTip": "Umalliqkunapi llamk'achkaq celdap sayaq siq'in qillqanta siq'inpa yupayninta ima riqsichin.",
+    "LabelsLabel": "Umalliq sutichaykuna",
+    "LabelsTip": "Ruraq celdaq columna umallinta, siq'i sutintapas huch'uy sutichaykunapi rikuchin, pantallamanta lluqsiptinku.",
     "StyleFillLines": "Hunt’achiy siq’ikunawan",
     "StyleDim": "Wakinta tutayachiy",
     "ThicknessLabel": "Rakhu kay",

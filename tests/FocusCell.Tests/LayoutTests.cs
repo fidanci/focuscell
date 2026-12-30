@@ -289,5 +289,82 @@ namespace FocusCell.Tests
             Assert.IsTrue(b.ColumnHeading.IsEmpty);
             AreEqual(new RECT(0, 489, 26, 509), b.RowHeading);
         }
+
+        // The cell at 282..346 x 489..509, as Split and Place leave it.
+        private static Bands CellBands() => Layout.Place(Layout.Split(Area, 282, 346, true, 489, 509, true), false, 0, Area);
+
+        [TestMethod]
+        public void ColumnLabel_AtTheTopOfTheColumn()
+        {
+            AreEqual(new RECT(286, 273, 366, 293), Layout.ColumnLabel(CellBands(), 80, 20, 4, false));
+        }
+
+        [TestMethod]
+        public void ColumnLabel_RightToLeft_AlignsWithTheColumnsRightEdge()
+        {
+            AreEqual(new RECT(262, 273, 342, 293), Layout.ColumnLabel(CellBands(), 80, 20, 4, true));
+        }
+
+        [TestMethod]
+        public void ColumnLabel_OverTheCell_GoesJustBelowIt()
+        {
+            var b = Layout.Place(Layout.Split(Area, 282, 346, true, 269, 289, true), false, 0, Area);
+            AreEqual(new RECT(286, 293, 366, 313), Layout.ColumnLabel(b, 80, 20, 4, false));
+        }
+
+        [TestMethod]
+        public void ColumnLabel_OverTheCellAtTheBottom_GoesJustAboveIt()
+        {
+            var b = Layout.Place(Layout.Split(Area, 282, 346, true, 1358, 1378, true), false, 0, Area);
+            // The column band reaches up from the cell; the label at its top does not touch the cell.
+            AreEqual(new RECT(286, 273, 366, 293), Layout.ColumnLabel(b, 80, 20, 4, false));
+            var tall = Layout.Place(Layout.Split(new RECT(26, 269, 2560, 300), 282, 346, true, 275, 295, true), false, 0, new RECT(26, 269, 2560, 300));
+            AreEqual(new RECT(286, 269, 366, 289), Layout.ColumnLabel(tall, 80, 20, 4, false));
+        }
+
+        [TestMethod]
+        public void RowLabel_AtTheStartOfTheRow_Centered()
+        {
+            AreEqual(new RECT(30, 487, 130, 511), Layout.RowLabel(CellBands(), 100, 24, 4, false));
+        }
+
+        [TestMethod]
+        public void RowLabel_OverTheCell_GoesJustPastIt()
+        {
+            var b = Layout.Place(Layout.Split(Area, 26, 90, true, 489, 509, true), false, 0, Area);
+            AreEqual(new RECT(94, 487, 194, 511), Layout.RowLabel(b, 100, 24, 4, false));
+        }
+
+        [TestMethod]
+        public void RowLabel_OverTheCellAtTheRightEdge_GoesJustBeforeIt()
+        {
+            var b = Layout.Place(Layout.Split(Area, 2500, 2560, true, 489, 509, true), false, 0, Area);
+            // Starts at the row's left edge, far from the cell: no overlap, stays there.
+            AreEqual(new RECT(30, 487, 130, 511), Layout.RowLabel(b, 100, 24, 4, false));
+            var narrow = new RECT(26, 269, 140, 1378);
+            var n = Layout.Place(Layout.Split(narrow, 40, 120, true, 489, 509, true), false, 0, narrow);
+            AreEqual(new RECT(26, 487, 126, 511), Layout.RowLabel(n, 100, 24, 4, false));
+        }
+
+        [TestMethod]
+        public void RowLabel_RightToLeft_StartsAtTheRight()
+        {
+            AreEqual(new RECT(2456, 487, 2556, 511), Layout.RowLabel(CellBands(), 100, 24, 4, true));
+        }
+
+        [TestMethod]
+        public void Labels_BandOffScreen_Empty()
+        {
+            var b = Layout.Place(Layout.Split(Area, 0, 0, false, 489, 509, true), false, 0, Area);
+            Assert.IsTrue(Layout.ColumnLabel(b, 80, 20, 4, false).IsEmpty);
+            Assert.IsFalse(Layout.RowLabel(b, 80, 20, 4, false).IsEmpty);
+        }
+
+        [TestMethod]
+        public void ColumnLabel_PastTheRightEdge_SlidesBackIn()
+        {
+            var b = Layout.Place(Layout.Split(Area, 2500, 2560, true, 489, 509, true), false, 0, Area);
+            AreEqual(new RECT(2480, 273, 2560, 293), Layout.ColumnLabel(b, 80, 20, 4, false));
+        }
     }
 }

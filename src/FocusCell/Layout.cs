@@ -123,6 +123,59 @@ namespace FocusCell
             return parts;
         }
 
+        /// <summary>
+        /// Where the column's header label goes: at the top of the column band, <paramref name="margin"/>
+        /// pixels in from its left edge (its right edge on a right-to-left sheet). If it would cover the
+        /// active cell, it goes just below the cell, or just above it when there is no room below.
+        /// Empty when the column is not on screen.
+        /// </summary>
+        public static RECT ColumnLabel(Bands b, int width, int height, int margin, bool rightToLeft)
+        {
+            RECT column = b.Column;
+            if (column.IsEmpty || width <= 0 || height <= 0) return default;
+            int x = rightToLeft ? column.Right - margin - width : column.Left + margin;
+            int y = column.Top + margin;
+            if (Covers(new RECT(x, y, x + width, y + height), b.Cell))
+                y = b.Cell.Bottom + margin + height <= b.Area.Bottom ? b.Cell.Bottom + margin : b.Cell.Top - margin - height;
+            return KeepInside(new RECT(x, y, x + width, y + height), b.Area);
+        }
+
+        /// <summary>
+        /// Where the row's header label goes: at the start of the row band, <paramref name="margin"/>
+        /// pixels in from its left edge (its right edge on a right-to-left sheet), centered on the row.
+        /// If it would cover the active cell, it goes just past the cell, or just before it when there
+        /// is no room past it. Empty when the row is not on screen.
+        /// </summary>
+        public static RECT RowLabel(Bands b, int width, int height, int margin, bool rightToLeft)
+        {
+            RECT row = b.Row;
+            if (row.IsEmpty || width <= 0 || height <= 0) return default;
+            int y = row.Top + (row.Height - height) / 2;
+            int x = rightToLeft ? row.Right - margin - width : row.Left + margin;
+            RECT cell = b.Cell;
+            if (Covers(new RECT(x, y, x + width, y + height), cell))
+            {
+                int after = rightToLeft ? cell.Left - margin - width : cell.Right + margin;
+                int before = rightToLeft ? cell.Right + margin : cell.Left - margin - width;
+                bool fits = after >= b.Area.Left && after + width <= b.Area.Right;
+                x = fits ? after : before;
+            }
+            return KeepInside(new RECT(x, y, x + width, y + height), b.Area);
+        }
+
+        private static bool Covers(RECT label, RECT cell) => !cell.IsEmpty && !label.Intersect(cell).IsEmpty;
+
+        /// <summary>Slides a rectangle into <paramref name="area"/>, then cuts what still does not fit.</summary>
+        private static RECT KeepInside(RECT r, RECT area)
+        {
+            if (area.IsEmpty) return r;
+            int dx = r.Right > area.Right ? area.Right - r.Right : 0;
+            if (r.Left + dx < area.Left) dx = area.Left - r.Left;
+            int dy = r.Bottom > area.Bottom ? area.Bottom - r.Bottom : 0;
+            if (r.Top + dy < area.Top) dy = area.Top - r.Top;
+            return new RECT(r.Left + dx, r.Top + dy, r.Right + dx, r.Bottom + dy).Intersect(area);
+        }
+
         /// <summary>A rectangle grown by <paramref name="by"/> pixels on every side.</summary>
         public static RECT Inflate(RECT r, int by) => new RECT(r.Left - by, r.Top - by, r.Right + by, r.Bottom + by);
 

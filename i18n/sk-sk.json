@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Zvýraznenie sa zobrazí iba pri otvorenom dialógovom okne Hľadať a nahradiť.",
     "HeadingsLabel": "Zvýrazniť hlavičky",
     "HeadingsTip": "Zvýrazní aj písmeno stĺpca a číslo riadka aktívnej bunky v hlavičkách.",
+    "LabelsLabel": "Menovky hlavičiek",
+    "LabelsTip": "Zobrazí hlavičku stĺpca a názov riadka aktívnej bunky v malých menovkách, keď sú posunuté mimo obrazovky.",
     "StyleFillLines": "Výplň a čiary",
     "StyleDim": "Stlmiť zvyšok",
     "ThicknessLabel": "Hrúbka",

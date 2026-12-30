@@ -124,10 +124,7 @@ namespace FocusCell
         /// </summary>
         private void ApplyColors()
         {
-            int row = _sheetColor != SheetColors.None ? _sheetColor : Settings.Color;
-            int column = _sheetColor != SheetColors.None ? _sheetColor : Settings.EffectiveColumnColor;
-            if (_previewRow != SheetColors.None) row = _previewRow;
-            if (_previewColumn != SheetColors.None) column = _previewColumn;
+            int row = RowColor, column = ColumnColor;
             byte fill = Settings.Alpha;
             byte line = (byte)Math.Min(255, Math.Max(fill * 3, 160));
             int borderH = Settings.Mode == HighlightMode.Column ? column : row;
@@ -147,12 +144,26 @@ namespace FocusCell
             }
         }
 
+        /// <summary>The row's color now: a previewed one, the sheet's own, or the saved one.</summary>
+        private int RowColor =>
+            _previewRow != SheetColors.None ? _previewRow : _sheetColor != SheetColors.None ? _sheetColor : Settings.Color;
+
+        /// <summary>The column's color now: a previewed one, the sheet's own, or the saved one.</summary>
+        private int ColumnColor =>
+            _previewColumn != SheetColors.None ? _previewColumn : _sheetColor != SheetColors.None ? _sheetColor : Settings.EffectiveColumnColor;
+
         /// <summary>Shows these colors (None: the saved one) until <see cref="EndPreview"/>, without saving them.</summary>
         public void Preview(int row, int column)
         {
             _previewRow = row;
             _previewColumn = column;
             ApplyColors();
+            // The labels take the previewed colors too; redrawn from the last crosshair, with no call to Excel.
+            if (_owner != IntPtr.Zero && Settings.HeaderLabels)
+            {
+                _labels = LabelRectangles(_crosshair);
+                RedrawLast();
+            }
         }
 
         public void EndPreview() => Preview(SheetColors.None, SheetColors.None);
@@ -199,7 +210,9 @@ namespace FocusCell
                     _watcher.Watch(c.Owner, c.Grid);
                     _owner = c.Owner;
                     _bands = c.Bands;
-                    _overlay.Show(c.Owner, Rectangles(c.Bands));
+                    _crosshair = c;
+                    _labels = LabelRectangles(c);
+                    _overlay.Show(c.Owner, Rectangles(c.Bands), _labels);
                 }
                 else
                 {
@@ -254,9 +267,27 @@ namespace FocusCell
             return rects;
         }
 
+        /// <summary>
+        /// The header labels' places (<see cref="Settings.HeaderLabels"/>): the row's in the row's
+        /// color, the column's in the column's. Empty where Geometry found no text to show.
+        /// </summary>
+        private RECT[] LabelRectangles(Crosshair c)
+        {
+            var rects = new RECT[Overlay.LabelCount];
+            if (!Settings.HeaderLabels) return rects;
+            int margin = Geometry.ScaleForScreen(4);
+            SIZE size = _overlay.SetLabel(0, c.RowLabel, RowColor);
+            if (c.RowLabel != null) rects[0] = Layout.RowLabel(c.Bands, size.cx, size.cy, margin, c.RightToLeft);
+            size = _overlay.SetLabel(1, c.ColumnLabel, ColumnColor);
+            if (c.ColumnLabel != null) rects[1] = Layout.ColumnLabel(c.Bands, size.cx, size.cy, margin, c.RightToLeft);
+            return rects;
+        }
+
         // The last crosshair drawn, for the flash animation.
         private IntPtr _owner;
         private Bands _bands;
+        private RECT[] _labels = new RECT[Overlay.LabelCount];
+        private Crosshair _crosshair;
 
         // The flash: a ring around the active cell that shrinks onto it and fades out.
         private const int FlashMs = 450;
@@ -333,7 +364,7 @@ namespace FocusCell
         /// <summary>Draws the last crosshair again, as the flash moves on; no call to Excel.</summary>
         private void RedrawLast()
         {
-            if (_owner != IntPtr.Zero && Settings.Enabled) _overlay.Show(_owner, Rectangles(_bands));
+            if (_owner != IntPtr.Zero && Settings.Enabled) _overlay.Show(_owner, Rectangles(_bands), _labels);
         }
 
         // Excel edits a cell in place in a child window of class EXCEL6, shown over the cell only

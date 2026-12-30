@@ -57,6 +57,8 @@ namespace FocusCell
         public static bool HideWhileEditing { get; private set; }
         /// <summary>Keep the bands within the table or block of data around the active cell.</summary>
         public static bool DataOnly { get; private set; }
+        /// <summary>Name the active cell's row and column in small labels while their headers are off screen.</summary>
+        public static bool HeaderLabels { get; private set; }
         /// <summary>
         /// The key that toggles the highlight. None by default so no Excel key is taken unasked.
         /// Stored in the value "Shortcut", where 1 was Ctrl+Shift+Q before the choice existed.
@@ -85,6 +87,7 @@ namespace FocusCell
                 Flash = Read(key, nameof(Flash), 0) != 0;
                 HideWhileEditing = Read(key, nameof(HideWhileEditing), 0) != 0;
                 DataOnly = Read(key, nameof(DataOnly), 0) != 0;
+                HeaderLabels = Read(key, nameof(HeaderLabels), 0) != 0;
                 CellBorder = Read(key, nameof(CellBorder), 0) != 0;
                 WholeSelection = Read(key, nameof(WholeSelection), 0) != 0;
                 SearchOnly = Read(key, nameof(SearchOnly), 0) != 0;
@@ -113,6 +116,7 @@ namespace FocusCell
         public static void SetFlash(bool value) { Flash = value; Write(nameof(Flash), value ? 1 : 0); }
         public static void SetHideWhileEditing(bool value) { HideWhileEditing = value; Write(nameof(HideWhileEditing), value ? 1 : 0); }
         public static void SetDataOnly(bool value) { DataOnly = value; Write(nameof(DataOnly), value ? 1 : 0); }
+        public static void SetHeaderLabels(bool value) { HeaderLabels = value; Write(nameof(HeaderLabels), value ? 1 : 0); }
 
         public const byte HighVisibilityAlpha = 110;
 
@@ -149,6 +153,7 @@ namespace FocusCell
             SetFlash(false);
             SetHideWhileEditing(false);
             SetDataOnly(false);
+            SetHeaderLabels(false);
         }
 
         private static int Read(RegistryKey key, string name, int fallback) =>

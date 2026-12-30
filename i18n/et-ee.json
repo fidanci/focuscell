@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Näitab esiletõstu ainult siis, kui Otsing ja asendus on avatud.",
     "HeadingsLabel": "Tõsta päised esile",
     "HeadingsTip": "Tõstab päistes esile ka aktiivse lahtri veerutähe ja reanumbri.",
+    "LabelsLabel": "Päisesildid",
+    "LabelsTip": "Näitab aktiivse lahtri veerupäist ja reanime väikestel siltidel, kui need on ekraanilt välja keritud.",
     "StyleFillLines": "Täide ja jooned",
     "StyleDim": "Tumenda ülejäänu",
     "ThicknessLabel": "Paksus",

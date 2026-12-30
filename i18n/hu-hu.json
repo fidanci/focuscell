@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Csak akkor jelenik meg a kiemelés, amikor a Keresés és csere nyitva van.",
     "HeadingsLabel": "Fejlécek kiemelése",
     "HeadingsTip": "A fejlécekben az aktív cella oszlopbetűjét és sorszámát is kiemeli.",
+    "LabelsLabel": "Fejléccímkék",
+    "LabelsTip": "Kis címkéken mutatja az aktív cella oszlopfejlécét és sornevét, amikor azok kigördültek a képernyőről.",
     "StyleFillLines": "Kitöltés és vonalak",
     "StyleDim": "A többi elhalványítása",
     "ThicknessLabel": "Vastagság",

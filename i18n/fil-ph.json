@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Ipakita lang ang highlight habang nakabukas ang Hanapin at Palitan.",
     "HeadingsLabel": "I-highlight ang mga heading",
     "HeadingsTip": "Ini-highlight din ang titik ng column at numero ng row ng aktibong cell sa mga heading.",
+    "LabelsLabel": "Mga label ng header",
+    "LabelsTip": "Ipinapakita ang header ng column at pangalan ng row ng aktibong cell sa maliliit na label kapag na-scroll na ang mga ito palabas ng screen.",
     "StyleFillLines": "Fill at mga linya",
     "StyleDim": "Padilimin ang iba",
     "ThicknessLabel": "Kapal",

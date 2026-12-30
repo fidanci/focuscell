@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Poudarek prikaže samo, dokler je odprto Iskanje in zamenjava.",
     "HeadingsLabel": "Poudari glave",
     "HeadingsTip": "V glavah poudari tudi črko stolpca in številko vrstice aktivne celice.",
+    "LabelsLabel": "Oznake glav",
+    "LabelsTip": "Prikaže glavo stolpca in ime vrstice aktivne celice v majhnih oznakah, ko sta pomaknjeni izven zaslona.",
     "StyleFillLines": "Polnilo in črte",
     "StyleDim": "Zatemni ostalo",
     "ThicknessLabel": "Debelina",

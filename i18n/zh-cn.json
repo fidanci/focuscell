@@ -38,6 +38,8 @@
     "SearchOnlyTip": "仅在“查找和替换”打开时显示突出显示。",
     "HeadingsLabel": "突出显示标题",
     "HeadingsTip": "同时突出显示标题中活动单元格的列标和行号。",
+    "LabelsLabel": "标题标签",
+    "LabelsTip": "当活动单元格的列标题和行名称滚动到屏幕外时，以小标签显示它们。",
     "StyleFillLines": "填充和线条",
     "StyleDim": "调暗其余部分",
     "ThicknessLabel": "粗细",

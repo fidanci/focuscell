@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Prikazuje isticanje samo dok je otvoreno Pronađi i zamijeni.",
     "HeadingsLabel": "Istakni zaglavlja",
     "HeadingsTip": "Ističe i slovo kolone i broj reda aktivne ćelije u zaglavljima.",
+    "LabelsLabel": "Oznake zaglavlja",
+    "LabelsTip": "Prikazuje zaglavlje kolone i naziv reda aktivne ćelije u malim oznakama kada su izvan ekrana.",
     "StyleFillLines": "Ispuna i linije",
     "StyleDim": "Zatamni ostatak",
     "ThicknessLabel": "Debljina",

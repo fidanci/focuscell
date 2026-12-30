@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Sýnir áhersluna aðeins á meðan Leita og skipta út er opið.",
     "HeadingsLabel": "Auðkenna fyrirsagnir",
     "HeadingsTip": "Auðkennir einnig dálkstaf og línunúmer virka hólfsins í fyrirsögnunum.",
+    "LabelsLabel": "Fyrirsagnamerki",
+    "LabelsTip": "Sýnir dálkfyrirsögn og línuheiti virka hólfsins í litlum merkjum þegar þau eru skrunuð út af skjánum.",
     "StyleFillLines": "Fylling og línur",
     "StyleDim": "Deyfa restina",
     "ThicknessLabel": "Þykkt",

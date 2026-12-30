@@ -126,6 +126,8 @@ namespace FocusCell
         public static string DataOnlyTip => T(KDataOnlyTip);
         public static string HeadingsLabel => T(KHeadingsLabel);
         public static string HeadingsTip => T(KHeadingsTip);
+        public static string LabelsLabel => T(KLabelsLabel);
+        public static string LabelsTip => T(KLabelsTip);
         public static string AlwaysLabel => T(KAlwaysLabel);
         public static string SearchOnlyLabel => T(KSearchOnlyLabel);
         public static string SearchOnlyTip => T(KSearchOnlyTip);

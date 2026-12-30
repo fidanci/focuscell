@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Muestra el resaltado solo mientras Buscar y reemplazar está abierto.",
     "HeadingsLabel": "Resaltar encabezados",
     "HeadingsTip": "También resalta la letra de columna y el número de fila de la celda activa en los encabezados.",
+    "LabelsLabel": "Etiquetas de encabezado",
+    "LabelsTip": "Muestra el encabezado de columna y el nombre de fila de la celda activa en etiquetas pequeñas cuando quedan fuera de la pantalla.",
     "StyleFillLines": "Relleno y líneas",
     "StyleDim": "Oscurecer el resto",
     "ThicknessLabel": "Grosor",

@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Näyttää korostuksen vain, kun Etsi ja korvaa on auki.",
     "HeadingsLabel": "Korosta otsikot",
     "HeadingsTip": "Korostaa otsikoissa myös aktiivisen solun sarakekirjaimen ja rivinumeron.",
+    "LabelsLabel": "Otsikkotunnisteet",
+    "LabelsTip": "Näyttää aktiivisen solun sarakeotsikon ja rivin nimen pienissä tunnisteissa, kun ne on vieritetty pois näytöltä.",
     "StyleFillLines": "Täyttö ja viivat",
     "StyleDim": "Himmennä muut",
     "ThicknessLabel": "Paksuus",

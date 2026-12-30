@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Wys die uitlig net terwyl Soek en Vervang oop is.",
     "HeadingsLabel": "Lig opskrifte uit",
     "HeadingsTip": "Lig ook die aktiewe sel se kolomletter en rynommer in die opskrifte uit.",
+    "LabelsLabel": "Opskrifetikette",
+    "LabelsTip": "Wys die aktiewe sel se kolomopskrif en ryname in klein etikette wanneer hulle van die skerm af geskuif is.",
     "StyleFillLines": "Vul en lyne",
     "StyleDim": "Verdof die res",
     "ThicknessLabel": "Dikte",

@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Mostra o realce só mentres Buscar e substituír está aberto.",
     "HeadingsLabel": "Realzar encabezados",
     "HeadingsTip": "Tamén realza a letra de columna e o número de fila da cela activa nos encabezados.",
+    "LabelsLabel": "Etiquetas de cabeceira",
+    "LabelsTip": "Mostra a cabeceira da columna e o nome da fila da cela activa en etiquetas pequenas cando quedan fóra da pantalla.",
     "StyleFillLines": "Recheo e liñas",
     "StyleDim": "Escurecer o resto",
     "ThicknessLabel": "Grosor",

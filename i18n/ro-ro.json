@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Afișează evidențierea doar cât timp Găsire și înlocuire este deschisă.",
     "HeadingsLabel": "Evidențiază titlurile",
     "HeadingsTip": "Evidențiază și litera coloanei și numărul rândului celulei active în titluri.",
+    "LabelsLabel": "Etichete de antet",
+    "LabelsTip": "Afișează antetul coloanei și numele rândului celulei active în etichete mici atunci când sunt derulate în afara ecranului.",
     "StyleFillLines": "Umplere și linii",
     "StyleDim": "Întunecă restul",
     "ThicknessLabel": "Grosime",

@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Dangos yr amlygu dim ond tra bo Canfod a Disodli ar agor.",
     "HeadingsLabel": "Amlygu penawdau",
     "HeadingsTip": "Hefyd yn amlygu llythyren colofn a rhif rhes y gell weithredol yn y penawdau.",
+    "LabelsLabel": "Labeli penawdau",
+    "LabelsTip": "Yn dangos pennawd colofn ac enw rhes y gell weithredol mewn labeli bach pan fyddan nhw wedi'u sgrolio oddi ar y sgrin.",
     "StyleFillLines": "Llenwi a llinellau",
     "StyleDim": "Pylu’r gweddill",
     "ThicknessLabel": "Trwch",

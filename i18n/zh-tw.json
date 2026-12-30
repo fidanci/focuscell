@@ -38,6 +38,8 @@
     "SearchOnlyTip": "只在「尋找及取代」開啟時顯示醒目提示。",
     "HeadingsLabel": "醒目提示標題",
     "HeadingsTip": "同時醒目提示標題中作用中儲存格的欄名和列號。",
+    "LabelsLabel": "標題標籤",
+    "LabelsTip": "當作用中儲存格的欄標題與列名稱捲動到畫面外時，以小標籤顯示它們。",
     "StyleFillLines": "填滿和線條",
     "StyleDim": "調暗其餘部分",
     "ThicknessLabel": "粗細",

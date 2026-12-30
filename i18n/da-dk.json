@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Viser kun fremhævningen, mens Søg og erstat er åben.",
     "HeadingsLabel": "Fremhæv overskrifter",
     "HeadingsTip": "Fremhæver også den aktive celles kolonnebogstav og rækkenummer i overskrifterne.",
+    "LabelsLabel": "Overskriftsetiketter",
+    "LabelsTip": "Viser den aktive celles kolonneoverskrift og rækkenavn i små etiketter, når de er rullet ud af skærmen.",
     "StyleFillLines": "Fyld og linjer",
     "StyleDim": "Dæmp resten",
     "ThicknessLabel": "Tykkelse",

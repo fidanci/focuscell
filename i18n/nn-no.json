@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Viser uthevinga berre medan Søk og erstatt er open.",
     "HeadingsLabel": "Uthev overskrifter",
     "HeadingsTip": "Uthevar òg kolonnebokstaven og radnummeret til den aktive cella i overskriftene.",
+    "LabelsLabel": "Overskriftsetikettar",
+    "LabelsTip": "Viser kolonneoverskrifta og radnamnet til den aktive cella i små etikettar når dei er rulla ut av skjermen.",
     "StyleFillLines": "Fyll og linjer",
     "StyleDim": "Demp resten",
     "ThicknessLabel": "Tjukkleik",

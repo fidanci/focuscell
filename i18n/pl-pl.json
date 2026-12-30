@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Pokazuje wyróżnienie tylko wtedy, gdy okno Znajdowanie i zamienianie jest otwarte.",
     "HeadingsLabel": "Wyróżnij nagłówki",
     "HeadingsTip": "Wyróżnia też literę kolumny i numer wiersza aktywnej komórki w nagłówkach.",
+    "LabelsLabel": "Etykiety nagłówków",
+    "LabelsTip": "Pokazuje nagłówek kolumny i nazwę wiersza aktywnej komórki w małych etykietach, gdy są przewinięte poza ekran.",
     "StyleFillLines": "Wypełnienie i linie",
     "StyleDim": "Przyciemnij resztę",
     "ThicknessLabel": "Grubość",

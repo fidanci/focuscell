@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Toont de markering alleen zolang Zoeken en vervangen open is.",
     "HeadingsLabel": "Koppen markeren",
     "HeadingsTip": "Markeert ook de kolomletter en het rijnummer van de actieve cel in de koppen.",
+    "LabelsLabel": "Kopteksten tonen",
+    "LabelsTip": "Toont de kolomkop en rijnaam van de actieve cel in kleine labels wanneer ze buiten beeld zijn gescrold.",
     "StyleFillLines": "Opvulling en lijnen",
     "StyleDim": "De rest dimmen",
     "ThicknessLabel": "Dikte",

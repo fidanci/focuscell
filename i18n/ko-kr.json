@@ -38,6 +38,8 @@
     "SearchOnlyTip": "[찾기 및 바꾸기]가 열려 있을 때만 강조를 표시합니다.",
     "HeadingsLabel": "머리글 강조",
     "HeadingsTip": "머리글에서 활성 셀의 열 문자와 행 번호도 강조합니다.",
+    "LabelsLabel": "머리글 레이블",
+    "LabelsTip": "활성 셀의 열 머리글과 행 이름이 화면 밖으로 스크롤되면 작은 레이블로 표시합니다.",
     "StyleFillLines": "채우기 및 선",
     "StyleDim": "나머지 어둡게",
     "ThicknessLabel": "두께",

@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Affiche la surbrillance uniquement lorsque Rechercher et remplacer est ouvert.",
     "HeadingsLabel": "Mettre en surbrillance les en-têtes",
     "HeadingsTip": "Met aussi en surbrillance la lettre de colonne et le numéro de ligne de la cellule active dans les en-têtes.",
+    "LabelsLabel": "Étiquettes d'en-tête",
+    "LabelsTip": "Affiche l'en-tête de colonne et le nom de ligne de la cellule active dans de petites étiquettes lorsqu'ils sont hors de l'écran.",
     "StyleFillLines": "Remplissage et lignes",
     "StyleDim": "Assombrir le reste",
     "ThicknessLabel": "Épaisseur",

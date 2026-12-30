@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Ajratishni faqat Topish va almashtirish ochiq boʻlganda koʻrsatadi.",
     "HeadingsLabel": "Sarlavhalarni ajratish",
     "HeadingsTip": "Sarlavhalarda faol katakning ustun harfi va satr raqamini ham ajratadi.",
+    "LabelsLabel": "Sarlavha yorliqlari",
+    "LabelsTip": "Faol katakning ustun sarlavhasi va qator nomini ekrandan chiqib ketganda kichik yorliqlarda ko‘rsatadi.",
     "StyleFillLines": "Toʻldirish va chiziqlar",
     "StyleDim": "Qolganini xiralashtirish",
     "ThicknessLabel": "Qalinlik",

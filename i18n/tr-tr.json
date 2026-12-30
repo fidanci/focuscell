@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Vurguyu yalnızca Bul ve Değiştir penceresi açıkken gösterir.",
     "HeadingsLabel": "Başlıkları vurgula",
     "HeadingsTip": "Etkin hücrenin başlıklardaki sütun harfini ve satır numarasını da vurgular.",
+    "LabelsLabel": "Başlık etiketleri",
+    "LabelsTip": "Etkin hücrenin sütun başlığını ve satır adını, ekrandan çıktıklarında küçük etiketlerle gösterir.",
     "StyleFillLines": "Dolgu ve çizgiler",
     "StyleDim": "Gerisini karart",
     "ThicknessLabel": "Kalınlık",

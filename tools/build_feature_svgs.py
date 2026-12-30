@@ -455,15 +455,34 @@ def data_only():
     return frame(ph, under, over, cells=data_cells() + extra)
 
 
+# 11. Header labels
+def tag(x, y, s, color):
+    w = 14 + 7 * len(s)
+    return ('<rect x="%s" y="%s" width="%s" height="18" rx="9" fill="%s"/>' % (x, y, w, color)
+            + label(x + w / 2, y + 13, s, "#0f1a15"))
+
+
+def header_labels():
+    ph = Phases([2.0, 2.4, 2.0, 2.0, 1.6])
+    pos = [(3, 2), (3, 2), (4, 3), (2, 1), (2, 1)]
+    names = [None, ("Q3", "#214"), ("Q4", "#215"), ("Q2", "#213"), None]
+    under = "".join(shown(ph.show(k), band_fill(i, j, ACCENT)) for k, (i, j) in enumerate(pos))
+    over = "".join(shown(ph.show(k), cell_box(i, j)) for k, (i, j) in enumerate(pos))
+    for k, ((i, j), n) in enumerate(zip(pos, names)):
+        if n:
+            over += shown(ph.show(k), tag(cx(i) + 4, HR + 4, n[0], ACCENT) + tag(HC + 4, ry(j) + (RH - 18) / 2, n[1], ACCENT))
+    return frame(ph, under, over)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, make in [('column-color', column), ('lines', lines), ('cell-border', border), ('off-here', off),
                        ('whole-selection', selection), ('search-only', search), ('headings', headings),
                        ('keep-on-blur', keep_on_blur), ('thickness', thickness), ('sheet-color', sheet_color), ('dim', dim),
                        ('flash', flash), ('hide-editing', hide_editing), ('fill-lines', fill_lines), ('shortcuts', shortcuts),
-                       ('live-preview', live_preview), ('data-only', data_only)]:
+                       ('live-preview', live_preview), ('data-only', data_only), ('header-labels', header_labels)]:
         (OUT / f'{name}.svg').write_text(make(), encoding='utf-8', newline='\n')
-    print(f'wrote 17 pictures to {OUT}')
+    print(f'wrote 18 pictures to {OUT}')
 
 
 if __name__ == '__main__':

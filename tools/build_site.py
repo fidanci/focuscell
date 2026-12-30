@@ -23,10 +23,10 @@ FEAT_ID = 'ozellikler'  # sits in the menu after 'neden'
 # reads exactly as in Excel), with a small drawing of a sheet that shows what the option does.
 # Drawing units: a 14-wide row-number column, a 12-high column-letter row, then 6 x 4 cells of 21.
 FEATURES = ['column', 'lines', 'border', 'off', 'selection', 'search', 'headings',
-            'hivis', 'thickness', 'sheetcolor', 'dim', 'filllines', 'flash', 'editing', 'dataonly', 'shortcut']
+            'hivis', 'thickness', 'sheetcolor', 'dim', 'filllines', 'flash', 'editing', 'dataonly', 'labels', 'shortcut']
 # Cards whose ribbon option already has a tooltip use it as their text; the rest take the next entry of 'feat'.
 TIPS = {'hivis': 'HighVisibilityTip', 'sheetcolor': 'SheetColorTip', 'flash': 'FlashTip', 'editing': 'EditingTip',
-        'dataonly': 'DataOnlyTip', 'shortcut': 'ShortcutTip'}
+        'dataonly': 'DataOnlyTip', 'labels': 'LabelsTip', 'shortcut': 'ShortcutTip'}
 
 
 def ribbon_title(kind, r):
@@ -35,7 +35,7 @@ def ribbon_title(kind, r):
             'search': r['SearchOnlyLabel'], 'headings': r['HeadingsLabel'], 'hivis': r['HighVisibilityLabel'],
             'thickness': r['ThicknessLabel'], 'sheetcolor': r['SheetColorLabel'].rstrip('.…'),
             'dim': f"{r['StyleLabel']}: {r['StyleDim']}", 'filllines': f"{r['StyleLabel']}: {r['StyleFillLines']}",
-            'flash': r['FlashLabel'], 'editing': r['EditingLabel'], 'dataonly': r['DataOnlyLabel'],
+            'flash': r['FlashLabel'], 'editing': r['EditingLabel'], 'dataonly': r['DataOnlyLabel'], 'labels': r['LabelsLabel'],
             'shortcut': r['ShortcutLabel']}[kind]
 
 
@@ -54,7 +54,7 @@ def drawing(kind):
         s += [f'<rect class="hh" x="{cx}" width="{w}" height="{y0}"/>', f'<rect class="hh" y="{cy}" width="{x0}" height="{h}"/>']
     if kind == 'hivis':
         s += [f'<rect class="hh" x="{cx}" width="{w}" height="{y0}"/>', f'<rect class="hh" y="{cy}" width="{x0}" height="{h}"/>']
-    if kind in ('column', 'border', 'selection', 'search', 'headings', 'hivis', 'filllines', 'flash', 'shortcut', 'sheetcolor'):
+    if kind in ('column', 'border', 'selection', 'search', 'headings', 'hivis', 'filllines', 'flash', 'shortcut', 'sheetcolor', 'labels'):
         row = 'b2' if kind == 'sheetcolor' else 'bs' if kind == 'hivis' else 'b'
         col = 'b2' if kind in ('column', 'sheetcolor') else 'bs' if kind == 'hivis' else 'b'
         s += [f'<rect class="{row}" x="{x0}" y="{cy}" width="{140 - x0}" height="{h}"/>',
@@ -86,6 +86,9 @@ def drawing(kind):
               '<rect class="tu" x="91" y="89" width="16" height="1.6"/><text class="t" x="99" y="87.5">Q1</text><text class="t" x="123" y="87.5">Q2</text>']
     if kind == 'shortcut':  # the key chip
         s += ['<rect class="dl" x="84" y="77" width="52" height="14" rx="3"/><text class="kb" x="110" y="86.5">Ctrl+Shift+Q</text>']
+    if kind == 'labels':  # the header and the row name, in small pills on the bands
+        s += [f'<rect class="pl" x="{cx + 2}" y="{y0 + 2}" width="17" height="8" rx="4"/><text class="pt" x="{cx + 10.5}" y="{y0 + 8}">Q3</text>',
+              f'<rect class="pl" x="{x0 + 2}" y="{cy + 6.5}" width="22" height="8" rx="4"/><text class="pt" x="{x0 + 13}" y="{cy + 12.5}">#214</text>']
     if kind == 'off':  # the highlight switch, turned off
         s += ['<rect class="sw0" x="98" y="64" width="34" height="20" rx="10"/><circle class="sw1" cx="108" cy="74" r="7"/>']
     if kind == 'search':  # the Find and Replace dialog

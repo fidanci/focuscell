@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Vurğunu yalnız Tap və Əvəz et açıq olanda göstərir.",
     "HeadingsLabel": "Başlıqları vurğula",
     "HeadingsTip": "Başlıqlarda aktiv xananın sütun hərfini və sətir nömrəsini də vurğulayır.",
+    "LabelsLabel": "Başlıq etiketləri",
+    "LabelsTip": "Aktiv xananın sütun başlığını və sətir adını ekrandan çıxdıqda kiçik etiketlərlə göstərir.",
     "StyleFillLines": "Doldurma və xətlər",
     "StyleDim": "Qalanını tutqunlaşdır",
     "ThicknessLabel": "Qalınlıq",

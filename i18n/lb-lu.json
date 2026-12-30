@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Weist d'Markéierung just, soulaang „Sichen an Ersetzen“ op ass.",
     "HeadingsLabel": "Iwwerschrëften markéieren",
     "HeadingsTip": "Markéiert och de Kolonnebuschtaf an d'Zeilennummer vun der aktiver Zell an den Iwwerschrëften.",
+    "LabelsLabel": "Iwwerschrëftetiketten",
+    "LabelsTip": "Weist d'Kolonneniwwerschrëft an den Zeilennumm vun der aktiver Zell a klengen Etiketten, wann se aus dem Bildschierm gescrollt sinn.",
     "StyleFillLines": "Fëllung a Linnen",
     "StyleDim": "De Rescht däischter maachen",
     "ThicknessLabel": "Déckt",

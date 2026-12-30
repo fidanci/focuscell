@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Prikazuje isticanje samo dok je otvoreno Traženje i zamjena.",
     "HeadingsLabel": "Istakni zaglavlja",
     "HeadingsTip": "Ističe i slovo stupca i broj retka aktivne ćelije u zaglavljima.",
+    "LabelsLabel": "Oznake zaglavlja",
+    "LabelsTip": "Prikazuje zaglavlje stupca i naziv retka aktivne ćelije u malim oznakama kada su izvan zaslona.",
     "StyleFillLines": "Ispuna i crte",
     "StyleDim": "Zatamni ostatak",
     "ThicknessLabel": "Debljina",

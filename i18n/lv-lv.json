@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Rāda izcēlumu tikai tad, kad ir atvērts logs “Atrast un aizstāt”.",
     "HeadingsLabel": "Izcelt virsrakstus",
     "HeadingsTip": "Virsrakstos izceļ arī aktīvās šūnas kolonnas burtu un rindas numuru.",
+    "LabelsLabel": "Galvenes iezīmes",
+    "LabelsTip": "Rāda aktīvās šūnas kolonnas galveni un rindas nosaukumu mazās iezīmēs, kad tie ir ritināti ārpus ekrāna.",
     "StyleFillLines": "Aizpildījums un līnijas",
     "StyleDim": "Aptumšot pārējo",
     "ThicknessLabel": "Biezums",

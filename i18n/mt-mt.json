@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Juri l-enfasi biss waqt li Sib u Ibdel ikun miftuħ.",
     "HeadingsLabel": "Enfasizza l-intestaturi",
     "HeadingsTip": "Jenfasizza wkoll l-ittra tal-kolonna u n-numru tar-ringiela taċ-ċella attiva fl-intestaturi.",
+    "LabelsLabel": "Tikketti tal-intestaturi",
+    "LabelsTip": "Juri l-intestatura tal-kolonna u l-isem tar-ringiela taċ-ċellola attiva f'tikketti żgħar meta jkunu barra mill-iskrin.",
     "StyleFillLines": "Mili u linji",
     "StyleDim": "Dallam il-bqija",
     "ThicknessLabel": "Ħxuna",

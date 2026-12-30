@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Shfaq theksimin vetëm kur Gjej dhe zëvendëso është i hapur.",
     "HeadingsLabel": "Thekso titujt",
     "HeadingsTip": "Thekson gjithashtu shkronjën e kolonës dhe numrin e rreshtit të qelizës aktive në tituj.",
+    "LabelsLabel": "Etiketat e titujve",
+    "LabelsTip": "Shfaq titullin e kolonës dhe emrin e rreshtit të qelizës aktive në etiketa të vogla kur ato janë jashtë ekranit.",
     "StyleFillLines": "Mbushje dhe vija",
     "StyleDim": "Erreso pjesën tjetër",
     "ThicknessLabel": "Trashësia",

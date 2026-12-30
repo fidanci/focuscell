@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Zeigt die Hervorhebung nur, solange „Suchen und Ersetzen“ geöffnet ist.",
     "HeadingsLabel": "Überschriften hervorheben",
     "HeadingsTip": "Hebt auch den Spaltenbuchstaben und die Zeilennummer der aktiven Zelle in den Überschriften hervor.",
+    "LabelsLabel": "Überschriftenetiketten",
+    "LabelsTip": "Zeigt die Spaltenüberschrift und den Zeilennamen der aktiven Zelle in kleinen Etiketten, wenn sie aus dem Bildschirm gescrollt sind.",
     "StyleFillLines": "Füllung und Linien",
     "StyleDim": "Rest abdunkeln",
     "ThicknessLabel": "Stärke",

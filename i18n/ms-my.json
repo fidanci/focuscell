@@ -38,6 +38,8 @@
   "SearchOnlyTip": "Tunjukkan serlahan hanya semasa Cari dan Ganti dibuka.",
   "HeadingsLabel": "Serlahkan tajuk",
   "HeadingsTip": "Turut menyerlahkan huruf lajur dan nombor baris sel aktif dalam tajuk.",
+  "LabelsLabel": "Label pengepala",
+  "LabelsTip": "Memaparkan pengepala lajur dan nama baris sel aktif dalam label kecil apabila ia ditatal keluar dari skrin.",
   "StyleFillLines": "Isian dan garisan",
   "StyleDim": "Malapkan selebihnya",
   "ThicknessLabel": "Ketebalan",

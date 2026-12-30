@@ -38,6 +38,8 @@
   "SearchOnlyTip": "Seall an soillseachadh dìreach fhad 's a tha Lorg is cuir na àite fosgailte.",
   "HeadingsLabel": "Soillsich na bannan-cinn",
   "HeadingsTip": "Soillsichidh seo cuideachd litir a' cholbh agus àireamh an t-sreatha aig a' chealla ghnìomhach sna bannan-cinn.",
+  "LabelsLabel": "Leubailean cheann-sgrìobhaidhean",
+  "LabelsTip": "Seallaidh e ceann-sgrìobhadh a' cholbh agus ainm an loidhne aig a' chealla ghnìomhach ann an leubailean beaga nuair a bhios iad far na sgrìn.",
   "StyleFillLines": "Lìonadh is loidhnichean",
   "StyleDim": "Doilleirich an còrr",
   "ThicknessLabel": "Tighead",

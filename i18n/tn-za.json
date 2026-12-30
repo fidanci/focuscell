@@ -38,6 +38,8 @@
   "SearchOnlyTip": "E bontsha go gatelela fela fa Batla le Emisetsa e butswe.",
   "HeadingsLabel": "Gatelela ditlhogo",
   "HeadingsTip": "E gatelela gape tlhaka ya kholomo le nomoro ya mola wa sele e e dirang mo ditlhogong.",
+  "LabelsLabel": "Dileibole tsa ditlhogo",
+  "LabelsTip": "E bontsha tlhogo ya kholomo le leina la mola wa sele e e dirang mo dileiboleng tse dinnye fa di tswile mo sekirining.",
   "StyleFillLines": "Tlatso le mela",
   "StyleDim": "Fifatsa tse dingwe",
   "ThicknessLabel": "Bokima",

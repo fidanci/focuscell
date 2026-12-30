@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Paryškinimas rodomas tik tada, kai atidarytas langas „Ieškoti ir pakeisti“.",
     "HeadingsLabel": "Paryškinti antraštes",
     "HeadingsTip": "Antraštėse taip pat paryškina aktyviojo langelio stulpelio raidę ir eilutės numerį.",
+    "LabelsLabel": "Antraščių žymos",
+    "LabelsTip": "Rodo aktyvaus langelio stulpelio antraštę ir eilutės pavadinimą mažose žymose, kai jie paslinkti už ekrano.",
     "StyleFillLines": "Užpildas ir linijos",
     "StyleDim": "Pritemdyti likusius",
     "ThicknessLabel": "Storis",

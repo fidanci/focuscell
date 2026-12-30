@@ -38,6 +38,8 @@
     "SearchOnlyTip": "ማድመቁን የሚያሳየው ፈልግ እና ተካ ሲከፈት ብቻ ነው።",
     "HeadingsLabel": "ርዕሶችን አድምቅ",
     "HeadingsTip": "በርዕሶቹ ውስጥ የንቁውን ሕዋስ የአምድ ፊደልና የረድፍ ቁጥር ያደምቃል።",
+    "LabelsLabel": "የርዕስ መለያዎች",
+    "LabelsTip": "የንቁ ሕዋሱ የዓምድ ርዕስ እና የረድፍ ስም ከማያ ገጹ ውጭ ሲሆኑ በትናንሽ መለያዎች ያሳያል።",
     "StyleFillLines": "ሙሌት እና መስመሮች",
     "StyleDim": "ቀሪውን አደብዝዝ",
     "ThicknessLabel": "ውፍረት",

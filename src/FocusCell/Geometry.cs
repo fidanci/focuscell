@@ -10,6 +10,9 @@ namespace FocusCell
         public IntPtr Owner;
         public IntPtr Grid;
         public Bands Bands;
+        public bool RightToLeft;
+        /// <summary>The header labels to show beside the row and the column; null for none.</summary>
+        public string RowLabel, ColumnLabel;
     }
 
     internal static class Geometry
@@ -67,9 +70,12 @@ namespace FocusCell
                 if (rowPane == null && Overlaps(row, rows, views[i].Row, views[i].Rows)) rowPane = pane;
                 if (colPane == null && Overlaps(col, cols, views[i].Column, views[i].Columns)) colPane = pane;
             }
+            string name = sheet.Name + "|" + caption;
             RECT bandArea = Settings.DataOnly && Settings.Style != HighlightStyle.Dim
-                ? DataArea(sheet, caption, cell, row, rows, col, cols, views, area)
+                ? DataArea(sheet, name, cell, row, rows, col, cols, views, area)
                 : area;
+            if (Settings.HeaderLabels && FindBlock(name, cell, row, rows, col, cols))
+                Labels(sheet, name, row, col, views, out result.RowLabel, out result.ColumnLabel);
 
             int y0 = 0, y1 = 0, x0 = 0, x1 = 0;
             if (rowPane != null)
@@ -92,6 +98,7 @@ namespace FocusCell
             result.Owner = owner;
             result.Grid = grid;
             result.Bands = bands;
+            result.RightToLeft = rightToLeft;
             return true;
         }
 
@@ -118,37 +125,106 @@ namespace FocusCell
 
         // The bounds of the block of data last found, reused while the active cell stays inside it
         // and no cell has changed: finding it again costs more than the rest of a refresh. Only the
-        // numbers are kept, so no Excel object outlives the refresh.
+        // numbers are kept, so no Excel object outlives the refresh. Shared by DataOnly and the
+        // header labels.
         private static bool _dataKnown;
         private static int _dataRow, _dataRows, _dataColumn, _dataColumns;
+        // The block's header row and the column its rows are named in; 0 for none.
+        private static int _headerRow, _labelColumn;
         private static string _dataSheet;
 
-        /// <summary>A cell was edited, cut or pasted: the block of data may have changed.</summary>
-        public static void DataChanged() => _dataKnown = false;
+        // The header labels last read, by sheet and cell, so a refresh that has not moved the cell
+        // reads no text from Excel.
+        private static string _rowLabelKey, _rowLabel, _columnLabelKey, _columnLabel;
+
+        /// <summary>A cell was edited, cut or pasted: the block of data and its labels may have changed.</summary>
+        public static void DataChanged()
+        {
+            _dataKnown = false;
+            _rowLabelKey = _columnLabelKey = null;
+        }
+
+        /// <summary>
+        /// Finds the block of data around the highlighted cell or range, unless the one last found
+        /// still holds it: its table if it is in one, otherwise the cells around it up to the first
+        /// empty row and column (CurrentRegion). A CurrentRegion's header row is its first row, when
+        /// it has more than one. Its rows are named in its first column, when it has more than one.
+        /// </summary>
+        private static bool FindBlock(string name, Excel.Range target, int row, int rows, int col, int cols)
+        {
+            if (_dataKnown && name == _dataSheet &&
+                row >= _dataRow && row < _dataRow + _dataRows && col >= _dataColumn && col < _dataColumn + _dataColumns)
+                return true;
+            _dataKnown = false;
+            Excel.Range first = rows == 1 && cols == 1 ? target : (Excel.Range)target.Cells[1, 1];
+            Excel.ListObject table = first.ListObject;
+            Excel.Range found = table?.Range ?? first.CurrentRegion;
+            if (found == null) return false;
+            _dataRow = found.Row; _dataRows = found.Rows.Count;
+            _dataColumn = found.Column; _dataColumns = found.Columns.Count;
+            // In a table Excel itself writes the headers over the column letters once they scroll
+            // away, so a table gets no column label.
+            _headerRow = table == null && _dataRows > 1 ? _dataRow : 0;
+            _labelColumn = _dataColumns > 1 ? _dataColumn : 0;
+            _dataSheet = name;
+            _dataKnown = true;
+            return true;
+        }
+
+        /// <summary>
+        /// The header labels (<see cref="Settings.HeaderLabels"/>) of the active cell: the text of its
+        /// column's header and of the cell that names its row. Each is given only while that header
+        /// is off screen in every pane, so it says something the screen does not; null otherwise,
+        /// or when the block has no header row or naming column, or the cell is in it.
+        /// </summary>
+        private static void Labels(Excel.Worksheet sheet, string name, int row, int col, PaneView[] views,
+            out string rowLabel, out string columnLabel)
+        {
+            rowLabel = columnLabel = null;
+            if (_headerRow > 0 && row > _headerRow && Settings.Mode != HighlightMode.Row && !RowOnScreen(_headerRow, views))
+                columnLabel = LabelText(sheet, _headerRow, col, name, ref _columnLabelKey, ref _columnLabel);
+            if (_labelColumn > 0 && col != _labelColumn && Settings.Mode != HighlightMode.Column && !ColumnOnScreen(_labelColumn, views))
+                rowLabel = LabelText(sheet, row, _labelColumn, name, ref _rowLabelKey, ref _rowLabel);
+        }
+
+        /// <summary>A cell's text as shown (the first cell's, if it is merged); empty text gives null.</summary>
+        private static string LabelText(Excel.Worksheet sheet, int row, int col, string name, ref string key, ref string text)
+        {
+            string here = name + "|" + row + "|" + col;
+            if (here != key)
+            {
+                var cell = (Excel.Range)sheet.Cells[row, col];
+                if (cell.MergeCells is bool merged && merged) cell = (Excel.Range)cell.MergeArea.Cells[1, 1];
+                string s = (cell.Text as string)?.Trim();
+                // A column too narrow for its text shows ####; take the value itself then.
+                if (s != null && s.Length > 0 && s.Trim('#').Length == 0) s = Convert.ToString(cell.Value2)?.Trim();
+                text = string.IsNullOrEmpty(s) ? null : s;
+                key = here;
+            }
+            return text;
+        }
+
+        private static bool RowOnScreen(int row, PaneView[] views)
+        {
+            foreach (var v in views) if (row >= v.Row && row < v.Row + v.Rows) return true;
+            return false;
+        }
+
+        private static bool ColumnOnScreen(int col, PaneView[] views)
+        {
+            foreach (var v in views) if (col >= v.Column && col < v.Column + v.Columns) return true;
+            return false;
+        }
 
         /// <summary>
         /// The cells area cut to the block of data around the highlighted cell or range
-        /// (<see cref="Settings.DataOnly"/>): its table if it is in one, otherwise the cells around it
-        /// up to the first empty row and column (CurrentRegion), widened to the highlighted range.
-        /// A side whose edge is not on screen stays at the window's edge. A cell with nothing around
-        /// it keeps the whole area.
+        /// (<see cref="Settings.DataOnly"/>), widened to the highlighted range. A side whose edge is
+        /// not on screen stays at the window's edge. A cell with nothing around it keeps the whole area.
         /// </summary>
-        private static RECT DataArea(Excel.Worksheet sheet, string caption, Excel.Range target,
+        private static RECT DataArea(Excel.Worksheet sheet, string name, Excel.Range target,
             int row, int rows, int col, int cols, PaneView[] views, RECT area)
         {
-            string name = sheet.Name + "|" + caption;
-            if (!_dataKnown || name != _dataSheet ||
-                row < _dataRow || row >= _dataRow + _dataRows || col < _dataColumn || col >= _dataColumn + _dataColumns)
-            {
-                _dataKnown = false;
-                Excel.Range first = rows == 1 && cols == 1 ? target : (Excel.Range)target.Cells[1, 1];
-                Excel.Range found = first.ListObject?.Range ?? first.CurrentRegion;
-                if (found == null) return area;
-                _dataRow = found.Row; _dataRows = found.Rows.Count;
-                _dataColumn = found.Column; _dataColumns = found.Columns.Count;
-                _dataSheet = name;
-                _dataKnown = true;
-            }
+            if (!FindBlock(name, target, row, rows, col, cols)) return area;
             if (_dataRows * (long)_dataColumns <= 1) return area;
 
             // Widen to the highlighted range (a whole selection may reach past the data).

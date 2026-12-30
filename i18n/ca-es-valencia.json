@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Mostra el ressaltat només mentre Cerca i substitueix està obert.",
     "HeadingsLabel": "Ressalta els encapçalaments",
     "HeadingsTip": "També ressalta la lletra de columna i el número de fila de la cel·la activa als encapçalaments.",
+    "LabelsLabel": "Etiquetes de capçalera",
+    "LabelsTip": "Mostra la capçalera de la columna i el nom de la fila de la cel·la activa en etiquetes menudes quan queden fora de la pantalla.",
     "StyleFillLines": "Emplenament i línies",
     "StyleDim": "Enfosquix la resta",
     "ThicknessLabel": "Grossària",

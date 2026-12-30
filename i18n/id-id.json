@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Tampilkan sorotan hanya saat Temukan dan Ganti terbuka.",
     "HeadingsLabel": "Sorot judul",
     "HeadingsTip": "Juga menyorot huruf kolom dan nomor baris sel aktif di judul.",
+    "LabelsLabel": "Label header",
+    "LabelsTip": "Menampilkan header kolom dan nama baris sel aktif dalam label kecil saat keduanya tergulir keluar layar.",
     "StyleFillLines": "Isian dan garis",
     "StyleDim": "Redupkan sisanya",
     "ThicknessLabel": "Ketebalan",

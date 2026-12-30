@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Show the highlight only while Find and Replace is open.",
     "HeadingsLabel": "Highlight headings",
     "HeadingsTip": "Also highlights the active cell's column letter and row number in the headings.",
+    "LabelsLabel": "Header labels",
+    "LabelsTip": "Shows the active cell's column header and row name in small labels when they are scrolled off screen.",
     "StyleFillLines": "Fill and lines",
     "StyleDim": "Dim the rest",
     "ThicknessLabel": "Thickness",

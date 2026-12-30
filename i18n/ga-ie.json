@@ -38,6 +38,8 @@
     "SearchOnlyTip": "Taispeáin an aibhsiú ach amháin nuair atá Aimsigh agus Ionadaigh oscailte.",
     "HeadingsLabel": "Aibhsigh ceannteidil",
     "HeadingsTip": "Aibhsíonn sé freisin litir an cholúin agus uimhir an ró den chill ghníomhach sna ceannteidil.",
+    "LabelsLabel": "Lipéid ceanntásc",
+    "LabelsTip": "Taispeánann sé ceanntásc an cholúin agus ainm an ró don chill ghníomhach i lipéid bheaga nuair a scrolláiltear as an scáileán iad.",
     "StyleFillLines": "Líonadh agus línte",
     "StyleDim": "Maolaigh an chuid eile",
     "ThicknessLabel": "Tiús",

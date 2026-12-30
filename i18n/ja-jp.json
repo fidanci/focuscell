@@ -38,6 +38,8 @@
     "SearchOnlyTip": "[検索と置換] が開いているときだけ強調表示します。",
     "HeadingsLabel": "見出しを強調表示",
     "HeadingsTip": "見出しにあるアクティブ セルの列記号と行番号も強調表示します。",
+    "LabelsLabel": "見出しラベル",
+    "LabelsTip": "アクティブ セルの列見出しと行の名前が画面外にスクロールされたとき、小さなラベルで表示します。",
     "StyleFillLines": "塗りつぶしと線",
     "StyleDim": "周りを暗くする",
     "ThicknessLabel": "太さ",
