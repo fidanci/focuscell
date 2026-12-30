@@ -1,15 +1,9 @@
-**What's new:** ten options that make the highlight easier to see and quicker to use. All of them are on the FocusCell tab:
+**What's new:** **Header labels.** Scroll far down or to the right and you no longer lose track of which column and which row you are in: the active cell's column header and row name appear in small labels on its bands. Turn it on with **Header labels** on the FocusCell tab.
 
-- **Thickness** (Thin, Medium, Thick) and **High Visibility:** the most visible look in one click — strong opacity, a thick cell border and highlighted headings.
-- **Color for This Sheet:** give each sheet its own color. **Remove Sheet Color** goes back to the main color.
-- **Style → Fill and lines:** a light fill and edge lines together.
-- **Style → Dim the rest:** everything outside the row and the column goes dark.
-- **Flash on jump:** after Ctrl+arrow, Go To or Find, a short ring shows where the cell landed.
-- **Hide while editing:** the highlight steps aside while you type in a cell.
-- **Only within the data:** the bands stop at the edges of the table around the active cell.
-- **Shortcut:** choose Off, Ctrl+Shift+Q, H or Y. While one is chosen, Ctrl+Shift+M switches between row and column, row only and column only, and Ctrl+Shift+C moves to the next color.
-- **Live preview:** the color you pick in the color dialog shows on the highlight at once; Cancel brings the old one back.
-- The highlight now stays visible when another window is in front of Excel.
+- A label shows only when its header is scrolled off screen, and it moves aside so it does not cover the active cell.
+- The header is the first row of the block of data around the active cell; the row name is its first column. Merged headers work too.
+- In Excel tables only the row name is shown, because Excel already writes the column headers in place of the column letters.
+- Off by default. **Reset** turns it off again.
 
 If you have v1.0.2 or later, this update installs itself. If you have v1.0.0 or v1.0.1, install this version by hand once (same steps as the first install).
 
@@ -21,18 +15,12 @@ Installation steps (Turkish and English) are in the [README](https://github.com/
 
 ---
 
-**Yenilikler:** Vurguyu daha kolay görmenizi ve daha hızlı kullanmanızı sağlayan on seçenek. Hepsi FocusCell sekmesindedir:
+**Yenilikler:** **Başlık etiketleri.** Aşağıya ya da sağa doğru çok kaydırdığınızda hangi sütunda ve hangi satırda olduğunuzu artık kaybetmezsiniz: etkin hücrenin sütun başlığı ve satır adı, bantlarının üzerinde küçük etiketlerle görünür. FocusCell sekmesindeki **Başlık etiketleri** ile açın.
 
-- **Kalınlık** (İnce, Orta, Kalın) ve **Yüksek Görünürlük:** tek tıkla en belirgin görünüm; güçlü opaklık, kalın hücre çerçevesi ve vurgulu başlıklar.
-- **Bu Sayfa İçin Renk:** her sayfaya kendi rengini verin. **Sayfa Rengini Kaldır** ana renge döndürür.
-- **Stil → Dolgu ve Çizgiler:** hafif bir dolgu ve kenar çizgileri bir arada.
-- **Stil → Gerisini karart:** satır ve sütun dışındaki her yer kararır.
-- **Atlamada parlat:** Ctrl+ok, Git ya da Bul ile atlayınca kısa bir halka hücrenin nereye geldiğini gösterir.
-- **Düzenlerken gizle:** hücreye yazarken vurgu çekilir.
-- **Yalnızca veri alanında:** bantlar etkin hücrenin çevresindeki tablonun kenarında durur.
-- **Kısayol:** Kapalı, Ctrl+Shift+Q, H ya da Y seçin. Kısayol seçiliyken Ctrl+Shift+M satır ve sütun, yalnızca satır ve yalnızca sütun arasında geçiş yapar; Ctrl+Shift+C sonraki renge geçer.
-- **Canlı önizleme:** renk penceresinde seçtiğiniz renk vurguda hemen görünür; İptal eski rengi geri getirir.
-- Excel'in önünde başka bir pencere açıkken de vurgu görünür kalır.
+- Etiket yalnızca başlığı ekrandan çıkınca görünür ve etkin hücrenin üstünü kapatmamak için kenara kayar.
+- Başlık, etkin hücrenin çevresindeki veri bloğunun ilk satırıdır; satır adı ise ilk sütunudur. Birleştirilmiş başlıklar da çalışır.
+- Excel tablolarında yalnızca satır adı gösterilir, çünkü Excel sütun başlıklarını zaten sütun harflerinin yerine yazar.
+- Başlangıçta kapalıdır. **Varsayılana Dön** onu yeniden kapatır.
 
 v1.0.2 veya sonrasını kullanıyorsanız bu güncelleme kendiliğinden kurulur. v1.0.0 veya v1.0.1 kullanıyorsanız bu sürümü bir kez elle kurun (ilk kurulumla aynı adımlar).
 
