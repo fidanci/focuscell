@@ -233,6 +233,11 @@
         "Buɗe kowane littafin aiki: layinka da shafinka koyaushe suna bayyana."
       ]
     ],
+    "quick_h": "Shigarwa cikin sauri: umarni ɗaya",
+    "quick_p": "Rufe Excel, buɗe PowerShell, liƙa wannan layin sannan ka danna Enter. Umarnin yana sauke fayil ɗin da ya dace, yana duba shi kuma yana ƙara shi cikin Excel. Babu abin da za a cire wa toshewa.",
+    "copy": "Kwafa",
+    "copied": "An kwafa",
+    "manual_h": "Ko ka sauke fayil ɗin ka shigar da shi da kanka",
     "cta_h": "Babu sauran \"a wane layi nake?\"",
     "cta_b": "Sauke kyauta",
     "faq_h": "Tambayoyin da ake yawan yi",

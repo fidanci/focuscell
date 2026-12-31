@@ -233,6 +233,11 @@
         "Deschideți orice registru de lucru: rândul și coloana sunt mereu la vedere."
       ]
     ],
+    "quick_h": "Instalare rapidă: o singură comandă",
+    "quick_p": "Închideți Excel, deschideți PowerShell, lipiți acest rând și apăsați Enter. Comanda descarcă fișierul potrivit, îl verifică și îl adaugă în Excel. Nu trebuie deblocat nimic.",
+    "copy": "Copiați",
+    "copied": "Copiat",
+    "manual_h": "Sau descărcați fișierul și instalați-l singur",
     "cta_h": "Gata cu „pe ce rând eram?”",
     "cta_b": "Descărcați gratuit",
     "faq_h": "Întrebări frecvente",

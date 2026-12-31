@@ -233,6 +233,11 @@
         "Avri tge cudesch da lavur che Vus vulais: Vossa lingia e Vossa colonna èn adina visiblas."
       ]
     ],
+    "quick_h": "Installaziun svelta: in cumond",
+    "quick_p": "Serrai Excel, avri PowerShell, encollai questa lingia e smatgai Enter. Il cumond chargia giu la dretga datoteca, la controllescha e l'agiunta ad Excel. I na sto vegnir debloccà nagut.",
+    "copy": "Copiar",
+    "copied": "Copià",
+    "manual_h": "U chargiai giu la datoteca e l'installai sez",
     "cta_h": "Mai pli «en tge lingia era jau?»",
     "cta_b": "Telechargiar gratuitamain",
     "faq_h": "Dumondas frequentas",

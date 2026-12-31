@@ -233,6 +233,11 @@
         "Apri una cartella di lavoro qualsiasi: la tua riga e la tua colonna sono sempre in vista."
       ]
     ],
+    "quick_h": "Installazione rapida: un solo comando",
+    "quick_p": "Chiudi Excel, apri PowerShell, incolla questa riga e premi Invio. Il comando scarica il file giusto, lo verifica e lo aggiunge a Excel. Non c'è niente da sbloccare.",
+    "copy": "Copia",
+    "copied": "Copiato",
+    "manual_h": "Oppure scarica il file e installalo tu",
     "cta_h": "Non chiederti più «in che riga ero?»",
     "cta_b": "Scarica gratis",
     "faq_h": "Domande frequenti",

@@ -233,6 +233,11 @@
         "Nyisson meg bármilyen munkafüzetet: a sora és az oszlopa mindig szem előtt van."
       ]
     ],
+    "quick_h": "Gyors telepítés: egyetlen parancs",
+    "quick_p": "Zárja be az Excelt, nyissa meg a PowerShellt, illessze be ezt a sort, és nyomja le az Entert. A parancs letölti a megfelelő fájlt, ellenőrzi, és hozzáadja az Excelhez. Semmit sem kell feloldani.",
+    "copy": "Másolás",
+    "copied": "Másolva",
+    "manual_h": "Vagy töltse le a fájlt, és telepítse saját maga",
     "cta_h": "Soha többé: „melyik sorban is voltam?”",
     "cta_b": "Ingyenes letöltés",
     "faq_h": "Gyakori kérdések",

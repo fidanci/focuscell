@@ -233,6 +233,11 @@
         "Otevřete libovolný sešit: váš řádek a sloupec jsou vždy na očích."
       ]
     ],
+    "quick_h": "Rychlá instalace: jeden příkaz",
+    "quick_p": "Zavřete Excel, otevřete PowerShell, vložte tento řádek a stiskněte Enter. Příkaz stáhne správný soubor, ověří ho a přidá ho do Excelu. Nic není potřeba odblokovat.",
+    "copy": "Kopírovat",
+    "copied": "Zkopírováno",
+    "manual_h": "Nebo si soubor stáhněte a nainstalujte sami",
     "cta_h": "Už nikdy „na kterém řádku jsem byl?“",
     "cta_b": "Stáhnout zdarma",
     "faq_h": "Časté otázky",

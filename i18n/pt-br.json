@@ -233,6 +233,11 @@
         "Abra qualquer pasta de trabalho: sua linha e sua coluna ficam sempre à vista."
       ]
     ],
+    "quick_h": "Instalação rápida: um só comando",
+    "quick_p": "Feche o Excel, abra o PowerShell, cole esta linha e pressione Enter. O comando baixa o arquivo certo, verifica-o e o adiciona ao Excel. Não há nada para desbloquear.",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "manual_h": "Ou baixe o arquivo e instale você mesmo",
     "cta_h": "Nunca mais pergunte “em que linha eu estava?”",
     "cta_b": "Baixar grátis",
     "faq_h": "Perguntas frequentes",

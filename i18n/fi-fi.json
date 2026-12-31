@@ -233,6 +233,11 @@
         "Avaa mikä tahansa työkirja: rivisi ja sarakkeesi näkyvät aina."
       ]
     ],
+    "quick_h": "Pika-asennus: yksi komento",
+    "quick_p": "Sulje Excel, avaa PowerShell, liitä tämä rivi ja paina Enter-näppäintä. Komento lataa oikean tiedoston, tarkistaa sen ja lisää sen Exceliin. Eston poistamista ei tarvita.",
+    "copy": "Kopioi",
+    "copied": "Kopioitu",
+    "manual_h": "Tai lataa tiedosto ja asenna se itse",
     "cta_h": "Ei enää koskaan ”millä rivillä olinkaan?”",
     "cta_b": "Lataa ilmaiseksi",
     "faq_h": "Usein kysytyt kysymykset",

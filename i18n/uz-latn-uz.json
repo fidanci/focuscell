@@ -233,6 +233,11 @@
         "Istalgan ish kitobini oching: satringiz va ustuningiz doim ko‘rinadi."
       ]
     ],
+    "quick_h": "Tezkor oʻrnatish: bitta buyruq",
+    "quick_p": "Excelni yoping, PowerShellni oching, ushbu qatorni joylang va Enter tugmasini bosing. Buyruq toʻgʻri faylni yuklab oladi, tekshiradi va Excelga qoʻshadi. Hech narsani blokdan chiqarish shart emas.",
+    "copy": "Nusxalash",
+    "copied": "Nusxalandi",
+    "manual_h": "Yoki faylni yuklab olib, oʻzingiz oʻrnating",
     "cta_h": "Endi hech qachon «qaysi satrda edim?» demaysiz",
     "cta_b": "Bepul yuklab olish",
     "faq_h": "Ko‘p beriladigan savollar",

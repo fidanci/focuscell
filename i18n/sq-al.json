@@ -233,6 +233,11 @@
         "Hapni çdo libër pune: rreshti dhe shtylla juaj duken gjithmonë."
       ]
     ],
+    "quick_h": "Instalim i shpejtë: një komandë",
+    "quick_p": "Mbyllni Excel-in, hapni PowerShell, ngjitni këtë rresht dhe shtypni Enter. Komanda shkarkon skedarin e duhur, e kontrollon dhe e shton në Excel. Nuk ka nevojë të zhbllokoni asgjë.",
+    "copy": "Kopjo",
+    "copied": "U kopjua",
+    "manual_h": "Ose shkarkoni skedarin dhe instalojeni vetë",
     "cta_h": "Mos pyesni më kurrë «në cilin rresht isha?»",
     "cta_b": "Shkarko falas",
     "faq_h": "Pyetje të shpeshta",

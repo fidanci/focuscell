@@ -233,6 +233,11 @@
     "Buka buku kerja apa sahaja: baris dan lajur anda sentiasa kelihatan."
    ]
   ],
+  "quick_h": "Pemasangan pantas: satu arahan",
+  "quick_p": "Tutup Excel, buka PowerShell, tampal baris ini dan tekan Enter. Arahan ini memuat turun fail yang betul, menyemaknya dan menambahkannya ke Excel. Tiada apa-apa yang perlu dinyahsekat.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "manual_h": "Atau muat turun fail dan pasang sendiri",
   "cta_h": "Tak perlu lagi bertanya \"tadi di baris mana?\"",
   "cta_b": "Muat turun percuma",
   "faq_h": "Soalan lazim",

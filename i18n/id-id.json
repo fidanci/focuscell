@@ -233,6 +233,11 @@
         "Buka buku kerja apa pun: baris dan kolom Anda selalu terlihat."
       ]
     ],
+    "quick_h": "Instalasi cepat: satu perintah",
+    "quick_p": "Tutup Excel, buka PowerShell, tempel baris ini, lalu tekan Enter. Perintah ini mengunduh file yang tepat, memeriksanya, dan menambahkannya ke Excel. Tidak ada yang perlu dibuka blokirnya.",
+    "copy": "Salin",
+    "copied": "Disalin",
+    "manual_h": "Atau unduh file dan instal sendiri",
     "cta_h": "Tak perlu lagi bertanya \"tadi di baris berapa?\"",
     "cta_b": "Unduh gratis",
     "faq_h": "Pertanyaan umum",

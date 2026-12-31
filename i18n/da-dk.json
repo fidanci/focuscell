@@ -233,6 +233,11 @@
         "Åbn en hvilken som helst projektmappe: din række og kolonne er altid i syne."
       ]
     ],
+    "quick_h": "Hurtig installation: én kommando",
+    "quick_p": "Luk Excel, åbn PowerShell, indsæt denne linje, og tryk på Enter. Kommandoen henter den rigtige fil, kontrollerer den og føjer den til Excel. Der er intet at fjerne blokeringen af.",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "manual_h": "Eller hent filen, og installer den selv",
     "cta_h": "Spørg aldrig igen: „hvilken række var jeg i?“",
     "cta_b": "Download gratis",
     "faq_h": "Ofte stillede spørgsmål",

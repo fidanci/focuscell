@@ -233,6 +233,11 @@
         "Agorwch unrhyw lyfr gwaith: mae eich rhes a'ch colofn bob amser i'w gweld."
       ]
     ],
+    "quick_h": "Gosod cyflym: un gorchymyn",
+    "quick_p": "Caewch Excel, agorwch PowerShell, gludwch y llinell hon a phwyswch Enter. Mae'r gorchymyn yn llwytho i lawr y ffeil gywir, yn ei gwirio ac yn ei hychwanegu at Excel. Does dim angen dadrwystro dim.",
+    "copy": "Copïo",
+    "copied": "Wedi'i gopïo",
+    "manual_h": "Neu llwythwch y ffeil i lawr a'i gosod eich hun",
     "cta_h": "Dim mwy o „ar ba res oeddwn i?”",
     "cta_b": "Llwytho i lawr am ddim",
     "faq_h": "Cwestiynau cyffredin",

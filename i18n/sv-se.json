@@ -233,6 +233,11 @@
         "Öppna vilken arbetsbok som helst: raden och kolumnen syns alltid."
       ]
     ],
+    "quick_h": "Snabbinstallation: ett kommando",
+    "quick_p": "Stäng Excel, öppna PowerShell, klistra in den här raden och tryck på Retur. Kommandot hämtar rätt fil, kontrollerar den och lägger till den i Excel. Inget behöver avblockeras.",
+    "copy": "Kopiera",
+    "copied": "Kopierat",
+    "manual_h": "Eller ladda ned filen och installera den själv",
     "cta_h": "Fråga aldrig mer ”vilken rad var jag på?”",
     "cta_b": "Ladda ned gratis",
     "faq_h": "Vanliga frågor",

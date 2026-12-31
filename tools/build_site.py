@@ -10,6 +10,7 @@ DOCS = ROOT / 'docs'
 SITE = 'https://fidanci.github.io/focuscell/'
 DL = 'https://github.com/fidanci/focuscell/releases/latest'
 GH = 'https://github.com/fidanci/focuscell'
+INSTALL_CMD = 'irm https://fidanci.github.io/focuscell/install.ps1 | iex'
 E = html.escape
 VER = {}  # file -> short content hash, so browsers fetch new CSS/JS after every change
 
@@ -291,6 +292,12 @@ def body(code, t, slug, langs, slug_of):
 
 <section id="kurulum" class="wrap install">
   <h2>{E(t['inst_h'])}</h2>
+  <div class="quick">
+    <h3>{E(t['quick_h'])}</h3>
+    <p>{E(t['quick_p'])}</p>
+    <div class="cmd" dir="ltr"><code id="cmd">{INSTALL_CMD}</code><button type="button" class="btn copy" id="copy" data-done="{E(t['copied'])}">{E(t['copy'])}</button></div>
+  </div>
+  <h3 class="manual-h">{E(t['manual_h'])}</h3>
   <div style="position:relative"><div class="steps-line" aria-hidden="true"></div><ol class="steps">{steps}</ol></div>
 </section>
 

@@ -124,7 +124,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="../site.css?v=09059b63">
+<link rel="stylesheet" href="../site.css?v=364ad6d4">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -409,6 +409,12 @@
 
 <section id="kurulum" class="wrap install">
   <h2>Két perc alatt telepíthető.</h2>
+  <div class="quick">
+    <h3>Gyors telepítés: egyetlen parancs</h3>
+    <p>Zárja be az Excelt, nyissa meg a PowerShellt, illessze be ezt a sort, és nyomja le az Entert. A parancs letölti a megfelelő fájlt, ellenőrzi, és hozzáadja az Excelhez. Semmit sem kell feloldani.</p>
+    <div class="cmd" dir="ltr"><code id="cmd">irm https://fidanci.github.io/focuscell/install.ps1 | iex</code><button type="button" class="btn copy" id="copy" data-done="Másolva">Másolás</button></div>
+  </div>
+  <h3 class="manual-h">Vagy töltse le a fájlt, és telepítse saját maga</h3>
   <div style="position:relative"><div class="steps-line" aria-hidden="true"></div><ol class="steps"><li><span class="dot">1</span><b>Töltse le</b><p>64 bites Office-hoz FocusCell64.xll, 32 biteshez FocusCell32.xll.</p></li><li><span class="dot">2</span><b>Tegye állandó mappába</b><p>Az Excel minden indításkor onnan tölti be a bővítményt.</p></li><li><span class="dot">3</span><b>Oldja fel a tiltást</b><p>Jobb gomb → Tulajdonságok → Tiltás feloldása.</p></li><li><span class="dot">4</span><b>Adja hozzá az Excelhez</b><p>Fájl → Beállítások → Bővítmények → Ugrás… → Tallózás.</p></li><li><span class="dot last" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18M12 3v18" opacity=".45"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg></span><b class="last-t">Ön a fókuszban marad.</b><p>Nyisson meg bármilyen munkafüzetet: a sora és az oszlopa mindig szem előtt van.</p></li></ol></div>
 </section>
 
@@ -428,7 +434,7 @@
 </main>
 <footer class="wrap"><span>FocusCell · MIT-licenc, nyílt forráskód</span><a href="https://github.com/fidanci/focuscell">Forráskód</a><a href="https://github.com/fidanci/focuscell/releases">Kiadások</a><a href="https://github.com/fidanci/focuscell/issues/new/choose">Hiba bejelentése</a></footer>
 <script src="../langs.js?v=c37be3e3" defer></script>
-<script src="../site.js?v=bcf3d3c9" defer></script>
+<script src="../site.js?v=c0fac533" defer></script>
 <script data-goatcounter="https://focuscell.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

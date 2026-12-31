@@ -233,6 +233,11 @@
         "Åpne hvilken som helst arbeidsbok: raden og kolonnen din er alltid synlige."
       ]
     ],
+    "quick_h": "Rask installasjon: én kommando",
+    "quick_p": "Lukk Excel, åpne PowerShell, lim inn denne linjen og trykk Enter. Kommandoen laster ned riktig fil, kontrollerer den og legger den til i Excel. Du trenger ikke å oppheve noen blokkering.",
+    "copy": "Kopier",
+    "copied": "Kopiert",
+    "manual_h": "Eller last ned filen og installer den selv",
     "cta_h": "Aldri mer «hvilken rad var jeg på?»",
     "cta_b": "Last ned gratis",
     "faq_h": "Vanlige spørsmål",

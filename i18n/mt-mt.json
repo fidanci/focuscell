@@ -233,6 +233,11 @@
         "Iftaħ kwalunkwe workbook: ir-ringiela u l-kolonna tiegħek dejjem jidhru."
       ]
     ],
+    "quick_h": "Installazzjoni malajr: kmand wieħed",
+    "quick_p": "Agħlaq l-Excel, iftaħ PowerShell, waħħal din il-linja u agħfas Enter. Il-kmand iniżżel il-fajl it-tajjeb, jiċċekkjah u jżidu ma' Excel. M'hemm xejn x'tiżblokka.",
+    "copy": "Ikkopja",
+    "copied": "Ikkupjat",
+    "manual_h": "Jew niżżel il-fajl u installah int stess",
     "cta_h": "Qatt aktar \"f'liema ringiela kont?\"",
     "cta_b": "Niżżel b'xejn",
     "faq_h": "Mistoqsijiet frekwenti",

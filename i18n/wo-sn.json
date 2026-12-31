@@ -233,6 +233,11 @@
         "Ubbil benn téereb liggéey: sa rëdd ak sa kolon dañuy feeñ saa su nekk."
       ]
     ],
+    "quick_h": "Samp bu gaaw: benn ndigal",
+    "quick_p": "Tëj Excel, ubbi PowerShell, taqal rëdd bii te bësal Enter. Ndigal bi dafay yeb fichier bu baax bi, saytu ko te yokk ko ci Excel. Amul dara lu ngay ubbi.",
+    "copy": "Duppi",
+    "copied": "Dupp nañu ko",
+    "manual_h": "Walla yeb fichier bi te samp ko sa bopp",
     "cta_h": "Amatul \"ci ban rëdd laa nekkoon?\"",
     "cta_b": "Yeb ko ci dara",
     "faq_h": "Laaj yi ñuy faral di laaj",

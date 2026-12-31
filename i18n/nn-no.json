@@ -233,6 +233,11 @@
         "Opna kva arbeidsbok som helst: rada og kolonnen din er alltid synlege."
       ]
     ],
+    "quick_h": "Rask installering: éin kommando",
+    "quick_p": "Lukk Excel, opna PowerShell, lim inn denne linja og trykk Enter. Kommandoen lastar ned rett fil, kontrollerer ho og legg ho til i Excel. Du treng ikkje å oppheva nokon blokkering.",
+    "copy": "Kopier",
+    "copied": "Kopiert",
+    "manual_h": "Eller last ned fila og installer ho sjølv",
     "cta_h": "Aldri meir «kva rad var eg på?»",
     "cta_b": "Last ned gratis",
     "faq_h": "Vanlege spørsmål",

@@ -233,6 +233,11 @@
         "Atveriet jebkuru darbgrāmatu: jūsu rinda un kolonna vienmēr ir redzamas."
       ]
     ],
+    "quick_h": "Ātrā instalēšana: viena komanda",
+    "quick_p": "Aizveriet Excel, atveriet PowerShell, ielīmējiet šo rindu un nospiediet Enter. Komanda lejupielādē pareizo failu, pārbauda to un pievieno programmai Excel. Nekas nav jāatbloķē.",
+    "copy": "Kopēt",
+    "copied": "Nokopēts",
+    "manual_h": "Vai arī lejupielādējiet failu un instalējiet to pats",
     "cta_h": "Nekad vairs „kurā rindā es biju?”",
     "cta_b": "Lejupielādēt bez maksas",
     "faq_h": "Bieži uzdotie jautājumi",

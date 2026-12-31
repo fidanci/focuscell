@@ -233,6 +233,11 @@
         "Abra qualquer livro: a sua linha e a sua coluna ficam sempre à vista."
       ]
     ],
+    "quick_h": "Instalação rápida: um só comando",
+    "quick_p": "Feche o Excel, abra o PowerShell, cole esta linha e prima Enter. O comando transfere o ficheiro certo, verifica-o e adiciona-o ao Excel. Não há nada para desbloquear.",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "manual_h": "Ou transfira o ficheiro e instale-o você mesmo",
     "cta_h": "Nunca mais pergunte “em que linha estava?”",
     "cta_b": "Transferir grátis",
     "faq_h": "Perguntas frequentes",

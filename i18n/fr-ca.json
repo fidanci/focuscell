@@ -233,6 +233,11 @@
         "Ouvrez n'importe quel classeur : votre ligne et votre colonne restent toujours à l'œil."
       ]
     ],
+    "quick_h": "Installation rapide : une seule commande",
+    "quick_p": "Fermez Excel, ouvrez PowerShell, collez cette ligne et appuyez sur Entrée. La commande télécharge le bon fichier, le vérifie et l'ajoute à Excel. Rien à débloquer.",
+    "copy": "Copier",
+    "copied": "Copié",
+    "manual_h": "Ou téléchargez le fichier et installez-le vous-même",
     "cta_h": "Ne vous demandez plus jamais « j'étais à quelle ligne? »",
     "cta_b": "Télécharger gratuitement",
     "faq_h": "Foire aux questions",

@@ -233,6 +233,11 @@
         "Mepee akwụkwọ ọrụ ọ bụla: ahịrị gị na kọlụm gị na-apụta mgbe niile."
       ]
     ],
+    "quick_h": "Ntinye ngwa ngwa: otu iwu",
+    "quick_p": "Mechie Excel, mepee PowerShell, mado ahịrị a ma pịa Enter. Iwu ahụ na-ebudata faịlụ kwesịrị ekwesị, na-enyocha ya ma tinye ya na Excel. Ọ dịghị ihe ị ga-emeghe mgbochi ya.",
+    "copy": "Detuo",
+    "copied": "E detuola",
+    "manual_h": "Ma ọ bụ budata faịlụ ahụ ma tinye ya n'onwe gị",
     "cta_h": "Ọ dịghịzi \"n'ahịrị ole ka m nọ?\"",
     "cta_b": "Budata n'efu",
     "faq_h": "Ajụjụ a na-ajụkarị",

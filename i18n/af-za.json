@@ -233,6 +233,11 @@
         "Maak enige werkboek oop: jou ry en kolom is altyd sigbaar."
       ]
     ],
+    "quick_h": "Vinnige installering: een opdrag",
+    "quick_p": "Maak Excel toe, maak PowerShell oop, plak hierdie reël en druk Enter. Die opdrag laai die regte lêer af, gaan dit na en voeg dit by Excel. Daar is niks om te deblokkeer nie.",
+    "copy": "Kopieer",
+    "copied": "Gekopieer",
+    "manual_h": "Of laai die lêer af en installeer dit self",
     "cta_h": "Nooit weer \"op watter ry was ek?\" nie",
     "cta_b": "Laai gratis af",
     "faq_h": "Algemene vrae",

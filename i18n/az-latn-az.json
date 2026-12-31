@@ -233,6 +233,11 @@
         "İstənilən iş kitabını açın: sətriniz və sütununuz həmişə görünür."
       ]
     ],
+    "quick_h": "Sürətli quraşdırma: bir əmr",
+    "quick_p": "Excel-i bağlayın, PowerShell-i açın, bu sətri yapışdırın və Enter düyməsini basın. Əmr düzgün faylı endirir, yoxlayır və Excel-ə əlavə edir. Heç nəyi blokdan çıxarmağa ehtiyac yoxdur.",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "manual_h": "Ya da faylı endirib özünüz quraşdırın",
     "cta_h": "Bir daha \"hansı sətirdə idim?\" yox",
     "cta_b": "Pulsuz endir",
     "faq_h": "Tez-tez verilən suallar",

@@ -124,7 +124,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="../site.css?v=09059b63">
+<link rel="stylesheet" href="../site.css?v=364ad6d4">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -409,6 +409,12 @@
 
 <section id="kurulum" class="wrap install">
   <h2>Inštalácia za dve minúty.</h2>
+  <div class="quick">
+    <h3>Rýchla inštalácia: jeden príkaz</h3>
+    <p>Zatvorte Excel, otvorte PowerShell, vložte tento riadok a stlačte Enter. Príkaz stiahne správny súbor, overí ho a pridá ho do Excelu. Nič netreba odblokovať.</p>
+    <div class="cmd" dir="ltr"><code id="cmd">irm https://fidanci.github.io/focuscell/install.ps1 | iex</code><button type="button" class="btn copy" id="copy" data-done="Skopírované">Kopírovať</button></div>
+  </div>
+  <h3 class="manual-h">Alebo si súbor stiahnite a nainštalujte sami</h3>
   <div style="position:relative"><div class="steps-line" aria-hidden="true"></div><ol class="steps"><li><span class="dot">1</span><b>Stiahnite</b><p>FocusCell64.xll pre 64-bitový Office, FocusCell32.xll pre 32-bitový.</p></li><li><span class="dot">2</span><b>Presuňte do trvalého priečinka</b><p>Excel doplnok pri každom spustení načíta odtiaľ.</p></li><li><span class="dot">3</span><b>Odblokujte</b><p>Pravé tlačidlo → Vlastnosti → Odblokovať.</p></li><li><span class="dot">4</span><b>Pridajte do Excelu</b><p>Súbor → Možnosti → Doplnky → Prejsť… → Prehľadávať.</p></li><li><span class="dot last" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18M12 3v18" opacity=".45"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg></span><b class="last-t">Sústredenie zostáva.</b><p>Otvorte ľubovoľný zošit: váš riadok a stĺpec sú vždy na očiach.</p></li></ol></div>
 </section>
 
@@ -428,7 +434,7 @@
 </main>
 <footer class="wrap"><span>FocusCell · Licencia MIT, otvorený kód</span><a href="https://github.com/fidanci/focuscell">Zdrojový kód</a><a href="https://github.com/fidanci/focuscell/releases">Verzie</a><a href="https://github.com/fidanci/focuscell/issues/new/choose">Nahlásiť chybu</a></footer>
 <script src="../langs.js?v=c37be3e3" defer></script>
-<script src="../site.js?v=bcf3d3c9" defer></script>
+<script src="../site.js?v=c0fac533" defer></script>
 <script data-goatcounter="https://focuscell.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

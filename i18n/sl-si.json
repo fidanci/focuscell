@@ -233,6 +233,11 @@
         "Odprite poljuben delovni zvezek: vrstica in stolpec sta vedno na očeh."
       ]
     ],
+    "quick_h": "Hitra namestitev: en ukaz",
+    "quick_p": "Zaprite Excel, odprite PowerShell, prilepite to vrstico in pritisnite Enter. Ukaz prenese pravo datoteko, jo preveri in doda v Excel. Ničesar ni treba odblokirati.",
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "manual_h": "Ali pa prenesite datoteko in jo namestite sami",
     "cta_h": "Nikoli več »v kateri vrstici sem bil?«",
     "cta_b": "Brezplačen prenos",
     "faq_h": "Pogosta vprašanja",

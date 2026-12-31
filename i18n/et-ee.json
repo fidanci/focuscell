@@ -233,6 +233,11 @@
         "Ava ükskõik milline töövihik: sinu rida ja veerg on alati näha."
       ]
     ],
+    "quick_h": "Kiirpaigaldus: üks käsk",
+    "quick_p": "Sulgege Excel, avage PowerShell, kleepige see rida ja vajutage Enter. Käsk laadib alla õige faili, kontrollib seda ja lisab selle Excelisse. Midagi pole vaja deblokeerida.",
+    "copy": "Kopeeri",
+    "copied": "Kopeeritud",
+    "manual_h": "Või laadige fail alla ja paigaldage see ise",
     "cta_h": "Ei iialgi enam „mis real ma olin?”",
     "cta_b": "Laadi tasuta alla",
     "faq_h": "Korduma kippuvad küsimused",

@@ -124,7 +124,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="../site.css?v=09059b63">
+<link rel="stylesheet" href="../site.css?v=364ad6d4">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -409,6 +409,12 @@
 
 <section id="kurulum" class="wrap install">
   <h2>दुई मिनेटमा स्थापना।</h2>
+  <div class="quick">
+    <h3>छिटो स्थापना: एउटा कमाण्ड</h3>
+    <p>Excel बन्द गर्नुहोस्, PowerShell खोल्नुहोस्, यो लाइन टाँस्नुहोस् र Enter थिच्नुहोस्। कमाण्डले सही फाइल डाउनलोड गर्छ, जाँच्छ र Excel मा थप्छ। केही पनि अनब्लक गर्नुपर्दैन।</p>
+    <div class="cmd" dir="ltr"><code id="cmd">irm https://fidanci.github.io/focuscell/install.ps1 | iex</code><button type="button" class="btn copy" id="copy" data-done="प्रतिलिपि भयो">प्रतिलिपि गर्नुहोस्</button></div>
+  </div>
+  <h3 class="manual-h">वा फाइल डाउनलोड गरेर आफैँ स्थापना गर्नुहोस्</h3>
   <div style="position:relative"><div class="steps-line" aria-hidden="true"></div><ol class="steps"><li><span class="dot">1</span><b>डाउनलोड गर्नुहोस्</b><p>64-बिट Office का लागि FocusCell64.xll, 32-बिटका लागि FocusCell32.xll।</p></li><li><span class="dot">2</span><b>स्थायी फोल्डरमा सार्नुहोस्</b><p>Excel ले हरेक पटक सुरु हुँदा त्यहीँबाट एड-इन लोड गर्छ।</p></li><li><span class="dot">3</span><b>अनब्लक गर्नुहोस्</b><p>दायाँ-क्लिक → गुणहरू → अनब्लक।</p></li><li><span class="dot">4</span><b>Excel मा थप्नुहोस्</b><p>फाइल → विकल्पहरू → एड-इनहरू → जानुहोस्… → ब्राउज गर्नुहोस्।</p></li><li><span class="dot last" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h18M12 3v18" opacity=".45"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg></span><b class="last-t">तपाईंको ध्यान रहिरहन्छ।</b><p>कुनै पनि वर्कबुक खोल्नुहोस्: तपाईंको पङ्क्ति र स्तम्भ सधैं देखिन्छन्।</p></li></ol></div>
 </section>
 
@@ -428,7 +434,7 @@
 </main>
 <footer class="wrap"><span>FocusCell · MIT इजाजतपत्र, खुला स्रोत</span><a href="https://github.com/fidanci/focuscell">स्रोत कोड</a><a href="https://github.com/fidanci/focuscell/releases">संस्करणहरू</a><a href="https://github.com/fidanci/focuscell/issues/new/choose">बग रिपोर्ट गर्नुहोस्</a></footer>
 <script src="../langs.js?v=c37be3e3" defer></script>
-<script src="../site.js?v=bcf3d3c9" defer></script>
+<script src="../site.js?v=c0fac533" defer></script>
 <script data-goatcounter="https://focuscell.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

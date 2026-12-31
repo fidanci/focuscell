@@ -233,6 +233,11 @@
         "Vula noma iyiphi incwadi yokusebenza: umugqa nekholamu yakho kuhlala kubonakala."
       ]
     ],
+    "quick_h": "Ukufaka okusheshayo: umyalo owodwa",
+    "quick_p": "Vala i-Excel, uvule i-PowerShell, unamathisele lo mugqa bese ucindezela u-Enter. Umyalo udawuniloda ifayela elifanele, uyalihlola bese ulifaka ku-Excel. Akukho lutho okudingeka ulivulele.",
+    "copy": "Kopisha",
+    "copied": "Kukopishiwe",
+    "manual_h": "Noma dawuniloda ifayela ulifake wena",
     "cta_h": "Akusekho \"bengikumugqa muni?\"",
     "cta_b": "Landa mahhala",
     "faq_h": "Imibuzo evame ukubuzwa",

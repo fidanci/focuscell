@@ -233,6 +233,11 @@
         "Öffnen Sie eine beliebige Arbeitsmappe: Ihre Zeile und Spalte sind immer im Blick."
       ]
     ],
+    "quick_h": "Schnellinstallation: ein Befehl",
+    "quick_p": "Schließen Sie Excel, öffnen Sie PowerShell, fügen Sie diese Zeile ein und drücken Sie die Eingabetaste. Der Befehl lädt die passende Datei herunter, prüft sie und fügt sie Excel hinzu. Sie müssen nichts entsperren.",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "manual_h": "Oder laden Sie die Datei herunter und installieren Sie sie selbst",
     "cta_h": "Nie wieder fragen: „In welcher Zeile war ich?“",
     "cta_b": "Kostenlos herunterladen",
     "faq_h": "Häufig gestellte Fragen",

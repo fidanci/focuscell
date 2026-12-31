@@ -233,6 +233,11 @@
         "Opnaðu hvaða vinnubók sem er: línan og dálkurinn þinn sjást alltaf."
       ]
     ],
+    "quick_h": "Hraðuppsetning: ein skipun",
+    "quick_p": "Lokaðu Excel, opnaðu PowerShell, límdu þessa línu og ýttu á Enter. Skipunin sækir réttu skrána, athugar hana og bætir henni við Excel. Það þarf ekki að aflétta neinni lokun.",
+    "copy": "Afrita",
+    "copied": "Afritað",
+    "manual_h": "Eða sæktu skrána og settu hana upp sjálf(ur)",
     "cta_h": "Aldrei aftur „í hvaða línu var ég?“",
     "cta_b": "Sækja ókeypis",
     "faq_h": "Algengar spurningar",

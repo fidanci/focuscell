@@ -233,6 +233,11 @@
         "Otwórz dowolny skoroszyt: Twój wiersz i kolumna są zawsze na widoku."
       ]
     ],
+    "quick_h": "Szybka instalacja: jedno polecenie",
+    "quick_p": "Zamknij Excela, otwórz PowerShell, wklej ten wiersz i naciśnij Enter. Polecenie pobiera właściwy plik, sprawdza go i dodaje do Excela. Nie trzeba niczego odblokowywać.",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "manual_h": "Albo pobierz plik i zainstaluj go samodzielnie",
     "cta_h": "Nigdy więcej „w którym wierszu byłem?”",
     "cta_b": "Pobierz za darmo",
     "faq_h": "Często zadawane pytania",

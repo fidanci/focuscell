@@ -233,6 +233,11 @@
         "Atidarykite bet kurią darbaknygę: jūsų eilutė ir stulpelis visada matomi."
       ]
     ],
+    "quick_h": "Greitas diegimas: viena komanda",
+    "quick_p": "Uždarykite Excel, atidarykite PowerShell, įklijuokite šią eilutę ir paspauskite Enter. Komanda atsisiunčia tinkamą failą, jį patikrina ir įtraukia į Excel. Nieko nereikia atblokuoti.",
+    "copy": "Kopijuoti",
+    "copied": "Nukopijuota",
+    "manual_h": "Arba atsisiųskite failą ir įdiekite jį patys",
     "cta_h": "Daugiau niekada „kurioje eilutėje buvau?“",
     "cta_b": "Atsisiųsti nemokamai",
     "faq_h": "Dažnai užduodami klausimai",

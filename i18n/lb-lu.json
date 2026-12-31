@@ -233,6 +233,11 @@
         "Maacht eng Aarbechtsmapp op: Är Zeil an Är Kolonn sinn ëmmer ze gesinn."
       ]
     ],
+    "quick_h": "Séier Installatioun: ee Befeel",
+    "quick_p": "Maacht Excel zou, maacht PowerShell op, fügt dës Zeil an an dréckt op Enter. De Befeel luet de richtege Fichier erof, kontrolléiert en a setzt en an Excel derbäi. Dir musst näischt entspären.",
+    "copy": "Kopéieren",
+    "copied": "Kopéiert",
+    "manual_h": "Oder luet de Fichier erof an installéiert en selwer",
     "cta_h": "Ni méi „a wéi enger Zeil war ech?“",
     "cta_b": "Gratis eroflueden",
     "faq_h": "Heefeg Froen",

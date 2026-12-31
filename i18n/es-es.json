@@ -233,6 +233,11 @@
         "Abra cualquier libro: su fila y su columna siempre estarán a la vista."
       ]
     ],
+    "quick_h": "Instalación rápida: un solo comando",
+    "quick_p": "Cierre Excel, abra PowerShell, pegue esta línea y pulse Intro. El comando descarga el archivo correcto, lo comprueba y lo añade a Excel. No hay nada que desbloquear.",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "manual_h": "O descargue el archivo e instálelo usted mismo",
     "cta_h": "No vuelva a preguntarse «¿en qué fila estaba?»",
     "cta_b": "Descargar gratis",
     "faq_h": "Preguntas frecuentes",

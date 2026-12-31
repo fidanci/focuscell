@@ -233,6 +233,11 @@
     "Fungura igitabo cy'akazi icyo ari cyo cyose: umurongo n'inkingi byawe bihora bigaragara."
    ]
   ],
+  "quick_h": "Kwinjiza vuba: itegeko rimwe",
+  "quick_p": "Funga Excel, fungura PowerShell, omeka uyu murongo hanyuma ukande Enter. Itegeko rimanura dosiye ikwiye, rikayigenzura kandi rikayongera muri Excel. Nta kintu ukeneye gufungura.",
+  "copy": "Koporora",
+  "copied": "Byakoporowe",
+  "manual_h": "Cyangwa manura dosiye uyishyiremo ubwawe",
   "cta_h": "Nta \"nari ku murongo uwuhe?\" ukundi",
   "cta_b": "Kuramo ku buntu",
   "faq_h": "Ibibazo bikunze kubazwa",

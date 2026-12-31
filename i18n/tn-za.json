@@ -233,6 +233,11 @@
     "Bula buka epe ya tiro: mola le kholomo ya gago di nna di bonala ka metlha."
    ]
   ],
+  "quick_h": "Go tsenya ka bonako: taelo e le nngwe",
+  "quick_p": "Tswala Excel, bula PowerShell, kgomaretsa mola ono mme o tobetse Enter. Taelo e folosa faele e e siameng, e e tlhatlhoba mme e e tsenya mo Excel. Ga go na sepe se o tshwanetseng go se bulela.",
+  "copy": "Kopa",
+  "copied": "E kopilwe",
+  "manual_h": "Kgotsa folosa faele mme o e tsenye ka bowena",
   "cta_h": "Ga go tlhole go na le \"ke ne ke le mo moleng ofe?\"",
   "cta_b": "Kopolola mahala",
   "faq_h": "Dipotso tse di bodiwang gantsi",

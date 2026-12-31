@@ -233,6 +233,11 @@
         "Otvorite bilo koju radnu knjigu: vaš redak i stupac uvijek su na vidiku."
       ]
     ],
+    "quick_h": "Brza instalacija: jedna naredba",
+    "quick_p": "Zatvorite Excel, otvorite PowerShell, zalijepite ovaj redak i pritisnite Enter. Naredba preuzima pravu datoteku, provjerava je i dodaje je u Excel. Ništa ne treba deblokirati.",
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "manual_h": "Ili preuzmite datoteku i instalirajte je sami",
     "cta_h": "Nikad više „u kojem sam retku bio?”",
     "cta_b": "Preuzmi besplatno",
     "faq_h": "Česta pitanja",

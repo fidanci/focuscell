@@ -107,6 +107,20 @@
   }, 1300);
   paint();
 
+  // Copy button of the install command.
+  const copyBtn = document.getElementById('copy');
+  const copyLabel = copyBtn.textContent;
+  copyBtn.addEventListener('click', async () => {
+    const cmd = document.getElementById('cmd');
+    try { await navigator.clipboard.writeText(cmd.textContent); } catch (e) {
+      // No clipboard access: select the command so Ctrl+C copies it.
+      getSelection().selectAllChildren(cmd);
+      return;
+    }
+    copyBtn.textContent = copyBtn.dataset.done;
+    setTimeout(() => { copyBtn.textContent = copyLabel; }, 2000);
+  });
+
   // FAQ laid out as a sheet: the chosen row opens and its answer shows in the formula bar.
   const fqRows = [...document.querySelectorAll('.fq-row')];
   const fqRef = document.getElementById('fq-ref');

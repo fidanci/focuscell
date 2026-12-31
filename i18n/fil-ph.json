@@ -233,6 +233,11 @@
         "Magbukas ng kahit anong workbook: laging kita ang row at column mo."
       ]
     ],
+    "quick_h": "Mabilis na pag-install: isang command",
+    "quick_p": "Isara ang Excel, buksan ang PowerShell, i-paste ang linyang ito at pindutin ang Enter. Dina-download ng command ang tamang file, sinusuri ito at idinadagdag sa Excel. Walang kailangang i-unblock.",
+    "copy": "Kopyahin",
+    "copied": "Nakopya",
+    "manual_h": "O i-download ang file at i-install ito nang mag-isa",
     "cta_h": "Wala nang \"saang row nga ba ako?\"",
     "cta_b": "I-download nang libre",
     "faq_h": "Mga madalas itanong",

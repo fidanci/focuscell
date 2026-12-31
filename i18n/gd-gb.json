@@ -233,6 +233,11 @@
     "Fosgail leabhar-obrach sam bith: bidh an t-sreath 's an colbh agad ri am faicinn an-còmhnaidh."
    ]
   ],
+  "quick_h": "Stàladh luath: aon àithne",
+  "quick_p": "Dùin Excel, fosgail PowerShell, cuir a-steach an loidhne seo agus brùth Enter. Luchdaichidh an àithne a-nuas am faidhle ceart, nì i sgrùdadh air agus cuiridh i ri Excel e. Chan fheum thu dad a dhì-bhacadh.",
+  "copy": "Dèan lethbhreac",
+  "copied": "Air lethbhreac a dhèanamh",
+  "manual_h": "No luchdaich a-nuas am faidhle agus stàlaich e thu fhèin",
   "cta_h": "Gun „dè an t-sreath air an robh mi?” tuilleadh",
   "cta_b": "Luchdaich a-nuas an-asgaidh",
   "faq_h": "Ceistean cumanta",

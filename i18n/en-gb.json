@@ -233,6 +233,11 @@
         "Open any workbook: your row and column are always in sight."
       ]
     ],
+    "quick_h": "Quick install: one command",
+    "quick_p": "Close Excel, open PowerShell, paste this line and press Enter. It downloads the right file, checks it and adds it to Excel. There is nothing to unblock.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "manual_h": "Or download the file and install it yourself",
     "cta_h": "Never ask \"which row was I on?\" again.",
     "cta_b": "Download free",
     "faq_h": "Frequently asked questions",

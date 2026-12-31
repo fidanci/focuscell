@@ -233,6 +233,11 @@
         "Otvorte ľubovoľný zošit: váš riadok a stĺpec sú vždy na očiach."
       ]
     ],
+    "quick_h": "Rýchla inštalácia: jeden príkaz",
+    "quick_p": "Zatvorte Excel, otvorte PowerShell, vložte tento riadok a stlačte Enter. Príkaz stiahne správny súbor, overí ho a pridá ho do Excelu. Nič netreba odblokovať.",
+    "copy": "Kopírovať",
+    "copied": "Skopírované",
+    "manual_h": "Alebo si súbor stiahnite a nainštalujte sami",
     "cta_h": "Už nikdy „v ktorom riadku som bol?“",
     "cta_b": "Stiahnuť zadarmo",
     "faq_h": "Časté otázky",

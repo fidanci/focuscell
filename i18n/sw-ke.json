@@ -233,6 +233,11 @@
         "Fungua kitabu chochote cha kazi: safu mlalo na safu wima yako huonekana kila wakati."
       ]
     ],
+    "quick_h": "Usakinishaji wa haraka: amri moja",
+    "quick_p": "Funga Excel, fungua PowerShell, bandika mstari huu kisha ubonyeze Enter. Amri hupakua faili sahihi, huikagua na kuiongeza kwenye Excel. Hakuna kitu cha kuondolea kizuizi.",
+    "copy": "Nakili",
+    "copied": "Imenakiliwa",
+    "manual_h": "Au pakua faili uisakinishe mwenyewe",
     "cta_h": "Hakuna tena \"nilikuwa safu mlalo gani?\"",
     "cta_b": "Pakua bure",
     "faq_h": "Maswali yanayoulizwa mara kwa mara",

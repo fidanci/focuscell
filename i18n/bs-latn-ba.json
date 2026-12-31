@@ -233,6 +233,11 @@
         "Otvorite bilo koju radnu svesku: vaš red i kolona su uvek na vidiku."
       ]
     ],
+    "quick_h": "Brza instalacija: jedna komanda",
+    "quick_p": "Zatvorite Excel, otvorite PowerShell, zalijepite ovaj red i pritisnite Enter. Komanda preuzima pravu datoteku, provjerava je i dodaje je u Excel. Ništa ne treba deblokirati.",
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "manual_h": "Ili preuzmite datoteku i instalirajte je sami",
     "cta_h": "Nikad više „u kojem sam redu bio?”",
     "cta_b": "Preuzmi besplatno",
     "faq_h": "Česta pitanja",

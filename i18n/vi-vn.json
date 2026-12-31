@@ -233,6 +233,11 @@
         "Mở sổ làm việc bất kỳ: hàng và cột của bạn luôn hiện rõ."
       ]
     ],
+    "quick_h": "Cài đặt nhanh: một lệnh",
+    "quick_p": "Đóng Excel, mở PowerShell, dán dòng này và nhấn Enter. Lệnh sẽ tải đúng tệp, kiểm tra và thêm vào Excel. Không cần bỏ chặn gì cả.",
+    "copy": "Sao chép",
+    "copied": "Đã sao chép",
+    "manual_h": "Hoặc tải tệp về và tự cài đặt",
     "cta_h": "Không còn \"mình đang ở hàng nào nhỉ?\"",
     "cta_b": "Tải miễn phí",
     "faq_h": "Câu hỏi thường gặp",

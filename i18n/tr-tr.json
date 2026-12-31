@@ -132,6 +132,11 @@
       ["Excel'e ekleyin", "Dosya → Seçenekler → Eklentiler → Git… → Gözat."],
       ["Odak sizde.", "Herhangi bir dosyayı açın: satırınız ve sütununuz artık hep gözünüzün önünde."]
     ],
+    "quick_h": "Hızlı kurulum: tek komut",
+    "quick_p": "Excel'i kapatın, PowerShell'i açın, bu satırı yapıştırıp Enter'a basın. Komut doğru dosyayı indirir, doğrular ve Excel'e ekler. Engel kaldırmanıza gerek kalmaz.",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "manual_h": "Ya da dosyayı indirip kendiniz kurun",
     "cta_h": "Bir daha \"hangi satırdaydım?\" demeyin.",
     "cta_b": "Ücretsiz indir",
     "faq_h": "Sık sorulan sorular",

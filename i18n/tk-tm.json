@@ -233,6 +233,11 @@
         "Islendik iş kitabyny açyň: setiriňiz we sütüniňiz hemişe görünýär."
       ]
     ],
+    "quick_h": "Çalt gurnamak: bir buýruk",
+    "quick_p": "Excel-i ýapyň, PowerShell-i açyň, bu setiri goýuň we Enter düwmesine basyň. Buýruk dogry faýly göçürip alýar, barlaýar we Excel-e goşýar. Hiç zady blokdan çykarmagyň zerurlygy ýok.",
+    "copy": "Göçür",
+    "copied": "Göçürildi",
+    "manual_h": "Ýa-da faýly göçürip alyp, özüňiz gurnaň",
     "cta_h": "Indi hiç haçan \"haýsy setirdedim?\" ýok",
     "cta_b": "Mugt ýükle",
     "faq_h": "Köp berilýän soraglar",

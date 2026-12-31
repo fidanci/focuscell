@@ -233,6 +233,11 @@
         "Open een willekeurige werkmap: je rij en kolom blijven altijd in beeld."
       ]
     ],
+    "quick_h": "Snelle installatie: één opdracht",
+    "quick_p": "Sluit Excel, open PowerShell, plak deze regel en druk op Enter. De opdracht downloadt het juiste bestand, controleert het en voegt het toe aan Excel. Er hoeft niets te worden gedeblokkeerd.",
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd",
+    "manual_h": "Of download het bestand en installeer het zelf",
     "cta_h": "Vraag je nooit meer af: ‘op welke rij zat ik?’",
     "cta_b": "Gratis downloaden",
     "faq_h": "Veelgestelde vragen",

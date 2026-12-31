@@ -233,6 +233,11 @@
         "Oscail leabhar oibre ar bith: bíonn do ró agus do cholún le feiceáil i gcónaí."
       ]
     ],
+    "quick_h": "Suiteáil thapa: ordú amháin",
+    "quick_p": "Dún Excel, oscail PowerShell, greamaigh an líne seo agus brúigh Enter. Íoslódálann an t-ordú an comhad ceart, seiceálann sé é agus cuireann sé le Excel é. Níl aon rud le díbhlocáil.",
+    "copy": "Cóipeáil",
+    "copied": "Cóipeáilte",
+    "manual_h": "Nó íoslódáil an comhad agus suiteáil féin é",
     "cta_h": "Ná fiafraigh arís „cén ró a raibh mé air?”",
     "cta_b": "Íoslódáil saor in aisce",
     "faq_h": "Ceisteanna coitianta",

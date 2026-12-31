@@ -233,6 +233,11 @@
         "Abre calquera libro: a túa fila e a túa columna sempre están á vista."
       ]
     ],
+    "quick_h": "Instalación rápida: unha soa orde",
+    "quick_p": "Peche o Excel, abra o PowerShell, pegue esta liña e prema Intro. A orde descarga o ficheiro correcto, compróbao e engádeo ao Excel. Non hai nada que desbloquear.",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "manual_h": "Ou descargue o ficheiro e instáleo vostede mesmo",
     "cta_h": "Non volvas preguntar «en que fila estaba?»",
     "cta_b": "Descargar de balde",
     "faq_h": "Preguntas frecuentes",

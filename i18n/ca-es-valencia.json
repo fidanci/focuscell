@@ -233,6 +233,11 @@
         "Obri qualsevol llibre: la teva fila i la teva columna sempre són a la vista."
       ]
     ],
+    "quick_h": "Instal·lació ràpida: una sola orde",
+    "quick_p": "Tanqueu l'Excel, obriu el PowerShell, apegueu esta línia i premeu Retorn. L'orde baixa el fitxer correcte, el comprova i l'afig a l'Excel. No cal desbloquejar res.",
+    "copy": "Copia",
+    "copied": "Copiat",
+    "manual_h": "O baixeu el fitxer i instal·leu-lo vosaltres mateixos",
     "cta_h": "No tornes a preguntar «a quina fila era?»",
     "cta_b": "Baixa'l de franc",
     "faq_h": "Preguntes freqüents",

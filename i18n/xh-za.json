@@ -233,6 +233,11 @@
         "Vula nayiphi na incwadi yomsebenzi: umqolo nekholam yakho zihlala zibonakala."
       ]
     ],
+    "quick_h": "Ufakelo olukhawulezayo: umyalelo omnye",
+    "quick_p": "Vala i-Excel, uvule i-PowerShell, uncamathisele lo mgca uze ucinezele u-Enter. Umyalelo ukhuphela ifayile efanelekileyo, uyayijonga uze uyongeze kwi-Excel. Akukho nto ifuna ukuvulelwa.",
+    "copy": "Kopa",
+    "copied": "Ikopiwe",
+    "manual_h": "Okanye khuphela ifayile uyifake ngokwakho",
     "cta_h": "Akusekho \"bendikumqolo ophi?\"",
     "cta_b": "Khuphela simahla",
     "faq_h": "Imibuzo ebuzwa rhoqo",

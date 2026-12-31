@@ -233,6 +233,11 @@
         "Huakina tētahi pukamahi: ka kitea tonutia tō rārangi me tō tīwae."
       ]
     ],
+    "quick_h": "Tāuta tere: kotahi te tono",
+    "quick_p": "Katia a Excel, whakatuwheratia a PowerShell, whakapiria tēnei rārangi, ka pēhi i a Enter. Ka tikiake te tono i te kōnae tika, ka takitaki, ka tāpiri ki a Excel. Kāore he mea hei wewete.",
+    "copy": "Tāruatia",
+    "copied": "Kua tāruatia",
+    "manual_h": "Me tikiake rānei te kōnae ka tāuta ai koe anō",
     "cta_h": "Kāore he \"i tēhea rārangi au?\" anō",
     "cta_b": "Tikiake kore utu",
     "faq_h": "Ngā pātai auau",

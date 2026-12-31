@@ -233,6 +233,11 @@
         "Ireki edozein liburu: zure errenkada eta zutabea beti ikusgai daude."
       ]
     ],
+    "quick_h": "Instalazio azkarra: komando bakarra",
+    "quick_p": "Itxi Excel, ireki PowerShell, itsatsi lerro hau eta sakatu Sartu. Komandoak fitxategi egokia deskargatzen du, egiaztatu egiten du eta Excel-i gehitzen dio. Ez dago ezer desblokeatu beharrik.",
+    "copy": "Kopiatu",
+    "copied": "Kopiatuta",
+    "manual_h": "Edo deskargatu fitxategia eta instalatu zeuk",
     "cta_h": "Inoiz ez berriro «zein errenkadatan nengoen?»",
     "cta_b": "Deskargatu doan",
     "faq_h": "Ohiko galderak",
