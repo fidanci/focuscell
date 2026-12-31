@@ -91,6 +91,8 @@ namespace FocusCell
                   imageMso='Undo' onAction='OnReset' />
           <checkBox id='AutoUpdateCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                     getPressed='GetPressed' onAction='OnToggle' />
+          <button id='CheckUpdates' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                  imageMso='Refresh' onAction='OnCheckUpdates' />
         </group>
       </tab>
     </tabs>
@@ -155,6 +157,7 @@ namespace FocusCell
                 case "BookOffCheck": return Strings.BookOffLabel;
                 case "ResetLook": return Strings.ResetLabel;
                 case "AutoUpdateCheck": return Strings.AutoUpdateLabel;
+                case "CheckUpdates": return Strings.CheckUpdatesLabel;
                 default: return string.Empty;
             }
         }
@@ -181,6 +184,7 @@ namespace FocusCell
                 case "EditingCheck": return Strings.EditingTip;
                 case "DataOnlyCheck": return Strings.DataOnlyTip;
                 case "AutoUpdateCheck": return AutoUpdateTip();
+                case "CheckUpdates": return Strings.CheckUpdatesTip + "\n\n" + VersionStatus();
                 default: return string.Empty;
             }
         }
@@ -271,12 +275,19 @@ namespace FocusCell
             _ui?.InvalidateControl("ColorGallery");
         }
 
-        private static string AutoUpdateTip()
+        private static string AutoUpdateTip() => Strings.AutoUpdateTip + "\n\n" + VersionStatus();
+
+        /// <summary>The installed version, or the update waiting for Excel to restart.</summary>
+        private static string VersionStatus() =>
+            Updater.PendingVersion != null ? Strings.UpdatePending(Updater.PendingVersion) : Strings.VersionLine(CurrentVersionText);
+
+        private static string CurrentVersionText
         {
-            var current = Updater.CurrentVersion;
-            string version = current.Major + "." + current.Minor + "." + current.Build;
-            string status = Updater.PendingVersion != null ? Strings.UpdatePending(Updater.PendingVersion) : Strings.VersionLine(version);
-            return Strings.AutoUpdateTip + "\n\n" + status;
+            get
+            {
+                var current = Updater.CurrentVersion;
+                return current.Major + "." + current.Minor + "." + current.Build;
+            }
         }
 
         public int GetItemCount(IRibbonControl control)
@@ -465,6 +476,22 @@ namespace FocusCell
                 }
                 return base.HookProc(hWnd, msg, wparam, lparam);
             }
+        }
+
+        /// <summary>Checks for an update now and says what it found; a click during a check does nothing.</summary>
+        public void OnCheckUpdates(IRibbonControl control) => Updater.CheckNow(ShowUpdateResult);
+
+        private static void ShowUpdateResult(Updater.Result result)
+        {
+            string text;
+            var icon = MessageBoxIcon.Information;
+            switch (result)
+            {
+                case Updater.Result.Installed: text = Strings.UpdatePending(Updater.PendingVersion); break;
+                case Updater.Result.UpToDate: text = Strings.UpToDate(CurrentVersionText); break;
+                default: text = Strings.UpdateFailed; icon = MessageBoxIcon.Warning; break;
+            }
+            MessageBox.Show(new ExcelWindow(), text, "FocusCell", MessageBoxButtons.OK, icon);
         }
 
         public void OnReset(IRibbonControl control)

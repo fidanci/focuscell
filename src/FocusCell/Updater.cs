@@ -22,6 +22,7 @@ namespace FocusCell
     /// the file name and the file's bytes, so a changed file, an older version or the other bitness's
     /// file is refused. A verified file replaces the installed one in place; Excel loads it the next
     /// time it starts. Any failure leaves the installed add-in as it is and is tried again next day.
+    /// The ribbon's Check for Updates button runs the same check at once (<see cref="CheckNow"/>).
     /// </summary>
     internal static class Updater
     {
@@ -46,23 +47,53 @@ namespace FocusCell
         /// <summary>Version of an update that has been installed and takes effect when Excel restarts.</summary>
         public static string PendingVersion { get; private set; }
 
+        /// <summary>What a check found.</summary>
+        public enum Result { UpToDate, Installed, Failed }
+
+        private static string _xll;
+        private static int _checking; // 1 while a check runs
+
         public static Version CurrentVersion => Assembly.GetExecutingAssembly().GetName().Version;
 
         public static void Start()
         {
-            string xll = ExcelDnaUtil.XllPath;
-            DeleteQuietly(xll + ".old");
-            DeleteQuietly(xll + ".new");
+            _xll = ExcelDnaUtil.XllPath;
+            DeleteQuietly(_xll + ".old");
+            DeleteQuietly(_xll + ".new");
 #if DEBUG
             UseDevServer();
 #endif
             if (!Settings.AutoUpdate || DateTime.UtcNow - Settings.LastUpdateCheck < CheckInterval) return;
+            Begin(null);
+        }
 
-            var thread = new Thread(() => Run(xll)) { IsBackground = true, Priority = ThreadPriority.BelowNormal, Name = "FocusCell update" };
+        /// <summary>
+        /// Checks now, whatever the setting and the day, and hands the result to
+        /// <paramref name="done"/> on Excel's thread. Does nothing while a check is already running.
+        /// </summary>
+        public static void CheckNow(Action<Result> done)
+        {
+            if (PendingVersion != null) done(Result.Installed);
+            else Begin(done);
+        }
+
+        private static void Begin(Action<Result> done)
+        {
+            if (_xll == null || Interlocked.CompareExchange(ref _checking, 1, 0) != 0) return;
+            var thread = new Thread(() =>
+            {
+                Result result = Run(_xll);
+                Volatile.Write(ref _checking, 0);
+                ExcelAsyncUtil.QueueAsMacro(() =>
+                {
+                    Ribbon.Invalidate();
+                    done?.Invoke(result);
+                });
+            }) { IsBackground = true, Priority = ThreadPriority.BelowNormal, Name = "FocusCell update" };
             thread.Start();
         }
 
-        private static void Run(string xll)
+        private static Result Run(string xll)
         {
             try
             {
@@ -71,7 +102,8 @@ namespace FocusCell
                 // and TLS 1.0, which GitHub refuses. Add TLS 1.2, keeping what the process already allows.
                 ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12;
                 string version = LatestVersion();
-                if (version == null || new Version(version) <= CurrentVersion) return;
+                if (version == null) return Result.Failed;
+                if (new Version(version) <= CurrentVersion) return Result.UpToDate;
 
                 string asset = Environment.Is64BitProcess ? "FocusCell64.xll" : "FocusCell32.xll";
                 string url = DownloadBase + "v" + version + "/" + asset;
@@ -80,18 +112,19 @@ namespace FocusCell
                 if (!Verify(version, asset, file, signature))
                 {
                     Log.Write("update: signature check failed for " + version);
-                    return;
+                    return Result.Failed;
                 }
 
-                Install(xll, file);
+                if (!Install(xll, file)) return Result.Failed;
                 PendingVersion = version;
                 Log.Write("update: installed " + version);
-                ExcelAsyncUtil.QueueAsMacro(Ribbon.Invalidate);
+                return Result.Installed;
             }
             catch (Exception ex)
             {
                 // Offline, blocked by a proxy, a read-only folder: try again on a later day.
                 Log.Write("update: " + ex.GetType().Name + ": " + ex.Message);
+                return Result.Failed;
             }
         }
 
@@ -126,12 +159,13 @@ namespace FocusCell
         /// <summary>
         /// Puts the new file in place of the running one. Windows allows replacing a loaded DLL because
         /// File.Replace renames it to the backup name first; the backup is deleted at the next start.
+        /// False if another Excel is installing at the same time.
         /// </summary>
-        private static void Install(string xll, byte[] file)
+        private static bool Install(string xll, byte[] file)
         {
             using (var mutex = new Mutex(false, @"Local\FocusCellUpdate"))
             {
-                if (!mutex.WaitOne(0)) return; // another Excel is updating
+                if (!mutex.WaitOne(0)) return false; // another Excel is updating
                 try
                 {
                     string staged = xll + ".new";
@@ -139,6 +173,7 @@ namespace FocusCell
                     File.WriteAllBytes(staged, file);
                     if (File.Exists(backup)) File.Delete(backup); // fails if another Excel still runs it: retry later
                     File.Replace(staged, xll, backup);
+                    return true;
                 }
                 finally
                 {

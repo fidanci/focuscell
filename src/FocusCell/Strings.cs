@@ -81,6 +81,10 @@ namespace FocusCell
         public static string AutoUpdateTip => T(KAutoUpdateTip);
         public static string UpdatePending(string version) => T(KUpdatePending).Replace("{0}", version);
         public static string VersionLine(string version) => T(KVersionLine).Replace("{0}", version);
+        public static string CheckUpdatesLabel => T(KCheckUpdatesLabel);
+        public static string CheckUpdatesTip => T(KCheckUpdatesTip);
+        public static string UpToDate(string version) => T(KUpToDate).Replace("{0}", version);
+        public static string UpdateFailed => T(KUpdateFailed);
         public static string ResetLabel => T(KResetLabel);
         public static string ResetTip => T(KResetTip);
 

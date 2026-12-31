@@ -137,6 +137,7 @@ Bundan sonra Excel'i her açtığınızda FocusCell kendiliğinden yüklenir; bi
 | **Kısayol** | Vurguyu açıp kapatan tuşları seçer: Kapalı, Ctrl+Shift+Q, Ctrl+Shift+H ya da Ctrl+Shift+Y. Bir kısayol seçiliyken Ctrl+Shift+M satır ve sütun, yalnızca satır ve yalnızca sütun arasında geçer; Ctrl+Shift+C sonraki renge geçer. Başlangıçta kapalıdır. |
 | **Varsayılana Dön** | Vurgunun görünümüyle ilgili bütün ayarları ilk hâline döndürür. Kapattığınız sayfalar ve dosyalar kapalı kalır. |
 | **Otomatik güncelle** | Yeni sürümlerin kendiliğinden kurulmasını sağlar (ayrıntılar aşağıda). Başlangıçta işaretlidir. |
+| **Güncellemeleri denetle** | GitHub'da yeni sürüm olup olmadığına hemen bakar ve sonucu gösterir. Yeni sürüm varsa onu indirip kurar. **Otomatik güncelle** kapalıyken de çalışır. |
 
 Ayarlarınız Windows kayıt defterinde, `HKEY_CURRENT_USER\Software\FocusCell` anahtarında saklanır.
 
@@ -145,6 +146,7 @@ Ayarlarınız Windows kayıt defterinde, `HKEY_CURRENT_USER\Software\FocusCell` 
 **Otomatik güncelle** işaretliyse FocusCell, Excel açılırken GitHub'da yeni bir sürüm olup olmadığına bakar.
 Bu kontrolü günde en fazla bir kez yapar. Yeni sürüm bulursa onu indirir ve kurulu dosyanın yerine koyar.
 Yeni sürüm, Excel'i bir sonraki açışınızda devreye girer.
+Beklemek istemiyorsanız sekmedeki **Güncellemeleri denetle** düğmesine basın; FocusCell hemen bakar ve sonucu bir pencerede gösterir.
 Kurulu sürümü ve bekleyen bir güncelleme olup olmadığını görmek için fareyi sekmedeki **Otomatik güncelle** kutusunun üzerine getirin.
 
 - Her sürüm, yalnızca proje sahibinin bilgisayarında bulunan gizli bir anahtarla imzalanır. İmzası doğrulanamayan dosya kurulmaz.
@@ -330,6 +332,7 @@ On the **FocusCell** tab:
 | **Shortcut** | The keys that turn the highlight on or off: Off, Ctrl+Shift+Q, Ctrl+Shift+H or Ctrl+Shift+Y. While one is chosen, Ctrl+Shift+M switches between row and column, row only and column only, and Ctrl+Shift+C moves to the next color. Off by default. |
 | **Reset** | Restores every look setting to its default. Sheets and files you turned off stay off. |
 | **Update automatically** | Installs new versions automatically (see below). On by default. |
+| **Check for updates** | Checks GitHub for a new version now and shows the result. If there is one, downloads and installs it. Works even with **Update automatically** off. |
 
 Settings are stored under `HKEY_CURRENT_USER\Software\FocusCell`.
 
@@ -337,6 +340,7 @@ Settings are stored under `HKEY_CURRENT_USER\Software\FocusCell`.
 
 With **Update automatically** on, FocusCell checks GitHub for the latest version at most once a day, when Excel starts.
 If there is a new version, it downloads it and puts it in place of the installed file. The change takes effect the next time you start Excel.
+To check without waiting, click **Check for updates** on the ribbon; FocusCell looks at once and shows the result in a small window.
 Point at the check box on the ribbon to see the installed version and any pending update.
 
 - Every release is signed with a key that is kept only on the maintainer's computer. A file whose signature does not match is not installed,
