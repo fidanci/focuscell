@@ -1,9 +1,4 @@
-**What's new:** **Header labels.** Scroll far down or to the right and you no longer lose track of which column and which row you are in: the active cell's column header and row name appear in small labels on its bands. Turn it on with **Header labels** on the FocusCell tab.
-
-- A label shows only when its header is scrolled off screen, and it moves aside so it does not cover the active cell.
-- The header is the first row of the block of data around the active cell; the row name is its first column. Merged headers work too.
-- In Excel tables only the row name is shown, because Excel already writes the column headers in place of the column letters.
-- Off by default. **Reset** turns it off again.
+**What's new:** **Check for updates.** A new button on the FocusCell tab, next to **Update automatically**, checks GitHub for a new version at once instead of waiting for the daily check. It shows the result in a small window: up to date, a new version installed (it takes effect the next time Excel starts), or that the check could not be made. It works even when **Update automatically** is off, and it installs only a version whose signature checks out, as the automatic update does.
 
 If you have v1.0.2 or later, this update installs itself. If you have v1.0.0 or v1.0.1, install this version by hand once (same steps as the first install).
 
@@ -15,12 +10,7 @@ Installation steps (Turkish and English) are in the [README](https://github.com/
 
 ---
 
-**Yenilikler:** **Başlık etiketleri.** Aşağıya ya da sağa doğru çok kaydırdığınızda hangi sütunda ve hangi satırda olduğunuzu artık kaybetmezsiniz: etkin hücrenin sütun başlığı ve satır adı, bantlarının üzerinde küçük etiketlerle görünür. FocusCell sekmesindeki **Başlık etiketleri** ile açın.
-
-- Etiket yalnızca başlığı ekrandan çıkınca görünür ve etkin hücrenin üstünü kapatmamak için kenara kayar.
-- Başlık, etkin hücrenin çevresindeki veri bloğunun ilk satırıdır; satır adı ise ilk sütunudur. Birleştirilmiş başlıklar da çalışır.
-- Excel tablolarında yalnızca satır adı gösterilir, çünkü Excel sütun başlıklarını zaten sütun harflerinin yerine yazar.
-- Başlangıçta kapalıdır. **Varsayılana Dön** onu yeniden kapatır.
+**Yenilikler:** **Güncellemeleri denetle.** FocusCell sekmesinde, **Otomatik güncelle** kutusunun yanında yeni bir düğme var. Günlük denetimi beklemeden GitHub'da yeni sürüm olup olmadığına hemen bakar. Sonucu küçük bir pencerede gösterir: sürüm güncel, yeni sürüm kuruldu (Excel'i bir sonraki açışınızda devreye girer) ya da denetim yapılamadı. **Otomatik güncelle** kapalıyken de çalışır. Otomatik güncellemede olduğu gibi yalnızca imzası doğrulanan sürümü kurar.
 
 v1.0.2 veya sonrasını kullanıyorsanız bu güncelleme kendiliğinden kurulur. v1.0.0 veya v1.0.1 kullanıyorsanız bu sürümü bir kez elle kurun (ilk kurulumla aynı adımlar).
 

@@ -1,6 +1,6 @@
 # FocusCell
 
-> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. The interface follows Excel's display language (105 languages, every full and partial Excel language). Latest version: 1.3.0.
+> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. The interface follows Excel's display language (105 languages, every full and partial Excel language). Latest version: 1.4.0.
 
 Key facts:
 
