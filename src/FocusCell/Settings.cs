@@ -64,6 +64,8 @@ namespace FocusCell
         /// Stored in the value "Shortcut", where 1 was Ctrl+Shift+Q before the choice existed.
         /// </summary>
         public static ShortcutKey Shortcut { get; private set; }
+        /// <summary>Alt+Left and Alt+Right go back and forward in the jump history. Off by default: they take Excel's keys for rotating a shape.</summary>
+        public static bool HistoryKeys { get; private set; }
         /// <summary>Install signed updates from GitHub Releases once a day. On by default.</summary>
         public static bool AutoUpdate { get; private set; } = true;
         public static DateTime LastUpdateCheck { get; private set; } = DateTime.MinValue;
@@ -94,6 +96,7 @@ namespace FocusCell
                 Headings = Read(key, nameof(Headings), 0) != 0;
                 int shortcut = Read(key, nameof(Shortcut), 0);
                 Shortcut = shortcut >= 0 && shortcut <= 3 ? (ShortcutKey)shortcut : ShortcutKey.None;
+                HistoryKeys = Read(key, nameof(HistoryKeys), 0) != 0;
                 AutoUpdate = Read(key, nameof(AutoUpdate), 1) != 0;
                 if (key.GetValue(nameof(LastUpdateCheck)) is string last &&
                     DateTime.TryParse(last, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind, out var time))
@@ -117,6 +120,7 @@ namespace FocusCell
         public static void SetHideWhileEditing(bool value) { HideWhileEditing = value; Write(nameof(HideWhileEditing), value ? 1 : 0); }
         public static void SetDataOnly(bool value) { DataOnly = value; Write(nameof(DataOnly), value ? 1 : 0); }
         public static void SetHeaderLabels(bool value) { HeaderLabels = value; Write(nameof(HeaderLabels), value ? 1 : 0); }
+        public static void SetHistoryKeys(bool value) { HistoryKeys = value; Write(nameof(HistoryKeys), value ? 1 : 0); }
 
         public const byte HighVisibilityAlpha = 110;
 

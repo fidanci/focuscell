@@ -94,6 +94,23 @@ namespace FocusCell
           <button id='CheckUpdates' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
                   imageMso='Refresh' onAction='OnCheckUpdates' />
         </group>
+        <group id='NavigateGroup' getLabel='GetLabel'>
+          <button id='BackButton' size='large' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                  getImage='GetImage' getEnabled='GetEnabled' onAction='OnNavigate' />
+          <button id='ForwardButton' size='large' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                  getImage='GetImage' getEnabled='GetEnabled' onAction='OnNavigate' />
+          <splitButton id='PinSplit' size='large'>
+            <toggleButton id='PinToggle' getImage='GetImage'
+                          getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                          getPressed='GetPressed' onAction='OnToggle' />
+            <menu id='PinMenu'>
+              <button id='GoToPin' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                      getEnabled='GetEnabled' onAction='OnNavigate' />
+            </menu>
+          </splitButton>
+          <checkBox id='HistoryKeysCheck' getLabel='GetLabel' getScreentip='GetLabel' getSupertip='GetSupertip'
+                    getPressed='GetPressed' onAction='OnToggle' />
+        </group>
       </tab>
     </tabs>
   </ribbon>
@@ -158,6 +175,12 @@ namespace FocusCell
                 case "ResetLook": return Strings.ResetLabel;
                 case "AutoUpdateCheck": return Strings.AutoUpdateLabel;
                 case "CheckUpdates": return Strings.CheckUpdatesLabel;
+                case "NavigateGroup": return Strings.GroupNavigate;
+                case "BackButton": return Strings.BackLabel;
+                case "ForwardButton": return Strings.ForwardLabel;
+                case "PinToggle": return Strings.PinLabel;
+                case "GoToPin": return Strings.GoToPinLabel;
+                case "HistoryKeysCheck": return Strings.HistoryKeysLabel;
                 default: return string.Empty;
             }
         }
@@ -185,6 +208,11 @@ namespace FocusCell
                 case "DataOnlyCheck": return Strings.DataOnlyTip;
                 case "AutoUpdateCheck": return AutoUpdateTip();
                 case "CheckUpdates": return Strings.CheckUpdatesTip + "\n\n" + VersionStatus();
+                case "BackButton": return Strings.BackTip;
+                case "ForwardButton": return Strings.ForwardTip;
+                case "PinToggle": return Strings.PinTip;
+                case "GoToPin": return Strings.GoToPinTip;
+                case "HistoryKeysCheck": return Strings.HistoryKeysTip;
                 default: return string.Empty;
             }
         }
@@ -196,6 +224,9 @@ namespace FocusCell
                 case "ColorGallery": return Icons.Swatch(Settings.Color, 32);
                 case "ColumnColorGallery": return Icons.Swatch(Settings.EffectiveColumnColor, 32);
                 case "HighVisibility": return Icons.Crosshair(Settings.Color, Settings.EffectiveColumnColor, Settings.HighVisibilityAlpha);
+                case "BackButton": return Icons.Arrow(true);
+                case "ForwardButton": return Icons.Arrow(false);
+                case "PinToggle": return Icons.Crosshair(Controller.PinColorFor(Settings.Color), 110);
                 default: return Icons.Crosshair(Settings.Color, Settings.EffectiveColumnColor, Settings.Alpha);
             }
         }
@@ -212,6 +243,8 @@ namespace FocusCell
                 case "SelectionCheck": return Settings.WholeSelection;
                 case "HeadingsCheck": return Settings.Headings;
                 case "LabelsCheck": return Settings.HeaderLabels;
+                case "HistoryKeysCheck": return Settings.HistoryKeys;
+                case "PinToggle": return Controller.Instance?.Pinned == true;
                 case "AlwaysItem": return !Settings.SearchOnly;
                 case "SearchOnlyItem": return Settings.SearchOnly;
                 case "SheetOffCheck":
@@ -228,6 +261,12 @@ namespace FocusCell
         /// </summary>
         public bool GetEnabled(IRibbonControl control)
         {
+            switch (control.Id)
+            {
+                case "BackButton": return Controller.Instance?.CanGoBack == true;
+                case "ForwardButton": return Controller.Instance?.CanGoForward == true;
+                case "GoToPin": return Controller.Instance?.Pinned == true;
+            }
             if (!ActiveSheet(out string book, out string sheet)) return false;
             switch (control.Id)
             {
@@ -265,6 +304,35 @@ namespace FocusCell
             {
                 // Excel busy: nothing changed; the check box shows the real state again below.
             }
+        }
+
+        /// <summary>Back, Forward and Go to Pinned Cell.</summary>
+        public void OnNavigate(IRibbonControl control)
+        {
+            Controller controller = Controller.Instance;
+            if (controller == null) return;
+            try
+            {
+                switch (control.Id)
+                {
+                    case "BackButton": controller.Back(); break;
+                    case "ForwardButton": controller.Forward(); break;
+                    default: controller.GoToPin(); break;
+                }
+            }
+            catch (COMException)
+            {
+                // Excel busy: nothing moved.
+            }
+        }
+
+        /// <summary>The jump history or the pin changed: Back, Forward and the pin may need another state.</summary>
+        public static void InvalidateNavigation()
+        {
+            _ui?.InvalidateControl("BackButton");
+            _ui?.InvalidateControl("ForwardButton");
+            _ui?.InvalidateControl("PinToggle");
+            _ui?.InvalidateControl("GoToPin");
         }
 
         /// <summary>The active sheet changed: the off check boxes may need another state.</summary>
@@ -355,6 +423,8 @@ namespace FocusCell
                 case "SelectionCheck": Settings.SetWholeSelection(pressed); break;
                 case "HeadingsCheck": Settings.SetHeadings(pressed); break;
                 case "LabelsCheck": Settings.SetHeaderLabels(pressed); break;
+                case "HistoryKeysCheck": Settings.SetHistoryKeys(pressed); break;
+                case "PinToggle": Controller.Instance?.TogglePin(); return;
                 // The two menu items act as a choice: picking one also turns the highlight on.
                 case "AlwaysItem": Settings.SetSearchOnly(false); Settings.SetEnabled(true); break;
                 case "SearchOnlyItem": Settings.SetSearchOnly(true); Settings.SetEnabled(true); break;

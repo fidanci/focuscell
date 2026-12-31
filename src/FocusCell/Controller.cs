@@ -39,6 +39,7 @@ namespace FocusCell
             Log.Write("Controller.Start");
             Instance = new Controller(app);
             Instance.ApplyShortcut();
+            Instance.ApplyHistoryKeys();
             Instance.RememberActiveCell();
             Instance.Refresh();
         }
@@ -95,6 +96,34 @@ namespace FocusCell
             }
         }
 
+        // Alt+Left and Alt+Right go back and forward in the jump history, while chosen.
+        private const string BackKey = "%{LEFT}", ForwardKey = "%{RIGHT}";
+        private bool _historyKeys;
+
+        /// <summary>Assigns or releases Alt+Left and Alt+Right as the settings say.</summary>
+        public void ApplyHistoryKeys()
+        {
+            if (Settings.HistoryKeys == _historyKeys) return;
+            try
+            {
+                if (Settings.HistoryKeys)
+                {
+                    _app.OnKey(BackKey, "FocusCell.Back");
+                    _app.OnKey(ForwardKey, "FocusCell.Forward");
+                }
+                else
+                {
+                    _app.OnKey(BackKey);
+                    _app.OnKey(ForwardKey);
+                }
+                _historyKeys = Settings.HistoryKeys;
+            }
+            catch (COMException)
+            {
+                // Excel refuses OnKey while busy; the next settings change retries.
+            }
+        }
+
         /// <summary>Gives the keys back to Excel's own behavior.</summary>
         private void ReleaseKeys()
         {
@@ -107,8 +136,17 @@ namespace FocusCell
         // Overlay windows: 0-3 the filled bands (left, right, above, below), 4-7 the lines (row top,
         // row bottom, column left, column right), 8-11 the cell border (top, bottom, left, right),
         // 12-13 the headings (column letter, row number), 14-17 the flash ring (top, bottom, left,
-        // right). The Dim style puts the four corners outside the row and the column in 0-3.
-        private const int FillWindows = 0, LineWindows = 4, BorderWindows = 8, HeadingWindows = 12, RingWindows = 14;
+        // right), 18-21 the pinned cell's lines (row top, row bottom, column left, column right),
+        // 22-25 the pinned cell's border. The Dim style puts the four corners outside the row and
+        // the column in 0-3.
+        private const int FillWindows = 0, LineWindows = 4, BorderWindows = 8, HeadingWindows = 12, RingWindows = 14,
+            PinLineWindows = 18, PinBorderWindows = 22;
+
+        // The pinned cell is drawn in orange, or in blue when the row itself is orange.
+        private const int PinColor = 0xFF8C00, PinColorOnOrange = 0x0078D4;
+
+        /// <summary>The pinned cell's color beside a row drawn in <paramref name="row"/>.</summary>
+        public static int PinColorFor(int row) => row == PinColor ? PinColorOnOrange : PinColor;
 
         // A color shown instead of the saved ones while a color dialog previews it; None when not.
         private int _previewRow = SheetColors.None, _previewColumn = SheetColors.None;
@@ -137,8 +175,10 @@ namespace FocusCell
                 row, row, column, column, row, row, column, column, borderH, borderH, borderV, borderV, column, row,
                 borderH, borderH, borderV, borderV,
             };
+            int pin = PinColorFor(row);
             for (int i = 0; i < Overlay.Count; i++)
             {
+                if (i >= PinLineWindows) { _overlay.SetColor(i, pin, line); continue; }
                 byte alpha = i < LineWindows ? fill : i < HeadingWindows ? line : i < RingWindows ? heading : (byte)255;
                 _overlay.SetColor(i, i < LineWindows && dim ? 0 : colors[i], alpha);
             }
@@ -172,9 +212,9 @@ namespace FocusCell
         public void ApplySettings()
         {
             _offHereStale = true; // the off lists may have changed
-            RememberActiveCell(); // Flash may have just been turned on
             ApplyColors();
             ApplyShortcut();
+            ApplyHistoryKeys();
             Refresh();
         }
 
@@ -197,11 +237,12 @@ namespace FocusCell
                 if (_offHereStale)
                 {
                     _offHere = IsOffHere(window);
+                    _pinHere = _pin.Book != null && _pin.SameSheet(PlaceOfSheet(window));
                     int sheetColor = SheetColorHere(window);
                     if (sheetColor != _sheetColor) { _sheetColor = sheetColor; ApplyColors(); }
                     _offHereStale = false;
                 }
-                bool ok = !_offHere && Geometry.TryCompute(window, out c);
+                bool ok = !_offHere && Geometry.TryCompute(window, _pinHere ? _pin.Row : 0, _pin.Column, out c);
 #if DEBUG
                 double tGeo = sw.Elapsed.TotalMilliseconds;
 #endif
@@ -210,9 +251,10 @@ namespace FocusCell
                     _watcher.Watch(c.Owner, c.Grid);
                     _owner = c.Owner;
                     _bands = c.Bands;
+                    _pinBands = c.Pin;
                     _crosshair = c;
                     _labels = LabelRectangles(c);
-                    _overlay.Show(c.Owner, Rectangles(c.Bands), _labels);
+                    _overlay.Show(c.Owner, Rectangles(c.Bands, c.Pin), _labels);
                 }
                 else
                 {
@@ -230,8 +272,8 @@ namespace FocusCell
             }
         }
 
-        /// <summary>One rectangle per overlay window for the current style, mode, cell border and flash.</summary>
-        private RECT[] Rectangles(Bands b)
+        /// <summary>One rectangle per overlay window for the current style, mode, cell border, flash and pinned cell.</summary>
+        private RECT[] Rectangles(Bands b, Bands pin)
         {
             bool row = Settings.Mode != HighlightMode.Column;
             bool column = Settings.Mode != HighlightMode.Row;
@@ -264,6 +306,8 @@ namespace FocusCell
                 if (column) rects[HeadingWindows] = b.ColumnHeading;
                 if (row) rects[HeadingWindows + 1] = b.RowHeading;
             }
+            Array.Copy(Layout.Lines(row ? pin.Row : default, column ? pin.Column : default, width), 0, rects, PinLineWindows, 4);
+            Array.Copy(Layout.Edges(pin.Cell, width), 0, rects, PinBorderWindows, 4);
             return rects;
         }
 
@@ -285,7 +329,7 @@ namespace FocusCell
 
         // The last crosshair drawn, for the flash animation.
         private IntPtr _owner;
-        private Bands _bands;
+        private Bands _bands, _pinBands;
         private RECT[] _labels = new RECT[Overlay.LabelCount];
         private Crosshair _crosshair;
 
@@ -295,41 +339,186 @@ namespace FocusCell
         private bool _flashing;
         private int _flashStart, _flashGrow;
         // Where the active cell was, to tell a jump from a step to the next cell.
-        private int _lastRow, _lastColumn;
-        private string _lastSheet;
+        private Place _last;
 
         /// <summary>
-        /// Flashes after the active cell moved further than the next cell on the same sheet by
-        /// keyboard, Go To or Find; not for a mouse click, which shows where it went by itself.
+        /// The active cell moved, or another sheet or window became active. A move further than the
+        /// next cell, or to another sheet, goes into the jump history. On the same sheet it also
+        /// flashes after a jump by keyboard, Go To or Find; not for a mouse click, which shows where
+        /// it went by itself.
         /// </summary>
         private void NoticeMove()
         {
-            if (!Settings.Flash) return;
-            string sheet = _lastSheet;
-            int row = _lastRow, column = _lastColumn;
+            Place from = _last;
             RememberActiveCell();
-            bool jump = sheet != null && sheet == _lastSheet && (Math.Abs(row - _lastRow) > 1 || Math.Abs(column - _lastColumn) > 1);
-            if (jump && (GetAsyncKeyState(VK_LBUTTON) & 0x8000) == 0) StartFlash();
+            if (_navigating || from.Book == null || _last.Book == null) return;
+            bool sameSheet = from.SameSheet(_last);
+            if (sameSheet && Math.Abs(from.Row - _last.Row) <= 1 && Math.Abs(from.Column - _last.Column) <= 1) return;
+            Record(from);
+            if (sameSheet && Settings.Flash && (GetAsyncKeyState(VK_LBUTTON) & 0x8000) == 0) StartFlash();
         }
 
         /// <summary>Notes where the active cell is, so the next move can be told apart from a jump.</summary>
         private void RememberActiveCell()
         {
-            _lastSheet = null;
-            if (!Settings.Flash) return;
+            _last = default;
             try
             {
                 Excel.Range cell = _app.ActiveCell;
                 if (cell == null || !(cell.Worksheet is Excel.Worksheet ws)) return;
-                _lastRow = cell.Row;
-                _lastColumn = cell.Column;
                 // Sheet objects from Excel are not the same .NET object each time; compare names.
-                _lastSheet = ws.Name + "|" + ((Excel.Workbook)ws.Parent).Name;
+                // Excel keeps the names of open workbooks apart, so a name finds its workbook.
+                _last = new Place(((Excel.Workbook)ws.Parent).Name, ws.Name, cell.Row, cell.Column);
             }
             catch (COMException)
             {
                 // Busy: the next move is not taken for a jump.
             }
+        }
+
+        /// <summary>The window's sheet as a place (row and column 0); empty for none.</summary>
+        private static Place PlaceOfSheet(Excel.Window window) =>
+            TryGetSheet(window, out Excel.Workbook book, out string sheet) ? new Place(book.Name, sheet, 0, 0) : default;
+
+        /// <summary>A cell by workbook name, sheet name, row and column, held as text and numbers only.</summary>
+        private struct Place
+        {
+            public readonly string Book, Sheet;
+            public readonly int Row, Column;
+
+            public Place(string book, string sheet, int row, int column)
+            {
+                Book = book;
+                Sheet = sheet;
+                Row = row;
+                Column = column;
+            }
+
+            public bool SameSheet(Place other) => Book == other.Book && Sheet == other.Sheet;
+            public bool SameCell(Place other) => SameSheet(other) && Row == other.Row && Column == other.Column;
+            public Place InBook(string book) => new Place(book, Sheet, Row, Column);
+        }
+
+        // The jump history: where the active cell was before each jump, the latest last, and where
+        // Back went from, for Forward. Kept for this Excel session only.
+        private const int HistoryLength = 50;
+        private readonly System.Collections.Generic.List<Place> _back = new System.Collections.Generic.List<Place>();
+        private readonly System.Collections.Generic.List<Place> _forward = new System.Collections.Generic.List<Place>();
+        // True while Back, Forward or Go to Pinned Cell moves the active cell: those moves are not jumps.
+        private bool _navigating;
+
+        public bool CanGoBack => _back.Count > 0;
+        public bool CanGoForward => _forward.Count > 0;
+
+        /// <summary>A jump left <paramref name="from"/>: it goes into the history, and Forward starts over.</summary>
+        private void Record(Place from)
+        {
+            bool could = CanGoBack, couldForward = CanGoForward;
+            Push(_back, from);
+            _forward.Clear();
+            if (could != CanGoBack || couldForward != CanGoForward) Ribbon.InvalidateNavigation();
+        }
+
+        private static void Push(System.Collections.Generic.List<Place> list, Place place)
+        {
+            if (list.Count > 0 && list[list.Count - 1].SameCell(place)) return;
+            if (list.Count == HistoryLength) list.RemoveAt(0);
+            list.Add(place);
+        }
+
+        /// <summary>Goes back to where the active cell was before the last jump.</summary>
+        public void Back() => Navigate(_back, _forward);
+
+        /// <summary>Goes forward again to where the active cell was before the last Back.</summary>
+        public void Forward() => Navigate(_forward, _back);
+
+        /// <summary>
+        /// Moves to the latest place of <paramref name="from"/> and keeps the cell it left in
+        /// <paramref name="to"/>. A place that no longer exists (its workbook closed, its sheet
+        /// renamed or deleted) is dropped, and the one before it is tried.
+        /// </summary>
+        private void Navigate(System.Collections.Generic.List<Place> from, System.Collections.Generic.List<Place> to)
+        {
+            bool could = CanGoBack, couldForward = CanGoForward;
+            RememberActiveCell();
+            Place here = _last;
+            while (from.Count > 0)
+            {
+                Place target = from[from.Count - 1];
+                from.RemoveAt(from.Count - 1);
+                if (target.SameCell(here) || !GoTo(target)) continue;
+                if (here.Book != null) Push(to, here);
+                break;
+            }
+            if (could != CanGoBack || couldForward != CanGoForward) Ribbon.InvalidateNavigation();
+        }
+
+        /// <summary>
+        /// Selects the cell of <paramref name="place"/>, activating its workbook and sheet and
+        /// scrolling it into view, then flashes it. False if it is not there any more.
+        /// </summary>
+        private bool GoTo(Place place)
+        {
+            try
+            {
+                Excel.Workbook book = _app.Workbooks[place.Book];
+                if (!(book.Worksheets[place.Sheet] is Excel.Worksheet sheet)) return false;
+                Excel.Range cell = (Excel.Range)sheet.Cells[place.Row, place.Column];
+                _navigating = true;
+                try { _app.Goto(cell, false); }
+                finally { _navigating = false; }
+            }
+            catch (COMException)
+            {
+                return false;
+            }
+            RememberActiveCell();
+            Refresh();
+            StartFlash();
+            return true;
+        }
+
+        // The pinned cell, shown on its sheet with lines along its row and column; empty for none.
+        // Kept for this Excel session only.
+        private Place _pin;
+        private bool _pinHere;
+
+        public bool Pinned => _pin.Book != null;
+
+        /// <summary>Pins the active cell, or takes the pin away if there is one.</summary>
+        public void TogglePin()
+        {
+            if (Pinned) _pin = default;
+            else
+            {
+                RememberActiveCell();
+                _pin = _last;
+            }
+            _offHereStale = true;
+            Refresh();
+            Ribbon.InvalidateNavigation();
+        }
+
+        /// <summary>Goes to the pinned cell; the cell it leaves goes into the jump history.</summary>
+        public void GoToPin()
+        {
+            if (!Pinned) return;
+            RememberActiveCell();
+            Place here = _last;
+            if (GoTo(_pin) && here.Book != null && !here.SameCell(_pin)) Record(here);
+        }
+
+        /// <summary>A workbook was saved under another name: its places in the history and the pin follow it.</summary>
+        private void RenameBook(string from, string to)
+        {
+            void Rename(System.Collections.Generic.List<Place> list)
+            {
+                for (int i = 0; i < list.Count; i++) if (list[i].Book == from) list[i] = list[i].InBook(to);
+            }
+            Rename(_back);
+            Rename(_forward);
+            if (_pin.Book == from) _pin = _pin.InBook(to);
+            if (_last.Book == from) _last = _last.InBook(to);
         }
 
         private const int VK_LBUTTON = 0x01;
@@ -364,7 +553,7 @@ namespace FocusCell
         /// <summary>Draws the last crosshair again, as the flash moves on; no call to Excel.</summary>
         private void RedrawLast()
         {
-            if (_owner != IntPtr.Zero && Settings.Enabled) _overlay.Show(_owner, Rectangles(_bands), _labels);
+            if (_owner != IntPtr.Zero && Settings.Enabled) _overlay.Show(_owner, Rectangles(_bands, _pinBands), _labels);
         }
 
         // Excel edits a cell in place in a child window of class EXCEL6, shown over the cell only
@@ -486,8 +675,8 @@ namespace FocusCell
         }
 
         private void OnSheetChange(object sheet, Excel.Range target) => Geometry.DataChanged();
-        private void OnSheetEvent(object sheet) { ActiveSheetChanged(); RememberActiveCell(); Refresh(); }
-        private void OnWindowActivate(Excel.Workbook book, Excel.Window window) { ActiveSheetChanged(); RememberActiveCell(); Refresh(); }
+        private void OnSheetEvent(object sheet) { ActiveSheetChanged(); NoticeMove(); Refresh(); }
+        private void OnWindowActivate(Excel.Workbook book, Excel.Window window) { ActiveSheetChanged(); NoticeMove(); Refresh(); }
         private void OnWindowEvent(Excel.Workbook book, Excel.Window window) => Refresh();
         private void OnWorkbookEvent(Excel.Workbook book) { ActiveSheetChanged(); _watcher.Signal(); }
 
@@ -498,12 +687,13 @@ namespace FocusCell
         }
 
         // Save As gives the workbook a new full name; its off list goes with it.
-        private string _savingFrom;
+        private string _savingFrom, _savingName;
         private bool _savingFromSaved;
 
         private void OnBeforeSave(Excel.Workbook book, bool saveAsUI, ref bool cancel)
         {
             _savingFrom = book.FullName;
+            _savingName = book.Name;
             _savingFromSaved = book.Path.Length > 0;
         }
 
@@ -513,6 +703,7 @@ namespace FocusCell
             {
                 Exclusions.Current.CopyOnSaveAs(_savingFrom, _savingFromSaved, book.FullName);
                 SheetColors.Current.CopyOnSaveAs(_savingFrom, _savingFromSaved, book.FullName);
+                if (book.Name != _savingName) RenameBook(_savingName, book.Name);
             }
             _savingFrom = null;
             ActiveSheetChanged();
@@ -523,6 +714,10 @@ namespace FocusCell
             if (_assigned != ShortcutKey.None)
             {
                 try { ReleaseKeys(); } catch (COMException) { }
+            }
+            if (_historyKeys)
+            {
+                try { _app.OnKey(BackKey); _app.OnKey(ForwardKey); } catch (COMException) { }
             }
             _flashTimer.Dispose();
             _app.SheetChange -= OnSheetChange;

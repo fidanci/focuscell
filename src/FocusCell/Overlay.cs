@@ -16,7 +16,8 @@ namespace FocusCell
     /// cover the column letter and the row number in the headings, and four draw the ring that
     /// flashes around the cell after a jump. The Dim style draws the four corners outside the row and
     /// the column in the fill windows. Two more windows hold the header labels: small rounded tags
-    /// with the text that names the row and the column, drawn above the bands.
+    /// with the text that names the row and the column, drawn above the bands. Eight more mark the
+    /// pinned cell: lines along its row and column, and a border around it.
     /// Nothing touches the workbook.
     ///
     /// Each band is a per-pixel-alpha layered window updated with UpdateLayeredWindow: position,
@@ -27,7 +28,7 @@ namespace FocusCell
     internal sealed class Overlay : IDisposable
     {
         /// <summary>How many windows the overlay has; <see cref="Show"/> takes one rectangle for each.</summary>
-        public const int Count = 18;
+        public const int Count = 26;
 
         /// <summary>How many header labels there are: 0 names the row, 1 the column.</summary>
         public const int LabelCount = 2;

@@ -42,6 +42,24 @@ namespace FocusCell
             }
         }
 
+        /// <summary>An arrow pointing left (back) or right (forward).</summary>
+        public static object Arrow(bool left)
+        {
+            const int size = 32;
+            using (var bmp = new Bitmap(size, size))
+            using (var g = Graphics.FromImage(bmp))
+            {
+                g.SmoothingMode = SmoothingMode.AntiAlias;
+                g.Clear(System.Drawing.Color.Transparent);
+                var points = new[] { new PointF(4, 16), new PointF(16, 4), new PointF(16, 11), new PointF(28, 11),
+                    new PointF(28, 21), new PointF(16, 21), new PointF(16, 28) };
+                if (!left) for (int i = 0; i < points.Length; i++) points[i].X = size - points[i].X;
+                using (var brush = new SolidBrush(System.Drawing.Color.FromArgb(0x10, 0x7C, 0x41)))
+                    g.FillPolygon(brush, points);
+                return Picture.From(bmp);
+            }
+        }
+
         /// <summary>A plain color square with a thin border.</summary>
         public static object Swatch(int rgb, int size = 16)
         {

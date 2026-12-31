@@ -24,10 +24,12 @@ FEAT_ID = 'ozellikler'  # sits in the menu after 'neden'
 # reads exactly as in Excel), with a small drawing of a sheet that shows what the option does.
 # Drawing units: a 14-wide row-number column, a 12-high column-letter row, then 6 x 4 cells of 21.
 FEATURES = ['column', 'lines', 'border', 'off', 'selection', 'search', 'headings',
-            'hivis', 'thickness', 'sheetcolor', 'dim', 'filllines', 'flash', 'editing', 'dataonly', 'labels', 'shortcut']
+            'hivis', 'thickness', 'sheetcolor', 'dim', 'filllines', 'flash', 'editing', 'dataonly', 'labels', 'shortcut',
+            'history', 'pin']
 # Cards whose ribbon option already has a tooltip use it as their text; the rest take the next entry of 'feat'.
 TIPS = {'hivis': 'HighVisibilityTip', 'sheetcolor': 'SheetColorTip', 'flash': 'FlashTip', 'editing': 'EditingTip',
-        'dataonly': 'DataOnlyTip', 'labels': 'LabelsTip', 'shortcut': 'ShortcutTip'}
+        'dataonly': 'DataOnlyTip', 'labels': 'LabelsTip', 'shortcut': 'ShortcutTip',
+        'history': 'BackTip', 'pin': 'PinTip'}
 
 
 def ribbon_title(kind, r):
@@ -37,7 +39,7 @@ def ribbon_title(kind, r):
             'thickness': r['ThicknessLabel'], 'sheetcolor': r['SheetColorLabel'].rstrip('.…'),
             'dim': f"{r['StyleLabel']}: {r['StyleDim']}", 'filllines': f"{r['StyleLabel']}: {r['StyleFillLines']}",
             'flash': r['FlashLabel'], 'editing': r['EditingLabel'], 'dataonly': r['DataOnlyLabel'], 'labels': r['LabelsLabel'],
-            'shortcut': r['ShortcutLabel']}[kind]
+            'shortcut': r['ShortcutLabel'], 'history': f"{r['BackLabel']} / {r['ForwardLabel']}", 'pin': r['PinLabel']}[kind]
 
 
 def descriptions(t):
@@ -55,7 +57,8 @@ def drawing(kind):
         s += [f'<rect class="hh" x="{cx}" width="{w}" height="{y0}"/>', f'<rect class="hh" y="{cy}" width="{x0}" height="{h}"/>']
     if kind == 'hivis':
         s += [f'<rect class="hh" x="{cx}" width="{w}" height="{y0}"/>', f'<rect class="hh" y="{cy}" width="{x0}" height="{h}"/>']
-    if kind in ('column', 'border', 'selection', 'search', 'headings', 'hivis', 'filllines', 'flash', 'shortcut', 'sheetcolor', 'labels'):
+    if kind in ('column', 'border', 'selection', 'search', 'headings', 'hivis', 'filllines', 'flash', 'shortcut', 'sheetcolor', 'labels',
+                'history', 'pin'):
         row = 'b2' if kind == 'sheetcolor' else 'bs' if kind == 'hivis' else 'b'
         col = 'b2' if kind in ('column', 'sheetcolor') else 'bs' if kind == 'hivis' else 'b'
         s += [f'<rect class="{row}" x="{x0}" y="{cy}" width="{140 - x0}" height="{h}"/>',
@@ -90,6 +93,15 @@ def drawing(kind):
     if kind == 'labels':  # the header and the row name, in small pills on the bands
         s += [f'<rect class="pl" x="{cx + 2}" y="{y0 + 2}" width="17" height="8" rx="4"/><text class="pt" x="{cx + 10.5}" y="{y0 + 8}">Q3</text>',
               f'<rect class="pl" x="{x0 + 2}" y="{cy + 6.5}" width="22" height="8" rx="4"/><text class="pt" x="{x0 + 13}" y="{cy + 12.5}">#214</text>']
+    if kind == 'history':  # the cell it jumped from, and the way back to it
+        s += [f'<rect class="gh" x="{x0 + 4 * cw}" y="{y0 + 3 * cw}" width="{cw}" height="{cw}"/>',
+              f'<path class="ar" d="M{x0 + 4 * cw + 4} {y0 + 3 * cw + 4}Q{x0 + 4 * cw - 8} {cy + h + 2} {cx + w + 2} {cy + h - 4}"/>',
+              f'<path class="ar" d="M{cx + w + 8} {cy + h - 8}L{cx + w + 2} {cy + h - 4}L{cx + w + 7} {cy + h + 1}"/>']
+    if kind == 'pin':  # the pinned cell, E3, marked in orange while the active cell is elsewhere
+        px, py = x0 + 4 * cw, y0 + 2 * cw
+        s += [f'<path class="pn" d="M{x0} {py}H140M{x0} {py + cw}H140M{px} {y0}V96M{px + cw} {y0}V96"/>',
+              f'<rect class="pnb" x="{px}" y="{py}" width="{cw}" height="{cw}"/>',
+              f'<circle class="pnh" cx="{px + cw - 3}" cy="{py + 3}" r="2.6"/>']
     if kind == 'off':  # the highlight switch, turned off
         s += ['<rect class="sw0" x="98" y="64" width="34" height="20" rx="10"/><circle class="sw1" cx="108" cy="74" r="7"/>']
     if kind == 'search':  # the Find and Replace dialog

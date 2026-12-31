@@ -474,15 +474,51 @@ def header_labels():
     return frame(ph, under, over)
 
 
+# Back and Forward: jumps away, then Alt+Left and Alt+Right walk the history, each with the flash
+def history():
+    ph = Phases([1.6, 1.6, 1.6, 1.8, 1.8, 1.8])
+    pos = [(1, 1), (1, 4), (6, 4), (1, 4), (1, 1), (1, 4)]
+    keys = [None, "Ctrl+\u2193", "Ctrl+\u2192", "Alt+\u2190", "Alt+\u2190", "Alt+\u2192"]
+    under = "".join(shown(ph.show(k), band_fill(i, j, ACCENT)) for k, (i, j) in enumerate(pos))
+    over = "".join(shown(ph.show(k), cell_box(i, j)) for k, (i, j) in enumerate(pos))
+    for k in range(1, len(pos)):
+        i, j = pos[k]
+        over += '<g transform="translate(%s %s)"><rect class="%s" x="-25" y="-17" width="50" height="34" rx="3" fill="none" stroke="%s" stroke-width="3"/></g>' % (
+            cx(i) + CW / 2, ry(j) + RH / 2, ph.flash(k), ACCENT)
+    bottom = Q1_TAB + "".join(shown(ph.show(k), chip(keys[k], accent=keys[k].startswith("Alt"))) for k in range(1, len(pos)))
+    return frame(ph, under, over, bottom)
+
+
+def pin_mark(i, j, color):
+    """The pinned cell: lines along its row and column, a frame around it and a small pin on its corner."""
+    x, y = cx(i) + CW - 5, ry(j) + 5
+    return (band_lines(i, j, color, 2) + cell_box(i, j, 2.5, color)
+            + '<path d="M%s %sl-7 7" stroke="%s" stroke-width="2" stroke-linecap="round"/><circle cx="%s" cy="%s" r="4.5" fill="%s"/>'
+            % (x, y, color, x, y, color))
+
+
+# Pin Cell: the pinned cell stays marked in orange while the highlight moves on; Go to Pinned Cell brings it back
+def pin():
+    ph = Phases([1.6, 1.6, 1.8, 1.8, 1.8, 2.0])
+    pos = [(2, 1), (2, 1), (5, 3), (4, 0), (1, 4), (2, 1)]
+    under = "".join(shown(ph.show(k), band_fill(i, j, ACCENT)) for k, (i, j) in enumerate(pos))
+    over = shown(ph.show(1, 2, 3, 4, 5), pin_mark(2, 1, HUE_ORANGE))
+    over += "".join(shown(ph.show(k), cell_box(i, j)) for k, (i, j) in enumerate(pos))
+    over += '<g transform="translate(%s %s)"><rect class="%s" x="-25" y="-17" width="50" height="34" rx="3" fill="none" stroke="%s" stroke-width="3"/></g>' % (
+        cx(2) + CW / 2, ry(1) + RH / 2, ph.flash(5), ACCENT)
+    return frame(ph, under, over)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, make in [('column-color', column), ('lines', lines), ('cell-border', border), ('off-here', off),
                        ('whole-selection', selection), ('search-only', search), ('headings', headings),
                        ('keep-on-blur', keep_on_blur), ('thickness', thickness), ('sheet-color', sheet_color), ('dim', dim),
                        ('flash', flash), ('hide-editing', hide_editing), ('fill-lines', fill_lines), ('shortcuts', shortcuts),
-                       ('live-preview', live_preview), ('data-only', data_only), ('header-labels', header_labels)]:
+                       ('live-preview', live_preview), ('data-only', data_only), ('header-labels', header_labels),
+                       ('history', history), ('pin', pin)]:
         (OUT / f'{name}.svg').write_text(make(), encoding='utf-8', newline='\n')
-    print(f'wrote 18 pictures to {OUT}')
+    print(f'wrote 20 pictures to {OUT}')
 
 
 if __name__ == '__main__':

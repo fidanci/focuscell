@@ -52,6 +52,14 @@ namespace FocusCell
             Ribbon.Invalidate();
         }
 
+        /// <summary>Goes back to where the active cell was before the last jump (Alt+Left, while chosen).</summary>
+        [ExcelCommand(Name = "FocusCell.Back")]
+        public static void Back() => Controller.Instance?.Back();
+
+        /// <summary>Goes forward again after Back (Alt+Right, while chosen).</summary>
+        [ExcelCommand(Name = "FocusCell.Forward")]
+        public static void Forward() => Controller.Instance?.Forward();
+
 #if DEBUG
         /// <summary>Dev builds only: brings the FocusCell tab to the front for UI checks.</summary>
         [ExcelCommand(Name = "FocusCell.Dev.ShowTab")]

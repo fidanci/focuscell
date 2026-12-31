@@ -13,14 +13,20 @@ namespace FocusCell
         public bool RightToLeft;
         /// <summary>The header labels to show beside the row and the column; null for none.</summary>
         public string RowLabel, ColumnLabel;
+        /// <summary>The pinned cell's row, column and cell, when one was asked for; empty where off screen.</summary>
+        public Bands Pin;
     }
 
     internal static class Geometry
     {
         private const int XlNormalView = 1;
 
-        /// <summary>Returns false when there is nothing to draw (chart sheet, Page Layout view, no grid window).</summary>
-        public static bool TryCompute(Excel.Window window, out Crosshair result)
+        /// <summary>
+        /// Returns false when there is nothing to draw (chart sheet, Page Layout view, no grid window).
+        /// With a <paramref name="pinRow"/> above 0 it also places that cell (<see cref="Crosshair.Pin"/>),
+        /// with the same panes but none of the active cell's options (selection, data area, labels).
+        /// </summary>
+        public static bool TryCompute(Excel.Window window, int pinRow, int pinColumn, out Crosshair result)
         {
             result = default;
             if (window == null || (int)window.View != XlNormalView) return false;
@@ -41,8 +47,6 @@ namespace FocusCell
             // read only for a range that could reach it: no sheet has fewer than 65536 rows or 256
             // columns (Excel 97-2003 format).
             if ((rows >= 65536 && rows >= sheet.Rows.Count) || (cols >= 256 && cols >= sheet.Columns.Count)) return false;
-            double left = (double)cell.Left, top = (double)cell.Top;
-            double right = left + (double)cell.Width, bottom = top + (double)cell.Height;
 
             // Everything below is worked out left to right, as PointsToScreenPixelsX reports it even
             // for a right-to-left sheet; such a sheet is mirrored across the grid at the end.
@@ -54,10 +58,8 @@ namespace FocusCell
             int gridTop = Math.Max(client.Top, first.PointsToScreenPixelsY((int)(double)firstRange.Top));
             var area = new RECT(gridLeft, gridTop, client.Right, client.Bottom);
 
-            // Find a pane that shows the cell's rows (for y) and one that shows its columns (for x).
             int paneCount = panes.Count;
             var views = new PaneView[paneCount];
-            Excel.Pane rowPane = null, colPane = null;
             for (int i = 0; i < paneCount; i++)
             {
                 Excel.Pane pane = panes[i + 1];
@@ -67,8 +69,6 @@ namespace FocusCell
                     Pane = pane, Row = visible.Row, Rows = visible.Rows.Count,
                     Column = visible.Column, Columns = visible.Columns.Count,
                 };
-                if (rowPane == null && Overlaps(row, rows, views[i].Row, views[i].Rows)) rowPane = pane;
-                if (colPane == null && Overlaps(col, cols, views[i].Column, views[i].Columns)) colPane = pane;
             }
             string name = sheet.Name + "|" + caption;
             RECT bandArea = Settings.DataOnly && Settings.Style != HighlightStyle.Dim
@@ -77,29 +77,53 @@ namespace FocusCell
             if (Settings.HeaderLabels && FindBlock(name, cell, row, rows, col, cols))
                 Labels(sheet, name, row, col, views, out result.RowLabel, out result.ColumnLabel);
 
-            int y0 = 0, y1 = 0, x0 = 0, x1 = 0;
-            if (rowPane != null)
-            {
-                y0 = rowPane.PointsToScreenPixelsY(PointsInt(top));
-                y1 = rowPane.PointsToScreenPixelsY(PointsInt(bottom));
-            }
-            if (colPane != null)
-            {
-                x0 = colPane.PointsToScreenPixelsX(PointsInt(left));
-                x1 = colPane.PointsToScreenPixelsX(PointsInt(right));
-            }
-
-            Bands bands = Layout.Split(bandArea, x0, x1, colPane != null, y0, y1, rowPane != null);
             int axis = client.Left + client.Right;
             RECT cells = ClipToScrollBars(owner, client, rightToLeft ? Layout.Mirror(area, axis) : area);
-            bands = Layout.Place(bands, rightToLeft, axis, cells);
-            bands = Layout.Headings(bands, client, rightToLeft);
+            result.Bands = BandsOf(cell, row, rows, col, cols, views, bandArea, client, cells, rightToLeft);
+            if (pinRow > 0)
+            {
+                Excel.Range pin = ((Excel.Range)sheet.Cells[pinRow, pinColumn]).MergeArea;
+                result.Pin = BandsOf(pin, pin.Row, pin.Rows.Count, pin.Column, pin.Columns.Count,
+                    views, area, client, cells, rightToLeft);
+            }
 
             result.Owner = owner;
             result.Grid = grid;
-            result.Bands = bands;
             result.RightToLeft = rightToLeft;
             return true;
+        }
+
+        /// <summary>
+        /// The bands of one range across <paramref name="bandArea"/>, placed on the screen. Its rows are
+        /// placed (y) by a pane that shows them and its columns (x) by one that shows them; a range
+        /// with neither on screen gets no bands, and its position is not read from Excel.
+        /// </summary>
+        private static Bands BandsOf(Excel.Range range, int row, int rows, int col, int cols, PaneView[] views,
+            RECT bandArea, RECT client, RECT cells, bool rightToLeft)
+        {
+            Excel.Pane rowPane = null, colPane = null;
+            foreach (var v in views)
+            {
+                if (rowPane == null && Overlaps(row, rows, v.Row, v.Rows)) rowPane = v.Pane;
+                if (colPane == null && Overlaps(col, cols, v.Column, v.Columns)) colPane = v.Pane;
+            }
+            int y0 = 0, y1 = 0, x0 = 0, x1 = 0;
+            if (rowPane != null)
+            {
+                double top = (double)range.Top;
+                y0 = rowPane.PointsToScreenPixelsY(PointsInt(top));
+                y1 = rowPane.PointsToScreenPixelsY(PointsInt(top + (double)range.Height));
+            }
+            if (colPane != null)
+            {
+                double left = (double)range.Left;
+                x0 = colPane.PointsToScreenPixelsX(PointsInt(left));
+                x1 = colPane.PointsToScreenPixelsX(PointsInt(left + (double)range.Width));
+            }
+
+            Bands bands = Layout.Split(bandArea, x0, x1, colPane != null, y0, y1, rowPane != null);
+            bands = Layout.Place(bands, rightToLeft, client.Left + client.Right, cells);
+            return Layout.Headings(bands, client, rightToLeft);
         }
 
         /// <summary>

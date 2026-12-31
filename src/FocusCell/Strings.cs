@@ -140,6 +140,18 @@ namespace FocusCell
         public static string CellBorderLabel => T(KCellBorderLabel);
         public static string CellBorderTip => T(KCellBorderTip);
 
+        public static string GroupNavigate => T(KGroupNavigate);
+        public static string BackLabel => T(KBackLabel);
+        public static string BackTip => T(KBackTip);
+        public static string ForwardLabel => T(KForwardLabel);
+        public static string ForwardTip => T(KForwardTip);
+        public static string PinLabel => T(KPinLabel);
+        public static string PinTip => T(KPinTip);
+        public static string GoToPinLabel => T(KGoToPinLabel);
+        public static string GoToPinTip => T(KGoToPinTip);
+        public static string HistoryKeysLabel => T(KHistoryKeysLabel);
+        public static string HistoryKeysTip => T(KHistoryKeysTip);
+
         public static string Opacity(int index) => T(KOpacity0 + index);
 
         public static string Color(int index) => T(KColor0 + index);

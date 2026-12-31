@@ -1,4 +1,7 @@
-**What's new:** **Check for updates.** A new button on the FocusCell tab, next to **Update automatically**, checks GitHub for a new version at once instead of waiting for the daily check. It shows the result in a small window: up to date, a new version installed (it takes effect the next time Excel starts), or that the check could not be made. It works even when **Update automatically** is off, and it installs only a version whose signature checks out, as the automatic update does.
+**What's new:** A new **Navigate** group on the FocusCell tab.
+
+- **Back / Forward.** After a jump with Ctrl+arrow, Go To, Find, a far click or another sheet, **Back** returns to where you were and **Forward** takes you there again, with a short ring on the cell. Turn on **Alt+← / Alt+→** to use those keys too; while it is on, they no longer rotate a selected shape. The history is kept until Excel closes. Undo is not affected.
+- **Pin Cell.** Pins the active cell: its row and column stay marked with orange lines while you work elsewhere, so you can compare two places. **Go to Pinned Cell** selects it again, and **Back** returns you to where you were.
 
 If you have v1.0.2 or later, this update installs itself. If you have v1.0.0 or v1.0.1, install this version by hand once (same steps as the first install).
 
@@ -10,7 +13,10 @@ Installation steps (Turkish and English) are in the [README](https://github.com/
 
 ---
 
-**Yenilikler:** **Güncellemeleri denetle.** FocusCell sekmesinde, **Otomatik güncelle** kutusunun yanında yeni bir düğme var. Günlük denetimi beklemeden GitHub'da yeni sürüm olup olmadığına hemen bakar. Sonucu küçük bir pencerede gösterir: sürüm güncel, yeni sürüm kuruldu (Excel'i bir sonraki açışınızda devreye girer) ya da denetim yapılamadı. **Otomatik güncelle** kapalıyken de çalışır. Otomatik güncellemede olduğu gibi yalnızca imzası doğrulanan sürümü kurar.
+**Yenilikler:** FocusCell sekmesinde yeni bir **Gezinti** grubu var.
+
+- **Geri / İleri.** Ctrl+ok, Git, Bul, uzak bir tıklama ya da başka bir sayfayla atladıktan sonra **Geri** önceki yere döner, **İleri** yeniden oraya götürür. Gidilen hücrede kısa bir halka çıkar. **Alt+← / Alt+→** kutusunu açarsanız bu tuşlar da çalışır; kutu açıkken bu tuşlar seçili bir şekli döndürmez. Geçmiş Excel kapanana kadar tutulur. Geri Al (Ctrl+Z) etkilenmez.
+- **Hücreyi Sabitle.** Etkin hücreyi sabitler. Başka yerde çalışırken o hücrenin satırı ve sütunu turuncu çizgilerle işaretli kalır, böylece iki yeri karşılaştırabilirsiniz. **Sabitlenen Hücreye Git** o hücreyi yeniden seçer, **Geri** sizi bulunduğunuz yere döndürür.
 
 v1.0.2 veya sonrasını kullanıyorsanız bu güncelleme kendiliğinden kurulur. v1.0.0 veya v1.0.1 kullanıyorsanız bu sürümü bir kez elle kurun (ilk kurulumla aynı adımlar).
 

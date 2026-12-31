@@ -1,6 +1,6 @@
 # FocusCell
 
-> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. The interface follows Excel's display language (105 languages, every full and partial Excel language). Latest version: 1.4.0.
+> FocusCell is a free, open-source (MIT) add-in for Microsoft Excel on Windows that highlights the row and column of the active cell, like a crosshair, so users do not lose their place in large sheets. It works in Excel 2007 through Microsoft 365, 32-bit and 64-bit. The interface follows Excel's display language (105 languages, every full and partial Excel language). Latest version: 1.5.0.
 
 Key facts:
 
@@ -24,6 +24,8 @@ Options on its own "FocusCell" ribbon tab:
 - Whole selection: highlights every row and column of a multi-cell selection.
 - Highlight headings (column letter and row number), and a colored border around the active cell.
 - Flash on jump: a short ring where the active cell lands after Ctrl+arrow, Go To or Find.
+- Back and Forward: return to where the active cell was before a jump (Ctrl+arrow, Go To, Find, a far click or another sheet), optionally with Alt+Left and Alt+Right.
+- Pin Cell: the pinned cell's row and column stay marked with lines in a second color while you work elsewhere, and Go to Pinned Cell selects it again.
 - Hide while editing a cell, and Only within the data (the bands stop at the edges of the table).
 - Keyboard shortcut to toggle it (Ctrl+Shift+Q, Ctrl+Shift+H or Ctrl+Shift+Y; off by default), plus Ctrl+Shift+M to switch between row and column, row only and column only.
 - Reset to defaults, and automatic updates.

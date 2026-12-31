@@ -5,7 +5,7 @@
     <LangVersion>latest</LangVersion>
     <UseWindowsForms>true</UseWindowsForms>
     <RootNamespace>FocusCell</RootNamespace>
-    <Version>1.4.0</Version>
+    <Version>1.5.0</Version>
     <Product>FocusCell</Product>
     <Copyright>Copyright (c) 2026 Yakup Furkan Fidancı</Copyright>
 
