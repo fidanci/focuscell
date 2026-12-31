@@ -65,7 +65,21 @@ Hepsi **FocusCell** sekmesinde, siz açana kadar kapalı ve vurgu yine aynı hı
 
 ### Kurulum
 
-Kurulum yaklaşık iki dakika sürer. Yönetici izni gerekmez.
+**Hızlı kurulum (önerilen)**
+
+Excel'i kapatın. Başlat menüsünde **PowerShell** yazıp açın, aşağıdaki satırı yapıştırıp Enter'a basın:
+
+```powershell
+irm https://fidanci.github.io/focuscell/install.ps1 | iex
+```
+
+Komut, Office'inize uygun dosyayı indirir ve imzasını doğrular. Dosyayı `%USERPROFILE%\FocusCell` klasörüne koyar ve Excel'e ekler.
+Bu yolla indirilen dosya engellenmez; **Engellemeyi kaldır** ya da **Gözat** adımlarına gerek kalmaz. Yönetici izni gerekmez.
+Excel'i açtığınızda **FocusCell** sekmesi görünür. Aynı komut eski bir kurulumu da en son sürüme taşır.
+
+**Elle kurulum**
+
+Komut çalıştırmak istemiyorsanız ya da şirketiniz PowerShell'i engelliyorsa aşağıdaki adımları izleyin. Kurulum yaklaşık iki dakika sürer. Yönetici izni gerekmez.
 
 **1. Doğru dosyayı indirin**
 
@@ -159,6 +173,14 @@ Kurulu sürümü ve bekleyen bir güncelleme olup olmadığını görmek için f
 Güncellemeleri kapatıp yeni sürümleri [Releases](https://github.com/fidanci/focuscell/releases) sayfasından kendiniz de indirebilirsiniz.
 
 ### Kaldırma
+
+Hızlı kurulumla kurduysanız Excel'i kapatın ve PowerShell'de şu satırı çalıştırın:
+
+```powershell
+& ([scriptblock]::Create((irm https://fidanci.github.io/focuscell/install.ps1))) -Uninstall
+```
+
+Elle kurduysanız:
 
 1. Excel'de **Dosya → Seçenekler → Eklentiler** bölümünde **Yönet** listesinden **Excel Eklentileri**'ni seçip **Git**'e basın.
 2. Açılan pencerede FocusCell'in işaretini kaldırıp **Tamam**'a basın.
@@ -262,7 +284,21 @@ All on the **FocusCell** tab, off until you turn them on, and just as fast.
 
 ### Installation
 
-Installing takes about two minutes. No administrator rights are needed.
+**Quick install (recommended)**
+
+Close Excel. Type **PowerShell** in the Start menu, open it, paste this line and press Enter:
+
+```powershell
+irm https://fidanci.github.io/focuscell/install.ps1 | iex
+```
+
+The command downloads the right file for your Office and checks its signature. It puts the file in `%USERPROFILE%\FocusCell` and adds it to Excel.
+A file downloaded this way is not blocked, so you skip the **Unblock** and **Browse** steps. No administrator rights are needed.
+Open Excel and the **FocusCell** tab is there. The same command also moves an older install to the latest version.
+
+**Manual install**
+
+If you would rather not run a command, or your company blocks PowerShell, follow these steps. Installing takes about two minutes. No administrator rights are needed.
 
 **1. Download the right file**
 
@@ -353,7 +389,13 @@ You can turn updates off and download new versions yourself from the [Releases](
 
 ### Uninstalling
 
-In **File → Options → Add-ins → Excel Add-ins → Go**, uncheck FocusCell, then delete the file.
+If you used the quick install, close Excel and run this line in PowerShell:
+
+```powershell
+& ([scriptblock]::Create((irm https://fidanci.github.io/focuscell/install.ps1))) -Uninstall
+```
+
+If you installed by hand: in **File → Options → Add-ins → Excel Add-ins → Go**, uncheck FocusCell, then delete the file.
 To remove the settings too, delete the `HKEY_CURRENT_USER\Software\FocusCell` key.
 
 ### Compatibility
